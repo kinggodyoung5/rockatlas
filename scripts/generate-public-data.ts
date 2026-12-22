@@ -1,6 +1,7 @@
 import { mkdir, readFile, readdir, rm, unlink, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { buildSearchIndex } from '../src/lib/searchIndex.ts'
+import { encodeBandIndex } from '../src/lib/bandIndexCodec.ts'
 
 type JsonRecord = Record<string, unknown>
 type Catalog = { schemaVersion: number; updatedAt: string; bands: JsonRecord[] }
@@ -36,44 +37,6 @@ async function removeStaleShareDirectories(directory: string, allowedIds: Set<st
     if (entry.isDirectory() && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.name) && !allowedIds.has(entry.name)) {
       await rm(resolve(directory, entry.name), { recursive: true })
     }
-  }
-}
-
-function compactBand(band: JsonRecord) {
-  const image = band.image as JsonRecord
-  const taxonomy = band.taxonomyV2 as JsonRecord | undefined
-  const members = Array.isArray(band.members) ? band.members as JsonRecord[] : []
-  const relations = Array.isArray(band.relations) ? band.relations as JsonRecord[] : []
-  const eraTags = Array.isArray(band.eraTags) ? band.eraTags as JsonRecord[] : []
-  return {
-    id: band.id,
-    name: band.name,
-    formed: band.formed,
-    origin: band.origin,
-    countryCode: band.countryCode,
-    activeYears: band.activeYears,
-    primaryGenre: band.primaryGenre,
-    genreIds: band.genreIds,
-    subgenres: band.subgenres,
-    eraTags: eraTags.map(({ era, genreIds, subgenres }) => ({ era, genreIds, subgenres })),
-    tags: band.tags,
-    summary: band.summary,
-    style: '',
-    image: {
-      wikipediaTitle: image.wikipediaTitle ?? band.name,
-      displayUrl: image.displayUrl,
-      // 카드가 Commons 썸네일(330/500px)을 만들 수 있도록 원본 주소도 넣는다 (plan P5-2).
-      originalUrl: image.originalUrl,
-      ...(image.kind ? { kind: image.kind } : {}),
-      alt: image.alt ?? `${band.name} 밴드 사진`,
-      credit: { sourceUrl: '', license: '', reviewStatus: 'needs-review' },
-    },
-    members: members.map(({ name, status }) => ({ name, role: '', status })),
-    tracks: [],
-    relations: relations.map(({ targetBandId, kind, strength, reviewStatus, linkType }) => ({ targetBandId, kind, strength, note: '', reviewStatus, ...(linkType ? { linkType } : {}) })),
-    sources: [],
-    taxonomyV2: taxonomy,
-    reviewStatus: band.reviewStatus,
   }
 }
 
@@ -124,9 +87,12 @@ await mkdir(generatedDir, { recursive: true })
 await removeStaleJson(detailDir, allowedDetails)
 await removeStaleShareDirectories(shareDir, allowedShareIds)
 
+// 목록 인덱스는 압축 형식으로 (plan P6-1, src/lib/bandIndexCodec.ts). 무드 순서는 taxonomy의 order를 따른다.
+const taxonomyForIndex = JSON.parse(await readFile(resolve(root, 'src/data/taxonomy.v2.json'), 'utf8')) as { moods: Array<{ id: string; order: number }> }
+const moodOrder = [...taxonomyForIndex.moods].sort((a, b) => a.order - b.order).map((mood) => mood.id)
 await writeFile(
   resolve(generatedDir, 'public-band-index.json'),
-  `${JSON.stringify({ schemaVersion: catalog.schemaVersion, updatedAt: catalog.updatedAt, bands: publicBands.map(compactBand) })}\n`,
+  `${JSON.stringify(encodeBandIndex(publicBands as never, moodOrder, { schemaVersion: catalog.schemaVersion, updatedAt: catalog.updatedAt }))}\n`,
   'utf8',
 )
 

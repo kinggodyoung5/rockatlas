@@ -1,14 +1,11 @@
 import publicCatalog from './generated/public-band-index.json' with { type: 'json' }
 import type { Band } from '../types/music'
+import { decodeBandIndex, type CompactBandIndex } from '../lib/bandIndexCodec'
 
-interface PublicCatalogFile {
-  schemaVersion: number
-  updatedAt: string
-  bands: Band[]
-}
-
-export const publicCatalogFile = publicCatalog as PublicCatalogFile
-export const publicBands = publicCatalogFile.bands
+// 인덱스는 압축 형식으로 번들에 들어가고, 여기서 목록 화면용 Band로 되살린다 (plan P6-1).
+const compactIndex = publicCatalog as CompactBandIndex
+export const publicCatalogFile = { schemaVersion: compactIndex.schemaVersion, updatedAt: compactIndex.updatedAt }
+export const publicBands: Band[] = decodeBandIndex(compactIndex)
 export const publicBandById = Object.fromEntries(publicBands.map((band) => [band.id, band])) as Record<string, Band>
 
 const detailCache = new Map<string, Promise<Band>>()

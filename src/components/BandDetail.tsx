@@ -205,7 +205,7 @@ export function BandDetail({
           <div className="detail-facts detail-facts-emphasis">
             <span><MapPin size={17} />{band.origin}</span>
             <span><CalendarDays size={17} />{band.activeYears}</span>
-            <span><Users size={17} />{formerMembers.length ? `${stillActive ? '현재' : '마지막'} ${currentMembers.length}명 · 거쳐간 멤버 ${formerMembers.length}명` : `멤버 ${currentMembers.length}명`}</span>
+            {!loading && <span><Users size={17} />{formerMembers.length ? `${stillActive ? '현재' : '마지막'} ${currentMembers.length}명 · 거쳐간 멤버 ${formerMembers.length}명` : `멤버 ${currentMembers.length}명`}</span>}
           </div>
           <div className="tag-list tag-list-emphasis">{subgenreTags.length && band.taxonomyV2 && onSubgenre
             ? subgenreTags.map((tag) => <button key={tag.id} onClick={() => onSubgenre(band.taxonomyV2!.primaryGenreId, tag.id)} title={taxonomySubgenreById[tag.id]?.description ?? `${tag.name} 밴드 더 보기`}>#{tag.name}</button>)
