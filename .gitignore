@@ -11,3 +11,6 @@ rock-atlas-backups/
 scripts/.cache/
 scripts/data/album-candidates.json
 public/data/search-index.json
+public/genres/
+public/sitemap.xml
+public/robots.txt

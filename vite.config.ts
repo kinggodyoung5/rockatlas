@@ -1,10 +1,14 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { readFileSync } from 'node:fs'
 import { studioApi } from './server/studioApi'
 
+// 사이트 공개 주소는 site.config.json 한 곳에서 관리한다 (plan P6-2). index.html의 %SITE_URL%를 채운다.
+const { siteUrl } = JSON.parse(readFileSync(new URL('./site.config.json', import.meta.url), 'utf8')) as { siteUrl: string }
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), studioApi()],
+  plugins: [react(), tailwindcss(), studioApi(), { name: 'site-url', transformIndexHtml: (html: string) => html.replaceAll('%SITE_URL%', siteUrl) }],
   base: './',
   build: {
     rollupOptions: {
