@@ -1,15 +1,5 @@
 import type { GenreTaxonomyId, MoodId, MoodScore, SubgenreId } from './taxonomy'
 
-export type GenreId =
-  | 'classic-rock'
-  | 'hard-rock'
-  | 'progressive-art'
-  | 'punk-rock'
-  | 'alternative-indie'
-  | 'britpop-indie'
-  | 'heavy-metal'
-  | 'extreme-metal'
-
 export type RelationKind =
   | 'sounds-like'
   | 'influenced-by'
@@ -31,10 +21,10 @@ export type BandReviewStatus = 'draft' | 'published'
 
 export type EraId = '1960s' | '1970s' | '1980s' | '1990s' | '2000s' | '2010s' | '2020s'
 
+/** 활동 시대별 세부장르 (plan P6-4: 한글 이름 문자열 대신 세부장르 id). */
 export interface BandEraTag {
   era: EraId
-  genreIds: GenreId[]
-  subgenres: string[]
+  subgenreIds: SubgenreId[]
   note?: string
 }
 
@@ -65,16 +55,6 @@ export interface ImageCredit {
   licenseUrl?: string
   reviewStatus: 'verified' | 'needs-review'
   reviewedAt?: string
-}
-
-export interface Genre {
-  id: GenreId
-  name: string
-  englishName: string
-  description: string
-  color: string
-  accent: string
-  foldedGenres: string[]
 }
 
 export interface Member {
@@ -187,9 +167,6 @@ export interface Band extends Omit<ReviewRecord, 'reviewStatus'> {
   origin: string
   countryCode: string
   activeYears: string
-  primaryGenre: GenreId
-  genreIds: GenreId[]
-  subgenres: string[]
   eraTags: BandEraTag[]
   tags: string[]
   summary: string
@@ -199,7 +176,7 @@ export interface Band extends Omit<ReviewRecord, 'reviewStatus'> {
   tracks: Track[]
   relations: Relation[]
   sources: SourceRef[]
-  taxonomyV2?: BandTaxonomyV2
+  taxonomyV2: BandTaxonomyV2
   /** 상세 화면 전용(공개 인덱스에는 넣지 않는다). */
   albums?: Album[]
   milestones?: Milestone[]

@@ -1,5 +1,4 @@
 import { ArrowUpRight, Heart, MapPin } from 'lucide-react'
-import { genreById } from '../data/genres'
 import { taxonomyGenreById, taxonomySubgenreById } from '../data/taxonomy'
 import type { Band } from '../types/music'
 import { BandImage } from './BandImage'
@@ -13,11 +12,10 @@ interface BandCardProps {
 }
 
 export function BandCard({ band, index, onSelect, isFavorite, onToggleFavorite }: BandCardProps) {
-  const genre = genreById[band.primaryGenre]
-  const taxonomyGenre = band.taxonomyV2 ? taxonomyGenreById[band.taxonomyV2.primaryGenreId] : undefined
-  const genreColor = taxonomyGenre?.color ?? genre.color
-  const genreName = taxonomyGenre?.englishName ?? genre.englishName
-  const subgenreText = band.taxonomyV2?.subgenreIds.slice(0, 2).map((id) => taxonomySubgenreById[id]?.name ?? id).join(' · ') || band.subgenres.slice(0, 2).join(' · ')
+  const taxonomyGenre = taxonomyGenreById[band.taxonomyV2.primaryGenreId]
+  const genreColor = taxonomyGenre?.color ?? '#e86335'
+  const genreName = taxonomyGenre?.englishName ?? ''
+  const subgenreText = band.taxonomyV2.subgenreIds.slice(0, 2).map((id) => taxonomySubgenreById[id]?.name ?? id).join(' · ')
 
   return (
     <article className="band-card group" style={{ '--genre-color': genreColor } as React.CSSProperties}>

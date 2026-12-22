@@ -160,7 +160,7 @@ describe('era tags on intake', () => {
     const result = await inspectBandIntake(raw, [])
     const eras = result.candidates[0].band.eraTags
     expect(eras.map((tag) => tag.era)).toEqual(['1990s', '2000s'])
-    expect(eras[0].subgenres).not.toEqual(eras[1].subgenres)
+    expect(eras[0].subgenreIds).not.toEqual(eras[1].subgenreIds)
     expect(eras[1].note).toContain('Second Record(2004)')
   })
 

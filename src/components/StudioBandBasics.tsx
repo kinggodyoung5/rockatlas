@@ -1,5 +1,8 @@
-import type { Band, BandEraTag, Genre, GenreId } from '../types/music'
+import { useState } from 'react'
+import type { Band, BandEraTag } from '../types/music'
 import { slugify } from '../lib/bandIntake'
+import { eraTagsToText } from '../lib/studioBandUtils'
+import { taxonomySubgenreById } from '../data/taxonomy'
 
 interface StudioBandBasicsProps {
   draft: Band
@@ -7,18 +10,17 @@ interface StudioBandBasicsProps {
   isExisting: boolean
   passedChecks: number
   totalChecks: number
-  genres: Genre[]
   onChange: (patch: Partial<Band>) => void
   onReviewStatus: (status: Band['reviewStatus']) => void
-  onEraText: (value: string) => BandEraTag[]
-  onPrimaryGenre: (genreId: GenreId) => void
-  onToggleSecondaryGenre: (genreId: GenreId) => void
+  /** 시대별 분류 텍스트를 세부장르 id로 풀어 준다. 풀리지 않은 이름은 unresolved로. */
+  onEraText: (value: string) => { tags: BandEraTag[]; unresolved: string[] }
 }
 
 const splitList = (value: string) => value.split(',').map((item) => item.trim()).filter(Boolean)
-const erasToText = (eraTags: BandEraTag[]) => eraTags.map((tag) => [tag.era, tag.subgenres.join(', '), tag.note ?? ''].join(' | ')).join('\n')
+const subgenreName = (id: string) => taxonomySubgenreById[id as keyof typeof taxonomySubgenreById]?.name ?? id
 
-export function StudioBandBasics({ draft, selectedId, isExisting, passedChecks, totalChecks, genres, onChange, onReviewStatus, onEraText, onPrimaryGenre, onToggleSecondaryGenre }: StudioBandBasicsProps) {
+export function StudioBandBasics({ draft, selectedId, isExisting, passedChecks, totalChecks, onChange, onReviewStatus, onEraText }: StudioBandBasicsProps) {
+  const [eraWarning, setEraWarning] = useState('')
   return <>
     <section id="studio-band-editor-title" className="studio-editor-title">
       <div>
@@ -46,12 +48,8 @@ export function StudioBandBasics({ draft, selectedId, isExisting, passedChecks, 
     <section className="studio-form-section">
       <div className="studio-section-heading"><span>02</span><div><h3>활동 시대와 핵심 태그</h3><p>시대별 변화는 상세 화면과 시대 필터에 계속 사용됩니다. 장르 분류는 바로 아래의 새 탐색 분류에서 관리하세요.</p></div></div>
       <label className="studio-wide-field">검색어·별칭 <small>한글 밴드명, 흔한 별명, 키워드. 검색에만 쓰입니다.</small><input value={draft.tags.join(', ')} onChange={(event) => onChange({ tags: splitList(event.target.value) })} placeholder="기타 질감, 변박, 스튜디오 실험" /></label>
-      <label className="studio-wide-field">시대별 분류 <small>한 줄에 시대 | 세부 장르 | 설명</small><textarea key={`${selectedId}-eras`} defaultValue={erasToText(draft.eraTags)} onBlur={(event) => onChange({ eraTags: onEraText(event.target.value) })} rows={4} placeholder="1990s | 얼터너티브 록, 아트 록 | 기타 중심에서 전자음향으로 확장" /></label>
-      <details className="legacy-taxonomy-fields"><summary>구형 8장르 호환 데이터 · 새 분류에서 자동 동기화됩니다</summary><div className="studio-form-grid">
-        <label>구형 주 장르<select value={draft.primaryGenre} onChange={(event) => onPrimaryGenre(event.target.value as GenreId)}>{genres.map((genre) => <option key={genre.id} value={genre.id}>{genre.name}</option>)}</select></label>
-        <label>구형 표시용 세부 장르<input value={draft.subgenres.join(', ')} onChange={(event) => onChange({ subgenres: splitList(event.target.value) })} /></label>
-        <fieldset className="studio-checkboxes studio-grid-span"><legend>구형 장르 교차점</legend>{genres.map((genre) => <label key={genre.id}><input type="checkbox" checked={draft.genreIds.includes(genre.id)} disabled={genre.id === draft.primaryGenre} onChange={() => onToggleSecondaryGenre(genre.id)} />{genre.name}</label>)}</fieldset>
-      </div></details>
+      <label className="studio-wide-field">시대별 분류 <small>한 줄에 시대 | 세부 장르 | 설명</small><textarea key={`${selectedId}-eras`} defaultValue={eraTagsToText(draft.eraTags, subgenreName)} onBlur={(event) => { const { tags, unresolved } = onEraText(event.target.value); onChange({ eraTags: tags }); setEraWarning(unresolved.length ? `세부장르 목록에 없는 이름은 저장하지 않았습니다: ${unresolved.join(', ')}` : '') }} rows={4} placeholder="1990s | 얼터너티브 록, 아트 록 | 기타 중심에서 전자음향으로 확장" /></label>
+      {eraWarning && <p className="studio-upload-note" role="status">{eraWarning}</p>}
     </section>
   </>
 }

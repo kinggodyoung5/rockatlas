@@ -1,10 +1,11 @@
 import { bands, catalogFile } from '../src/data/bands.ts'
-import { genres } from '../src/data/genres.ts'
+import { taxonomyGenres, taxonomySubgenres } from '../src/data/taxonomy.ts'
 import { tracksMissingFromAlbums } from '../src/lib/bandTimeline.ts'
 
 const errors: string[] = []
 const warnings: string[] = []
-const genreIds = new Set(genres.map((genre) => genre.id))
+const taxonomyGenreIds = new Set<string>(taxonomyGenres.map((genre) => genre.id))
+const subgenreIds = new Set<string>(taxonomySubgenres.map((subgenre) => subgenre.id))
 const bandIds = new Set<string>()
 const wikidataIds = new Set<string>()
 const musicBrainzIds = new Set<string>()
@@ -16,24 +17,20 @@ for (const band of bands) {
   if (bandIds.has(band.id)) errors.push(`중복 밴드 ID: ${band.id}`)
   bandIds.add(band.id)
 
-  if (!genreIds.has(band.primaryGenre)) errors.push(`${band.id}: 존재하지 않는 주 장르 ${band.primaryGenre}`)
-  for (const genreId of band.genreIds) {
-    if (!genreIds.has(genreId)) errors.push(`${band.id}: 존재하지 않는 보조 장르 ${genreId}`)
-  }
-  if (!band.genreIds.includes(band.primaryGenre)) errors.push(`${band.id}: genreIds에 primaryGenre가 없음`)
-  if (band.subgenres.length === 0 || band.subgenres.some((subgenre) => !subgenre.trim())) errors.push(`${band.id}: 세부 장르 누락`)
-  if (new Set(band.subgenres).size !== band.subgenres.length) errors.push(`${band.id}: 중복 세부 장르`)
+  // 장르는 taxonomyV2 하나로 관리한다 (plan P6-4: 구 8장르 필드 제거). 세부 장르 id 자체는 validate:taxonomy가 본다.
+  const legacy = band as unknown as Record<string, unknown>
+  for (const field of ['primaryGenre', 'genreIds', 'subgenres']) if (field in legacy) errors.push(`${band.id}: 제거된 구 장르 필드 ${field}가 남아 있음`)
+  if (!band.taxonomyV2 || !taxonomyGenreIds.has(band.taxonomyV2.primaryGenreId)) errors.push(`${band.id}: 대표 장르(taxonomyV2) 없음`)
+  if (!band.taxonomyV2?.subgenreIds.length) errors.push(`${band.id}: 세부 장르 누락`)
   if (band.eraTags.length === 0) errors.push(`${band.id}: 시대별 장르 태그 누락`)
   const eraIds = new Set<string>()
   const eraGenreSets = new Set<string>()
   for (const eraTag of band.eraTags) {
     if (eraIds.has(eraTag.era)) errors.push(`${band.id}: 중복 시대 태그 ${eraTag.era}`)
     eraIds.add(eraTag.era)
-    eraGenreSets.add([...eraTag.subgenres].sort().join('|'))
-    if (eraTag.genreIds.length === 0 || eraTag.subgenres.length === 0) errors.push(`${band.id}/${eraTag.era}: 시대별 장르 정보 누락`)
-    for (const genreId of eraTag.genreIds) {
-      if (!genreIds.has(genreId)) errors.push(`${band.id}/${eraTag.era}: 존재하지 않는 시대별 장르 ${genreId}`)
-    }
+    eraGenreSets.add([...eraTag.subgenreIds].sort().join('|'))
+    if (!eraTag.subgenreIds?.length) errors.push(`${band.id}/${eraTag.era}: 시대별 세부 장르 누락`)
+    for (const id of eraTag.subgenreIds ?? []) if (!subgenreIds.has(id)) errors.push(`${band.id}/${eraTag.era}: 존재하지 않는 세부 장르 id ${id}`)
   }
   if (band.eraTags.length > 1 && eraGenreSets.size < 2) errors.push(`${band.id}: 장르 조합이 같은 시대를 변화로 중복 기록함`)
   if (band.reviewStatus === 'published' && band.eraTags.length > 1 && band.eraTags.some((tag) => !tag.note?.trim())) {
@@ -171,7 +168,7 @@ for (const pending of catalogFile.pendingRelations ?? []) {
 }
 
 console.log('ROCK ATLAS 카탈로그 무결성 검사')
-console.log(`밴드 ${bands.length} · 장르 ${genres.length} · 트랙 ${bands.flatMap((band) => band.tracks).length} · 관계 ${bands.flatMap((band) => band.relations).length} · 보류 관계 ${catalogFile.pendingRelations?.length ?? 0}`)
+console.log(`밴드 ${bands.length} · 장르 ${taxonomyGenres.length} · 트랙 ${bands.flatMap((band) => band.tracks).length} · 관계 ${bands.flatMap((band) => band.relations).length} · 보류 관계 ${catalogFile.pendingRelations?.length ?? 0}`)
 console.log(`Wikidata ${wikidataIds.size}/${bands.length} · MusicBrainz ${musicBrainzIds.size}/${bands.length}`)
 console.log(`Commons 검수 이미지 ${imageFiles.size}/${bands.length}`)
 console.log(`대표곡 외부 링크 ${youtubeIds.size}/${bands.flatMap((band) => band.tracks).length}`)

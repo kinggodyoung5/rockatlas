@@ -83,10 +83,6 @@
 .studio-checkboxes legend { padding: 0 6px; color: #8b888e; font-size: 9px; }
 .studio-checkboxes label { display: flex; align-items: center; gap: 6px; }
 .studio-checkboxes input { display: inline; width: 14px; height: 14px; margin: 0; accent-color: var(--orange); }
-.legacy-taxonomy-fields { margin-top: 18px; border: 1px solid #2a292e; background: #0b0b0d; }
-.legacy-taxonomy-fields > summary { padding: 13px 15px; color: #858287; cursor: pointer; font-weight: 800; }
-.legacy-taxonomy-fields > .studio-form-grid { padding: 0 15px 15px; }
-.legacy-taxonomy-fields .studio-checkboxes { margin-top: 4px; }
 .taxonomy-editor { border-color: color-mix(in srgb, var(--orange) 38%, var(--line)); }
 .taxonomy-subgenre-panel, .mood-score-editor { margin-top: 20px; padding: 18px; border: 1px solid #29282d; background: #0c0c0e; }
 .taxonomy-subgenre-panel > div:first-child, .mood-score-intro { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 13px; }

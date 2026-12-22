@@ -51,7 +51,7 @@ export function TasteProfilePage({ bands, favoriteIds, historyIds, journeyIds, s
             return <button key={band.id} className={selected ? 'is-selected' : ''} aria-pressed={selected} disabled={favoriteIds.includes(band.id)} onClick={() => togglePick(band.id)}>
               <div className="taste-picker-image"><BandImage band={band} /></div>
               <strong>{band.name}</strong>
-              <small>{band.taxonomyV2 ? taxonomyGenreById[band.taxonomyV2.primaryGenreId]?.displayName : band.primaryGenre}</small>
+              <small>{taxonomyGenreById[band.taxonomyV2.primaryGenreId]?.displayName}</small>
             </button>
           })}</div>
           <div className="taste-picker-actions">

@@ -151,7 +151,7 @@ export function AllBandsPage({ bands, query, genreId, subgenreId, eraId, country
           const genre = band.taxonomyV2 ? taxonomyGenreById[band.taxonomyV2.primaryGenreId] : undefined
           const favorite = favoriteIds.includes(band.id)
           return <li key={band.id} style={{ '--chip-color': genre?.color } as React.CSSProperties}>
-            <button className="band-list-main" onClick={() => onSelectBand(band, listIds)}><strong>{band.name}</strong><span>{genre?.displayName ?? band.primaryGenre}</span><span>{band.formed}</span><span>{countryName(band.countryCode)}</span></button>
+            <button className="band-list-main" onClick={() => onSelectBand(band, listIds)}><strong>{band.name}</strong><span>{genre?.displayName}</span><span>{band.formed}</span><span>{countryName(band.countryCode)}</span></button>
             <button className={`band-list-favorite ${favorite ? 'is-active' : ''}`} aria-pressed={favorite} aria-label={`${band.name} ${favorite ? '저장 취소' : '저장'}`} onClick={() => onToggleFavorite(band.id)}><Heart size={15} fill={favorite ? 'currentColor' : 'none'} /></button>
           </li>
         })}</ol>}

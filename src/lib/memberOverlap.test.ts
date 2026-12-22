@@ -5,8 +5,8 @@ import { isMusicalRelation } from './relationLabels'
 import { publicBands } from '../data/publicBands'
 
 const band = (id: string, formed: number, members: string[], relations: Band['relations'] = []): Band => ({
-  id, name: id, formed, origin: '', countryCode: 'US', activeYears: '', primaryGenre: 'hard-rock', genreIds: ['hard-rock'],
-  subgenres: [], eraTags: [], tags: [], summary: '', style: '',
+  id, name: id, formed, origin: '', countryCode: 'US', activeYears: '',
+  eraTags: [], taxonomyV2: { primaryGenreId: 'hard-glam-rock', secondaryGenreIds: [], subgenreIds: [], moodScores: {}, reviewStatus: 'reviewed' }, tags: [], summary: '', style: '',
   image: { wikipediaTitle: id, alt: id, credit: { sourceUrl: '', license: '', reviewStatus: 'needs-review' } },
   members: members.map((name) => ({ name, role: '', status: 'former' })), tracks: [], relations, sources: [], reviewStatus: 'published',
 })

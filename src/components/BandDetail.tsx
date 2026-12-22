@@ -1,14 +1,13 @@
 import { ArrowLeft, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, Flag, Heart, MapPin, Search, Share2, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { buildBandTimeline } from '../lib/bandTimeline'
-import { genreById } from '../data/genres'
 import { eraById } from '../data/eras'
 import { taxonomyGenreById, taxonomyMoodById, taxonomySubgenreById } from '../data/taxonomy'
 import type { HitchhikingDirectionId } from '../config/hitchhiking'
 import type { BandDetailCopy } from '../data/siteContent'
 import type { JourneyStep, JourneyVia } from '../lib/hitchhiking'
 import type { Band, BandEraTag, Member } from '../types/music'
-import type { GenreTaxonomyId, MoodId } from '../types/taxonomy'
+import type { GenreTaxonomyId, MoodId, SubgenreId } from '../types/taxonomy'
 import { BandImage } from './BandImage'
 import { HitchhikingPanel } from './HitchhikingPanel'
 import { RelationMap } from './RelationMap'
@@ -26,15 +25,15 @@ export function isStillActive(activeYears: string): boolean {
  *  stopping at its last recorded era when the band is still active — a single era tag for a band that's
  *  never changed genre reads as "1960년대~현재", not just "1960년대". */
 export function groupEraTags(eraTags: BandEraTag[], activeYears: string) {
-  const groups: { startEra: BandEraTag['era']; endEra: BandEraTag['era']; subgenres: string[]; note?: string }[] = []
+  const groups: { startEra: BandEraTag['era']; endEra: BandEraTag['era']; subgenreIds: string[]; note?: string }[] = []
   for (const tag of eraTags) {
     const last = groups.at(-1)
-    const sameAsLast = last && JSON.stringify(last.subgenres) === JSON.stringify(tag.subgenres)
+    const sameAsLast = last && JSON.stringify(last.subgenreIds) === JSON.stringify(tag.subgenreIds)
     if (sameAsLast) {
       last.endEra = tag.era
       if (tag.note) last.note = last.note ? `${last.note} ${tag.note}` : tag.note
     } else {
-      groups.push({ startEra: tag.era, endEra: tag.era, subgenres: tag.subgenres, note: tag.note })
+      groups.push({ startEra: tag.era, endEra: tag.era, subgenreIds: tag.subgenreIds, note: tag.note })
     }
   }
   const ongoing = isStillActive(activeYears)
@@ -45,7 +44,8 @@ export function groupEraTags(eraTags: BandEraTag[], activeYears: string) {
     const label = isLastGroup && ongoing
       ? `${startLabel}~현재`
       : group.startEra === group.endEra ? startLabel : `${startLabel}~${endLabel}`
-    return { key: `${group.startEra}-${group.endEra}`, label, subgenres: group.subgenres, note: group.note }
+    // 화면에는 세부장르 이름을 보인다(저장은 id, plan P6-4).
+    return { key: `${group.startEra}-${group.endEra}`, label, subgenres: group.subgenreIds.map((id) => taxonomySubgenreById[id as SubgenreId]?.name ?? id), note: group.note }
   })
 }
 
@@ -137,10 +137,9 @@ export function BandDetail({
     const timer = window.setTimeout(() => row.classList.remove('is-focused'), 2400)
     return () => window.clearTimeout(timer)
   }, [band.id, focusTrackId])
-  const genre = genreById[band.primaryGenre]
   const taxonomyGenre = band.taxonomyV2 ? taxonomyGenreById[band.taxonomyV2.primaryGenreId] : undefined
-  const genreColor = taxonomyGenre?.color ?? genre.color
-  const taxonomySubgenres = band.taxonomyV2?.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id) ?? []
+  const genreColor = taxonomyGenre?.color ?? '#e86335'
+  const taxonomySubgenres = band.taxonomyV2.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id)
   const taxonomyCrossings = band.taxonomyV2
     ? [...new Set([band.taxonomyV2.primaryGenreId, ...band.taxonomyV2.secondaryGenreIds])].map((id) => taxonomyGenreById[id]).filter(Boolean)
     : []
@@ -175,7 +174,7 @@ export function BandDetail({
     <main className="detail-page" style={{ '--genre-color': genreColor } as React.CSSProperties}>
       <div className="detail-topbar shell">
         <button className="back-button" onClick={onBack}><ArrowLeft size={17} /> 이전 페이지</button>
-        <span>ROCK ATLAS / {(taxonomyGenre?.englishName ?? genre.englishName).toUpperCase()}</span>
+        <span>ROCK ATLAS / {(taxonomyGenre?.englishName ?? '').toUpperCase()}</span>
         <span className="detail-topbar-actions">
           {prevBand && onNavigate && <button className="back-button" onClick={() => onNavigate(prevBand)} aria-label={`이전 밴드: ${prevBand.name} (←)`} title={`${prevBand.name} (←)`}><ChevronLeft size={16} /></button>}
           {nextBand && onNavigate && <button className="back-button" onClick={() => onNavigate(nextBand)} aria-label={`다음 밴드: ${nextBand.name} (→)`} title={`${nextBand.name} (→)`}><ChevronRight size={16} /></button>}
@@ -186,7 +185,7 @@ export function BandDetail({
 
       <section className="detail-hero shell">
         <div className="detail-heading">
-          <span className="eyebrow" style={{ color: genreColor }}>{taxonomyGenre?.displayName ?? genre.name} / EST. {band.formed}</span>
+          <span className="eyebrow" style={{ color: genreColor }}>{taxonomyGenre?.displayName} / EST. {band.formed}</span>
           <h1>{band.name}</h1>
         </div>
         <div className="detail-portrait">
@@ -209,7 +208,7 @@ export function BandDetail({
           </div>
           <div className="tag-list tag-list-emphasis">{subgenreTags.length && band.taxonomyV2 && onSubgenre
             ? subgenreTags.map((tag) => <button key={tag.id} onClick={() => onSubgenre(band.taxonomyV2!.primaryGenreId, tag.id)} title={taxonomySubgenreById[tag.id]?.description ?? `${tag.name} 밴드 더 보기`}>#{tag.name}</button>)
-            : (taxonomySubgenres.length ? taxonomySubgenres : band.subgenres).map((tag) => <span key={tag}>#{tag}</span>)}</div>
+            : taxonomySubgenres.map((tag) => <span key={tag}>#{tag}</span>)}</div>
         </div>
       </section>
 
@@ -224,9 +223,9 @@ export function BandDetail({
           <h2>{copy.soundTitle}</h2>
           <p>{band.style}</p>
           <div className="sound-facts">
-            <div><span>세부 장르</span>{(taxonomySubgenres.length ? taxonomySubgenres : band.subgenres).length
-              ? (taxonomySubgenres.length ? taxonomySubgenres : band.subgenres).map((item) => <strong key={item}>{item}</strong>)
-              : <strong>{taxonomyGenre?.displayName || genre.name}</strong>}</div>
+            <div><span>세부 장르</span>{taxonomySubgenres.length
+              ? taxonomySubgenres.map((item) => <strong key={item}>{item}</strong>)
+              : <strong>{taxonomyGenre?.displayName}</strong>}</div>
             {topMoods.length > 0 && <div><span>대표 분위기</span><ul className="detail-mood-bars">{topMoods.map((mood) => <li key={mood.id}>
               {onMood ? <button onClick={() => onMood(mood.id)} title="이 분위기로 밴드 찾기">{mood.name}</button> : <strong>{mood.name}</strong>}
               <i aria-hidden="true"><b style={{ width: `${mood.score * 20}%` }} /></i><em aria-label={`5점 중 ${mood.score}점`}>{mood.score}</em>
@@ -235,9 +234,7 @@ export function BandDetail({
           </div>
           <div className="genre-crossings">
             <span>장르 교차점</span>
-            {taxonomyCrossings.length
-              ? taxonomyCrossings.map((item) => <strong key={item.id}>{item.displayName}</strong>)
-              : band.genreIds.map((id) => <strong key={id}>{genreById[id].name}</strong>)}
+            {taxonomyCrossings.map((item) => <strong key={item.id}>{item.displayName}</strong>)}
           </div>
           <div className="era-timeline" aria-label="시대별 장르 변화">
             {groupEraTags(band.eraTags, band.activeYears).map((group) => (

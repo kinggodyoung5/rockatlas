@@ -9,7 +9,6 @@ const youtubeApiKey = loadEnv(process.env.NODE_ENV ?? 'development', process.cwd
 const catalogPath = resolve('src/data/catalog.json')
 const catalogHistoryPath = resolve('src/data/catalog-history.json')
 const siteContentPath = resolve('src/data/siteContent.json')
-const genresPath = resolve('src/data/genres.json')
 const taxonomyPath = resolve('src/data/taxonomy.v2.json')
 const memberLinkDecisionsPath = resolve('src/data/member-link-decisions.json')
 const uploadsPath = resolve('public/uploads')
@@ -955,30 +954,6 @@ export function studioApi(): Plugin {
         }
       })
 
-      server.middlewares.use('/api/studio/genres', async (request, response, next) => {
-        if (request.method === 'GET') {
-          response.setHeader('Content-Type', 'application/json; charset=utf-8')
-          response.end(await readFile(genresPath, 'utf8'))
-          return
-        }
-        if (request.method !== 'PUT') return next()
-        if (!isLocalRequest(request.headers.origin ?? '')) {
-          response.statusCode = 403
-          return response.end('Studio 저장은 로컬에서만 허용됩니다.')
-        }
-        try {
-          const payload = await readBody(request, 500_000)
-          const genres = payload.genres as Array<{ id?: string; name?: string; color?: string }> | undefined
-          if (payload.schemaVersion !== 1 || !Array.isArray(genres) || genres.length !== 8) throw new Error('기존 장르 8개가 모두 필요합니다.')
-          if (genres.some((genre) => !genre.id || !genre.name || !/^#[0-9a-f]{6}$/i.test(genre.color ?? ''))) throw new Error('장르 이름과 색상을 확인하세요.')
-          const nextGenres = { schemaVersion: 1, updatedAt: new Date().toISOString(), genres }
-          await writeFile(genresPath, `${JSON.stringify(nextGenres, null, 2)}\n`, 'utf8')
-          json(response, { ok: true, updatedAt: nextGenres.updatedAt })
-        } catch (error) {
-          response.statusCode = 400
-          response.end(error instanceof Error ? error.message : '장르 저장 실패')
-        }
-      })
 
       server.middlewares.use('/api/studio/taxonomy', async (request, response, next) => {
         if (request.method === 'GET') {

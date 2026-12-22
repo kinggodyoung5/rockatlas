@@ -267,7 +267,7 @@ export function BandIntakePanel({ bands, onAddBands }: BandIntakePanelProps) {
                 <div><strong>어떤 음악인가요</strong><p>{candidate.band.style || '음악 설명 없음'}</p></div>
                 <div><strong>분류</strong><p>{candidate.band.taxonomyV2?.primaryGenreId} · {candidate.band.taxonomyV2?.subgenreIds.join(', ') || '세부 장르 없음'} · 분위기 {Object.keys(candidate.band.taxonomyV2?.moodScores ?? {}).length}개</p></div>
                 <div><strong>장르 변화</strong><p>{candidate.band.eraTags.length > 1
-                  ? candidate.band.eraTags.map((tag) => `${tag.era}: ${tag.subgenres.join('·')}${tag.note ? ` — ${tag.note}` : ''}`).join(' / ')
+                  ? candidate.band.eraTags.map((tag) => `${tag.era}: ${tag.subgenreIds.join('·')}${tag.note ? ` — ${tag.note}` : ''}`).join(' / ')
                   : '뚜렷한 장기 노선 변화 없음 — 결성 시대의 핵심 장르를 현재까지 유지하는 것으로 처리'}</p></div>
                 <div><strong>관계 후보</strong><p>{candidate.band.relations.length || candidate.pendingRelations.length ? [...candidate.band.relations.map((relation) => `${relation.targetBandId} (${relation.kind})`), ...candidate.pendingRelations.map((relation) => `${relation.targetBandId} (${relation.kind}, 추가 대기)`) ].join(' · ') : '없음'}</p></div>
                 <label><input type="checkbox" checked={editorialApprovedKeys.has(candidate.key)} onChange={() => toggleEditorialApproval(candidate)} /> 위 소개·분류·관계 후보를 읽고 공개로 추가</label>

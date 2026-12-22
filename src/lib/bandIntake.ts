@@ -1,5 +1,6 @@
 import { taxonomyGenres, taxonomyMoods, taxonomySubgenres } from '../data/taxonomy'
-import type { Band, BandTaxonomyV2, EraId, GenreId, Member, PendingRelation, Relation, RelationKind, SourceRef, Track } from '../types/music'
+import type { SubgenreId } from '../types/taxonomy'
+import type { Band, BandTaxonomyV2, EraId, Member, PendingRelation, Relation, RelationKind, SourceRef, Track } from '../types/music'
 import type { GenreTaxonomyId, MoodId, MoodScore } from '../types/taxonomy'
 
 export type IntakeSeverity = 'error' | 'warning' | 'info'
@@ -25,27 +26,12 @@ export interface IntakeResult {
 
 type UnknownRecord = Record<string, unknown>
 
-const legacyGenreIds: GenreId[] = ['classic-rock', 'hard-rock', 'progressive-art', 'punk-rock', 'alternative-indie', 'britpop-indie', 'heavy-metal', 'extreme-metal']
+/** 예전 8장르 값. 카탈로그에서는 지웠지만(plan P6-4) 붙여 넣는 JSON이 아직 쓸 수 있어 입력으로만 받아 새 장르로 바꾼다. */
+const legacyGenreIds = ['classic-rock', 'hard-rock', 'progressive-art', 'punk-rock', 'alternative-indie', 'britpop-indie', 'heavy-metal', 'extreme-metal']
 const relationKinds: RelationKind[] = ['sounds-like', 'influenced-by', 'influenced', 'shared-scene', 'member-link']
 const eraIds: EraId[] = ['1960s', '1970s', '1980s', '1990s', '2000s', '2010s', '2020s']
 
-const legacyByTaxonomy: Record<GenreTaxonomyId, GenreId> = {
-  'classic-roots-rock': 'classic-rock',
-  'hard-glam-rock': 'hard-rock',
-  'pop-soft-rock': 'classic-rock',
-  'progressive-art-psychedelic': 'progressive-art',
-  'punk-emo': 'punk-rock',
-  'indie-britpop-garage': 'britpop-indie',
-  'post-punk-goth-new-wave': 'alternative-indie',
-  'alternative-grunge': 'alternative-indie',
-  'shoegaze-dream-post': 'britpop-indie',
-  'traditional-power-thrash-metal': 'heavy-metal',
-  'folk-symphonic-metal': 'heavy-metal',
-  'extreme-metal': 'extreme-metal',
-  'modern-alternative-metal': 'heavy-metal',
-}
-
-const taxonomyByLegacy: Record<GenreId, GenreTaxonomyId> = {
+const taxonomyByLegacy: Record<string, GenreTaxonomyId> = {
   'classic-rock': 'classic-roots-rock',
   'hard-rock': 'hard-glam-rock',
   'progressive-art': 'progressive-art-psychedelic',
@@ -457,9 +443,9 @@ function normalizeRelations(value: unknown): Relation[] {
   })
 }
 
-function normalizeTaxonomy(raw: UnknownRecord, legacy: GenreId): BandTaxonomyV2 {
+function normalizeTaxonomy(raw: UnknownRecord, fallbackGenre: GenreTaxonomyId): BandTaxonomyV2 {
   const taxonomyRaw = isRecord(raw.taxonomyV2) ? raw.taxonomyV2 : isRecord(raw.taxonomy) ? raw.taxonomy : {}
-  const primaryGenreId = resolveGenreId(taxonomyRaw.primaryGenreId ?? taxonomyRaw.primaryGenre ?? raw.primaryGenreId ?? raw.genre) ?? taxonomyByLegacy[legacy]
+  const primaryGenreId = resolveGenreId(taxonomyRaw.primaryGenreId ?? taxonomyRaw.primaryGenre ?? raw.primaryGenreId ?? raw.genre) ?? fallbackGenre
   const secondaryGenreIds = stringList(taxonomyRaw.secondaryGenreIds ?? taxonomyRaw.secondaryGenres ?? raw.secondaryGenreIds ?? raw.secondaryGenres)
     .flatMap((value) => {
       const id = resolveGenreId(value)
@@ -493,25 +479,24 @@ function normalizeTaxonomy(raw: UnknownRecord, legacy: GenreId): BandTaxonomyV2 
  *  distinct, resolvable eras to count as a real shift — anything less falls back to the single default
  *  entry, since "no shift reported" and "one bad entry" should both mean the safe default, not a
  *  one-era-tag result that looks identical to a real single-era band anyway. */
-function eraShiftTags(value: UnknownRecord, legacy: GenreId): Band['eraTags'] | null {
+function eraShiftTags(value: UnknownRecord): Band['eraTags'] | null {
   const raw = value.eraGenreShifts ?? value.eraTags
   if (!Array.isArray(raw)) return null
   const parsed = raw.flatMap((entry): Band['eraTags'] => {
     if (!isRecord(entry)) return []
     const era = text(entry.era) as EraId
     if (!eraIds.includes(era)) return []
-    const names = stringList(entry.subgenres)
+    const ids = stringList(entry.subgenreIds ?? entry.subgenres)
       .flatMap((label) => {
         const id = resolveSubgenreId(label)
-        const resolved = id ? taxonomySubgenres.find((item) => item.id === id)?.name : undefined
-        return resolved ? [resolved] : []
+        return id && taxonomySubgenres.some((item) => item.id === id) ? [id] : []
       })
     const note = text(entry.note ?? entry.reason ?? entry.description)
-    return names.length ? [{ era, genreIds: [legacy], subgenres: [...new Set(names)], note: note || undefined }] : []
+    return ids.length ? [{ era, subgenreIds: [...new Set(ids)] as SubgenreId[], ...(note ? { note } : {}) }] : []
   })
   const byEra = new Map(parsed.map((tag) => [tag.era, tag]))
   const ordered = eraIds.filter((era) => byEra.has(era)).map((era) => byEra.get(era)!)
-  const distinctGenreSets = new Set(ordered.map((tag) => [...tag.subgenres].sort().join('|')))
+  const distinctGenreSets = new Set(ordered.map((tag) => [...tag.subgenreIds].sort().join('|')))
   return ordered.length >= 2 && distinctGenreSets.size >= 2 ? ordered : null
 }
 
@@ -537,15 +522,9 @@ function normalizeBand(value: unknown, index: number): Band | null {
   const name = text(value.name ?? value.bandName ?? value.artist)
   const formedValue = number(value.formed ?? value.yearFormed ?? value.formedYear)
   const formed = Number.isInteger(formedValue) && formedValue >= 1900 && formedValue <= new Date().getFullYear() ? formedValue : 0
-  const requestedLegacy = text(value.primaryGenre) as GenreId
-  const taxonomyInput = isRecord(value.taxonomyV2) ? value.taxonomyV2 : isRecord(value.taxonomy) ? value.taxonomy : {}
-  const requestedTaxonomy = resolveGenreId(taxonomyInput.primaryGenreId ?? taxonomyInput.primaryGenre ?? value.primaryGenreId ?? value.genre)
-  const legacy = legacyGenreIds.includes(requestedLegacy) ? requestedLegacy : requestedTaxonomy ? legacyByTaxonomy[requestedTaxonomy] : 'classic-rock'
-  const taxonomyV2 = normalizeTaxonomy(value, legacy)
-  const taxonomySubgenreNames = taxonomyV2.subgenreIds.map((id) => taxonomySubgenres.find((item) => item.id === id)?.name).filter((item): item is string => Boolean(item))
-  // Use only the resolved official (Korean) subgenre names here — mixing in Gemini's raw input duplicated every
-  // subgenre as an English/Korean pair whenever the raw value didn't exactly match the canonical name.
-  const subgenres = [...new Set(taxonomySubgenreNames)]
+  // 예전 8장르 값("classic-rock" 등)이 오면 새 장르로 바꿔 대표 장르의 기본값으로만 쓴다.
+  const requestedLegacy = text(value.primaryGenre)
+  const taxonomyV2 = normalizeTaxonomy(value, taxonomyByLegacy[requestedLegacy] ?? 'classic-roots-rock')
   const id = slugify(text(value.id) || name) || `intake-band-${Date.now()}-${index}`
   const imageRaw = isRecord(value.image) ? value.image : {}
   const creditRaw = isRecord(imageRaw.credit) ? imageRaw.credit : {}
@@ -560,10 +539,7 @@ function normalizeBand(value: unknown, index: number): Band | null {
     origin: text(value.origin ?? value.city),
     countryCode: text(value.countryCode ?? value.country_code ?? value.country).toUpperCase(),
     activeYears,
-    primaryGenre: legacy,
-    genreIds: [legacy],
-    subgenres,
-    eraTags: eraShiftTags(value, legacy) ?? [{ era: eraFromYear(formed), genreIds: [legacy], subgenres }],
+    eraTags: eraShiftTags(value) ?? [{ era: eraFromYear(formed), subgenreIds: taxonomyV2.subgenreIds }],
     tags: stringList(value.tags),
     summary,
     style: textProse(value.style ?? value.soundDescription ?? value.musicDescription),
@@ -967,7 +943,7 @@ export async function inspectBandIntake(rawText: string, existingBands: Band[]):
     const requestedEraShifts = Array.isArray(original.eraGenreShifts) ? original.eraGenreShifts : []
     const originalSummary = textProse(original.summary ?? original.achievementSummary ?? original.introduction)
     const originalMembers = Array.isArray(original.members) ? original.members.filter(isRecord) : []
-    if (!resolveGenreId(requestedPrimary) && !legacyGenreIds.includes(requestedLegacy as GenreId)) issues.push({ severity: 'error', code: 'missing-primary-genre', message: '허용된 대표 장르가 없습니다. 자동 오분류를 막기 위해 추가를 중단했습니다.' })
+    if (!resolveGenreId(requestedPrimary) && !legacyGenreIds.includes(requestedLegacy)) issues.push({ severity: 'error', code: 'missing-primary-genre', message: '허용된 대표 장르가 없습니다. 자동 오분류를 막기 위해 추가를 중단했습니다.' })
     const invalidSecondary = stringList(originalTaxonomy.secondaryGenreIds ?? originalTaxonomy.secondaryGenres ?? original.secondaryGenreIds ?? original.secondaryGenres).filter((value) => !resolveGenreId(value))
     const invalidSubgenres = stringList(originalTaxonomy.subgenreIds ?? originalTaxonomy.subgenres ?? original.subgenreIds ?? original.subgenres).filter((value) => !resolveSubgenreId(value))
     const remappedSubgenres = stringList(originalTaxonomy.subgenreIds ?? originalTaxonomy.subgenres ?? original.subgenreIds ?? original.subgenres).flatMap((label) => {

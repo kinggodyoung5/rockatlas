@@ -3,19 +3,19 @@
  * 짧은 키로 담고(`encodeBandIndex`), 앱이 불러올 때 기존 `Band` 모양으로 되살린다(`decodeBandIndex`).
  * 상세 화면은 이 인덱스가 아니라 밴드별 상세 JSON을 쓴다. 이 파일은 타입만 가져와 Node 스크립트에서도 쓴다.
  *
- * 키: i id · n 이름 · f 결성 · o 출신 · c 국가 · a 활동 연도 · g 구 대표 장르 · t 태그 · s 소개
+ * 키: i id · n 이름 · f 결성 · o 출신 · c 국가 · a 활동 연도 · t 태그 · s 소개
  *     im 이미지 { o 원본 | d 표시 URL | w 위키백과 제목, k 종류 } · m 멤버 이름("|"로 구분)
  *     r 관계 [[대상, 종류, 멤버 연결 종류?]] · x 분류 { p 대표, q 보조, u 세부장르, ms 무드 점수 숫자열 } · e 활동 시대
  */
-import type { Band, EraId, GenreId, MemberLinkType, RelationKind } from '../types/music'
+import type { Band, EraId, MemberLinkType, RelationKind } from '../types/music'
 import type { GenreTaxonomyId, MoodId, MoodScore, SubgenreId } from '../types/taxonomy'
 
 export interface CompactBand {
-  i: string; n: string; f: number; o: string; c: string; a: string; g: string; t: string[]; s: string
+  i: string; n: string; f: number; o: string; c: string; a: string; t: string[]; s: string
   im: { o?: string; d?: string; w?: string; k?: 'photo' | 'logo' }
   m: string
   r: Array<[string, string] | [string, string, string]>
-  x?: { p: string; q: string[]; u: string[]; ms: string }
+  x: { p: string; q: string[]; u: string[]; ms: string }
   e: string[]
 }
 
@@ -29,7 +29,7 @@ const kindCodes: Record<string, string> = { 'sounds-like': 's', 'influenced-by':
 const kindByCode = Object.fromEntries(Object.entries(kindCodes).map(([kind, code]) => [code, kind]))
 const derivableOriginal = /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/|commons\.wikimedia\.org\/wiki\/Special:Redirect\/file\/)/
 
-type SourceBand = Pick<Band, 'id' | 'name' | 'formed' | 'origin' | 'countryCode' | 'activeYears' | 'primaryGenre' | 'tags' | 'summary' | 'image' | 'members' | 'relations' | 'taxonomyV2' | 'eraTags'>
+type SourceBand = Pick<Band, 'id' | 'name' | 'formed' | 'origin' | 'countryCode' | 'activeYears' | 'tags' | 'summary' | 'image' | 'members' | 'relations' | 'taxonomyV2' | 'eraTags'>
 
 export function encodeBandIndex(bands: SourceBand[], moodOrder: readonly string[], meta: { schemaVersion: number; updatedAt: string }): CompactBandIndex {
   return {
@@ -43,11 +43,11 @@ export function encodeBandIndex(bands: SourceBand[], moodOrder: readonly string[
       if (band.image.kind) image.k = band.image.kind
       const taxonomy = band.taxonomyV2
       return {
-        i: band.id, n: band.name, f: band.formed, o: band.origin, c: band.countryCode, a: band.activeYears, g: band.primaryGenre,
+        i: band.id, n: band.name, f: band.formed, o: band.origin, c: band.countryCode, a: band.activeYears,
         t: band.tags, s: band.summary, im: image,
         m: [...new Set(band.members.map((member) => member.name))].join('|'),
         r: band.relations.map((relation) => relation.linkType ? [relation.targetBandId, kindCodes[relation.kind] ?? relation.kind, relation.linkType] : [relation.targetBandId, kindCodes[relation.kind] ?? relation.kind]),
-        ...(taxonomy ? { x: { p: taxonomy.primaryGenreId, q: taxonomy.secondaryGenreIds, u: taxonomy.subgenreIds, ms: moodOrder.map((id) => String(taxonomy.moodScores[id as MoodId] ?? 0)).join('') } } : {}),
+        x: { p: taxonomy.primaryGenreId, q: taxonomy.secondaryGenreIds, u: taxonomy.subgenreIds, ms: moodOrder.map((id) => String(taxonomy.moodScores[id as MoodId] ?? 0)).join('') },
         e: [...new Set(band.eraTags.map((tag) => tag.era))],
       }
     }),
@@ -58,11 +58,10 @@ export function encodeBandIndex(bands: SourceBand[], moodOrder: readonly string[
 export function decodeBandIndex(index: CompactBandIndex): Band[] {
   return index.bands.map((band) => {
     const moodScores: Partial<Record<MoodId, MoodScore>> = {}
-    if (band.x) [...band.x.ms].forEach((digit, position) => { if (digit !== '0') moodScores[index.moodOrder[position] as MoodId] = Number(digit) as MoodScore })
+    for (const [position, digit] of [...band.x.ms].entries()) if (digit !== '0') moodScores[index.moodOrder[position] as MoodId] = Number(digit) as MoodScore
     return {
       id: band.i, name: band.n, formed: band.f, origin: band.o, countryCode: band.c, activeYears: band.a,
-      primaryGenre: band.g as GenreId, genreIds: [band.g as GenreId], subgenres: [],
-      eraTags: band.e.map((era) => ({ era: era as EraId, genreIds: [], subgenres: [] })),
+      eraTags: band.e.map((era) => ({ era: era as EraId, subgenreIds: [] })),
       tags: band.t, summary: band.s, style: '',
       image: {
         wikipediaTitle: band.im.w ?? band.n,
@@ -76,7 +75,7 @@ export function decodeBandIndex(index: CompactBandIndex): Band[] {
       tracks: [],
       relations: band.r.map(([targetBandId, kind, linkType]) => ({ targetBandId, kind: (kindByCode[kind] ?? kind) as RelationKind, strength: 2 as const, note: '', reviewStatus: 'reviewed' as const, ...(linkType ? { linkType: linkType as MemberLinkType } : {}) })),
       sources: [],
-      ...(band.x ? { taxonomyV2: { primaryGenreId: band.x.p as GenreTaxonomyId, secondaryGenreIds: band.x.q as GenreTaxonomyId[], subgenreIds: band.x.u as SubgenreId[], moodScores, reviewStatus: 'reviewed' as const } } : {}),
+      taxonomyV2: { primaryGenreId: band.x.p as GenreTaxonomyId, secondaryGenreIds: band.x.q as GenreTaxonomyId[], subgenreIds: band.x.u as SubgenreId[], moodScores, reviewStatus: 'reviewed' as const },
       reviewStatus: 'published' as const,
     }
   })

@@ -2,10 +2,9 @@ import { describe, expect, it } from 'vitest'
 import type { BandEraTag } from '../types/music'
 import { groupEraTags, isStillActive } from './BandDetail'
 
-const tag = (era: BandEraTag['era'], subgenres: string[], note?: string): BandEraTag => ({
+const tag = (era: BandEraTag['era'], subgenreIds: string[], note?: string): BandEraTag => ({
   era,
-  genreIds: ['heavy-metal'],
-  subgenres,
+  subgenreIds: subgenreIds as BandEraTag['subgenreIds'],
   note,
 })
 

@@ -1,3 +1,4 @@
+import { taxonomySubgenreById } from '../data/taxonomy'
 import type { Band, EraId } from '../types/music'
 import type { GenreTaxonomyId } from '../types/taxonomy'
 import type { CatalogSort } from './explorerRoute'
@@ -22,7 +23,7 @@ export function matchesCatalogFilter(band: Band, filter: CatalogFilter): boolean
   const taxonomy = band.taxonomyV2
   const normalized = filter.query.trim().toLocaleLowerCase()
   if (normalized) {
-    const searchable = `${band.name} ${band.origin} ${band.tags.join(' ')} ${band.subgenres.join(' ')} ${band.members.map((member) => member.name).join(' ')}`.toLocaleLowerCase()
+    const searchable = `${band.name} ${band.origin} ${band.tags.join(' ')} ${band.taxonomyV2.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id).join(' ')} ${band.members.map((member) => member.name).join(' ')}`.toLocaleLowerCase()
     if (!searchable.includes(normalized)) return false
   }
   return (filter.genreId === 'all' || taxonomy?.primaryGenreId === filter.genreId)

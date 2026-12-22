@@ -15,7 +15,7 @@ function researchDraft(name: string, verification: IntakeIdentityVerification): 
   return applyVerifiedIdentity({
     id: name.toLocaleLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
     name, formed, origin, countryCode, activeYears: formed ? `${formed}–현재` : '자료 확인 필요',
-    primaryGenre: 'classic-rock', genreIds: ['classic-rock'], subgenres: [], eraTags: [], tags: [], summary: '', style: '',
+    eraTags: [], tags: [], summary: '', style: '',
     image: { wikipediaTitle: name, alt: `${name} 밴드 사진`, credit: { sourceUrl: '', license: '검토 필요', reviewStatus: 'needs-review' } },
     members: [], tracks: [], relations: [], sources: [],
     taxonomyV2: { primaryGenreId: 'classic-roots-rock', secondaryGenreIds: [], subgenreIds: [], moodScores: {}, reviewStatus: 'draft' },

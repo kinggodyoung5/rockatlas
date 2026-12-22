@@ -2,17 +2,17 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import '../styles/studio.css'
 import { ArrowLeft, Database, Download, FileUp, Link2, Loader2, Palette, Plus, Save, Search, Wand2 } from 'lucide-react'
 import { bands as initialBands, catalogFile } from '../data/bands'
-import { genres as initialGenres } from '../data/genres'
 import { availableHitchhikingDirections } from '../lib/hitchhiking'
 import { siteContent, type SiteContent } from '../data/siteContent'
 import { taxonomy, taxonomyGenres, taxonomyMoodPresets, taxonomyMoods, taxonomySubgenreById } from '../data/taxonomy'
-import type { Band, BandTaxonomyV2, GenreId, PendingRelation, Relation, SourceRef } from '../types/music'
+import type { Band, BandTaxonomyV2, PendingRelation, Relation, SourceRef } from '../types/music'
 import type { GenreTaxonomyId, MoodId, MoodScore } from '../types/taxonomy'
 import { scoreBandSimilarity, similarBands } from '../lib/bandSimilarity'
 import { finalizeIntakeBand, lookupCommonsImage, slugify, type CommonsLookupResult } from '../lib/bandIntake'
 import { resolvePendingRelations, syncMirroredRelation as syncMirroredRelationData } from '../lib/relationSync'
 import { studioFetchJson } from '../lib/studioApiClient'
 import { clone, createDraftBand, createTaxonomyDraft, parseEraTags } from '../lib/studioBandUtils'
+import { createSubgenreResolver } from '../lib/subgenreNames'
 import { BandIntakePanel } from './BandIntakePanel'
 import { DesignStudioPanel } from './DesignStudioPanel'
 import { DataManagerPanel, type DeletedBandRecord } from './DataManagerPanel'
@@ -41,21 +41,6 @@ function readRecovery(): StudioRecovery | null {
   }
 }
 
-const legacyGenreByTaxonomy: Record<GenreTaxonomyId, GenreId> = {
-  'classic-roots-rock': 'classic-rock',
-  'hard-glam-rock': 'hard-rock',
-  'pop-soft-rock': 'classic-rock',
-  'progressive-art-psychedelic': 'progressive-art',
-  'punk-emo': 'punk-rock',
-  'indie-britpop-garage': 'britpop-indie',
-  'post-punk-goth-new-wave': 'alternative-indie',
-  'alternative-grunge': 'alternative-indie',
-  'shoegaze-dream-post': 'britpop-indie',
-  'traditional-power-thrash-metal': 'heavy-metal',
-  'folk-symphonic-metal': 'heavy-metal',
-  'extreme-metal': 'extreme-metal',
-  'modern-alternative-metal': 'heavy-metal',
-}
 
 
 function sourceId(band: Band, publisher: SourceRef['publisher']) {
@@ -133,7 +118,7 @@ function completeness(band: Band, publishedBands: Band[]) {
   return [
     { label: '기본 정보', passed: Boolean(band.name && band.origin && band.countryCode && band.formed) },
     { label: '소개·소리 설명', passed: band.summary.length >= 30 && band.style.length >= 40 },
-    { label: '장르·시대', passed: band.subgenres.length > 0 && band.eraTags.length > 0 },
+    { label: '장르·시대', passed: band.taxonomyV2.subgenreIds.length > 0 && band.eraTags.length > 0 },
     { label: '멤버·대표곡', passed: band.members.length > 0 && band.tracks.length > 0 },
     { label: '이미지 권리', passed: band.image.credit.reviewStatus === 'verified' },
     { label: '관계', passed: band.relations.length > 0 },
@@ -143,21 +128,8 @@ function completeness(band: Band, publishedBands: Band[]) {
 }
 
 function suggestionScore(subject: Band, candidate: Band, population: Band[]) {
-  if (subject.taxonomyV2 && candidate.taxonomyV2) {
-    const result = scoreBandSimilarity(subject, candidate, population)
-    return { score: result.score, reason: result.reasons.join(', ') || '새 장르·분위기·시대 교차' }
-  }
-  let score = subject.primaryGenre === candidate.primaryGenre ? 5 : 0
-  const reasons: string[] = []
-  const commonGenres = subject.genreIds.filter((item) => candidate.genreIds.includes(item))
-  const commonSubgenres = subject.subgenres.filter((item) => candidate.subgenres.some((other) => other.toLocaleLowerCase() === item.toLocaleLowerCase()))
-  const commonTags = subject.tags.filter((item) => candidate.tags.some((other) => other.toLocaleLowerCase() === item.toLocaleLowerCase()))
-  const commonEras = subject.eraTags.filter((item) => candidate.eraTags.some((other) => other.era === item.era)).map((item) => item.era)
-  score += commonGenres.length * 2 + commonSubgenres.length * 3 + commonTags.length * 2 + commonEras.length
-  if (commonSubgenres.length) reasons.push(commonSubgenres.slice(0, 2).join(' · '))
-  if (commonTags.length) reasons.push(commonTags.slice(0, 2).join(' · '))
-  if (!reasons.length && commonEras.length) reasons.push(`${commonEras[0]} 활동 시기`)
-  return { score, reason: reasons.join(', ') || '주 장르와 시대 교차' }
+  const result = scoreBandSimilarity(subject, candidate, population)
+  return { score: result.score, reason: result.reasons.join(', ') || '새 장르·분위기·시대 교차' }
 }
 
 export function StudioPage() {
@@ -188,11 +160,12 @@ export function StudioPage() {
   const [siteDraft, setSiteDraft] = useState<SiteContent>(() => clone(siteContent))
   const [siteDirty, setSiteDirty] = useState(false)
   const [siteMessage, setSiteMessage] = useState('현재 메인 화면 문구입니다.')
-  const studioGenres = initialGenres
+  // 시대별 분류의 세부장르 이름을 id로 푼다 (plan P6-4). 세부장르 정의 편집이 반영되도록 초안 목록을 쓴다.
   const [taxonomyGenreDrafts, setTaxonomyGenreDrafts] = useState(() => clone(taxonomyGenres))
   const [taxonomyMoodDrafts, setTaxonomyMoodDrafts] = useState(() => clone(taxonomyMoods))
   const [taxonomyPresetDrafts, setTaxonomyPresetDrafts] = useState(() => clone(taxonomyMoodPresets))
   const [taxonomySubgenreDrafts, setTaxonomySubgenreDrafts] = useState(() => clone(taxonomy.subgenres))
+  const resolveSubgenre = useMemo(() => createSubgenreResolver(taxonomySubgenreDrafts), [taxonomySubgenreDrafts])
   const [taxonomyDirty, setTaxonomyDirty] = useState(false)
   const [taxonomyMessage, setTaxonomyMessage] = useState('현재 13개 장르 카드입니다.')
   const [trash, setTrash] = useState<DeletedBandRecord[]>([])
@@ -227,7 +200,7 @@ export function StudioPage() {
 
   const filteredBands = useMemo(() => {
     const normalized = query.trim().toLocaleLowerCase()
-    return catalogBands.filter((band) => !normalized || `${band.name} ${band.id} ${band.subgenres.join(' ')}`.toLocaleLowerCase().includes(normalized))
+    return catalogBands.filter((band) => !normalized || `${band.name} ${band.id} ${band.taxonomyV2.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id).join(' ')}`.toLocaleLowerCase().includes(normalized))
   }, [catalogBands, query])
 
   const suggestions = useMemo(() => catalogBands
@@ -262,15 +235,7 @@ export function StudioPage() {
 
   const changeTaxonomy = (patch: Partial<BandTaxonomyV2>) => {
     const nextTaxonomy = { ...taxonomyDraft, ...patch, reviewStatus: patch.reviewStatus ?? 'draft' }
-    const legacyGenreIds = [...new Set([nextTaxonomy.primaryGenreId, ...nextTaxonomy.secondaryGenreIds].map((id) => legacyGenreByTaxonomy[id]))]
-    const primaryGenre = legacyGenreByTaxonomy[nextTaxonomy.primaryGenreId]
-    change({
-      taxonomyV2: nextTaxonomy,
-      primaryGenre,
-      genreIds: legacyGenreIds,
-      subgenres: nextTaxonomy.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id),
-      eraTags: draft.eraTags.map((tag) => ({ ...tag, genreIds: legacyGenreIds })),
-    })
+    change({ taxonomyV2: nextTaxonomy })
   }
 
   const updateTaxonomyPrimary = (primaryGenreId: GenreTaxonomyId) => {
@@ -456,16 +421,6 @@ export function StudioPage() {
     setMessage('새 밴드는 초안으로 시작합니다.')
   }
 
-  const updatePrimaryGenre = (primaryGenre: GenreId) => {
-    const genreIds = [primaryGenre, ...draft.genreIds.filter((id) => id !== primaryGenre)]
-    change({ primaryGenre, genreIds, eraTags: draft.eraTags.map((tag) => ({ ...tag, genreIds: tag.genreIds.includes(primaryGenre) ? tag.genreIds : [primaryGenre, ...tag.genreIds] })) })
-  }
-
-  const toggleSecondaryGenre = (genreId: GenreId) => {
-    if (genreId === draft.primaryGenre) return
-    const genreIds = draft.genreIds.includes(genreId) ? draft.genreIds.filter((id) => id !== genreId) : [...draft.genreIds, genreId]
-    change({ genreIds })
-  }
 
   /** Keeps the "reverse side" of a relation in sync inside the OTHER band's own relations array —
    *  called on every add/edit/delete so both bands' pages show the connection without an operator
@@ -674,7 +629,7 @@ export function StudioPage() {
           <div className="studio-band-list">
             {filteredBands.map((band) => (
               <button key={band.id} className={band.id === selectedId ? 'is-active' : ''} onClick={() => chooseBand(band)}>
-                <span>{band.name}<small>{band.primaryGenre} · {band.formed}</small></span>
+                <span>{band.name}<small>{taxonomyGenres.find((genre) => genre.id === band.taxonomyV2.primaryGenreId)?.displayName ?? band.taxonomyV2.primaryGenreId} · {band.formed}</small></span>
                 <em data-status={band.reviewStatus}>{band.reviewStatus === 'draft' ? '초안' : '공개'}</em>
               </button>
             ))}
@@ -697,16 +652,13 @@ export function StudioPage() {
             isExisting={isExisting}
             passedChecks={passedChecks}
             totalChecks={checks.length}
-            genres={studioGenres}
             onChange={change}
             onReviewStatus={(reviewStatus) => change({
               reviewStatus,
               reviewedBy: reviewStatus === 'draft' ? undefined : 'Studio operator',
               reviewedAt: reviewStatus === 'draft' ? undefined : new Date().toISOString(),
             })}
-            onEraText={(value) => parseEraTags(value, draft.genreIds, draft.eraTags)}
-            onPrimaryGenre={updatePrimaryGenre}
-            onToggleSecondaryGenre={toggleSecondaryGenre}
+            onEraText={(value) => parseEraTags(value, resolveSubgenre)}
           />
 
           <StudioTaxonomyEditor

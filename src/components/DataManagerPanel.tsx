@@ -1,11 +1,11 @@
 import { AlertTriangle, FileDown, FileUp, History, RotateCcw, Save, ShieldCheck, Trash2 } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { genres } from '../data/genres'
 import { taxonomyGenres, taxonomySubgenres } from '../data/taxonomy'
 import { resolveSubgenreId } from '../lib/bandIntake'
 import { studioFetchJson } from '../lib/studioApiClient'
 import { getMissingTrackGuides, getStudioDiagnostics } from '../lib/studioDiagnostics'
-import type { Band, EraId, GenreId, PendingRelation, Track } from '../types/music'
+import type { Band, EraId, PendingRelation, Track } from '../types/music'
+import type { GenreTaxonomyId, SubgenreId } from '../types/taxonomy'
 import { LinkHealthPanel, type LinkHealthSummary } from './LinkHealthPanel'
 import { CatalogFactAuditPanel } from './CatalogFactAuditPanel'
 
@@ -56,7 +56,8 @@ function parseCsv(text: string) {
 const slugify = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const list = (value: string) => value.split(/[;|]/).map((item) => item.trim()).filter(Boolean)
 const eraFromYear = (year: number) => `${Math.min(2020, Math.max(1960, Math.floor(year / 10) * 10))}s` as EraId
-const taxonomyByLegacy: Record<GenreId, (typeof taxonomyGenres)[number]['id']> = {
+/** CSV의 primaryGenre는 새 장르 id를 받는다. 예전 8장르 값도 받아 새 장르로 바꾼다 (plan P6-4). */
+const taxonomyByLegacy: Record<string, GenreTaxonomyId> = {
   'classic-rock': 'classic-roots-rock', 'hard-rock': 'hard-glam-rock', 'progressive-art': 'progressive-art-psychedelic', 'punk-rock': 'punk-emo',
   'alternative-indie': 'alternative-grunge', 'britpop-indie': 'indie-britpop-garage', 'heavy-metal': 'traditional-power-thrash-metal', 'extreme-metal': 'extreme-metal',
 }
@@ -64,17 +65,14 @@ const taxonomyByLegacy: Record<GenreId, (typeof taxonomyGenres)[number]['id']> =
 function csvBand(row: Record<string, string>, index: number): Band {
   const year = Number(row.formed) || new Date().getFullYear()
   const name = row.name || `새 밴드 ${index + 1}`
-  const requestedGenre = row.primaryGenre as GenreId
-  const primaryGenre = genres.some((genre) => genre.id === requestedGenre) ? requestedGenre : 'classic-rock'
-  const subgenres = list(row.subgenres)
-  const taxonomyPrimary = taxonomyByLegacy[primaryGenre]
-  const taxonomySubgenreIds = [...new Set(subgenres.map(resolveSubgenreId).filter((id): id is string => Boolean(id)))]
-  const normalizedSubgenres = taxonomySubgenreIds.map((id) => taxonomySubgenres.find((item) => item.id === id)?.name ?? id)
+  const requestedGenre = (row.primaryGenre ?? '').trim()
+  const taxonomyPrimary = taxonomyGenres.find((genre) => genre.id === requestedGenre)?.id ?? taxonomyByLegacy[requestedGenre] ?? 'classic-roots-rock'
+  const taxonomySubgenreIds = [...new Set(list(row.subgenres).map(resolveSubgenreId).filter((id): id is string => Boolean(id) && taxonomySubgenres.some((item) => item.id === id)))] as SubgenreId[]
   return {
     id: slugify(row.id || name) || `csv-band-${Date.now()}-${index}`,
     name, formed: year, origin: row.origin || '', countryCode: (row.countryCode || '').toUpperCase(), activeYears: row.activeYears || `${year}–현재`,
-    primaryGenre, genreIds: [primaryGenre], subgenres: normalizedSubgenres, tags: list(row.tags),
-    eraTags: [{ era: eraFromYear(year), genreIds: [primaryGenre], subgenres: normalizedSubgenres }],
+    tags: list(row.tags),
+    eraTags: [{ era: eraFromYear(year), subgenreIds: taxonomySubgenreIds }],
     summary: row.summary || '', style: row.style || '',
     image: { wikipediaTitle: name, alt: `${name} 밴드 사진`, credit: { sourceUrl: '', license: '검토 필요', reviewStatus: 'needs-review' } },
     members: [], tracks: [], relations: [],
@@ -118,7 +116,7 @@ export function DataManagerPanel({ bands, selectedBandId, trash, pendingRelation
     } catch (error) { setMessage(`CSV 가져오기 실패: ${error instanceof Error ? error.message : '형식을 확인하세요.'}`) }
   }
   const downloadTemplate = () => {
-    const content = 'id,name,formed,origin,countryCode,activeYears,primaryGenre,subgenres,tags,summary,style\nexample-band,Example Band,2000,"서울, 대한민국",KR,2000–현재,alternative-indie,"인디 록;포스트 록","기타;서정성","업적과 발자취","리듬과 사운드 설명"\n'
+    const content = 'id,name,formed,origin,countryCode,activeYears,primaryGenre,subgenres,tags,summary,style\nexample-band,Example Band,2000,"서울, 대한민국",KR,2000–현재,alternative-grunge,"인디 록;포스트 록","기타;서정성","업적과 발자취","리듬과 사운드 설명"\n'
     const url = URL.createObjectURL(new Blob([content], { type: 'text/csv;charset=utf-8' }))
     const anchor = document.createElement('a'); anchor.href = url; anchor.download = 'rock-atlas-band-template.csv'; anchor.click(); URL.revokeObjectURL(url)
   }

@@ -1,3 +1,4 @@
+/** 보관용(2026-10): 구 8장르 → taxonomy v2 첫 이관 스크립트. 구 필드는 2026-12-22에 지워졌으므로(scripts/migrate-legacy-genres.ts) 다시 실행하지 않는다. */
 import { readFile, writeFile } from 'node:fs/promises'
 import type { GenreTaxonomyId, MoodId, MoodScore } from '../src/types/taxonomy.ts'
 

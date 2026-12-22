@@ -26,7 +26,6 @@
     "audit:image-rights": "node --experimental-strip-types scripts/apply-image-rights-audit.ts",
     "collect:relations": "node --experimental-strip-types scripts/collect-relation-candidates.ts",
     "collect:taxonomy-signals": "node --experimental-strip-types scripts/collect-taxonomy-signals.ts",
-    "migrate:taxonomy-v2": "node --experimental-strip-types scripts/migrate-taxonomy-v2.ts",
     "search:videos": "node --experimental-strip-types scripts/search-youtube-videos.ts",
     "collect:review": "node --experimental-strip-types scripts/collect-review-candidates.ts",
     "validate:data": "node --experimental-strip-types scripts/validate-catalog.ts",

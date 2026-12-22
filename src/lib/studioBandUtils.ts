@@ -1,5 +1,6 @@
 import { eras } from '../data/eras'
-import type { Album, Band, BandEraTag, BandTaxonomyV2, EraId, GenreId, Member, Milestone, MilestoneType, Track } from '../types/music'
+import type { Album, Band, BandEraTag, BandTaxonomyV2, EraId, Member, Milestone, MilestoneType, Track } from '../types/music'
+import type { SubgenreId } from '../types/taxonomy'
 import { slugify } from './bandIntake'
 
 export const clone = <T,>(value: T): T => structuredClone(value)
@@ -32,10 +33,7 @@ export function createDraftBand(): Band {
     origin: '',
     countryCode: '',
     activeYears: `${year}–현재`,
-    primaryGenre: 'classic-rock',
-    genreIds: ['classic-rock'],
-    subgenres: [],
-    eraTags: [{ era: asEra(year), genreIds: ['classic-rock'], subgenres: [], note: '' }],
+    eraTags: [{ era: asEra(year), subgenreIds: [] }],
     tags: [],
     summary: '',
     style: '',
@@ -168,11 +166,20 @@ export function parseTracks(value: string, current: Track[], bandName: string): 
   })
 }
 
-export function parseEraTags(value: string, genreIds: GenreId[], current: BandEraTag[]): BandEraTag[] {
-  return value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([era]) => eras.some((item) => item.id === era)).map(([era, subgenres, note]) => ({
-    era: era as EraId,
-    genreIds: current.find((item) => item.era === era)?.genreIds ?? genreIds,
-    subgenres: splitList(subgenres),
-    note: note || undefined,
-  }))
+/** 시대별 분류 한 줄: 시대 | 세부장르 이름(쉼표) | 설명. 이름은 세부장르 id로 풀어 저장하고(plan P6-4),
+ *  풀리지 않는 이름은 버리지 않고 `unresolved`로 돌려줘 화면이 경고하게 한다. */
+export function parseEraTags(value: string, resolveSubgenre: (name: string) => string | undefined): { tags: BandEraTag[]; unresolved: string[] } {
+  const unresolved: string[] = []
+  const tags = value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([era]) => eras.some((item) => item.id === era)).map(([era, names, note]) => {
+    const subgenreIds: SubgenreId[] = []
+    for (const name of splitList(names ?? '')) {
+      const id = resolveSubgenre(name)
+      if (!id) unresolved.push(name)
+      else if (!subgenreIds.includes(id as SubgenreId)) subgenreIds.push(id as SubgenreId)
+    }
+    return { era: era as EraId, subgenreIds, ...(note ? { note } : {}) }
+  })
+  return { tags, unresolved }
 }
+
+export const eraTagsToText = (eraTags: BandEraTag[], subgenreName: (id: string) => string) => eraTags.map((tag) => [tag.era, tag.subgenreIds.map(subgenreName).join(', '), tag.note ?? ''].join(' | ')).join('\n')
