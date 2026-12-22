@@ -1368,3 +1368,23 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: `tsc -b`, `npm test` 123/123, `npm run build`. 브라우저: 첫 화면 이미지 용량, 모바일 필터 시트(Esc·포커스 복귀·URL 반영), 목록 보기·A–Z 이동, 검색(/ 단축키·곡 결과 → 상세 스크롤), 상세 이전·다음(→ 키), 분위기·태그 이동과 뒤로가기, 없는 밴드 페이지, 공유 패널·검색 포커스 가두기·복귀.
 
 **Git·다음 단계**: `codex/taxonomy-v2`에 P5 커밋 6개. `main` 배포 보류. 다음: P6(성능·SEO·기술 부채) 또는 P7(계보도), 백로그 콘텐츠.
+
+## 52. 2026-12-22 개선 계획 P6 — 성능·SEO·기술 부채 (P6-4 제외)
+
+운영자 지시: P6-4(구 장르 체계 제거)는 데이터 구조를 바꾸므로 빼고 나머지를 진행.
+
+- **P6-1 번들**: 목록 인덱스를 압축 형식으로(`src/lib/bandIndexCodec.ts`+테스트: 짧은 키, 무드 점수 24자리 숫자열, 멤버 이름 한 줄, 관계 종류 한 글자, Commons 주소 공통부 제거) 만들고, 앱이 불러올 때 기존 `Band` 모양으로 되살린다. 계획서의 `BandSummary` 타입 분리 대신 이 방식을 택해 화면 코드는 그대로 뒀다. 인덱스는 `band-index` 청크로 분리(데이터·코드 캐시 분리). 결과: 메인 JS 878 KB → **122 KB**, 인덱스 650 KB → **283 KB**(gzip 125 → 약 90 KB). `validate-build-output.ts`가 용량 상한(메인 400 KB, 인덱스 350 KB)을 검사하고 크기를 출력. 로딩 중 히어로의 멤버 수는 숨김(인덱스엔 현재/과거 구분이 없음).
+- **P6-2 검색엔진·공유**: `scripts/lib/staticPages.ts` — `bands/<id>/`에 앱 상세와 같은 내용(소개·소리·대표곡·음반·사람들·이어진 밴드·출처)과 `MusicGroup` JSON-LD. **자동 이동은 넣지 않았다**: JS 이동은 검색엔진이 리다이렉트로 보고, 대상 `#band=`의 해시가 지워져 모든 밴드 페이지가 홈으로 합쳐지기 때문. 대신 "지도에서 보기" 버튼. `genres/<id>/` 13개(CollectionPage), `sitemap.xml`(322개 주소), `robots.txt` 생성(생성물이라 gitignore). 사이트 주소는 `site.config.json` 한 곳(Vite가 index.html의 `%SITE_URL%`를 채움). 빌드 검사: 구조화 데이터 존재, 자동 이동 없음, 공개 밴드 전부 sitemap 포함. `.claude/launch.json`에 빌드 결과 확인용 `preview` 서버 추가.
+  - 주의: 사이트가 `/rockatlas/` 아래라 크롤러는 도메인 루트의 robots.txt만 읽는다. **sitemap은 Google Search Console에 한 번 등록해야** 한다(운영자 작업, 배포 후).
+- **P6-3 테스트·CI**: `.github/workflows/check.yml` — main 외 브랜치 push와 PR에서 검증·감사·테스트·빌드(기존 배포 워크플로는 main만). Studio 운영 준비도에 "히치하이킹 방향 1개 이상"(공개 전 막다른 길 방지). `relationLabels` 테스트 추가.
+- **P6-5 정리**:
+  - `src/index.css`(1,674줄)를 원래 순서대로 `src/styles/base·catalog·detail·theme·responsive.css`로 나누고, Studio에서만 쓰는 규칙 582개는 `studio.css`(Studio 청크에서만 로드). 빌드 CSS 공개 152 → 86 KB. **홈·모든 밴드·상세·Studio의 요소 5,049개 계산 스타일이 분리 전과 완전히 같음**을 확인.
+  - `StudioPage.tsx` 827 → 766줄: `StudioBandSections.tsx`(멤버·대표곡, 음반·연표, 관계 편집, 운영 준비도)로 분리.
+  - 폰트: 둘 다 `font-display: swap` 확인. Pretendard를 2 MB 전체 파일 대신 동적 서브셋 CSS로. **참고**: 현재 폰트 프리셋 "editorial"은 `Inter, Pretendard`를 쓰는데 둘 다 웹폰트로 불러오지 않아 실제로는 방문자 시스템 폰트로 보인다(예전부터 그랬음). 폰트 선택은 운영자 판단.
+  - 문서: `docs/NEXT_STEPS.md`를 상태·계획·백로그 길잡이로 갱신. 처리 완료된 `PENDING_RELATIONS.md`·`PENDING_YOUTUBE_LINKS.md`는 확인 메모를 붙여 `docs/archive/`로.
+
+**정기 작업(분기 1회)**: Studio "링크·이미지 점검"(LinkHealthPanel) 실행 — 깨진 YouTube·Commons 링크 확인. 다음: 2027-03.
+
+**검증**: `validate:data`(오류 0, 경고 109), `validate:taxonomy`, `normalize:check` 0, `audit:relations`(누락·불일치 0), `npm test` 127/127, `npm run build`(크기·정적 페이지 검사 포함). 브라우저: 압축 인덱스로 목록·느낌으로 찾기·히치하이킹 동작, 빌드 결과의 정적 밴드 페이지와 "지도에서 보기" 이동, Studio 구역·준비도 8/8. `catalog.json` 변경 없음.
+
+**Git·다음 단계**: `codex/taxonomy-v2`에 P6 커밋 7개. `main` 배포 보류. 다음: P6-4(운영자 확인 후 별도 브랜치), P7(계보도·두 밴드 잇기), 또는 백로그 콘텐츠.
