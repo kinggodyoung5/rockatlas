@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, Check, Database, Download, ExternalLink, FileUp, Link2, Loader2, Palette, Plus, Save, Search, Sparkles, Wand2 } from 'lucide-react'
 import { bands as initialBands, catalogFile } from '../data/bands'
 import { genres as initialGenres } from '../data/genres'
+import { availableHitchhikingDirections } from '../lib/hitchhiking'
 import { siteContent, type SiteContent } from '../data/siteContent'
 import { taxonomy, taxonomyGenreById, taxonomyGenres, taxonomyMoodPresets, taxonomyMoods, taxonomySubgenreById } from '../data/taxonomy'
 import type { Band, BandTaxonomyV2, GenreId, MemberLinkType, PendingRelation, Relation, RelationKind, SourceRef } from '../types/music'
@@ -146,7 +147,9 @@ function updateExternalSource(band: Band, publisher: 'Wikidata' | 'MusicBrainz',
   return { ...band, sources }
 }
 
-function completeness(band: Band) {
+/** 운영 준비도. 마지막 항목은 공개 전에 히치하이킹 막다른 길을 잡는다 (plan P6-3) —
+ *  방향이 0개인 밴드를 공개하면 hitchhiking.test.ts가 깨진다(Thin Lizzy 사례). */
+function completeness(band: Band, publishedBands: Band[]) {
   return [
     { label: '기본 정보', passed: Boolean(band.name && band.origin && band.countryCode && band.formed) },
     { label: '소개·소리 설명', passed: band.summary.length >= 30 && band.style.length >= 40 },
@@ -155,6 +158,7 @@ function completeness(band: Band) {
     { label: '이미지 권리', passed: band.image.credit.reviewStatus === 'verified' },
     { label: '관계', passed: band.relations.length > 0 },
     { label: '새 탐색 분류', passed: Boolean(band.taxonomyV2?.primaryGenreId && band.taxonomyV2.subgenreIds.length && Object.keys(band.taxonomyV2.moodScores).length) },
+    { label: '히치하이킹 방향 1개 이상', passed: Boolean(band.taxonomyV2) && availableHitchhikingDirections(band, publishedBands).length > 0 },
   ]
 }
 
@@ -268,7 +272,7 @@ export function StudioPage() {
     .filter((band) => band.id !== draft.id)
     .sort((left, right) => left.name.localeCompare(right.name, 'en', { sensitivity: 'base' })), [catalogBands, draft.id])
 
-  const checks = completeness(draft)
+  const checks = useMemo(() => completeness(draft, catalogBands.filter((band) => band.reviewStatus === 'published' && band.id !== draft.id).concat({ ...draft, reviewStatus: 'published' })), [catalogBands, draft])
   const passedChecks = checks.filter((check) => check.passed).length
 
   const change = (patch: Partial<Band>) => {

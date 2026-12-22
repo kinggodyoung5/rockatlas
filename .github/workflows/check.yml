@@ -1,0 +1,33 @@
+name: Check ROCK ATLAS
+
+# main 배포 전에 작업 브랜치와 PR에서 같은 검사를 돌린다 (plan P6-3). 배포는 deploy-pages.yml이 main에서만 한다.
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate catalog
+        run: npm run validate:data
+      - name: Check catalog notation
+        run: npm run normalize:check
+      - name: Validate taxonomy
+        run: npm run validate:taxonomy
+      - name: Audit relations (mirrors and kinds)
+        run: npm run audit:relations
+      - name: Regression tests
+        run: npm test
+      - name: Build (includes size caps and static page checks)
+        run: npm run build
