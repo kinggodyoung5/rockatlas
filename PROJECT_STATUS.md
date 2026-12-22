@@ -1388,3 +1388,17 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: `validate:data`(오류 0, 경고 109), `validate:taxonomy`, `normalize:check` 0, `audit:relations`(누락·불일치 0), `npm test` 127/127, `npm run build`(크기·정적 페이지 검사 포함). 브라우저: 압축 인덱스로 목록·느낌으로 찾기·히치하이킹 동작, 빌드 결과의 정적 밴드 페이지와 "지도에서 보기" 이동, Studio 구역·준비도 8/8. `catalog.json` 변경 없음.
 
 **Git·다음 단계**: `codex/taxonomy-v2`에 P6 커밋 7개. `main` 배포 보류. 다음: P6-4(운영자 확인 후 별도 브랜치), P7(계보도·두 밴드 잇기), 또는 백로그 콘텐츠.
+
+## 53. 2026-12-22 개선 계획 P6-4 — 구 8장르 체계 제거
+
+운영자 지시로 진행. 계획서대로 `scripts/create-local-backup.ps1` 백업(`rock-atlas-backups/rock-atlas-worktree-20261222-115301.zip` + history bundle) 후 별도 브랜치 `codex/remove-legacy-genres`에서 작업하고 `codex/taxonomy-v2`에 fast-forward로 합쳤다(두 브랜치 모두 푸시).
+
+- **데이터** (`scripts/migrate-legacy-genres.ts`): 시대 태그 396개의 세부장르를 한글 이름 → 세부장르 id로(`eraTags[].subgenreIds`), `eraTags[].genreIds`와 밴드의 `primaryGenre`·`genreIds`·`subgenres` 삭제. 이름이 바로 맞지 않던 8가지 표기 17건은 각 밴드의 v2 세부장르 안에서 판정(헤비 메탈→전통 헤비메탈, 실험 록→실험 록, 팝→팝 록, 팝메탈·모던메탈→얼터너티브 메탈, Slayer 1990s 익스트림 메탈→스래시 메탈, Oasis 2000s 록→얼터너티브 록). 이 규칙은 `src/lib/subgenreNames.ts`에 남겨 입력에서도 쓴다.
+- **타입·코드**: `GenreId`·`Genre` 타입, `genres.json`·`genres.ts`, Studio의 구형 장르 패널과 동기화(`legacyGenreByTaxonomy`), `/api/studio/genres` 삭제. `Band.taxonomyV2` 필수. 카드·상세·목록·인덱스 압축의 예비 분기 제거. 상세의 시대별 장르는 id에서 이름을 찾아 보인다.
+- **입력 호환**: Gemini JSON·CSV가 예전 8장르 값(`"primaryGenre": "classic-rock"` 등)을 보내도 새 장르로 바꿔 받는다(구 필드는 만들지 않음). Studio 시대별 분류는 이름으로 입력하면 id로 저장하고, 목록에 없는 이름은 저장하지 않고 경고한다.
+- **검증**: `validate-catalog`가 구 필드 잔존·v2 대표 장르·시대 태그 세부장르 id를 검사. 새 테스트 3개(이름 풀이, 시대 입력, 카탈로그에 구 필드 없음).
+- 옛 이관 스크립트 `migrate-taxonomy-v2.ts`는 보관용 표시를 붙이고 npm 스크립트에서 뺐다.
+
+**검증**: `tsc -b`, `validate:data`(오류 0, 경고 109), `validate:taxonomy`, `normalize:check` 0, `audit:relations`, `npm test` 130/130, `npm run build`(목록 인덱스 278 KB, 메인 119 KB). 브라우저: Avenged Sevenfold 시대별 장르가 id에서 이름으로 표시, Studio 시대 입력란이 이름으로 보이고 구형 장르 패널 없음, 콘솔 오류 없음.
+
+**다음**: P7(계보도·두 밴드 잇기) 또는 백로그 콘텐츠. `main` 배포는 계속 보류.
