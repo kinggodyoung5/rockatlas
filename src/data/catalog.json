@@ -1640,6 +1640,22 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-20T12:24:24.832Z"
+        },
+        {
+          "targetBandId": "rage-against-the-machine",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "리엄 하울렛이 The Bomb Squad·Public Enemy와 함께 Rage Against the Machine을 영향으로 꼽았다. 록 기타와 브레이크비트를 섞은 1990년대 후반 사운드의 한 뿌리.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Prodigy — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Prodigy",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Liam Howlett이 Rage Against the Machine을 영향으로 꼽은 문장 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -2643,6 +2659,54 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-20T12:24:24.832Z"
+        },
+        {
+          "targetBandId": "the-libertines",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "데뷔작 Inside In/Inside Out이 The Libertines의 영향을 받은 브릿팝 음반으로 소개됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범이 The Libertines·Thin Lizzy·The Police의 영향을 받았다는 서술"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "데뷔작이 Thin Lizzy의 영향을 받았고, AllMusic도 이들의 방향이 Thin Lizzy 같은 클래식 록에 크게 빚졌다고 평했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범 영향 목록 + AllMusic Tim Sendra 평 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-police",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "데뷔작 Inside In/Inside Out의 경쾌한 레게풍 기타 리듬에 The Police의 영향이 있다고 소개됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범 영향 목록에 The Police 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -4826,7 +4890,40 @@
           "reviewedAt": "2026-08-05T09:27:58.507Z"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "targetBandId": "eagles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "밴드가 꼽은 영향 목록에 Eagles가 들어 있다. 컨트리와 록의 화음을 잇는 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Rascal Flatts — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rascal_Flatts",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 영향으로 꼽은 아티스트 목록에 Eagles 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "jonas-brothers",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2025년 재결합 후 첫 싱글 \"I Dare You\"를 Jonas Brothers와 함께 발표했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Rascal Flatts — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rascal_Flatts",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Jonas Brothers 피처링 싱글 \"I Dare You\" 발표 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        }
+      ],
       "sources": [
         {
           "label": "rascal flatts — Wikidata",
@@ -6754,6 +6851,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "the-kooks",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "데뷔작 Inside In/Inside Out이 The Libertines의 영향을 받은 브릿팝 음반으로 소개됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범이 The Libertines·Thin Lizzy·The Police의 영향을 받았다는 서술"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-kooks"
         }
       ],
       "sources": [
@@ -8543,6 +8657,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "같은 시기 기타 비르투오소 하드 록의 대표 밴드로, 2018년 호주 투어를 함께 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Extreme — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Extreme_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2018년 Extreme과 Mr. Big 호주 공동 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mr-big"
         }
       ],
       "sources": [
@@ -9459,6 +9590,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-02T06:24:48.738Z"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2010년 Beach House와 함께 북미 투어를 돌았다. 2000년대 후반 미국 인디의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Vampire Weekend — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Vampire_Weekend",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2010년 북미 투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "vampire-weekend"
         }
       ],
       "sources": [
@@ -11338,6 +11486,38 @@
           "strength": 3,
           "note": "절제된 템포와 공간감을 살린 몽환적인 팝/인디 사운드 질감을 공유한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "멤버들이 영향을 말하며 The Cure와 Siouxsie and the Banshees를 듣고 자랐다고 했다. 절제된 기타와 어두운 정서의 뿌리.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The xx — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_xx",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락의 인터뷰 인용 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "멤버들이 Siouxsie and the Banshees를 듣고 자랐다고 밝혔다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The xx — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_xx",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락의 인터뷰 인용 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -14376,6 +14556,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-02T06:24:48.738Z"
+        },
+        {
+          "targetBandId": "paramore",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 The Smiths를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "paramore"
         }
       ],
       "sources": [
@@ -15189,6 +15386,38 @@
           "strength": 3,
           "note": "2000년대 메인스트림 팝 펑크 씬의 전성기를 함께 이끌며 대중적 입지를 다졌다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "sum-41",
+          "kind": "shared-scene",
+          "strength": 3,
+          "note": "같은 캐나다 팝 펑크 세대로, 2022년 \"Blame Canada\" 북미·유럽 공동 투어를 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Simple Plan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Simple_Plan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2022년 Sum 41과의 Blame Canada 투어 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-offspring",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2023년 여름 \"Let the Bad Times Roll\" 투어에서 Sum 41과 함께 The Offspring 공연에 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Simple Plan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Simple_Plan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2023년 The Offspring 투어 동행 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -15496,6 +15725,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "simple-plan",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2023년 여름 \"Let the Bad Times Roll\" 투어에서 Sum 41과 함께 The Offspring 공연에 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Simple Plan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Simple_Plan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2023년 The Offspring 투어 동행 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "simple-plan"
         }
       ],
       "sources": [
@@ -17190,6 +17436,23 @@
           "strength": 3,
           "note": "남부 블루스 및 컨트리 감성을 현대적 록 사운드로 풀어내며 대중적 성과를 거둔 행보를 함께한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Creedence Clearwater Revival이 있다. 투박한 루츠 록 감각의 한 갈래.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 꼽은 영향 목록에 CCR 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "nickelback"
         }
       ],
       "sources": [
@@ -19836,6 +20099,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T11:13:17.650Z"
+        },
+        {
+          "targetBandId": "wet-leg",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "Wet Leg가 꼽은 영향에 The White Stripes가 있다. 단출한 편성의 개러지 리프.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "wet-leg"
         }
       ],
       "sources": [
@@ -20138,6 +20418,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "1990년 6월 Rush의 Presto 투어 오프닝을 맡아 미국을 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mr. Big — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mr._Big_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Rush Presto Tour 오프닝 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mr-big"
+        },
+        {
+          "targetBandId": "greta-van-fleet",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "영향 목록에 Rush가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "greta-van-fleet"
         }
       ],
       "sources": [
@@ -20628,6 +20942,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "wolf-alice",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2018년 Queens of the Stone Age의 Villains 월드 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wolf Alice — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wolf_Alice",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2018년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "wolf-alice"
         }
       ],
       "sources": [
@@ -20956,6 +21287,22 @@
           "strength": 3,
           "note": "LA 최고 수준의 스튜디오 세션 연주자들이 중심이 되어 치밀하고 완성도 높은 스튜디오 음악을 선보인 궤적을 함께한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "journey",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2022년 Journey 투어 오프닝으로 \"Dogz of Oz\" 투어를 시작했다. 1980년대 AOR의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Toto — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Toto_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2022 Journey 오프닝 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -21368,6 +21715,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T10:58:04.671Z"
+        },
+        {
+          "targetBandId": "toto",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2022년 Journey 투어 오프닝으로 \"Dogz of Oz\" 투어를 시작했다. 1980년대 AOR의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Toto — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Toto_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2022 Journey 오프닝 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "toto"
         }
       ],
       "sources": [
@@ -21784,6 +22148,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "rascal-flatts",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "밴드가 꼽은 영향 목록에 Eagles가 들어 있다. 컨트리와 록의 화음을 잇는 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Rascal Flatts — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rascal_Flatts",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 영향으로 꼽은 아티스트 목록에 Eagles 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "rascal-flatts"
         }
       ],
       "sources": [
@@ -22615,6 +22996,27 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "kasabian",
+          "kind": "member-link",
+          "strength": 1,
+          "note": "투어 기타리스트 제이 멜러가 2013년 Kasabian을 떠나 Beady Eye에 합류했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kasabian — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kasabian",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Jay Mehler의 이적 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Jay Mehler"
+          ],
+          "linkType": "moved",
+          "mirroredFrom": "kasabian"
         }
       ],
       "sources": [
@@ -22869,6 +23271,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "mew",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "R.E.M.의 유럽 투어 서포트로 이름을 알리기 시작했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mew — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mew_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "R.E.M. 유럽 투어 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mew"
         }
       ],
       "sources": [
@@ -23349,6 +23768,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "alabama-shakes",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "브리트니 하워드가 영향을 받은 아티스트로 David Bowie가 언급된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Howard의 영향 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "alabama-shakes"
+        },
+        {
+          "targetBandId": "stone-temple-pilots",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "스콧 웨일랜드는 자신의 보컬과 패션에 짐 모리슨과 David Bowie의 영향이 있다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Weiland의 영향 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "stone-temple-pilots"
         }
       ],
       "sources": [
@@ -24220,6 +24673,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:02:07.342Z"
+        },
+        {
+          "targetBandId": "theory-of-a-deadman",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2011년 Carnival of Madness 투어를 Alter Bridge와 공동 헤드라인으로 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Carnival of Madness 공동 헤드라인 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "theory-of-a-deadman"
         }
       ],
       "sources": [
@@ -27785,6 +28255,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-11-22T03:31:19.445Z"
+        },
+        {
+          "targetBandId": "the-kooks",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "데뷔작 Inside In/Inside Out의 경쾌한 레게풍 기타 리듬에 The Police의 영향이 있다고 소개됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범 영향 목록에 The Police 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-kooks"
         }
       ],
       "sources": [
@@ -28668,6 +29155,38 @@
           "strength": 3,
           "note": "2010년대 후반 미국 인디 팝 및 팝 록 씬에서 세련된 감성으로 함께 입지를 다졌다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "foster-the-people",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "밴드가 영감의 원천으로 Foster the People·CHVRCHES·MGMT·The Cure를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Twin XL — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Twin_XL",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "밴드가 영감의 원천으로 The Cure를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Twin XL — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Twin_XL",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -28896,6 +29415,23 @@
           "strength": 3,
           "note": "캐치한 팝 록 멜로디와 그루비한 댄서블 프로덕션 구성을 공유한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "rascal-flatts",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2025년 재결합 후 첫 싱글 \"I Dare You\"를 Jonas Brothers와 함께 발표했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Rascal Flatts — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rascal_Flatts",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Jonas Brothers 피처링 싱글 \"I Dare You\" 발표 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "rascal-flatts"
         }
       ],
       "sources": [
@@ -30735,6 +31271,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-02T06:24:48.738Z"
+        },
+        {
+          "targetBandId": "wet-leg",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Wet Leg가 꼽은 영향에 Kings of Leon이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "wet-leg"
         }
       ],
       "sources": [
@@ -31085,6 +31638,38 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-11-22T03:31:19.445Z"
+        },
+        {
+          "targetBandId": "extreme",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "같은 시기 기타 비르투오소 하드 록의 대표 밴드로, 2018년 호주 투어를 함께 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Extreme — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Extreme_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2018년 Extreme과 Mr. Big 호주 공동 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "rush",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "1990년 6월 Rush의 Presto 투어 오프닝을 맡아 미국을 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mr. Big — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mr._Big_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Rush Presto Tour 오프닝 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -31818,6 +32403,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "mudvayne",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Mudvayne의 영향으로 Pantera가 꼽히고, 이후 채드 그레이·그렉 트리벳은 Pantera의 비니 폴과 Hellyeah를 결성했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 + Hellyeah 결성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mudvayne"
         }
       ],
       "sources": [
@@ -32470,6 +33072,23 @@
           "strength": 3,
           "note": "사회적·정치적 메시지를 담은 가사와 강렬하고 공격적인 하드코어 록 에너지를 공유한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "dead-kennedys",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 System of a Down이 꼽힌다. 정치적 가사와 급격한 곡 전개.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "dead-kennedys"
         }
       ],
       "sources": [
@@ -35197,6 +35816,38 @@
           "strength": 3,
           "note": "실험적인 곡 구조와 감각적인 인디 록 및 아트 록 구성 방식에서 음악적 영감을 받았다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2009년 Nine Inch Nails의 유럽·미국 공연에 서포트로 섰고, 트렌트 레즈너도 이들을 공개적으로 칭찬했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mew — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mew_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "NIN 서포트 투어 + Trent Reznor의 칭찬 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "r-e-m",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "R.E.M.의 유럽 투어 서포트로 이름을 알리기 시작했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mew — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mew_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "R.E.M. 유럽 투어 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -35503,6 +36154,22 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "two-door-cinema-club",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2019년 Two Door Cinema Club의 미국·캐나다 투어 오프닝을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Peach Pit — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Peach_Pit_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2019년 오프닝 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -36073,6 +36740,55 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Mumford & Sons가 꾸린 \"Gentlemen of the Road\" 투어 공연에 Vampire Weekend가 함께 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mumford & Sons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Gentlemen of the Road 순회 공연 출연진 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "alabama-shakes",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Mumford & Sons가 꾸린 \"Gentlemen of the Road\" 투어 공연에 Alabama Shakes가 함께 올랐다. 2010년대 초 루츠 록 부흥의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mumford & Sons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Gentlemen of the Road 순회 공연 출연진 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "imagine-dragons",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "댄 레이놀즈가 얼터너티브 팝을 대중에게 열어 준 밴드로 Foster the People과 Mumford & Sons를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Imagine Dragons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imagine_Dragons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Dan Reynolds의 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "imagine-dragons"
         }
       ],
       "sources": [
@@ -36385,6 +37101,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:02:07.342Z"
+        },
+        {
+          "targetBandId": "theory-of-a-deadman",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "앨범 발표 뒤 Shinedown과 함께 투어를 돌았다. 2000년대 북미 포스트 그런지 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Shinedown 동행 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "theory-of-a-deadman"
         }
       ],
       "sources": [
@@ -37028,6 +37761,23 @@
           "strength": 3,
           "note": "80년대 스타일의 감각적인 신스 팝 사운드와 리드미컬한 인디 팝 멜로디 구성을 공유한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "wolf-alice",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2016년 The 1975의 미국 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wolf Alice — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wolf_Alice",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2016년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "wolf-alice"
         }
       ],
       "sources": [
@@ -37315,6 +38065,39 @@
           "strength": 3,
           "note": "2000년대 뉴욕 인디 록 신의 부흥과 감각적인 가라지 리바이블 열풍을 이끈 연관성이 있다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "mumford-sons",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Mumford & Sons가 꾸린 \"Gentlemen of the Road\" 투어 공연에 Vampire Weekend가 함께 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mumford & Sons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Gentlemen of the Road 순회 공연 출연진 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mumford-sons"
+        },
+        {
+          "targetBandId": "beach-house",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2010년 Beach House와 함께 북미 투어를 돌았다. 2000년대 후반 미국 인디의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Vampire Weekend — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Vampire_Weekend",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2010년 북미 투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -37617,6 +38400,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "ajr",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2021년 Weezer의 \"All My Favorite Songs\" 리믹스를 함께 발표했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "AJR — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AJR",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Weezer 리믹스 협업 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "ajr"
+        },
+        {
+          "targetBandId": "bloc-party",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "초기 Bloc Party 사운드는 주로 The Smashing Pumpkins와 Weezer에서 만들어졌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "초기 사운드 형성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "bloc-party"
         }
       ],
       "sources": [
@@ -38022,6 +38839,23 @@
           "strength": 3,
           "note": "캐치한 파워 팝 멜로디와 이모 팝 스타일의 정교한 기타 훅을 공유한다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "paramore",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2008년 4~5월 Jimmy Eat World와 함께 미국 투어를 돌았다. 이모·팝 펑크 계보의 선후배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2008년 투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "paramore"
         }
       ],
       "sources": [
@@ -38340,6 +39174,22 @@
           "strength": 3,
           "note": "2000년대 중반 영국 인디 록 및 가라지 록 리바이블 붐을 함께 이끌었던 밴드이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2006년 6월 영국 트래퍼드 공연에서 Foo Fighters의 서포트를 맡았다(The Strokes 등과 같은 무대).",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Subways — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Subways",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Foo Fighters 서포트 공연 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -38622,6 +39472,70 @@
           "strength": 3,
           "note": "2000년대 중후반 팝 펑크와 에모 붐을 함께 이끌며 차트를 석권한 동시대 대표 그룹이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "bloc-party",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 Bloc Party를 꼽았고, This Is Why(2023) 작업의 주요 참고점이라고 말했다. 2023년 투어에는 Bloc Party가 서포트로 함께했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 + Bloc Party 2023 서포트 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 Siouxsie and the Banshees를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-smiths",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 The Smiths를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2008년 4~5월 Jimmy Eat World와 함께 미국 투어를 돌았다. 이모·팝 펑크 계보의 선후배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2008년 투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -38897,6 +39811,71 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-02T06:24:48.738Z"
+        },
+        {
+          "targetBandId": "mumford-sons",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Mumford & Sons가 꾸린 \"Gentlemen of the Road\" 투어 공연에 Alabama Shakes가 함께 올랐다. 2010년대 초 루츠 록 부흥의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mumford & Sons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Gentlemen of the Road 순회 공연 출연진 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mumford-sons"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "브리트니 하워드는 지역 소울 전통보다 Led Zeppelin 같은 밴드에 더 영향을 받았고, 초기 공연에서 이들의 곡을 커버했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Howard의 영향 서술 + 초기 커버 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "브리트니 하워드가 영향을 받은 아티스트로 David Bowie가 언급된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Howard의 영향 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "acdc",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "하워드가 AC/DC 본 스콧의 \"소울풀한\" 창법에서 보컬 영감을 얻었다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Bon Scott 창법 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -39141,6 +40120,38 @@
           "strength": 3,
           "note": "2000년대 중반 신스 팝과 포스트 펑크 리바이블 사운드로 동시에 대중적 주목을 받은 동시대 경쟁 그룹이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "depeche-mode",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2005~2006년 Depeche Mode의 Touring the Angel 월드 투어 서포트를 맡았다. 신스와 기타를 섞은 뉴웨이브 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Touring the Angel 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-smashing-pumpkins",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "The Smashing Pumpkins의 미국 극장 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "서포트 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -39476,6 +40487,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "wet-leg",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "Wet Leg가 꼽은 영향에 The Strokes·The White Stripes·Kings of Leon·PJ Harvey가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "wet-leg"
         }
       ],
       "sources": [
@@ -40544,6 +41572,38 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "american-authors",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "초기에 American Authors의 공연 오프닝을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "AJR — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AJR",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "오프닝 공연 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "weezer",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2021년 Weezer의 \"All My Favorite Songs\" 리믹스를 함께 발표했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "AJR — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AJR",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Weezer 리믹스 협업 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -40817,6 +41877,42 @@
           "strength": 3,
           "note": "당당하고 거친 무대 퍼포먼스와 영국 특유의 캐치한 록 앤섬 메이킹 방식에서 깊은 영감을 받았다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "beady-eye",
+          "kind": "member-link",
+          "strength": 1,
+          "note": "투어 기타리스트 제이 멜러가 2013년 Kasabian을 떠나 Beady Eye에 합류했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kasabian — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kasabian",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Jay Mehler의 이적 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Jay Mehler"
+          ],
+          "linkType": "moved"
+        },
+        {
+          "targetBandId": "the-fratellis",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "The Fratellis가 2006년 12월 Kasabian의 영국 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Fratellis — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Fratellis",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2006년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -41455,6 +42551,22 @@
           "strength": 3,
           "note": "1990년대 브릿팝 전성기를 함께 이끌며 깊은 친분과 음악적 지지를 주고받은 동시대 라이벌이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "the-smashing-pumpkins",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "1993년 가을 The Smashing Pumpkins의 Siamese Dream 투어 유럽 일정에 서포트로 섰다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Verve — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Verve",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "서포트 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -41756,6 +42868,59 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-08-02T06:24:48.738Z"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "member-link",
+          "strength": 1,
+          "note": "루이스 말도나도가 2021년 Train을 떠나 Foreigner에 합류했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Train — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Train_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Luis Maldonado 이적 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Luis Maldonado"
+          ],
+          "linkType": "moved"
+        },
+        {
+          "targetBandId": "the-script",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2013년 북미 Mermaids of Alcatraz 투어에 The Script가 함께했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Train — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Train_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-calling",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "2000년대 초 Matchbox Twenty·Train 같은 라디오 록 사이에서 자기 소리를 찾았다고 소개된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Calling — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Calling_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "동시대 라디오 록 비교 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-calling"
         }
       ],
       "sources": [
@@ -43622,6 +44787,40 @@
           "note": "블루스 기반 기타 리프와 거친 보컬, 라이브 합주 중심의 하드 록이라는 공통점이 있다. 직접 영향관계를 단정하지 않는 음악적 비교다.",
           "reviewStatus": "draft",
           "mirroredFrom": "tesla"
+        },
+        {
+          "targetBandId": "stone-temple-pilots",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "Aerosmith는 밴드에 큰 영향을 줬고, 딘 드레오도 곡에 그 영향이 있다고 인정했다. 1996년에는 스티븐 타일러와 조 페리가 무대에 함께 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Aerosmith 영향 서술 + 1996 MSG 협연 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "stone-temple-pilots"
+        },
+        {
+          "targetBandId": "greta-van-fleet",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Led Zeppelin 외에도 Aerosmith·Rush·Queen·The Doors의 영향을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "greta-van-fleet"
         }
       ],
       "sources": [
@@ -46919,6 +48118,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T10:58:04.671Z"
+        },
+        {
+          "targetBandId": "bloc-party",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "켈레 오케레케와 러셀 리색 모두 브릿팝, 특히 Blur의 영향을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "브릿팝 영향 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "bloc-party"
         }
       ],
       "sources": [
@@ -48107,6 +49323,22 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
+        },
+        {
+          "targetBandId": "royal-blood",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "이들의 음악은 Royal Blood·Muse·Queens of the Stone Age 등과 자주 비교된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nothing But Thieves — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "비교 대상 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -48979,6 +50211,22 @@
           "strength": 3,
           "note": "2000년대 미국 메인스트림 씬에서 감성적인 라디오 친화적 얼터너티브 록 유행을 이끈 그룹이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "train",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "2000년대 초 Matchbox Twenty·Train 같은 라디오 록 사이에서 자기 소리를 찾았다고 소개된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Calling — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Calling_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "동시대 라디오 록 비교 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -49230,6 +50478,23 @@
           "strength": 3,
           "note": "유쾌하고 경쾌한 후렴구 훅과 축제 분위기의 인디 록 사운드를 공유했던 동시대 영국 밴드이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "kasabian",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "The Fratellis가 2006년 12월 Kasabian의 영국 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Fratellis — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Fratellis",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2006년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "kasabian"
         }
       ],
       "sources": [
@@ -50483,6 +51748,70 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
+        },
+        {
+          "targetBandId": "creedence-clearwater-revival",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Creedence Clearwater Revival이 있다. 투박한 루츠 록 감각의 한 갈래.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 꼽은 영향 목록에 CCR 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "밴드가 꼽은 영향 목록에 Metallica가 있고, 초창기에는 Metallica 곡을 커버하며 활동했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 + 초기 커버 활동 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "alice-in-chains",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Alice in Chains가 있다. 포스트 그런지 사운드의 직계 선배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 꼽은 영향 목록에 Alice in Chains 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "daughtry",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2017년 북미 44개 도시 투어를 Daughtry와 함께 돌았다. 2000년대 북미 라디오 록의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2017년 Daughtry 동행 투어 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -51176,6 +52505,23 @@
           "strength": 3,
           "note": "공통 요소: 대표·보조 장르 교차, 인디 록 · 팝 록, 떼창하고 싶은 공연장형 · 밝고 신나는",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "ajr",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "초기에 American Authors의 공연 오프닝을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "AJR — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AJR",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "오프닝 공연 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "ajr"
         }
       ],
       "sources": [
@@ -52168,6 +53514,23 @@
           "strength": 3,
           "note": "2000년대 메인스트림 록 씬을 함께 이끌었으며 데이브 그롤과의 드럼 세션 협업 등 긴밀한 관계를 맺어왔다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "the-subways",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2006년 6월 영국 트래퍼드 공연에서 Foo Fighters의 서포트를 맡았다(The Strokes 등과 같은 무대).",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Subways — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Subways",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Foo Fighters 서포트 공연 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-subways"
         }
       ],
       "sources": [
@@ -52598,6 +53961,23 @@
           "strength": 3,
           "note": "blink-182가 구축한 주류 팝 펑크 사운드와 유머러스한 MV 스타일의 영향을 깊게 받아 등장한 후대 밴드이다.",
           "reviewStatus": "draft"
+        },
+        {
+          "targetBandId": "simple-plan",
+          "kind": "shared-scene",
+          "strength": 3,
+          "note": "같은 캐나다 팝 펑크 세대로, 2022년 \"Blame Canada\" 북미·유럽 공동 투어를 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Simple Plan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Simple_Plan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2022년 Sum 41과의 Blame Canada 투어 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "simple-plan"
         }
       ],
       "sources": [
@@ -54283,6 +55663,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-11-22T03:31:19.445Z"
+        },
+        {
+          "targetBandId": "the-prodigy",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "리엄 하울렛이 The Bomb Squad·Public Enemy와 함께 Rage Against the Machine을 영향으로 꼽았다. 록 기타와 브레이크비트를 섞은 1990년대 후반 사운드의 한 뿌리.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Prodigy — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Prodigy",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Liam Howlett이 Rage Against the Machine을 영향으로 꼽은 문장 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-prodigy"
+        },
+        {
+          "targetBandId": "dead-kennedys",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Rage Against the Machine이 꼽힌다. 정치적 메시지의 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "dead-kennedys"
         }
       ],
       "sources": [
@@ -54625,6 +56039,27 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "stone-temple-pilots",
+          "kind": "member-link",
+          "strength": 3,
+          "note": "Linkin Park의 체스터 베닝턴이 2013~2015년 Stone Temple Pilots의 보컬을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Chester Bennington 합류·탈퇴 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Chester Bennington"
+          ],
+          "linkType": "shared",
+          "mirroredFrom": "stone-temple-pilots"
         }
       ],
       "sources": [
@@ -54967,6 +56402,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2017년 북미 44개 도시 투어를 Daughtry와 함께 돌았다. 2000년대 북미 라디오 록의 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2017년 Daughtry 동행 투어 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "nickelback"
         }
       ],
       "sources": [
@@ -57288,6 +58740,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "alabama-shakes",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "브리트니 하워드는 지역 소울 전통보다 Led Zeppelin 같은 밴드에 더 영향을 받았고, 초기 공연에서 이들의 곡을 커버했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Howard의 영향 서술 + 초기 커버 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "alabama-shakes"
         }
       ],
       "reviewStatus": "published",
@@ -57681,6 +59150,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
+        },
+        {
+          "targetBandId": "alabama-shakes",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "하워드가 AC/DC 본 스콧의 \"소울풀한\" 창법에서 보컬 영감을 얻었다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Alabama Shakes — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alabama_Shakes",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Bon Scott 창법 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "alabama-shakes"
         }
       ],
       "reviewStatus": "published",
@@ -59011,6 +60497,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "mudvayne",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Mudvayne의 영향으로 King Crimson이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mudvayne"
         }
       ],
       "reviewStatus": "published",
@@ -63614,6 +65117,23 @@
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Alice in Chains가 있다. 포스트 그런지 사운드의 직계 선배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "밴드가 꼽은 영향 목록에 Alice in Chains 명시"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "nickelback"
         }
       ],
       "reviewStatus": "published",
@@ -65273,6 +66793,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T11:58:34.745Z"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "밴드가 꼽은 영향 목록에 Metallica가 있고, 초창기에는 Metallica 곡을 커버하며 활동했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nickelback — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nickelback",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 + 초기 커버 활동 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "nickelback"
+        },
+        {
+          "targetBandId": "greta-van-fleet",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2020년 Metallica의 남미 스타디움 투어 서포트로 발표됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2020 남미 투어 발표 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "greta-van-fleet"
         }
       ],
       "reviewStatus": "published",
@@ -65704,6 +67258,23 @@
           "note": "Maynard James Keenan은 Tool과 A Perfect Circle의 보컬을 병행한다. 두 팀은 별도 밴드로 활동한다.",
           "reviewStatus": "draft",
           "mirroredFrom": "a-perfect-circle"
+        },
+        {
+          "targetBandId": "mudvayne",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "Mudvayne의 영향으로 Tool·Pantera·King Crimson 등이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mudvayne"
         }
       ],
       "reviewStatus": "published",
@@ -67290,6 +68861,57 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "the-xx",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "멤버들이 영향을 말하며 The Cure와 Siouxsie and the Banshees를 듣고 자랐다고 했다. 절제된 기타와 어두운 정서의 뿌리.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The xx — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_xx",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락의 인터뷰 인용 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-xx"
+        },
+        {
+          "targetBandId": "twin-xl",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "밴드가 영감의 원천으로 The Cure를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Twin XL — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Twin_XL",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "twin-xl"
+        },
+        {
+          "targetBandId": "kent",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "스웨덴 밴드 Kent의 영향으로 The Cure·U2·Depeche Mode·My Bloody Valentine이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "kent"
         }
       ],
       "reviewStatus": "published",
@@ -67733,6 +69355,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "mew",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2009년 Nine Inch Nails의 유럽·미국 공연에 서포트로 섰고, 트렌트 레즈너도 이들을 공개적으로 칭찬했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mew — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mew_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "NIN 서포트 투어 + Trent Reznor의 칭찬 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "mew"
         }
       ],
       "reviewStatus": "published",
@@ -69690,6 +71329,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "kent",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Kent의 영향으로 My Bloody Valentine이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "kent"
+        },
+        {
+          "targetBandId": "tame-impala",
+          "kind": "influenced",
+          "strength": 3,
+          "note": "케빈 파커는 My Bloody Valentine의 \"월 오브 사운드\"를 늘 사랑했다며, 거친 기타와 몽환적 멜로디를 Tame Impala에 담으려 한다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Kevin Parker의 영향 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "tame-impala"
         }
       ],
       "reviewStatus": "published",
@@ -70927,6 +72600,38 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:37:07.671Z"
+        },
+        {
+          "targetBandId": "mumford-sons",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "댄 레이놀즈가 얼터너티브 팝을 대중에게 열어 준 밴드로 Foster the People과 Mumford & Sons를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Imagine Dragons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imagine_Dragons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Dan Reynolds의 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "foster-the-people",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "댄 레이놀즈가 얼터너티브 팝을 대중에게 열어 준 밴드로 Foster the People을 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Imagine Dragons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imagine_Dragons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Dan Reynolds의 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "reviewStatus": "published",
@@ -72419,6 +74124,54 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-19"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "스웨덴 밴드 Kent의 영향으로 The Cure·U2·Depeche Mode·My Bloody Valentine이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "depeche-mode",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Kent의 영향으로 Depeche Mode가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "my-bloody-valentine",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Kent의 영향으로 My Bloody Valentine이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "reviewStatus": "published",
@@ -73730,6 +75483,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "peach-pit",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2019년 Two Door Cinema Club의 미국·캐나다 투어 오프닝을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Peach Pit — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Peach_Pit_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2019년 오프닝 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "peach-pit"
         }
       ],
       "reviewStatus": "published",
@@ -74048,6 +75818,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T11:13:17.650Z"
+        },
+        {
+          "targetBandId": "dead-kennedys",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Green Day가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "dead-kennedys"
         }
       ],
       "reviewStatus": "published",
@@ -74429,6 +76216,38 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "기존 보류 관계 이관",
           "reviewedAt": "2026-07-30"
+        },
+        {
+          "targetBandId": "alter-bridge",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2011년 Carnival of Madness 투어를 Alter Bridge와 공동 헤드라인으로 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Carnival of Madness 공동 헤드라인 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "shinedown",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "앨범 발표 뒤 Shinedown과 함께 투어를 돌았다. 2000년대 북미 포스트 그런지 동료.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Shinedown 동행 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "reviewStatus": "published",
@@ -76922,6 +78741,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
+        },
+        {
+          "targetBandId": "train",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2013년 북미 Mermaids of Alcatraz 투어에 The Script가 함께했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Train — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Train_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "투어 동행 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "train"
         }
       ],
       "sources": [
@@ -77606,6 +79442,27 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T11:13:17.650Z"
+        },
+        {
+          "targetBandId": "train",
+          "kind": "member-link",
+          "strength": 1,
+          "note": "루이스 말도나도가 2021년 Train을 떠나 Foreigner에 합류했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Train — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Train_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Luis Maldonado 이적 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Luis Maldonado"
+          ],
+          "linkType": "moved",
+          "mirroredFrom": "train"
         }
       ],
       "sources": [
@@ -77967,6 +79824,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "tame-impala",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "파커는 Currents(2015)의 매끈한 새 사운드가 Fleetwood Mac 곡을 듣다가 나왔다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Currents 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "tame-impala"
         }
       ],
       "sources": [
@@ -79222,6 +81096,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "tame-impala",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2008년 투어에서 The Black Keys의 공연 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2008년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "tame-impala"
         }
       ],
       "sources": [
@@ -79623,6 +81514,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T11:58:34.745Z"
+        },
+        {
+          "targetBandId": "the-kooks",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "데뷔작이 Thin Lizzy의 영향을 받았고, AllMusic도 이들의 방향이 Thin Lizzy 같은 클래식 록에 크게 빚졌다고 평했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "데뷔 앨범 영향 목록 + AllMusic Tim Sendra 평 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-kooks"
         }
       ],
       "sources": [
@@ -80377,6 +82285,54 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T10:58:04.671Z"
+        },
+        {
+          "targetBandId": "my-bloody-valentine",
+          "kind": "influenced-by",
+          "strength": 3,
+          "note": "케빈 파커는 My Bloody Valentine의 \"월 오브 사운드\"를 늘 사랑했다며, 거친 기타와 몽환적 멜로디를 Tame Impala에 담으려 한다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Kevin Parker의 영향 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "fleetwood-mac",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "파커는 Currents(2015)의 매끈한 새 사운드가 Fleetwood Mac 곡을 듣다가 나왔다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Currents 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-black-keys",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2008년 투어에서 The Black Keys의 공연 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Tame Impala — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tame_Impala",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2008년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -82027,6 +83983,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T11:58:34.745Z"
+        },
+        {
+          "targetBandId": "nothing-but-thieves",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "이들의 음악은 Royal Blood·Muse·Queens of the Stone Age 등과 자주 비교된다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nothing But Thieves — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "비교 대상 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "nothing-but-thieves"
         }
       ],
       "sources": [
@@ -82303,6 +84276,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T11:13:17.650Z"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2005~2006년 Depeche Mode의 Touring the Angel 월드 투어 서포트를 맡았다. 신스와 기타를 섞은 뉴웨이브 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Touring the Angel 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-bravery"
+        },
+        {
+          "targetBandId": "kent",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Kent의 영향으로 Depeche Mode가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Kent — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "kent"
         }
       ],
       "sources": [
@@ -82704,6 +84711,57 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "the-xx",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "멤버들이 Siouxsie and the Banshees를 듣고 자랐다고 밝혔다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The xx — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_xx",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락의 인터뷰 인용 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-xx"
+        },
+        {
+          "targetBandId": "paramore",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 Siouxsie and the Banshees를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "paramore"
+        },
+        {
+          "targetBandId": "bloc-party",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "\"Mercury\"의 어두운 전자음과 브라스는 Siouxsie and the Banshees에서 영감을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Mercury\" 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "bloc-party"
         }
       ],
       "sources": [
@@ -83709,6 +85767,57 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "The Smashing Pumpkins의 미국 극장 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "서포트 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-bravery"
+        },
+        {
+          "targetBandId": "the-verve",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "1993년 가을 The Smashing Pumpkins의 Siamese Dream 투어 유럽 일정에 서포트로 섰다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Verve — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Verve",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "서포트 투어 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "the-verve"
+        },
+        {
+          "targetBandId": "bloc-party",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "초기 Bloc Party 사운드는 주로 The Smashing Pumpkins와 Weezer 같은 미국 얼터너티브 록에서 만들어졌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "초기 사운드 형성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "bloc-party"
         }
       ],
       "sources": [
@@ -84081,6 +86190,74 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-09-29T10:58:04.671Z"
+        },
+        {
+          "targetBandId": "linkin-park",
+          "kind": "member-link",
+          "strength": 3,
+          "note": "Linkin Park의 체스터 베닝턴이 2013~2015년 Stone Temple Pilots의 보컬을 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Chester Bennington 합류·탈퇴 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "people": [
+            "Chester Bennington"
+          ],
+          "linkType": "shared"
+        },
+        {
+          "targetBandId": "aerosmith",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "Aerosmith는 밴드에 큰 영향을 줬고, 딘 드레오도 곡에 그 영향이 있다고 인정했다. 1996년에는 스티븐 타일러와 조 페리가 무대에 함께 올랐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Aerosmith 영향 서술 + 1996 MSG 협연 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "스콧 웨일랜드는 자신의 보컬과 패션에 짐 모리슨과 David Bowie의 영향이 있다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Weiland의 영향 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "jane-s-addiction",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Jane's Addiction이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -88352,6 +90529,70 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "system-of-a-down",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 System of a Down이 꼽힌다. 정치적 가사와 급격한 곡 전개.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "green-day",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Green Day가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "faith-no-more",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Faith No More가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "rage-against-the-machine",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Rage Against the Machine이 꼽힌다. 정치적 메시지의 계보.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -88614,6 +90855,87 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "paramore",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "헤일리 윌리엄스가 개인적 영향으로 Bloc Party를 꼽았고, This Is Why(2023) 작업의 주요 참고점이라고 말했다. 2023년 투어에는 Bloc Party가 서포트로 함께했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Paramore — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paramore",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Hayley Williams 영향 목록 + Bloc Party 2023 서포트 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "paramore"
+        },
+        {
+          "targetBandId": "the-smashing-pumpkins",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "초기 Bloc Party 사운드는 주로 The Smashing Pumpkins와 Weezer 같은 미국 얼터너티브 록에서 만들어졌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "초기 사운드 형성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "weezer",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "초기 Bloc Party 사운드는 주로 The Smashing Pumpkins와 Weezer에서 만들어졌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "초기 사운드 형성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "blur",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "켈레 오케레케와 러셀 리색 모두 브릿팝, 특히 Blur의 영향을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "브릿팝 영향 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "\"Mercury\"의 어두운 전자음과 브라스는 Siouxsie and the Banshees에서 영감을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Mercury\" 영감 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -89167,6 +91489,40 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "twin-xl",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "밴드가 영감의 원천으로 Foster the People·CHVRCHES·MGMT·The Cure를 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Twin XL — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Twin_XL",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Musical style and influences\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "twin-xl"
+        },
+        {
+          "targetBandId": "imagine-dragons",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "댄 레이놀즈가 얼터너티브 팝을 대중에게 열어 준 밴드로 Foster the People을 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Imagine Dragons — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imagine_Dragons",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "Dan Reynolds의 언급 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "imagine-dragons"
         }
       ],
       "sources": [
@@ -89456,6 +91812,23 @@
           "note": "여러 보컬 음색과 건반, 메탈과 비메탈 요소를 섞는 편곡의 공통점을 비교한다. 직접적인 계보를 확정하는 연결은 아니다.",
           "reviewStatus": "draft",
           "mirroredFrom": "mushroomhead"
+        },
+        {
+          "targetBandId": "dead-kennedys",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Dead Kennedys의 영향을 받은 밴드로 Faith No More가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dead Kennedys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "\"Influence\" 단락 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "dead-kennedys"
         }
       ],
       "sources": [
@@ -94297,6 +96670,54 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "aerosmith",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Led Zeppelin 외에도 Aerosmith·Rush·Queen·The Doors의 영향을 받았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "rush",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "영향 목록에 Rush가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2020년 Metallica의 남미 스타디움 투어 서포트로 발표됐다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2020 남미 투어 발표 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -94792,6 +97213,38 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "the-1975",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2016년 The 1975의 미국 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wolf Alice — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wolf_Alice",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2016년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "queens-of-the-stone-age",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2018년 Queens of the Stone Age의 Villains 월드 투어 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wolf Alice — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wolf_Alice",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "2018년 서포트 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -95030,6 +97483,54 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-10-15T09:28:01.806Z"
+        },
+        {
+          "targetBandId": "the-strokes",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "Wet Leg가 꼽은 영향에 The Strokes·The White Stripes·Kings of Leon·PJ Harvey가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-white-stripes",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "Wet Leg가 꼽은 영향에 The White Stripes가 있다. 단출한 편성의 개러지 리프.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "kings-of-leon",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Wet Leg가 꼽은 영향에 Kings of Leon이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Wet Leg — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
@@ -105700,6 +108201,23 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "stone-temple-pilots",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "밴드가 꼽은 영향 목록에 Jane's Addiction이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Stone Temple Pilots — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23",
+          "mirroredFrom": "stone-temple-pilots"
         }
       ],
       "sources": [
@@ -106662,6 +109180,54 @@
             "publisher": "Wikipedia",
             "note": "본문의 이력·멤버·투어 기록 기준"
           }
+        },
+        {
+          "targetBandId": "tool",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "Mudvayne의 영향으로 Tool·Pantera·King Crimson 등이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Mudvayne의 영향으로 King Crimson이 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "pantera",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "Mudvayne의 영향으로 Pantera가 꼽히고, 이후 채드 그레이·그렉 트리벳은 Pantera의 비니 폴과 Hellyeah를 결성했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-23",
+            "note": "영향 목록 + Hellyeah 결성 서술 확인"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-23"
         }
       ],
       "sources": [
