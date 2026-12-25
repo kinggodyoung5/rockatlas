@@ -1,8 +1,11 @@
-import { ArrowRight, GitBranch } from 'lucide-react'
+import { ArrowRight, GitBranch, LayoutList, Network } from 'lucide-react'
+import { useMemo, useState } from 'react'
 import type { BandDetailCopy } from '../data/siteContent'
 import { publicBandById as bandById } from '../data/publicBands'
 import type { Band, Relation } from '../types/music'
 import { memberLinkLabels, relationEvidence, relationGroups, relationLabels } from '../lib/relationLabels'
+import { buildLineage, hasLineage } from '../lib/lineage'
+import { defaultLineageCopy, LineageView } from './LineageView'
 
 interface RelationMapProps {
   band: Band
@@ -31,6 +34,11 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
         .sort((left, right) => group.kinds.indexOf(left.kind as never) - group.kinds.indexOf(right.kind as never)),
     }))
     .filter((group) => group.relations.length > 0)
+  const lineage = useMemo(() => buildLineage(band, bandById), [band])
+  const lineageCopy = { ...defaultLineageCopy, viewLineage: '계보로 보기', viewList: '목록으로 보기', ...Object.fromEntries(Object.entries(copy.lineage ?? {}).filter(([, value]) => value?.trim())) }
+  // 영향·멤버 관계가 있으면 계보가 기본, 없으면(같은 장면·닮은 소리만) 목록만 보인다.
+  const [view, setView] = useState<'lineage' | 'list'>('lineage')
+  const showLineage = hasLineage(lineage) && view === 'lineage'
 
   return (
     <section className="relation-panel" aria-labelledby="relation-title">
@@ -39,7 +47,15 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
         <h2 id="relation-title">{copy.relationTitle}</h2>
         <p>{copy.relationDescription}</p>
       </div>
-      {groups.length ? (
+      {hasLineage(lineage) && (
+        <div className="relation-view-switch" role="group" aria-label="보기 방식">
+          <button aria-pressed={view === 'lineage'} onClick={() => setView('lineage')}><Network size={14} /> {lineageCopy.viewLineage}</button>
+          <button aria-pressed={view === 'list'} onClick={() => setView('list')}><LayoutList size={14} /> {lineageCopy.viewList}</button>
+        </div>
+      )}
+      {showLineage ? (
+        <LineageView band={band} lineage={lineage} copy={lineageCopy} onSelect={onSelect} />
+      ) : groups.length ? (
         <div className="relation-map">
           <div className="relation-core">
             <span>YOU ARE HERE</span>

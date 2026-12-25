@@ -335,6 +335,10 @@ export function DesignStudioPanel({ value, dirty, message, genres, moods, preset
             {([['soundLabel', '소리 구역 표기'], ['soundTitle', '소리 구역 제목'], ['footprintLabel', '발자취 구역 표기'], ['footprintTitle', '발자취 구역 제목'], ['crewLabel', '사람들 구역 표기'], ['crewTitle', '사람들 구역 제목'], ['sourcesTitle', '출처 구역 제목']] as const).map(([key, label]) => (
               <label key={key}>{label}<input value={value.bandDetailCopy.sections?.[key] ?? ''} onChange={(event) => changeBandDetailCopy({ sections: { ...value.bandDetailCopy.sections, [key]: event.target.value } })} /></label>
             ))}
+            <p className="studio-upload-note studio-grid-span">이어진 밴드 · 계보 보기 문구 — 비워 두면 괄호 안의 기본값을 씁니다. "더 보기"의 {'{n}'}은 숨은 밴드 수로 바뀝니다.</p>
+            {([['viewLineage', '계보 버튼 (계보로 보기)'], ['viewList', '목록 버튼 (목록으로 보기)'], ['rootsTitle', '왼쪽 제목 (영향을 준 밴드)'], ['branchesTitle', '오른쪽 제목 (영향을 받은 밴드)'], ['membersTitle', '아래 제목 (같은 멤버가 거친 밴드)'], ['emptyRoots', '왼쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['emptyBranches', '오른쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['moreLabel', '더 보기 ({n}팀 더 보기)'], ['lessLabel', '접기 (접기)']] as const).map(([key, label]) => (
+              <label key={key}>{label}<input value={value.bandDetailCopy.lineage?.[key] ?? ''} onChange={(event) => changeBandDetailCopy({ lineage: { ...value.bandDetailCopy.lineage, [key]: event.target.value } })} /></label>
+            ))}
           </div></details>
         </div>
 

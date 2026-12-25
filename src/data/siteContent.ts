@@ -41,6 +41,8 @@ export interface BandDetailCopy {
   relationEmptyMessage: string
   /** 상세 화면 구역 제목 (plan P5-4 #6). 비워 두면 기본값을 쓴다. */
   sections?: Partial<Record<'soundLabel' | 'soundTitle' | 'footprintLabel' | 'footprintTitle' | 'crewLabel' | 'crewTitle' | 'sourcesTitle', string>>
+  /** 이어진 밴드의 계보 보기 문구 (plan P7-1). 비워 두면 기본값을 쓴다. */
+  lineage?: Partial<Record<'viewLineage' | 'viewList' | 'rootsTitle' | 'branchesTitle' | 'membersTitle' | 'emptyRoots' | 'emptyBranches' | 'moreLabel' | 'lessLabel', string>>
 }
 
 export interface SiteContent {
