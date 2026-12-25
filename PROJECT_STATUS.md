@@ -1426,3 +1426,19 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: tsc, 테스트 133/133, 빌드(메인 124 KB). 브라우저: Metallica 데스크톱(왼쪽 6 · 오른쪽 6 · Dave Mustaine · Megadeth), 모바일 375px(세로 배치, 가로 넘침 없음, 더 보기/접기, 목록 전환), 카드 클릭 시 Iron Maiden으로 이동, 콘솔 오류 없음.
 
 **다음**: P7-2 두 밴드 잇기(시안 있음, 같은 장면·닮은 소리를 경로에 쓸지 운영자 결정 필요). `main` 배포는 계속 보류.
+
+## 56. 2026-12-25 출처 없는 영향 관계 정리
+
+운영자 지시로 P7-2(두 밴드 잇기)는 미루고 백로그 1번을 먼저 처리했다. 출처 없던 영향 관계 96쌍(양쪽 192건)을 양쪽 밴드의 영문 위키백과 본문에서 상대 밴드를 언급한 문장으로 먼저 대조하고, 근거가 없거나 약한 쌍은 인터뷰·기사를 검색해 확인했다.
+
+- **유지 68쌍**: 밴드·멤버가 직접 꼽은 영향이나 그런 서술이 있는 문서를 `source`로 달고, 설명을 근거 문장에 맞춰 다시 썼다(근거보다 부풀린 설명은 고침, 일부 강도 하향). 위키백과에 없던 것은 Blabbermouth·Rolling Stone·Louder 등 기사 출처.
+- **낮춤 25쌍**: 평론가 비교뿐이거나 본인이 영향을 부인한 경우 `sounds-like` 14(예: Radiohead–Muse, Pink Floyd–Tame Impala, Led Zeppelin–The Black Keys, Mercyful Fate–Ghost), 투어·레이블·협업만 확인된 경우 `shared-scene` 11(예: Travis–Keane·Snow Patrol·Starsailor, Nickelback–Theory of a Deadman, IDLES–Wet Leg). X Ambassadors–Imagine Dragons는 설명의 방향이 거꾸로였다(Imagine Dragons가 X Ambassadors를 발굴) — 고쳐서 `shared-scene`.
+- **멤버 관계로 2쌍**: Deep Purple–Chickenfoot(조 새트리아니 1993 투어, `session`), Bon Jovi–Skid Row(데이브 세이보, `moved`).
+- **삭제 2쌍**: Nine Inch Nails → The Prodigy(근거 없음), Lynyrd Skynyrd → Metallica(커버 한 곡뿐).
+- 스크립트: 세션 스크래치패드 `fix-unsourced.mjs`(판정표 포함, 저장소에는 넣지 않음).
+
+**결과**: 영향 관계 177쌍 전부 출처 있음(이전 출처율 약 53%). 관계 1,182개, 출처 연결 659개(이전 477), 역방향 누락 0, 종류 불일치 0.
+
+**검증**: normalize 0, audit:relations, validate:data(오류 0, 경고 109), validate:taxonomy, tsc, 테스트 133/133, 빌드 통과(목록 인덱스 281 KB, 메인 124 KB).
+
+**다음**: 남은 계획 항목 보고(P7-2 보류 중, P7-3, P8, 백로그 2번 이하). 커버곡 중심 근거 5건은 `docs/CONTENT_BACKLOG.md` 1번에 남김. `main` 배포는 계속 보류.

@@ -6,12 +6,12 @@
 - 수치 재측정: `npm run audit:relations`, `npm run validate:data` (경고 목록), 부록 C 명령(`docs/IMPROVEMENT_PLAN_2026-11.md`)
 - 관계 추가 도구: `scripts/add-relations.ts` + 배치 파일 `scripts/data/relation-batches/*.json` (출처 URL 필수, 양방향 자동)
 
-## 1. 출처 없는 영향 관계 (약 192건)
+## 1. 출처 없는 영향 관계 — 2026-12-25 정리 완료
 
-- `influenced` / `influenced-by` 중 `source.url`이 없는 관계. 2026-11-23 기준 영향 관계 322건 중 출처 130건(40%). 계획서 목표는 80%.
-- 처리 방법: 인터뷰·공식 이력·위키백과 문장으로 출처를 단다. 근거를 못 찾으면 `shared-scene`(같은 장면)으로 낮추거나 삭제한다.
-- 약한 근거 예: 커버 한 곡만으로 "영향"이라 한 관계(예: Metallica ← Lynyrd Skynyrd, 근거 'Tuesday's Gone' 커버).
-- 목록 뽑기: `node -e "const c=require('./src/data/catalog.json');for(const b of c.bands)for(const r of b.relations)if(r.kind.startsWith('influenc')&&!r.source?.url)console.log(b.id,r.kind,r.targetBandId)"`
+- 출처 없던 영향 관계 96쌍(양쪽 192건)을 한 쌍씩 위키백과·인터뷰 문장과 대조했다. 결과: 출처를 달아 유지 68, `sounds-like`(평론가 비교뿐) 14, `shared-scene`(투어·레이블·협업) 11, `member-link` 2(Deep Purple–Chickenfoot 조 새트리아니, Bon Jovi–Skid Row 데이브 세이보), 삭제 1(NIN → The Prodigy). 커버 한 곡만 근거였던 Lynyrd Skynyrd → Metallica도 삭제.
+- 지금 영향 관계 177쌍은 모두 출처가 있다(계획서 목표 80%).
+- 남은 확인거리: 출처는 있지만 근거가 커버곡 중심인 영향 관계 — Metallica ← Thin Lizzy, Echo & the Bunnymen ← The Doors, Trivium ← Iron Maiden, Bauhaus ← David Bowie, Europe ← Thin Lizzy. 밴드가 직접 영향을 말한 문장을 찾아 보강하거나 낮춘다.
+- 다시 뽑기: `node -e "const c=require('./src/data/catalog.json');for(const b of c.bands)for(const r of b.relations)if(r.kind.startsWith('influenc')&&!r.source?.url)console.log(b.id,r.kind,r.targetBandId)"`
 
 ## 2. 미검수 관계 (341건)
 

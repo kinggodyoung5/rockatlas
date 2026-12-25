@@ -485,10 +485,17 @@
           "targetBandId": "pantera",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "기타 파트에 판테라의 영향이 확실히 있다고 평가되지만, 보컬 랜디 블라이스는 둘 다 미국 남부 출신이라 그루브·서던 록 영향이 겹친 것이지 그대로 따라한 것은 아니라고 선을 그었다.",
+          "note": "랜디 블라이스는 Pantera가 특히 기타 연주자들에게 분명한 영향을 줬다고 인정하면서도, 자신들은 Pantera보다 Slayer에 더 가깝게 들린다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Lamb of God frontman: We sound more like a Slayer rip-off than a Pantera rip-off",
+            "url": "https://blabbermouth.net/news/lamb-of-god-frontman-we-sound-more-like-a-slayer-rip-off-than-a-pantera-rip-off",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "killswitch-engage",
@@ -863,11 +870,18 @@
         {
           "targetBandId": "pantera",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "데뷔작 Burn My Eyes(1994)의 기타 톤을 만들 때 판테라의 Vulgar Display of Power(1992)를 계속 참고했다고 리더 로브 플린이 직접 밝혔다.",
+          "strength": 2,
+          "note": "롭 플린은 Vulgar Display of Power의 기타 톤이 넘어야 할 기준이 됐고, 데뷔작 Burn My Eyes(1994)를 만들며 이 앨범을 자주 들었다고 회상했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Remembering Dimebag Darrell",
+            "url": "https://metalsucks.net/?p=160514",
+            "publisher": "MetalSucks",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "ill-nino",
@@ -1256,10 +1270,17 @@
           "targetBandId": "rhapsody",
           "kind": "influenced",
           "strength": 2,
-          "note": "헬로윈보다 7년 앞서 결성돼 서사적·영웅서사 파워 메탈의 원형을 세웠고, 랩소디(오브 파이어)의 심포닉 파워 메탈도 이 원형 위에서 구축됐다고 평가된다.",
+          "note": "Manowar의 영향을 받은 밴드 목록에 Rhapsody of Fire가 올라 있다. 영웅 서사를 앞세운 파워 메탈의 선배.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Manowar — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manowar",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "sabaton",
@@ -1632,15 +1653,6 @@
         }
       ],
       "relations": [
-        {
-          "targetBandId": "nine-inch-nails",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "The Fat of the Land(1997)의 공격적인 인더스트리얼 질감에 나인 인치 네일스의 영향이 있었다고 평가된다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
-        },
         {
           "targetBandId": "rage-against-the-machine",
           "kind": "influenced-by",
@@ -2315,10 +2327,17 @@
           "targetBandId": "david-bowie",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "데뷔 초 데이비드 보위가 자신의 Outside 투어 오프닝으로 직접 초청했고, 1998년 싱글 \"Without You I'm Nothing\"에 코러스로 참여했으며, 1999년 브릿 어워즈에서 \"20th Century Boy\"를 함께 라이브로 선보였다. 보컬 브라이언 몰코는 보위를 자신의 멘토로 언급한다.",
+          "note": "브라이언 몰코와 데이비드 보위는 친구였고, 보위는 Placebo의 \"Without You I'm Nothing\"과 \"20th Century Boy\" 라이브에 함께 노래했다. 글램풍 이미지와 사운드의 직접적인 선배.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Brian Molko — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Brian_Molko",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-cure",
@@ -6496,10 +6515,17 @@
           "targetBandId": "bad-omens",
           "kind": "influenced",
           "strength": 3,
-          "note": "창작 태도의 원천으로 꼽히며 투어와 무대를 함께한 후배 밴드다.",
+          "note": "Bad Omens가 영향으로 Bring Me the Horizon을 꼽았고, 초기작은 Sempiternal(2013)과 자주 비교됐다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Omens — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Omens",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "architects",
@@ -8231,8 +8257,17 @@
           "targetBandId": "stratovarius",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "원래 하드록밴드로 시작했으나 스트라토바리우스의 음악에 반해 파워메탈로 전향하였다.",
-          "reviewStatus": "draft"
+          "note": "토니 카코는 하드 록에서 파워 메탈로 사운드를 바꾼 계기가 같은 핀란드의 Stratovarius였다고 밝혔다. 2000년에는 Stratovarius 유럽 투어의 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Sonata Arctica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sonata_Arctica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "nightwish",
@@ -8641,9 +8676,17 @@
           "targetBandId": "van-halen",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "에디 반 헤일런 특유의 테크니컬한 기타 태핑 및 화려한 리프 프로덕션에 큰 영향을 받았다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "van-halen"
+          "note": "누노 베텐코트는 에디 반 헤일런의 솔로뿐 아니라 리듬 연주도 자신에게 그만큼 큰 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Extreme's Nuno Bettencourt says Eddie Van Halen's rhythm playing was almost as influential as his solo playing",
+            "url": "https://blabbermouth.net/news/extremes-nuno-bettencourt-says-eddie-van-halens-rhythm-playing-was-almost-as-influential-as-his-solo-playing",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "dream-theater",
@@ -11071,11 +11114,19 @@
         },
         {
           "targetBandId": "boston",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "정교한 오버다빙 기타 레이어링과 풍성한 코러스 화음 프로덕션 방식에서 보스턴의 큰 영향을 받았다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "boston"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "조 엘리엇은 \"Photograph\" 무렵의 곡들이 Boston 같은 대중적인 록에 가까웠다고 설명했다.",
+          "source": {
+            "label": "Def Leppard Joe Elliott Pyromania interview",
+            "url": "https://ultimateclassicrock.com/def-leppard-joe-elliott-pyromania-interview-2024/",
+            "publisher": "Ultimate Classic Rock",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "scorpions",
@@ -12728,12 +12779,19 @@
         },
         {
           "targetBandId": "cigarettes-after-sex",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "이 밴드의 몽환적 잔향 미학을 계승했다고 평가되는 드림 팝 후예 밴드다.",
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "드림 팝 계열로 자주 비교되지만, 그렉 곤잘레스는 Slowdive 같은 밴드보다 60년대 음악에 더 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Cigarettes After Sex get real about love and relationships",
+            "url": "https://theculturetrip.com/north-america/usa/articles/cigarettes-after-sex-get-real-about-love-and-relationships",
+            "publisher": "Culture Trip",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "cocteau-twins",
@@ -13638,12 +13696,19 @@
         },
         {
           "targetBandId": "cigarettes-after-sex",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "보컬 스타일과 몽환적 질감을 직접 참조했다고 밝힌 드림 팝 후예 밴드다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "나른한 보컬과 몽환적인 질감 때문에 Mazzy Star와 자주 비교된다. 다만 그렉 곤잘레스는 이들보다 60년대 음악에 더 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Cigarettes After Sex — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cigarettes_After_Sex",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "cocteau-twins",
@@ -14552,10 +14617,17 @@
           "targetBandId": "the-cranberries",
           "kind": "influenced",
           "strength": 2,
-          "note": "데뷔작이 이 밴드를 연상시킨다는 평가를 받은 아일랜드 얼터너티브 록 후예 밴드다.",
+          "note": "돌로레스 오리어던이 영향으로 The Smiths를 꼽았고, 호건 형제와 퍼걸 롤러도 The Smiths에게서 영감을 받았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The Cranberries — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cranberries",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "paramore",
@@ -14838,11 +14910,18 @@
         {
           "targetBandId": "king-gizzard-the-lizard-wizard",
           "kind": "influenced",
-          "strength": 3,
-          "note": "Infest the Rats' Nest(2019) 제작의 직접적인 계기가 됐다고 밴드가 밝힌 후예 밴드다.",
+          "strength": 2,
+          "note": "스래시 메탈 앨범 Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 Motörhead를 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "saxon",
@@ -18984,11 +19063,18 @@
         {
           "targetBandId": "death",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "데스 메탈 장르를 정초한 척 슈울디너의 데스로부터 직접적인 영향을 받았다.",
+          "strength": 2,
+          "note": "보컬 조지 \"코프스그라인더\" 피셔는 척 슐디너의 공연을 보고 데스 메탈 보컬이 되기로 마음먹었다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Cannibal Corpse frontman says Chuck Schuldiner inspired him to become death metal singer",
+            "url": "https://blabbermouth.net/news/cannibal-corpse-frontman-says-chuck-schuldiner-inspired-him-to-become-death-metal-singer",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "slayer",
@@ -20916,11 +21002,18 @@
         {
           "targetBandId": "royal-blood",
           "kind": "influenced",
-          "strength": 3,
-          "note": "Songs for the Deaf(2002)를 인생을 바꾼 앨범으로 꼽으며 함께 투어할 만큼 가까워진 후배 밴드다.",
+          "strength": 2,
+          "note": "Royal Blood가 꼽은 영향 목록에 Queens of the Stone Age가 있고, 2018년 미국 투어에서도 함께 공연했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Royal Blood (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Royal_Blood_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "screaming-trees",
@@ -23719,8 +23812,17 @@
           "targetBandId": "the-velvet-underground",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "루 리드의 파격적인 아방가르드 아트 록 스타일과 가사에 직접적인 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "보위는 Hunky Dory(1971)의 \"Queen Bitch\"를 Velvet Underground풍으로 만들며 직접 경의를 표했고, 이후 이들의 곡도 커버했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "David Bowie — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/David_Bowie",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "queen",
@@ -23733,26 +23835,49 @@
           "targetBandId": "nine-inch-nails",
           "kind": "influenced",
           "strength": 3,
-          "note": "실험적인 산업 음악 사운드와 페르소나 연출 면에서 보위의 영향을 크게 받았다.",
-          "reviewStatus": "draft"
+          "note": "The Downward Spiral(1994)은 Pink Floyd와 1970년대 데이비드 보위의 영향을 받았고, 1995년에는 보위와 함께 투어를 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nine Inch Nails — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "placebo",
           "kind": "influenced",
           "strength": 3,
-          "note": "데뷔 초부터 이 밴드를 눈여겨봐 자신의 투어에 초청하고 싱글에 직접 코러스로 참여하는 등 멘토 역할을 한 후배 밴드다.",
+          "note": "브라이언 몰코와 데이비드 보위는 친구였고, 보위는 Placebo의 \"Without You I'm Nothing\"과 \"20th Century Boy\" 라이브에 함께 노래했다. 글램풍 이미지와 사운드의 직접적인 선배.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Brian Molko — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Brian_Molko",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-last-dinner-party",
           "kind": "influenced",
           "strength": 2,
-          "note": "연극적인 아트 팝 감각의 계보가 이어져 스스로 영향으로 꼽는 2020년대의 후배 밴드다.",
+          "note": "아비게일 모리스가 Florence + the Machine, Queen과 함께 데이비드 보위를 영감의 원천으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The High-Femme Rebellion of the Last Dinner Party",
+            "url": "https://www.rollingstone.com/music/music-features/last-dinner-party-indie-rock-sexism-1234980587/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "bauhaus",
@@ -24339,16 +24464,34 @@
         {
           "targetBandId": "joy-division",
           "kind": "influenced",
-          "strength": 3,
-          "note": "어둡고 냉소적인 사운드 스케이프와 실험적인 곡 구성으로 포스트 펑크 형성에 큰 영향을 미쳤다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "스티븐 모리스는 Velvet Underground 모린 터커의 독특한 드럼 스타일을 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Joy Division — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joy_Division",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "david-bowie",
           "kind": "influenced",
           "strength": 3,
-          "note": "특유의 파격적인 주제의식과 아방가르드 록 스타일로 다윗 보위의 음악 세계에 결정적인 영향을 주었다.",
-          "reviewStatus": "draft"
+          "note": "보위는 Hunky Dory(1971)의 \"Queen Bitch\"를 Velvet Underground풍으로 만들며 직접 경의를 표했고, 이후 이들의 곡도 커버했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "David Bowie — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/David_Bowie",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-doors",
@@ -25036,8 +25179,17 @@
           "targetBandId": "extreme",
           "kind": "influenced",
           "strength": 3,
-          "note": "에디 반 헤일런 특유의 테크니컬한 기타 태핑 및 화려한 리프 프로덕션에 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "누노 베텐코트는 에디 반 헤일런의 솔로뿐 아니라 리듬 연주도 자신에게 그만큼 큰 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Extreme's Nuno Bettencourt says Eddie Van Halen's rhythm playing was almost as influential as his solo playing",
+            "url": "https://blabbermouth.net/news/extremes-nuno-bettencourt-says-eddie-van-halens-rhythm-playing-was-almost-as-influential-as-his-solo-playing",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -25665,8 +25817,17 @@
           "targetBandId": "oasis",
           "kind": "influenced",
           "strength": 3,
-          "note": "특유의 거만한 태도와 멜로디컬한 기타 팝 사운드로 90년대 브릿팝 열풍의 기반을 마련해 주었다.",
-          "reviewStatus": "draft"
+          "note": "Oasis 멤버들이 꼽은 영향 목록에 The Stone Roses가 있다. 같은 맨체스터 기타 팝의 선배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Oasis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Oasis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "primal-scream",
@@ -26257,10 +26418,19 @@
         },
         {
           "targetBandId": "def-leppard",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "정교한 오버다빙 기타 레이어링과 풍성한 코러스 화음 프로덕션 방식에서 보스턴의 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "조 엘리엇은 \"Photograph\" 무렵의 곡들이 Boston 같은 대중적인 록에 가까웠다고 설명했다.",
+          "source": {
+            "label": "Def Leppard Joe Elliott Pyromania interview",
+            "url": "https://ultimateclassicrock.com/def-leppard-joe-elliott-pyromania-interview-2024/",
+            "publisher": "Ultimate Classic Rock",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "foreigner",
@@ -26551,10 +26721,23 @@
         },
         {
           "targetBandId": "deep-purple",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "정통 하드 록의 리프 구성과 블루지한 테크니컬 연주 방식에서 커다란 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "member-link",
+          "strength": 2,
+          "note": "조 새트리아니가 1993년 리치 블랙모어의 빈자리를 메워 Deep Purple의 일본 투어에 임시 기타리스트로 참여했다. Chickenfoot은 공연에서 \"Highway Star\"를 커버했다.",
+          "source": {
+            "label": "Joe Satriani — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joe_Satriani",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "people": [
+            "Joe Satriani"
+          ],
+          "linkType": "session"
         },
         {
           "targetBandId": "van-halen",
@@ -27346,8 +27529,17 @@
           "targetBandId": "the-beatles",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "곡 구성과 화음, 사이키델릭 팝 멜로디 전개 전반에서 가장 결정적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "노엘 갤러거는 Oasis 로드 크루 시절 모니터 엔지니어 마크 코일과 사운드체크 때마다 비틀스 곡을 해부하며 친해졌을 만큼 비틀스에 깊이 빠져 있었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Noel Gallagher — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "beady-eye",
@@ -27969,17 +28161,35 @@
       "relations": [
         {
           "targetBandId": "blink-182",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "특유의 장난스러우면서도 직관적인 팝 펑크 사운드 및 에너지에서 깊은 영향을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Blink-182의 드러머 트래비스 바커가 Yungblud의 \"11 Minutes\"(Halsey 참여) 등 여러 곡에 함께했다.",
+          "source": {
+            "label": "Listen to a collaboration between blink-182's Travis Barker, Yungblud and Halsey",
+            "url": "https://www.kerrang.com/listen-to-a-collaboration-between-blink-182s-travis-barker-yungblud-and-halsey",
+            "publisher": "Kerrang!",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-cure",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "특유의 메이크업 스타일과 서정적이면서도 어두운 포스트 펑크 감성 표현에 영감을 주었다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Yungblud가 꼽은 영향 목록에 The Cure와 로버트 스미스가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Yungblud — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yungblud",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "machine-gun-kelly",
@@ -28552,10 +28762,17 @@
           "targetBandId": "faith-no-more",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "다양한 장르의 혼합과 다이내믹한 록 보컬 스타일에 영향을 받았다.",
+          "note": "제이코비 섀딕스는 자신이 노래하는 방식이 Faith No More의 마이크 패튼에게서 영감을 받았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:43:06.599Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Papa Roach — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Papa_Roach",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
@@ -28895,9 +29112,18 @@
         {
           "targetBandId": "the-velvet-underground",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "어둡고 실험적인 사운드스케이프와 문학적인 가사에서 커다란 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "스티븐 모리스는 Velvet Underground 모린 터커의 독특한 드럼 스타일을 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Joy Division — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joy_Division",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "new-order",
@@ -29965,9 +30191,18 @@
         {
           "targetBandId": "rage-against-the-machine",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "폭발적인 그루브 리듬과 하드코어 에너지가 결합된 곡 구조에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Turnstile이 Cro-Mags, Bad Brains 등과 함께 Rage Against the Machine을 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Turnstile (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Turnstile_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "deftones",
@@ -30602,9 +30837,18 @@
         {
           "targetBandId": "the-cure",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "어둡고 포스트 펑크적인 멜로디 감성과 특유의 우울한 레이어드 사운드 구성에서 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "치노 모레노는 Bad Brains 같은 하드코어와 함께 Depeche Mode·The Cure 같은 포스트 펑크에 빠져 있었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "korn",
@@ -30624,28 +30868,49 @@
           "targetBandId": "faith-no-more",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "장르를 섞는 실험적인 접근과 보컬 스타일에서 영향을 받은 후배 밴드로, 이 밴드의 계보를 잇는 얼터너티브 메탈 세대다.",
+          "note": "Deftones의 영향 목록 맨 앞에 Faith No More가 있고, 모레노는 Korn 등과의 공통점이 Faith No More, 특히 마이크 패튼의 타악기 같은 보컬뿐이라고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "sleep-token",
-          "kind": "influenced",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "몽환적인 분위기와 헤비 사운드를 결합하는 방식이 후배 밴드에게 이어졌다는 평을 받는 선배 밴드다.",
+          "note": "몽환적인 분위기와 헤비 사운드를 섞는 방식 때문에 평론가들이 Deftones를 Sleep Token의 영향 후보로 거론한다.",
+          "source": {
+            "label": "Sleep Token — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sleep_Token",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "bad-omens",
           "kind": "influenced",
           "strength": 2,
-          "note": "가장 좋아하는 밴드 중 하나로 이 밴드를 꼽은 후배 밴드다.",
+          "note": "Bad Omens가 꼽은 영향 목록에 Deftones가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Omens — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Omens",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "incubus",
@@ -30984,21 +31249,35 @@
       "relations": [
         {
           "targetBandId": "mazzy-star",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "보컬 그렉 곤잘레스가 호프 산도발의 창법과 \"Blue Light\" 같은 곡을 직접적인 참조점으로 삼았다고 밝혔다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "나른한 보컬과 몽환적인 질감 때문에 Mazzy Star와 자주 비교된다. 다만 그렉 곤잘레스는 이들보다 60년대 음악에 더 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Cigarettes After Sex — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cigarettes_After_Sex",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "slowdive",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "슈게이즈의 몽환적 잔향을 계승해 \"슬로다이브의 직계 후예\"로 평가된다.",
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "드림 팝 계열로 자주 비교되지만, 그렉 곤잘레스는 Slowdive 같은 밴드보다 60년대 음악에 더 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Cigarettes After Sex get real about love and relationships",
+            "url": "https://theculturetrip.com/north-america/usa/articles/cigarettes-after-sex-get-real-about-love-and-relationships",
+            "publisher": "Culture Trip",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "beach-house",
@@ -31251,17 +31530,35 @@
         },
         {
           "targetBandId": "lynyrd-skynyrd",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "남부 록 특유의 블루지한 기타 연주 스타일과 음악적 정체성에서 깊은 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "서던 부기와 거친 개러지 록을 섞은 초기 스타일 때문에 Lynyrd Skynyrd와 The Strokes에 함께 비교됐다.",
+          "source": {
+            "label": "Kings of Leon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "pearl-jam",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "얼터너티브 록과 아레나 록을 아우르는 웅장한 사운드스케이프 구성에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Kings of Leon이 2005~2006년 Pearl Jam의 투어에 함께했다.",
+          "source": {
+            "label": "Kings of Leon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "alabama-shakes",
@@ -32330,8 +32627,17 @@
           "targetBandId": "black-sabbath",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "묵직하고 블루지한 리프 구성과 특유의 헤비함 형성에서 결정적인 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "다임백 대럴은 Black Sabbath를 주요 영향으로 꼽았고, 여러 인터뷰에서 리프의 영감을 토니 아이오미에게 돌렸다. Far Beyond Driven(1994)에는 \"Planet Caravan\" 커버를 실었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dimebag Darrell — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "metallica",
@@ -32351,19 +32657,33 @@
           "targetBandId": "lamb-of-god",
           "kind": "influenced",
           "strength": 2,
-          "note": "기타 파트에 직접적인 영향을 준 것으로 평가되는 후예 밴드다.",
+          "note": "랜디 블라이스는 Pantera가 특히 기타 연주자들에게 분명한 영향을 줬다고 인정하면서도, 자신들은 Pantera보다 Slayer에 더 가깝게 들린다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Lamb of God frontman: We sound more like a Slayer rip-off than a Pantera rip-off",
+            "url": "https://blabbermouth.net/news/lamb-of-god-frontman-we-sound-more-like-a-slayer-rip-off-than-a-pantera-rip-off",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "machine-head",
           "kind": "influenced",
-          "strength": 3,
-          "note": "데뷔작 Burn My Eyes(1994)의 기타 톤에 직접적인 참고 대상이 됐다고 밴드가 밝힌 후예 밴드다.",
+          "strength": 2,
+          "note": "롭 플린은 Vulgar Display of Power의 기타 톤이 넘어야 할 기준이 됐고, 데뷔작 Burn My Eyes(1994)를 만들며 이 앨범을 자주 들었다고 회상했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Remembering Dimebag Darrell",
+            "url": "https://metalsucks.net/?p=160514",
+            "publisher": "MetalSucks",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "anthrax",
@@ -32764,8 +33084,17 @@
           "targetBandId": "green-day",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "팝 펑크 특유의 캐치한 멜로디와 웅장한 콘셉트 앨범 구조 구성에서 큰 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "레이 토로는 Green Day의 American Idiot이 The Black Parade에 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "My Chemical Romance — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "fall-out-boy",
@@ -33801,8 +34130,17 @@
           "targetBandId": "the-clash",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "사회비판적인 정치적 가사와 격렬한 펑크 에티튜드 형성에서 직접적인 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "멤버들은 The Clash가 \"아마 가장 큰 영향\"이었다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "suede",
@@ -33814,9 +34152,18 @@
         {
           "targetBandId": "guns-n-roses",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "초기 앨범의 거친 글램 메탈 스타일과 화려한 기타 솔로 구성 방식에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Manic Street Preachers가 꼽은 영향 목록에 Guns N' Roses가 있고, 이들에게 공개적으로 경의를 표해 왔다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -34532,17 +34879,35 @@
       "relations": [
         {
           "targetBandId": "stratovarius",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "멜로디컬 스피드 메탈과 파워 메탈의 기초 프레임워크를 제시하여 직간접적인 영향을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2010~11년 Helloween의 7 Sinners 월드 투어에 게스트로 함께 올랐다. 같은 유럽 멜로딕 파워 메탈 계보.",
+          "source": {
+            "label": "Stratovarius — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stratovarius",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "트윈 기타 리프 및 하모니 구성과 웅장한 곡 전개 방식에서 결정적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "카이 한센은 초기 Helloween의 사운드를 \"Iron Maiden on speed\"라고 표현했다. 1988년에는 Iron Maiden 투어의 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Helloween: Keeper of the Seven Keys",
+            "url": "https://www.loudersound.com/features/helloween-keeper-of-seven-keys",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "rhapsody",
@@ -34566,10 +34931,17 @@
           "targetBandId": "blind-guardian",
           "kind": "influenced",
           "strength": 3,
-          "note": "독일 파워 메탈 계보를 잇는 후배 밴드로, 초기 앨범들을 직접적인 영향으로 꼽았다.",
+          "note": "데뷔작 Battalions of Fear(1988)는 Helloween의 영향을 받은 스피드 메탈 음반이었고, 카이 한센이 2집 Follow the Blind에 게스트로 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Blind Guardian — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Blind_Guardian",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
@@ -35034,16 +35406,33 @@
           "targetBandId": "sonata-arctica",
           "kind": "influenced",
           "strength": 3,
-          "note": "소나타악티카는 원래 하드록으로 시작했으나 스트라토바리우스의 음악에 반해 파워메탈로 전향했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "sonata-arctica"
+          "note": "토니 카코는 하드 록에서 파워 메탈로 사운드를 바꾼 계기가 같은 핀란드의 Stratovarius였다고 밝혔다. 2000년에는 Stratovarius 유럽 투어의 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Sonata Arctica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sonata_Arctica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "helloween",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "멜로디컬 스피드 메탈과 파워 메탈의 기초 프레임워크를 제시하여 직간접적인 영향을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2010~11년 Helloween의 7 Sinners 월드 투어에 게스트로 함께 올랐다. 같은 유럽 멜로딕 파워 메탈 계보.",
+          "source": {
+            "label": "Stratovarius — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stratovarius",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "rhapsody",
@@ -35057,11 +35446,18 @@
         {
           "targetBandId": "dragon-force",
           "kind": "influenced",
-          "strength": 3,
-          "note": "이 밴드의 오프닝 투어를 계기로 음반 계약을 맺고 선율적 파워 메탈 어법에서 직접적인 영향을 받은 후예 밴드다.",
+          "strength": 2,
+          "note": "Stratovarius를 영향으로 꼽은 밴드 목록에 DragonForce가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Stratovarius — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stratovarius",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "sabaton",
@@ -35812,10 +36208,19 @@
       "relations": [
         {
           "targetBandId": "radiohead",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "실험적인 곡 구조와 감각적인 인디 록 및 아트 록 구성 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "팝적인 질감이 강한 Radiohead와 닮았다는 평을 자주 받는다.",
+          "source": {
+            "label": "Mew – +-",
+            "url": "https://music.mxdwn.com/2015/04/27/reviews/mew-plus-minus/",
+            "publisher": "mxdwn",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "nine-inch-nails",
@@ -36442,10 +36847,19 @@
         },
         {
           "targetBandId": "travis",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "스타세일러 음악의 뿌리로 트래비스를 언급했다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2000년대 초 감성적인 포스트 브릿팝 흐름을 함께 이뤘고, 2002년 런던 애스토리아 자선 공연에 Travis와 같은 무대에 섰다.",
+          "source": {
+            "label": "Starsailor — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Starsailor",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -37083,9 +37497,18 @@
         {
           "targetBandId": "soundgarden",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "묵직한 포스트 그랜지 기타 리프와 폭발적인 보컬 샤우팅 전개 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "브렌트 스미스가 영향으로 꼽은 아티스트에 Soundgarden이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Shinedown — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Shinedown",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "alter-bridge",
@@ -37450,9 +37873,18 @@
         {
           "targetBandId": "talking-heads",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "특유의 펑키한 포스트 펑크 리듬과 지적이고 유쾌한 보컬 표현 방식에서 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Talking Heads를 영향으로 꼽은 이들 가운데 Franz Ferdinand의 알렉스 카프라노스가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Talking Heads — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Talking_Heads",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "arctic-monkeys",
@@ -37750,10 +38182,12 @@
       "relations": [
         {
           "targetBandId": "the-cure",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "특유의 서정적인 신스 레이어링과 어두우면서도 대중적인 뉴웨이브 감성을 공유한다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "1980년대풍 신스 팝과 뉴웨이브 감성 때문에 The Cure와 자주 비교된다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "lany",
@@ -38376,8 +38810,17 @@
           "targetBandId": "pixies",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "조용한 절가 파트와 폭발적인 후렴구로 이어지는 얼터너티브 다이내믹 구조에서 깊은 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "리버스 쿠오모는 메탈에서 벗어나 Nirvana·Pixies·Sonic Youth 같은 얼터너티브 록으로 옮겨 갔고, 멤버들도 Pixies를 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Weezer — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Weezer",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "jimmy-eat-world",
@@ -38828,10 +39271,19 @@
       "relations": [
         {
           "targetBandId": "fall-out-boy",
-          "kind": "influenced",
+          "kind": "shared-scene",
           "strength": 1,
-          "note": "2000년대 메인스트림 이모 팝 씬 형성에 지미 이트 월드가 직접적인 영향을 미쳤다.",
-          "reviewStatus": "draft"
+          "note": "2000년대 초 이모 팝 흐름을 함께 만든 밴드다. Jimmy Eat World의 \"The Middle\"(2002) 성공은 Fall Out Boy가 돌파하기 전에 다져진 바탕으로 평가된다.",
+          "source": {
+            "label": "From Under The Cork Tree turns 20",
+            "url": "https://stereogum.com/2305803/fall-out-boy-from-under-the-cork-tree-turns-20/reviews/the-anniversary",
+            "publisher": "Stereogum",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "weezer",
@@ -40411,8 +40863,17 @@
           "targetBandId": "arctic-monkeys",
           "kind": "influenced",
           "strength": 3,
-          "note": "2000년대 중반 영미권 인디 록 및 가라지 록 리바이블 신을 구성하는 데 결정적인 음악적 영감을 주었다.",
-          "reviewStatus": "draft"
+          "note": "알렉스 터너는 The Strokes의 등장이 자신이 듣는 음악과 신는 신발까지 바꿔 놓았다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Arctic Monkeys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "interpol",
@@ -41307,10 +41768,12 @@
         },
         {
           "targetBandId": "coldplay",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "대중적인 서정성과 웅장한 코러스 훅 구성 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "웅장한 코러스와 감성적인 팝 록 때문에 평론가들이 Coldplay와 자주 비교한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -41875,8 +42338,17 @@
           "targetBandId": "oasis",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "당당하고 거친 무대 퍼포먼스와 영국 특유의 캐치한 록 앤섬 메이킹 방식에서 깊은 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Oasis를 영향으로 꼽은 밴드 목록에 Kasabian이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Oasis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Oasis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "beady-eye",
@@ -42235,9 +42707,18 @@
         {
           "targetBandId": "franz-ferdinand",
           "kind": "influenced",
-          "strength": 3,
-          "note": "특유의 펑키한 포스트 펑크 리듬과 지적이고 유쾌한 보컬 표현 방식에서 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Talking Heads를 영향으로 꼽은 이들 가운데 Franz Ferdinand의 알렉스 카프라노스가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Talking Heads — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Talking_Heads",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-cars",
@@ -43280,8 +43761,17 @@
           "targetBandId": "pixies",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "특유의 조용함과 시끄러움이 대비되는 곡 구조와 멜로디 구성 방식에서 큰 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "2집 Thank You, Happy Birthday(2011)는 펑크와 Pixies·Nirvana의 영향을 크게 받았고, 맷 슐츠도 자신의 보컬에 Pixies가 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-black-keys",
@@ -43577,10 +44067,19 @@
       "relations": [
         {
           "targetBandId": "imagine-dragons",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "밴드의 가능성을 알아보고 음반사와 연결해 주며 초기 성공과 사운드 방향성에 결정적인 도움을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "댄 레이놀즈가 X Ambassadors의 곡을 듣고 이들을 눈여겨봤고 \"Stranger\"를 함께 썼다. X Ambassadors는 Imagine Dragons 투어의 서포트를 여러 번 맡았다.",
+          "source": {
+            "label": "X Ambassadors — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "one-republic",
@@ -43911,15 +44410,33 @@
           "targetBandId": "korn",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "1990년대 중반 뉴메탈 사운드의 기틀을 잡은 Korn의 헤비한 디튠 사운드에서 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Korn의 데뷔작은 뉴메탈 장르를 열었고 Slipknot·Coal Chamber·Limp Bizkit 같은 밴드에 영향을 줬다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Korn — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Korn",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "slayer",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "스래시 메탈 특유의 리듬감과 극도로 공격적인 사운드 톤 구성에 직접적인 영감을 얻었다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Slayer를 주요 영향으로 꼽은 밴드 목록에 Slipknot이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Slayer — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Slayer",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "mudvayne",
@@ -44308,8 +44825,17 @@
           "targetBandId": "slipknot",
           "kind": "influenced",
           "strength": 3,
-          "note": "1990년대 중반 뉴메탈 사운드의 기틀을 잡은 Korn의 헤비한 디튠 사운드에서 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Korn의 데뷔작은 뉴메탈 장르를 열었고 Slipknot·Coal Chamber·Limp Bizkit 같은 밴드에 영향을 줬다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Korn — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Korn",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "disturbed",
@@ -44756,15 +45282,33 @@
           "targetBandId": "led-zeppelin",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "헤비한 블루스 록 리프와 폭발적인 무대 연출 방식에서 직접적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Led Zeppelin이 영향을 준 하드 록 밴드로 Aerosmith가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Led Zeppelin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "guns-n-roses",
           "kind": "influenced",
           "strength": 3,
-          "note": "1980년대 후반 하드 록 및 글램 메탈 신을 뒤흔든 뱅어 사운드와 악동 이미지 구축에 큰 영향을 주었다.",
-          "reviewStatus": "draft"
+          "note": "액슬 로즈는 Queen·AC/DC·The Rolling Stones와 함께 Aerosmith가 밴드에 큰 영향을 줬다고 말했다. 초기 EP에는 \"Mama Kin\" 커버를 실었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Guns N' Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Guns_N'_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "kiss",
@@ -45218,29 +45762,50 @@
         {
           "targetBandId": "motorhead",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "리더 스투 매켄지가 다시 메탈로 돌아오게 만든 직접적인 계기로 모터헤드를 꼽았고, 그 에너지를 Infest the Rats' Nest(2019)에 그대로 주입했다고 밝혔다.",
+          "strength": 2,
+          "note": "스래시 메탈 앨범 Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 Motörhead를 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "metallica",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "Infest the Rats' Nest(2019)에서 제임스 헷필드 스타일 창법과 초기 메탈리카 예찬으로 불릴 만큼 직접적인 영향을 드러냈다.",
+          "strength": 2,
+          "note": "Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 Metallica를 꼽았고, 평단도 Master of Puppets 시기의 Metallica와 비교했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "rammstein",
           "kind": "influenced-by",
-          "strength": 2,
-          "note": "리더 스투 매켄지가 성장기에 즐겨 듣던 헤비메탈 밴드로 직접 꼽았다.",
+          "strength": 1,
+          "note": "Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 꼽은 밴드 가운데 Rammstein이 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
@@ -46548,8 +47113,17 @@
           "targetBandId": "the-strokes",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "2000년대 중반 영미권 인디 록 및 가라지 록 리바이블 신을 구성하는 데 결정적인 음악적 영감을 주었다.",
-          "reviewStatus": "draft"
+          "note": "알렉스 터너는 The Strokes의 등장이 자신이 듣는 음악과 신는 신발까지 바꿔 놓았다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Arctic Monkeys — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-kooks",
@@ -46889,15 +47463,33 @@
           "targetBandId": "coldplay",
           "kind": "influenced",
           "strength": 3,
-          "note": "U2 특유의 웅장한 아레나 록 사운드와 서정적인 멜로디는 콜드플레이의 음악적 방향성에 큰 영향을 주었다.",
-          "reviewStatus": "draft"
+          "note": "크리스 마틴에게 U2는 음악적으로나 정치적으로나 중요한 영향이며, 그는 U2가 전 카탈로그를 외우는 유일한 밴드라고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Chris Martin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chris_Martin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-clash",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "초기 U2는 더 클래시의 펑크 에너지와 사회 비판적인 가사 정신에 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "펑크, 특히 The Clash·Sex Pistols 등의 등장은 U2에게 연주 실력이 성공의 전제 조건이 아니라는 확신을 줬다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "U2 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/U2",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "r-e-m",
@@ -47331,10 +47923,17 @@
           "targetBandId": "manowar",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "만노워가 세운 서사적 파워 메탈의 원형 위에 오케스트레이션을 더해 심포닉 파워 메탈로 확장한 후예 밴드다.",
+          "note": "Manowar의 영향을 받은 밴드 목록에 Rhapsody of Fire가 올라 있다. 영웅 서사를 앞세운 파워 메탈의 선배.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Manowar — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manowar",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
@@ -47742,19 +48341,33 @@
           "targetBandId": "the-cure",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "데뷔작부터 두 번째 앨범까지 더 큐어의 영향이 뚜렷하게 드러난다고 평가된다.",
+          "note": "돌로레스 오리어던과 다른 멤버들 모두 The Cure를 영향으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The Cranberries — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cranberries",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-smiths",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "데뷔작 \"Everybody Else Is Doing It, So Why Can't We\"가 \"더 스미스를 연상시킨다\"는 평가를 받았다.",
+          "note": "돌로레스 오리어던이 영향으로 The Smiths를 꼽았고, 호건 형제와 퍼걸 롤러도 The Smiths에게서 영감을 받았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The Cranberries — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cranberries",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
@@ -48785,11 +49398,18 @@
         {
           "targetBandId": "red-hot-chili-peppers",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "펑키한 베이스라인과 록을 결합한 리드미컬한 사운드 구성에서 영향을 받았다.",
+          "strength": 1,
+          "note": "Måneskin 멤버들이 꼽은 여러 음악적 영향 가운데 Red Hot Chili Peppers가 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Måneskin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/M%C3%A5neskin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-killers",
@@ -49317,12 +49937,19 @@
       "relations": [
         {
           "targetBandId": "muse",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "웅장한 록 사운드 구축과 극적인 고음 보컬 스타일에서 음악적으로 큰 영향과 영감을 받았다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "Muse와 자주 비교되며, 2015~2016년에는 Muse의 공연과 Drones 투어 서포트를 맡았다.",
+          "source": {
+            "label": "Nothing but Thieves — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "royal-blood",
@@ -49608,11 +50235,18 @@
         {
           "targetBandId": "stratovarius",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "스트라토바리우스 투어의 오프닝을 맡은 인연으로 음반 계약까지 이어졌고, 그 선율적인 파워 메탈 어법에서 직접적인 영향을 받았다.",
+          "strength": 2,
+          "note": "Stratovarius를 영향으로 꼽은 밴드 목록에 DragonForce가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Stratovarius — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stratovarius",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "helloween",
@@ -50789,28 +51423,51 @@
       "relations": [
         {
           "targetBandId": "radiohead",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "초기 Muse의 보컬 스타일과 어두운 얼터너티브 정서 형성에 깊은 영향을 주었다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "데뷔작 Showbiz(1999)는 매튜 벨라미의 창법 때문에 Radiohead와 자주 비교됐지만, 프로듀서 존 레키는 그 비교를 일축했다.",
+          "source": {
+            "label": "Showbiz (Muse album) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Showbiz_(Muse_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "queen",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "보컬 다층 녹음과 웅장한 오페라틱 록 구성 및 클래식과의 결합 방식에서 거대한 음악적 영향을 받았다.",
+          "note": "Queen의 영향을 받았다고 밝힌 얼터너티브 록 아티스트로 Muse가 꼽힌다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Queen (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "nothing-but-thieves",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "웅장한 록 사운드 구축과 극적인 고음 보컬 스타일에서 음악적으로 큰 영향과 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "Muse와 자주 비교되며, 2015~2016년에는 Muse의 공연과 Drones 투어 서포트를 맡았다.",
+          "source": {
+            "label": "Nothing but Thieves — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -51150,12 +51807,19 @@
         },
         {
           "targetBandId": "travis",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "Keane의 초기 음악적 방향성에 깊은 영향을 주었으며 킨은 트래비스의 오프닝 밴드 활동을 하며 이름을 알렸다.",
-          "reviewStatus": "draft",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2004년 Travis의 영국 투어 서포트를 Keane이 맡았다. 같은 시기 감성적인 영국 팝 록의 동료.",
+          "source": {
+            "label": "Travis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Travis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-feeling",
@@ -51434,12 +52098,19 @@
         },
         {
           "targetBandId": "travis",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "1990년대 후반 감수성 짙은 어쿠스틱 포스트 브릿팝의 길을 열어 Snow Patrol의 초기 사운드 형성 및 정서에 직간접적 영향을 주었다.",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Snow Patrol은 초기 7년 동안 Levellers·Ash·Travis 등과 함께 투어를 돌았다.",
+          "source": {
+            "label": "Gary Lightbody — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gary_Lightbody",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "keane",
@@ -51742,12 +52413,19 @@
       "relations": [
         {
           "targetBandId": "theory-of-a-deadman",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "채드 크로거가 발굴해 음반 계약을 지원했으며 음악적 스타일과 구성에서 진한 영향을 받은 후배 밴드이다.",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "Theory of a Deadman은 2001년 채드 크로거의 604 Records와 계약한 첫 밴드였고, 2002~2003년 Nickelback의 오프닝으로 투어를 돌았다.",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "creedence-clearwater-revival",
@@ -52152,12 +52830,19 @@
         },
         {
           "targetBandId": "sum-41",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "blink-182가 구축한 주류 팝 펑크 사운드와 유머러스한 MV 스타일의 영향을 깊게 받아 등장한 후대 밴드이다.",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "Sum 41은 초기 Blink-182 공연의 오프닝을 맡았고, 데뷔 무렵 Blink-182와 Beastie Boys를 섞은 밴드라는 평을 들었다.",
+          "source": {
+            "label": "Sum 41",
+            "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/sum-41",
+            "publisher": "Encyclopedia.com",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "machine-gun-kelly",
@@ -52182,10 +52867,19 @@
         },
         {
           "targetBandId": "yungblud",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "특유의 장난스러우면서도 직관적인 팝 펑크 사운드 및 에너지에서 깊은 영향을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Blink-182의 드러머 트래비스 바커가 Yungblud의 \"11 Minutes\"(Halsey 참여) 등 여러 곡에 함께했다.",
+          "source": {
+            "label": "Listen to a collaboration between blink-182's Travis Barker, Yungblud and Halsey",
+            "url": "https://www.kerrang.com/listen-to-a-collaboration-between-blink-182s-travis-barker-yungblud-and-halsey",
+            "publisher": "Kerrang!",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -52770,9 +53464,18 @@
         {
           "targetBandId": "shinedown",
           "kind": "influenced",
-          "strength": 3,
-          "note": "묵직한 포스트 그랜지 기타 리프와 폭발적인 보컬 샤우팅 전개 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "브렌트 스미스가 영향으로 꼽은 아티스트에 Soundgarden이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Shinedown — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Shinedown",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "foo-fighters",
@@ -53940,27 +54643,50 @@
         {
           "targetBandId": "green-day",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "90년대 팝 펑크의 대중화를 이루어 사운드적 영감을 제공한 선배 밴드다.",
+          "strength": 2,
+          "note": "Sum 41이 꼽은 영향 목록에 Green Day가 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Sum 41 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sum_41",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "Sum 41 특유의 화려한 트윈 기타 리프 및 메탈적 요소 구축에 깊은 영감을 주었다.",
+          "strength": 1,
+          "note": "Sum 41이 꼽은 영향 목록에 Iron Maiden이 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Sum 41 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sum_41",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "blink-182",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "blink-182가 구축한 주류 팝 펑크 사운드와 유머러스한 MV 스타일의 영향을 깊게 받아 등장한 후대 밴드이다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "Sum 41은 초기 Blink-182 공연의 오프닝을 맡았고, 데뷔 무렵 Blink-182와 Beastie Boys를 섞은 밴드라는 평을 들었다.",
+          "source": {
+            "label": "Sum 41",
+            "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/sum-41",
+            "publisher": "Encyclopedia.com",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "simple-plan",
@@ -54302,12 +55028,23 @@
       "relations": [
         {
           "targetBandId": "bon-jovi",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "뉴저지 고향 선배인 존 본 조비의 발굴과 지원으로 데뷔 및 세계적 스타덤에 올랐다.",
+          "kind": "member-link",
+          "strength": 2,
+          "note": "데이브 \"스네이크\" 세이보는 존 본 조비의 10대 시절 친구로, 리치 샘보라가 들어오기 전 Bon Jovi에서 잠시 기타를 쳤다. 둘은 누가 먼저 성공하든 서로 돕기로 약속했다.",
+          "source": {
+            "label": "Skid Row (American band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Skid_Row_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "people": [
+            "Dave Sabo"
+          ],
+          "linkType": "moved"
         },
         {
           "targetBandId": "guns-n-roses",
@@ -54659,10 +55396,17 @@
           "targetBandId": "green-day",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "90년대 팝 펑크의 전성기를 열며 음악적 영감을 준 직계 선배 밴드다.",
+          "note": "Fall Out Boy가 꼽은 영향 목록에 Green Day가 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Fall Out Boy — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Fall_Out_Boy",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "my-chemical-romance",
@@ -54673,10 +55417,19 @@
         },
         {
           "targetBandId": "jimmy-eat-world",
-          "kind": "influenced-by",
+          "kind": "shared-scene",
           "strength": 1,
-          "note": "2000년대 메인스트림 이모 팝 씬 형성에 지미 이트 월드가 직접적인 영향을 미쳤다.",
-          "reviewStatus": "draft"
+          "note": "2000년대 초 이모 팝 흐름을 함께 만든 밴드다. Jimmy Eat World의 \"The Middle\"(2002) 성공은 Fall Out Boy가 돌파하기 전에 다져진 바탕으로 평가된다.",
+          "source": {
+            "label": "From Under The Cork Tree turns 20",
+            "url": "https://stereogum.com/2305803/fall-out-boy-from-under-the-cork-tree-turns-20/reviews/the-anniversary",
+            "publisher": "Stereogum",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "paramore",
@@ -55631,9 +56384,18 @@
         {
           "targetBandId": "turnstile",
           "kind": "influenced",
-          "strength": 3,
-          "note": "폭발적인 그루브 리듬과 하드코어 에너지가 결합된 곡 구조에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Turnstile이 Cro-Mags, Bad Brains 등과 함께 Rage Against the Machine을 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Turnstile (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Turnstile_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "system-of-a-down",
@@ -56002,11 +56764,18 @@
         {
           "targetBandId": "nine-inch-nails",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "인더스트리얼 일렉트로닉 사운드와 록 사운드의 결합 방식에 영감을 받았다.",
+          "strength": 2,
+          "note": "Linkin Park가 꼽은 영향 목록에 Nine Inch Nails가 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Linkin Park — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Linkin_Park",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "rage-against-the-machine",
@@ -56764,9 +57533,18 @@
         {
           "targetBandId": "ma-neskin",
           "kind": "influenced",
-          "strength": 3,
-          "note": "펑키한 베이스라인과 록을 결합한 리드미컬한 사운드 구성에서 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 1,
+          "note": "Måneskin 멤버들이 꼽은 여러 음악적 영향 가운데 Red Hot Chili Peppers가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Måneskin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/M%C3%A5neskin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "rage-against-the-machine",
@@ -57164,8 +57942,17 @@
           "targetBandId": "noel-gallagher-s-high-flying-birds",
           "kind": "influenced",
           "strength": 3,
-          "note": "곡 구성과 화음, 사이키델릭 팝 멜로디 전개 전반에서 가장 결정적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "노엘 갤러거는 Oasis 로드 크루 시절 모니터 엔지니어 마크 코일과 사운드체크 때마다 비틀스 곡을 해부하며 친해졌을 만큼 비틀스에 깊이 빠져 있었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Noel Gallagher — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "steely-dan",
@@ -57186,11 +57973,18 @@
         {
           "targetBandId": "tom-petty-and-the-heartbreakers",
           "kind": "influenced",
-          "strength": 2,
-          "note": "멜로디 중심의 기타 록 계보를 미국 루츠 록 감성으로 이어받은 후대 밴드다.",
+          "strength": 3,
+          "note": "톰 페티는 에드 설리번 쇼에서 비틀스를 본 순간 밴드를 하고 싶다는 걸 알았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Tom Petty — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tom_Petty",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "peach-pit",
@@ -58713,8 +59507,17 @@
           "targetBandId": "aerosmith",
           "kind": "influenced",
           "strength": 3,
-          "note": "헤비한 블루스 록 리프와 폭발적인 무대 연출 방식에서 직접적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Led Zeppelin이 영향을 준 하드 록 밴드로 Aerosmith가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Led Zeppelin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "deep-purple",
@@ -58725,21 +59528,28 @@
         },
         {
           "targetBandId": "the-black-keys",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "델타 블루스를 록으로 재해석하는 방식론을 물려받았다고 스스로 밝힌 2010년대의 후예 밴드다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "블루스 록을 거칠게 재해석한 사운드 때문에 Led Zeppelin과 자주 비교되지만, 댄 오어백은 Led Zeppelin을 즐겨 듣지 않았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "greta-van-fleet",
           "kind": "influenced",
           "strength": 3,
-          "note": "보컬 톤과 블루스 기반 하드 록의 구성에서 이 밴드의 영향이 가장 직접적으로 지적되는 2010년대의 후예 밴드다.",
+          "note": "Greta Van Fleet는 Led Zeppelin과 자주 비교되며, 조시 키스카도 로버트 플랜트가 분명 영향을 줬다고 인정했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "alabama-shakes",
@@ -59639,16 +60449,34 @@
         {
           "targetBandId": "manic-street-preachers",
           "kind": "influenced",
-          "strength": 3,
-          "note": "초기 앨범의 거친 글램 메탈 스타일과 화려한 기타 솔로 구성 방식에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Manic Street Preachers가 꼽은 영향 목록에 Guns N' Roses가 있고, 이들에게 공개적으로 경의를 표해 왔다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "aerosmith",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "1980년대 후반 하드 록 및 글램 메탈 신을 뒤흔든 뱅어 사운드와 악동 이미지 구축에 큰 영향을 주었다.",
-          "reviewStatus": "draft"
+          "note": "액슬 로즈는 Queen·AC/DC·The Rolling Stones와 함께 Aerosmith가 밴드에 큰 영향을 줬다고 말했다. 초기 EP에는 \"Mama Kin\" 커버를 실었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Guns N' Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Guns_N'_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "mo-tley-cru-e",
@@ -59700,10 +60528,17 @@
           "targetBandId": "dirty-honey",
           "kind": "influenced",
           "strength": 2,
-          "note": "클래식 하드 록의 리프 중심 사운드와 무대 에너지를 이어받았고, 투어 오프닝으로 함께한 후배 밴드다.",
+          "note": "기타리스트 존 노토가 Guns N' Roses의 성공을 재현하겠다며 LA로 옮긴 데서 밴드가 시작됐고, Not in This Lifetime 투어의 라스베이거스 공연 서포트도 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Dirty Honey — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dirty_Honey",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "reviewStatus": "published",
@@ -60050,12 +60885,19 @@
         },
         {
           "targetBandId": "tame-impala",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "사이키델릭 사운드의 뿌리로 자신들을 꼽았다고 밝힌 2010년대의 후예 밴드다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "사이키델릭한 질감 때문에 Pink Floyd와 자주 비교되지만, 케빈 파커는 Pink Floyd 앨범을 틀어 본 적이 없다고 말했다.",
+          "source": {
+            "label": "Tame Impala's Eclectic Currents",
+            "url": "https://relix.com/features/detail/tame_impalas_eclectic_currents",
+            "publisher": "Relix",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25"
         }
       ],
       "reviewStatus": "published",
@@ -62298,15 +63140,33 @@
           "targetBandId": "manic-street-preachers",
           "kind": "influenced",
           "strength": 3,
-          "note": "사회비판적인 정치적 가사와 격렬한 펑크 에티튜드 형성에서 직접적인 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "멤버들은 The Clash가 \"아마 가장 큰 영향\"이었다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "u2",
           "kind": "influenced",
           "strength": 3,
-          "note": "초기 U2는 더 클래시의 펑크 에너지와 사회 비판적인 가사 정신에 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "펑크, 특히 The Clash·Sex Pistols 등의 등장은 U2에게 연주 실력이 성공의 전제 조건이 아니라는 확신을 줬다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "U2 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/U2",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-libertines",
@@ -63029,17 +63889,35 @@
         },
         {
           "targetBandId": "mew",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "실험적인 곡 구조와 감각적인 인디 록 및 아트 록 구성 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "팝적인 질감이 강한 Radiohead와 닮았다는 평을 자주 받는다.",
+          "source": {
+            "label": "Mew – +-",
+            "url": "https://music.mxdwn.com/2015/04/27/reviews/mew-plus-minus/",
+            "publisher": "mxdwn",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "muse",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "초기 Muse의 보컬 스타일과 어두운 얼터너티브 정서 형성에 깊은 영향을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "데뷔작 Showbiz(1999)는 매튜 벨라미의 창법 때문에 Radiohead와 자주 비교됐지만, 프로듀서 존 레키는 그 비교를 일축했다.",
+          "source": {
+            "label": "Showbiz (Muse album) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Showbiz_(Muse_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-beatles",
@@ -63442,24 +64320,49 @@
           "targetBandId": "weezer",
           "kind": "influenced",
           "strength": 3,
-          "note": "조용한 절가 파트와 폭발적인 후렴구로 이어지는 얼터너티브 다이내믹 구조에서 깊은 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "리버스 쿠오모는 메탈에서 벗어나 Nirvana·Pixies·Sonic Youth 같은 얼터너티브 록으로 옮겨 갔고, 멤버들도 Pixies를 영향으로 꼽았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Weezer — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Weezer",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "cage-the-elephant",
           "kind": "influenced",
           "strength": 3,
-          "note": "특유의 조용함과 시끄러움이 대비되는 곡 구조와 멜로디 구성 방식에서 큰 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "2집 Thank You, Happy Birthday(2011)는 펑크와 Pixies·Nirvana의 영향을 크게 받았고, 맷 슐츠도 자신의 보컬에 Pixies가 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "wolf-alice",
           "kind": "influenced",
-          "strength": 2,
-          "note": "엘리 로우젤이 10대 시절 가장 깊게 빠졌던 기타 록 밴드로 이 밴드를 꼽은 2010년대 후배 밴드다.",
+          "strength": 1,
+          "note": "엘리 로우젤은 10대 때 Nirvana·The White Stripes·The Strokes와 함께 Pixies 같은 기타 음악을 듣기 시작했다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Leader of the Pack: Wolf Alice's Ellie Rowsell interviewed",
+            "url": "https://www.theskinny.co.uk/music/interviews/wolf-alice-interviewed",
+            "publisher": "The Skinny",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "reviewStatus": "published",
@@ -64666,10 +65569,19 @@
         },
         {
           "targetBandId": "kings-of-leon",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "얼터너티브 록과 아레나 록을 아우르는 웅장한 사운드스케이프 구성에서 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Kings of Leon이 2005~2006년 Pearl Jam의 투어에 함께했다.",
+          "source": {
+            "label": "Kings of Leon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "soundgarden",
@@ -65466,8 +66378,17 @@
           "targetBandId": "pantera",
           "kind": "influenced",
           "strength": 3,
-          "note": "묵직하고 블루지한 리프 구성과 특유의 헤비함 형성에서 결정적인 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "다임백 대럴은 Black Sabbath를 주요 영향으로 꼽았고, 여러 인터뷰에서 리프의 영감을 토니 아이오미에게 돌렸다. Far Beyond Driven(1994)에는 \"Planet Caravan\" 커버를 실었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Dimebag Darrell — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "metallica",
@@ -65507,12 +66428,19 @@
         },
         {
           "targetBandId": "ghost",
-          "kind": "influenced",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "음산한 분위기와 묵직한 리프의 계보를 팝적으로 풀어낸 후배 밴드로 자주 언급된다.",
+          "note": "평론가들은 Ghost에게서 초기 Black Sabbath·Pentagram·Judas Priest의 소리를 듣는다.",
+          "source": {
+            "label": "Ghost (Swedish band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghost_(Swedish_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "ozzy-osbourne",
@@ -66012,31 +66940,65 @@
           "targetBandId": "helloween",
           "kind": "influenced",
           "strength": 3,
-          "note": "트윈 기타 리프 및 하모니 구성과 웅장한 곡 전개 방식에서 결정적인 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "카이 한센은 초기 Helloween의 사운드를 \"Iron Maiden on speed\"라고 표현했다. 1988년에는 Iron Maiden 투어의 서포트를 맡았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Helloween: Keeper of the Seven Keys",
+            "url": "https://www.loudersound.com/features/helloween-keeper-of-seven-keys",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "sum-41",
           "kind": "influenced",
-          "strength": 3,
-          "note": "Sum 41 특유의 화려한 트윈 기타 리프 및 메탈적 요소 구축에 깊은 영감을 주었다.",
-          "reviewStatus": "draft"
+          "strength": 1,
+          "note": "Sum 41이 꼽은 영향 목록에 Iron Maiden이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Sum 41 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sum_41",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "avenged-sevenfold",
           "kind": "influenced",
           "strength": 3,
-          "note": "특유의 트윈 기타 하모니 솔로 스타일 형성에 결정적인 영향을 줬다.",
-          "reviewStatus": "draft"
+          "note": "Avenged Sevenfold 멤버들이 꼽은 영향 목록에 Iron Maiden이 있고, \"Flash of the Blade\"를 커버해 발표했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Avenged Sevenfold — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Avenged_Sevenfold",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "thin-lizzy",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "두 대의 기타가 하모니로 멜로디를 쌓는 트윈 리드 주법을 이 밴드로부터 계승해 자기 사운드의 표준으로 삼았다.",
+          "strength": 2,
+          "note": "스티브 해리스는 초기 하모니 기타의 뿌리로 Wishbone Ash를 먼저 꼽으며, Thin Lizzy도 그만큼은 아니지만 영향을 줬다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Iron Maiden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Iron_Maiden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "saxon",
@@ -66641,45 +67603,52 @@
           "reviewedAt": "2026-07-17"
         },
         {
-          "targetBandId": "lynyrd-skynyrd",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "Metallica가 Tuesday’s Gone을 커버한 직접 접점",
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Tuesday's Gone — Metallica official catalog",
-            "url": "https://www.metallica.com/songs/tuesdays-gone.html",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "Metallica 공식 카탈로그에서 Lynyrd Skynyrd의 Tuesday’s Gone을 커버한 직접 접점을 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "avenged-sevenfold",
           "kind": "influenced",
           "strength": 3,
-          "note": "웅장한 헤비메탈 리프와 곡 구성 측면에서 큰 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "멤버들이 영향으로 Metallica를 꼽았고, M. 섀도우스는 Metallica와의 투어를 커리어 최고의 순간이라고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "king-gizzard-the-lizard-wizard",
           "kind": "influenced",
-          "strength": 3,
-          "note": "Infest the Rats' Nest(2019)에서 제임스 헷필드 스타일 창법을 오마주할 만큼 직접적인 영향을 받은 후예 밴드다.",
+          "strength": 2,
+          "note": "Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 Metallica를 꼽았고, 평단도 Master of Puppets 시기의 Metallica와 비교했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "misfits",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "제임스 헷필드가 대표적인 팬으로 꼽으며 여러 곡을 직접 커버해 EP로 발표한 선배 밴드다.",
+          "note": "Metallica는 Misfits 같은 펑크 밴드의 영향도 받았고, Garage Inc.(1998)에 이들의 곡을 커버해 실었다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "gojira",
@@ -66703,19 +67672,33 @@
           "targetBandId": "mercyful-fate",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "이 밴드의 곡들을 Garage Inc.(1998)에 메들리로 수록했을 만큼 직접적인 영향을 받은 후배 밴드다.",
+          "note": "Metallica에 영향을 준 유럽 밴드로 Mercyful Fate가 꼽히며, Garage Inc.(1998)에 이들의 곡을 메들리로 실었다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "trivium",
           "kind": "influenced",
           "strength": 3,
-          "note": "스래시 기반의 사운드를 현대적으로 이어받으며 가장 큰 영감의 원천으로 꼽은 후배 밴드다.",
+          "note": "Metallica는 Trivium에 큰 영향을 줬고, 한때 창법과 스래시 사운드가 Metallica와 너무 닮았다는 비판도 받았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Trivium (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "exodus",
@@ -67579,9 +68562,18 @@
         {
           "targetBandId": "slipknot",
           "kind": "influenced",
-          "strength": 3,
-          "note": "스래시 메탈 특유의 리듬감과 극도로 공격적인 사운드 톤 구성에 직접적인 영감을 얻었다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Slayer를 주요 영향으로 꼽은 밴드 목록에 Slipknot이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Slayer — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Slayer",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "anthrax",
@@ -67609,11 +68601,18 @@
         {
           "targetBandId": "kreator",
           "kind": "influenced",
-          "strength": 3,
-          "note": "극단적인 속도와 어두운 정서가 독일 스래시 메탈 세대에게 직접적인 영향을 준 선배 밴드다.",
+          "strength": 2,
+          "note": "Kreator가 영향을 받은 1970~80년대 메탈 밴드 목록에 Slayer가 있고, Slayer의 마지막 월드 투어 서포트도 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Kreator — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kreator",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "cannibal-corpse",
@@ -68008,20 +69007,34 @@
         {
           "targetBandId": "cannibal-corpse",
           "kind": "influenced",
-          "strength": 3,
-          "note": "이 밴드가 정초한 데스 메탈 어법을 이어받은 후예 밴드 중 하나다.",
+          "strength": 2,
+          "note": "보컬 조지 \"코프스그라인더\" 피셔는 척 슐디너의 공연을 보고 데스 메탈 보컬이 되기로 마음먹었다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Cannibal Corpse frontman says Chuck Schuldiner inspired him to become death metal singer",
+            "url": "https://blabbermouth.net/news/cannibal-corpse-frontman-says-chuck-schuldiner-inspired-him-to-become-death-metal-singer",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "opeth",
           "kind": "influenced",
-          "strength": 3,
-          "note": "미카엘 오케르펠트가 자신의 음악 세계에 가장 큰 영향을 준 존재로 여러 차례 언급한 후배 밴드다.",
+          "strength": 2,
+          "note": "Death를 영향으로 꼽은 밴드 목록에 Opeth가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Death (metal band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Death_(metal_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "dark-angel",
@@ -68788,9 +69801,18 @@
         {
           "targetBandId": "yungblud",
           "kind": "influenced",
-          "strength": 3,
-          "note": "특유의 메이크업 스타일과 서정적이면서도 어두운 포스트 펑크 감성 표현에 영감을 주었다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Yungblud가 꼽은 영향 목록에 The Cure와 로버트 스미스가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Yungblud — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yungblud",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "joy-division",
@@ -68802,16 +69824,27 @@
         {
           "targetBandId": "deftones",
           "kind": "influenced",
-          "strength": 3,
-          "note": "어둡고 포스트 펑크적인 멜로디 감성과 특유의 우울한 레이어드 사운드 구성에서 큰 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "치노 모레노는 Bad Brains 같은 하드코어와 함께 Depeche Mode·The Cure 같은 포스트 펑크에 빠져 있었다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-1975",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "특유의 서정적인 신스 레이어링과 어두우면서도 대중적인 뉴웨이브 감성을 공유한다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "1980년대풍 신스 팝과 뉴웨이브 감성 때문에 The Cure와 자주 비교된다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "mogwai",
@@ -68833,19 +69866,33 @@
           "targetBandId": "the-cranberries",
           "kind": "influenced",
           "strength": 2,
-          "note": "데뷔작부터 두 번째 앨범까지 영향이 뚜렷하게 드러난다고 평가되는 아일랜드 밴드다.",
+          "note": "돌로레스 오리어던과 다른 멤버들 모두 The Cure를 영향으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The Cranberries — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cranberries",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "siouxsie-and-the-banshees",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "로버트 스미스가 1982~83년 정식 투어 기타리스트로 몸담았을 만큼 초기부터 밀접하게 얽힌 선배 밴드다.",
+          "note": "Siouxsie and the Banshees를 영향으로 꼽은 밴드에 The Cure가 있고, 로버트 스미스는 한때 Banshees의 기타리스트로도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Siouxsie and the Banshees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "placebo",
@@ -69313,33 +70360,49 @@
           "targetBandId": "david-bowie",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "실험적인 산업 음악 사운드와 페르소나 연출 면에서 보위의 영향을 크게 받았다.",
-          "reviewStatus": "draft"
+          "note": "The Downward Spiral(1994)은 Pink Floyd와 1970년대 데이비드 보위의 영향을 받았고, 1995년에는 보위와 함께 투어를 돌았다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Nine Inch Nails — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "linkin-park",
           "kind": "influenced",
-          "strength": 3,
-          "note": "인더스트리얼 일렉트로닉 사운드와 록 사운드의 결합 방식에 영감을 받았다.",
-          "reviewStatus": "draft"
-        },
-        {
-          "targetBandId": "the-prodigy",
-          "kind": "influenced",
           "strength": 2,
-          "note": "The Fat of the Land(1997)의 인더스트리얼한 질감에 영향을 준 것으로 평가되는 밴드다.",
+          "note": "Linkin Park가 꼽은 영향 목록에 Nine Inch Nails가 있다.",
           "reviewStatus": "reviewed",
+          "source": {
+            "label": "Linkin Park — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Linkin_Park",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-20T12:24:24.832Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "depeche-mode",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "신스와 록을 결합하는 방식론에서 가장 직접적인 영향을 받았다고 밝힌 후배 밴드다.",
+          "note": "트렌트 레즈너는 Depeche Mode, 특히 Black Celebration(1986)을 초창기의 큰 영향으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Depeche Mode — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Depeche_Mode",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "jane-s-addiction",
@@ -69742,11 +70805,18 @@
         {
           "targetBandId": "king-gizzard-the-lizard-wizard",
           "kind": "influenced",
-          "strength": 2,
-          "note": "리더 스투 매켄지가 성장기 영향으로 직접 꼽은 후예 밴드다.",
+          "strength": 1,
+          "note": "Infest the Rats' Nest(2019)를 만들 때 스투 매켄지가 영향으로 꼽은 밴드 가운데 Rammstein이 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-08-02T06:24:48.738Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Infest the Rats' Nest — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "reviewStatus": "published",
@@ -70448,22 +71518,6 @@
           "reviewedAt": "2026-07-17"
         },
         {
-          "targetBandId": "metallica",
-          "kind": "influenced",
-          "note": "Metallica가 Tuesday’s Gone을 커버한 직접 접점",
-          "strength": 2,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Tuesday's Gone — Metallica official catalog",
-            "url": "https://www.metallica.com/songs/tuesdays-gone.html",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "Metallica 공식 카탈로그에서 Lynyrd Skynyrd의 Tuesday’s Gone을 커버한 직접 접점을 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "creedence-clearwater-revival",
           "kind": "shared-scene",
           "strength": 3,
@@ -70472,10 +71526,19 @@
         },
         {
           "targetBandId": "kings-of-leon",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "남부 록 특유의 블루지한 기타 연주 스타일과 음악적 정체성에서 깊은 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "서던 부기와 거친 개러지 록을 섞은 초기 스타일 때문에 Lynyrd Skynyrd와 The Strokes에 함께 비교됐다.",
+          "source": {
+            "label": "Kings of Leon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "reviewStatus": "published",
@@ -71296,11 +72359,18 @@
         {
           "targetBandId": "cocteau-twins",
           "kind": "influenced-by",
-          "strength": 2,
-          "note": "이펙터로 기타 텍스처를 쌓아 올리고 보컬을 악기처럼 다루는 접근 방식에서 직접적인 영향을 받은 후배 밴드다.",
+          "strength": 1,
+          "note": "Cocteau Twins는 4AD 미학을 정의하며 큰 영향을 남겼고, My Bloody Valentine도 이들을 직접 거론했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Cocteau Twins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cocteau_Twins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "primal-scream",
@@ -72217,24 +73287,51 @@
         },
         {
           "targetBandId": "keane",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "킨은 신인 시절 트래비스 공연의 오프닝밴드로 발탁되어 이름을 알리게 되었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "2004년 Travis의 영국 투어 서포트를 Keane이 맡았다. 같은 시기 감성적인 영국 팝 록의 동료.",
+          "source": {
+            "label": "Travis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Travis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "starsailor",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "스타세일러 보컬은 트래비스를 본인 음악의 뿌리로 언급했다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2000년대 초 감성적인 포스트 브릿팝 흐름을 함께 이뤘고, 2002년 런던 애스토리아 자선 공연에 Travis와 같은 무대에 섰다.",
+          "source": {
+            "label": "Starsailor — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Starsailor",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "snow-patrol",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "1990년대 후반 감수성 짙은 어쿠스틱 포스트 브릿팝 사운드로 Snow Patrol의 초기 음악적 방향성에 영향을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "Snow Patrol은 초기 7년 동안 Levellers·Ash·Travis 등과 함께 투어를 돌았다.",
+          "source": {
+            "label": "Gary Lightbody — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gary_Lightbody",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         }
       ],
       "reviewStatus": "published",
@@ -72581,10 +73678,19 @@
         },
         {
           "targetBandId": "x-ambassadors",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "밴드의 가능성을 알아보고 음반사와 연결해 주며 초기 성공과 사운드 방향성에 결정적인 도움을 주었다.",
-          "reviewStatus": "draft"
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "댄 레이놀즈가 X Ambassadors의 곡을 듣고 이들을 눈여겨봤고 \"Stranger\"를 함께 썼다. X Ambassadors는 Imagine Dragons 투어의 서포트를 여러 번 맡았다.",
+          "source": {
+            "label": "X Ambassadors — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "ajr",
@@ -73004,15 +74110,33 @@
           "targetBandId": "the-stone-roses",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "특유의 거만한 태도와 멜로디컬한 기타 팝 사운드로 90년대 브릿팝 열풍의 기반을 마련해 주었다.",
-          "reviewStatus": "draft"
+          "note": "Oasis 멤버들이 꼽은 영향 목록에 The Stone Roses가 있다. 같은 맨체스터 기타 팝의 선배.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Oasis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Oasis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "kasabian",
           "kind": "influenced",
           "strength": 3,
-          "note": "당당하고 거친 무대 퍼포먼스와 영국 특유의 캐치한 록 앤섬 메이킹 방식에서 깊은 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Oasis를 영향으로 꼽은 밴드 목록에 Kasabian이 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Oasis (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Oasis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-verve",
@@ -73356,8 +74480,17 @@
           "targetBandId": "muse",
           "kind": "influenced",
           "strength": 3,
-          "note": "보컬 다층 녹음과 웅장한 오페라틱 록 구성 및 클래식과의 결합 방식에서 거대한 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "note": "Queen의 영향을 받았다고 밝힌 얼터너티브 록 아티스트로 Muse가 꼽힌다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Queen (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "blind-guardian",
@@ -74582,17 +75715,28 @@
         },
         {
           "targetBandId": "bastille",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "대중적인 서정성과 웅장한 코러스 훅 구성 방식에서 음악적 영감을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "sounds-like",
+          "strength": 1,
+          "note": "웅장한 코러스와 감성적인 팝 록 때문에 평론가들이 Coldplay와 자주 비교한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "u2",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "U2 특유의 웅장한 아레나 록 사운드와 서정적인 멜로디는 콜드플레이의 음악적 방향성에 큰 영향을 주었다.",
-          "reviewStatus": "draft"
+          "note": "크리스 마틴에게 U2는 음악적으로나 정치적으로나 중요한 영향이며, 그는 U2가 전 카탈로그를 외우는 유일한 밴드라고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Chris Martin — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chris_Martin",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "keane",
@@ -74618,9 +75762,18 @@
         {
           "targetBandId": "the-script",
           "kind": "influenced",
-          "strength": 3,
-          "note": "스타디움 규모의 웅장한 팝 록 사운드와 대중적인 멜로디 구성에 영향을 받았다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "The Script가 꼽은 영향 목록에 Snow Patrol·U2와 함께 Coldplay가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "The Script — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Script",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "maroon-5",
@@ -75786,8 +76939,17 @@
           "targetBandId": "my-chemical-romance",
           "kind": "influenced",
           "strength": 3,
-          "note": "팝 펑크 특유의 캐치한 멜로디와 웅장한 콘셉트 앨범 구조 구성에서 큰 영감을 받았다.",
-          "reviewStatus": "draft"
+          "note": "레이 토로는 Green Day의 American Idiot이 The Black Parade에 영향을 줬다고 말했다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "My Chemical Romance — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "blink-182",
@@ -75799,16 +76961,34 @@
         {
           "targetBandId": "sum-41",
           "kind": "influenced",
-          "strength": 3,
-          "note": "90년대 팝 펑크의 대중화를 이루어 사운드적 영감을 제공한 선배 밴드다.",
-          "reviewStatus": "draft"
+          "strength": 2,
+          "note": "Sum 41이 꼽은 영향 목록에 Green Day가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Sum 41 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sum_41",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "fall-out-boy",
           "kind": "influenced",
           "strength": 3,
-          "note": "90년대 팝 펑크의 전성기를 열며 음악적 영감을 준 직계 선배 밴드다.",
-          "reviewStatus": "draft"
+          "note": "Fall Out Boy가 꼽은 영향 목록에 Green Day가 있다.",
+          "reviewStatus": "reviewed",
+          "source": {
+            "label": "Fall Out Boy — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Fall_Out_Boy",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "rancid",
@@ -76210,12 +77390,19 @@
       "relations": [
         {
           "targetBandId": "nickelback",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "채드 크로거가 발굴하고 604 Records와의 계약을 지원해 밴드의 초기 음악적 성장에 큰 영향을 주었다.",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "Theory of a Deadman은 2001년 채드 크로거의 604 Records와 계약한 첫 밴드였고, 2002~2003년 Nickelback의 오프닝으로 투어를 돌았다.",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
-          "reviewedBy": "기존 보류 관계 이관",
-          "reviewedAt": "2026-07-30"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "alter-bridge",
@@ -76549,10 +77736,23 @@
         },
         {
           "targetBandId": "skid-row",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "뉴저지 고향 선배인 존 본 조비의 발굴과 지원으로 데뷔 및 세계적 스타덤에 올랐다.",
-          "reviewStatus": "draft"
+          "kind": "member-link",
+          "strength": 2,
+          "note": "데이브 \"스네이크\" 세이보는 존 본 조비의 10대 시절 친구로, 리치 샘보라가 들어오기 전 Bon Jovi에서 잠시 기타를 쳤다. 둘은 누가 먼저 성공하든 서로 돕기로 약속했다.",
+          "source": {
+            "label": "Skid Row (American band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Skid_Row_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "people": [
+            "Dave Sabo"
+          ],
+          "linkType": "moved"
         },
         {
           "targetBandId": "europe",
@@ -77513,10 +78713,23 @@
         },
         {
           "targetBandId": "chickenfoot",
-          "kind": "influenced",
-          "strength": 3,
-          "note": "정통 하드 록의 리프 구성과 블루지한 테크니컬 연주 방식에서 커다란 음악적 영향을 받았다.",
-          "reviewStatus": "draft"
+          "kind": "member-link",
+          "strength": 2,
+          "note": "조 새트리아니가 1993년 리치 블랙모어의 빈자리를 메워 Deep Purple의 일본 투어에 임시 기타리스트로 참여했다. Chickenfoot은 공연에서 \"Highway Star\"를 커버했다.",
+          "source": {
+            "label": "Joe Satriani — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joe_Satriani",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "people": [
+            "Joe Satriani"
+          ],
+          "linkType": "session"
         },
         {
           "targetBandId": "rainbow",
@@ -78369,19 +79582,33 @@
           "targetBandId": "metallica",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "웅장한 헤비메탈 리프와 곡 구성 측면에서 큰 음악적 영향을 받았다.",
+          "note": "멤버들이 영향으로 Metallica를 꼽았고, M. 섀도우스는 Metallica와의 투어를 커리어 최고의 순간이라고 말했다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "특유의 트윈 기타 하모니 솔로 스타일 형성에 결정적인 영향을 줬다.",
+          "note": "Avenged Sevenfold 멤버들이 꼽은 영향 목록에 Iron Maiden이 있고, \"Flash of the Blade\"를 커버해 발표했다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Avenged Sevenfold — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Avenged_Sevenfold",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "killswitch-engage",
@@ -78736,11 +79963,18 @@
         {
           "targetBandId": "coldplay",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "스타디움 규모의 웅장한 팝 록 사운드와 대중적인 멜로디 구성에 영향을 받았다.",
+          "strength": 2,
+          "note": "The Script가 꼽은 영향 목록에 Snow Patrol·U2와 함께 Coldplay가 있다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The Script — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Script",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "train",
@@ -81066,12 +82300,12 @@
       "relations": [
         {
           "targetBandId": "led-zeppelin",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "델타 블루스를 록으로 재해석하는 방식론 자체를 레드 제플린으로부터 물려받았다고 댄 아우어바흐가 여러 인터뷰에서 밝혔다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "블루스 록을 거칠게 재해석한 사운드 때문에 Led Zeppelin과 자주 비교되지만, 댄 오어백은 Led Zeppelin을 즐겨 듣지 않았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-white-stripes",
@@ -81479,11 +82713,18 @@
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced",
-          "strength": 3,
-          "note": "두 대의 기타가 하모니로 멜로디를 쌓는 트윈 리드 주법을 직접 계승해, 이후 NWOBHM 세대 기타 편곡의 표준을 세웠다.",
+          "strength": 2,
+          "note": "스티브 해리스는 초기 하모니 기타의 뿌리로 Wishbone Ash를 먼저 꼽으며, Thin Lizzy도 그만큼은 아니지만 영향을 줬다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Iron Maiden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Iron_Maiden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "metallica",
@@ -82279,12 +83520,19 @@
       "relations": [
         {
           "targetBandId": "pink-floyd",
-          "kind": "influenced-by",
-          "strength": 3,
-          "note": "케빈 파커가 핑크 플로이드와 비틀즈를 가장 직접적인 사이키델릭 사운드의 뿌리로 여러 인터뷰에서 꼽았다.",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "사이키델릭한 질감 때문에 Pink Floyd와 자주 비교되지만, 케빈 파커는 Pink Floyd 앨범을 틀어 본 적이 없다고 말했다.",
+          "source": {
+            "label": "Tame Impala's Eclectic Currents",
+            "url": "https://relix.com/features/detail/tame_impalas_eclectic_currents",
+            "publisher": "Relix",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "my-bloody-valentine",
@@ -82584,11 +83832,18 @@
         {
           "targetBandId": "rancid",
           "kind": "influenced",
-          "strength": 3,
-          "note": "브렛 구레비츠가 자신의 레이블 에피타프에서 랜시드의 초기 앨범을 직접 프로듀싱하며 밴드가 궤도에 오르는 데 결정적인 역할을 했다.",
+          "strength": 2,
+          "note": "Bad Religion은 1990년대 펑크 부활을 이끌며 Green Day와 Offspring·NOFX·Rancid 같은 Epitaph 밴드들의 공식을 세웠다. Rancid는 브렛 구레비츠의 Epitaph와 계약했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Religion — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Religion",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-offspring",
@@ -82998,10 +84253,17 @@
           "targetBandId": "metallica",
           "kind": "influenced",
           "strength": 2,
-          "note": "제임스 헷필드가 대표적인 팬으로 꼽히며, 메탈리카는 'Last Caress'·'Die, Die My Darling' 등 여러 곡을 커버해 EP로 발표했다.",
+          "note": "Metallica는 Misfits 같은 펑크 밴드의 영향도 받았고, Garage Inc.(1998)에 이들의 곡을 커버해 실었다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "my-chemical-romance",
@@ -83298,11 +84560,18 @@
         {
           "targetBandId": "bad-religion",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "브렛 구레비츠가 에피타프 레코드 대표로서 초기 앨범들을 직접 프로듀싱하며 밴드가 궤도에 오르는 데 결정적인 역할을 했다.",
+          "strength": 2,
+          "note": "Bad Religion은 1990년대 펑크 부활을 이끌며 Green Day와 Offspring·NOFX·Rancid 같은 Epitaph 밴드들의 공식을 세웠다. Rancid는 브렛 구레비츠의 Epitaph와 계약했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Religion — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Religion",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "green-day",
@@ -83963,11 +85232,18 @@
         {
           "targetBandId": "queens-of-the-stone-age",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "마이크 커가 Songs for the Deaf(2002)를 인생을 바꾼 앨범으로 꼽았고, 이후 두 밴드는 실제로 함께 투어하며 가까운 사이가 됐다.",
+          "strength": 2,
+          "note": "Royal Blood가 꼽은 영향 목록에 Queens of the Stone Age가 있고, 2018년 미국 투어에서도 함께 공연했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Royal Blood (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Royal_Blood_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "arctic-monkeys",
@@ -84263,10 +85539,17 @@
           "targetBandId": "nine-inch-nails",
           "kind": "influenced",
           "strength": 3,
-          "note": "트렌트 레즈너가 신스와 록을 결합하는 방식론에서 가장 직접적인 영향을 받은 밴드로 여러 차례 언급했다.",
+          "note": "트렌트 레즈너는 Depeche Mode, 특히 Black Celebration(1986)을 초창기의 큰 영향으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Depeche Mode — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Depeche_Mode",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "new-order",
@@ -84683,10 +85966,17 @@
           "targetBandId": "the-cure",
           "kind": "influenced",
           "strength": 3,
-          "note": "로버트 스미스가 1982~83년 밴시스의 정식 투어 기타리스트로 활동했을 만큼 두 밴드는 초기부터 밀접하게 얽혀 있었다.",
+          "note": "Siouxsie and the Banshees를 영향으로 꼽은 밴드에 The Cure가 있고, 로버트 스미스는 한때 Banshees의 기타리스트로도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Siouxsie and the Banshees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "bauhaus",
@@ -86819,11 +88109,18 @@
         {
           "targetBandId": "my-bloody-valentine",
           "kind": "influenced",
-          "strength": 2,
-          "note": "이펙터로 기타 텍스처를 쌓아 올리고 보컬을 악기처럼 다루는 접근 방식이 이후 슈게이즈 신 전체의 참조점이 됐다.",
+          "strength": 1,
+          "note": "Cocteau Twins는 4AD 미학을 정의하며 큰 영향을 남겼고, My Bloody Valentine도 이들을 직접 거론했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Cocteau Twins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cocteau_Twins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "mazzy-star",
@@ -87135,10 +88432,17 @@
           "targetBandId": "helloween",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "독일 파워 메탈의 선구자인 헬로윈의 초기 앨범들을 직접적인 영향으로 꼽으며, 같은 독일 파워 메탈 계보를 잇는다.",
+          "note": "데뷔작 Battalions of Fear(1988)는 Helloween의 영향을 받은 스피드 메탈 음반이었고, 카이 한센이 2집 Follow the Blind에 게스트로 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Blind Guardian — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Blind_Guardian",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "queen",
@@ -88175,11 +89479,18 @@
         {
           "targetBandId": "death",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "미카엘 오케르펠트가 척 슐디너와 데스를 자신의 음악 세계에 가장 큰 영향을 준 존재로 여러 차례 언급했다.",
+          "strength": 2,
+          "note": "Death를 영향으로 꼽은 밴드 목록에 Opeth가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29T10:58:04.671Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Death (metal band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Death_(metal_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "porcupine-tree",
@@ -89853,11 +91164,18 @@
         {
           "targetBandId": "the-beatles",
           "kind": "influenced-by",
-          "strength": 2,
-          "note": "비틀즈와 버즈로 이어지는 멜로디 중심의 기타 록 계보를 미국 루츠 록 감성으로 이어받았다.",
+          "strength": 3,
+          "note": "톰 페티는 에드 설리번 쇼에서 비틀스를 본 순간 밴드를 하고 싶다는 걸 알았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Tom Petty — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tom_Petty",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "fleetwood-mac",
@@ -91791,19 +93109,33 @@
           "targetBandId": "deftones",
           "kind": "influenced",
           "strength": 3,
-          "note": "장르를 섞는 실험적인 접근과 마이크 패튼의 보컬이 1990년대 후반 뉴 메탈·얼터너티브 메탈 세대에 직접적인 영향을 줬다.",
+          "note": "Deftones의 영향 목록 맨 앞에 Faith No More가 있고, 모레노는 Korn 등과의 공통점이 Faith No More, 특히 마이크 패튼의 타악기 같은 보컬뿐이라고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "papa-roach",
           "kind": "influenced",
           "strength": 3,
-          "note": "다양한 장르를 섞는 방식과 다이내믹한 보컬 스타일이 후배 밴드에게 영향을 준 선배 밴드다.",
+          "note": "제이코비 섀딕스는 자신이 노래하는 방식이 Faith No More의 마이크 패튼에게서 영감을 받았다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:43:06.599Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Papa Roach — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Papa_Roach",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "mushroomhead",
@@ -93472,11 +94804,18 @@
         {
           "targetBandId": "slayer",
           "kind": "influenced-by",
-          "strength": 3,
-          "note": "슬레이어의 극단적인 속도와 어두운 정서를 독일식 공격성으로 소화하며 초기 사운드의 틀을 만들었다.",
+          "strength": 2,
+          "note": "Kreator가 영향을 받은 1970~80년대 메탈 밴드 목록에 Slayer가 있고, Slayer의 마지막 월드 투어 서포트도 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Kreator — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kreator",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "sodom",
@@ -93901,19 +95240,33 @@
           "targetBandId": "metallica",
           "kind": "influenced",
           "strength": 2,
-          "note": "메탈리카가 Garage Inc.(1998)에 이 밴드의 곡들을 메들리로 수록했을 만큼 직접적인 영향을 받았다.",
+          "note": "Metallica에 영향을 준 유럽 밴드로 Mercyful Fate가 꼽히며, Garage Inc.(1998)에 이들의 곡을 메들리로 실었다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Metallica — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Metallica",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "ghost",
-          "kind": "influenced",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "오컬트적인 이미지와 헤비메탈 사운드를 계승한 후배 밴드로 자주 언급된다.",
+          "note": "오컬트 이미지 때문에 Mercyful Fate와 자주 비교되지만, 킹 다이아몬드는 Ghost에게서 Mercyful Fate가 들리지 않는다고 말했다.",
+          "source": {
+            "label": "King Diamond denies that Ghost are copying Mercyful Fate",
+            "url": "https://loudwire.com/king-diamond-denies-ghost-copying-mercyful-fate/",
+            "publisher": "Loudwire",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "king-diamond",
@@ -95369,21 +96722,35 @@
       "relations": [
         {
           "targetBandId": "mercyful-fate",
-          "kind": "influenced-by",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "오컬트적인 이미지와 이중 기타 중심의 헤비메탈 사운드에서 머시풀 페이트의 영향이 자주 지적된다.",
+          "note": "오컬트 이미지 때문에 Mercyful Fate와 자주 비교되지만, 킹 다이아몬드는 Ghost에게서 Mercyful Fate가 들리지 않는다고 말했다.",
+          "source": {
+            "label": "King Diamond denies that Ghost are copying Mercyful Fate",
+            "url": "https://loudwire.com/king-diamond-denies-ghost-copying-mercyful-fate/",
+            "publisher": "Loudwire",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "black-sabbath",
-          "kind": "influenced-by",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "음산한 분위기와 묵직한 리프의 계보에서 블랙 사바스의 영향이 크게 지적된다.",
+          "note": "평론가들은 Ghost에게서 초기 Black Sabbath·Pentagram·Judas Priest의 소리를 듣는다.",
+          "source": {
+            "label": "Ghost (Swedish band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghost_(Swedish_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -95983,10 +97350,17 @@
           "targetBandId": "metallica",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "맷 히피를 비롯한 멤버들이 메탈리카를 가장 큰 영감의 원천으로 꼽았고, 스래시 기반의 사운드를 현대적으로 이어받았다.",
+          "note": "Metallica는 Trivium에 큰 영향을 줬고, 한때 창법과 스래시 사운드가 Metallica와 너무 닮았다는 비판도 받았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Trivium (band) — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "iron-maiden",
@@ -96666,10 +98040,17 @@
           "targetBandId": "led-zeppelin",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "보컬 톤과 블루스 기반 하드 록의 구성에서 레드 제플린의 영향이 가장 직접적으로 지적되는 후대 밴드다.",
+          "note": "Greta Van Fleet는 Led Zeppelin과 자주 비교되며, 조시 키스카도 로버트 플랜트가 분명 영향을 줬다고 인정했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Greta Van Fleet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "aerosmith",
@@ -96970,10 +98351,17 @@
           "targetBandId": "guns-n-roses",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "클래식 하드 록의 리프 중심 사운드와 무대 에너지에서 건즈 앤 로지스의 영향이 자주 지적되며, 건즈 앤 로지스 투어의 오프닝도 맡았다.",
+          "note": "기타리스트 존 노토가 Guns N' Roses의 성공을 재현하겠다며 LA로 옮긴 데서 밴드가 시작됐고, Not in This Lifetime 투어의 라스베이거스 공연 서포트도 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Dirty Honey — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dirty_Honey",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
@@ -97208,11 +98596,18 @@
         {
           "targetBandId": "pixies",
           "kind": "influenced-by",
-          "strength": 2,
-          "note": "엘리 로우젤이 10대 시절 가장 깊게 빠졌던 기타 록 밴드로 픽시즈를 꼽았다.",
+          "strength": 1,
+          "note": "엘리 로우젤은 10대 때 Nirvana·The White Stripes·The Strokes와 함께 Pixies 같은 기타 음악을 듣기 시작했다고 말했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Leader of the Pack: Wolf Alice's Ellie Rowsell interviewed",
+            "url": "https://www.theskinny.co.uk/music/interviews/wolf-alice-interviewed",
+            "publisher": "The Skinny",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-1975",
@@ -97477,12 +98872,19 @@
       "relations": [
         {
           "targetBandId": "idles",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "아이들스의 라이브를 보며 무대 위에서 즐겁게 연주하는 에너지에 영감을 받았다고 밝혔다.",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2022년 1월 IDLES의 브릭스턴 공연 서포트를 Wet Leg이 맡았다.",
+          "source": {
+            "label": "Triumphant: Idles, at the O2 Brixton Academy, reviewed",
+            "url": "https://spectator.com/article/triumphant-idles-at-the-o2-brixton-academy-reviewed/",
+            "publisher": "The Spectator",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "the-strokes",
@@ -97757,10 +99159,17 @@
           "targetBandId": "david-bowie",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "스스로 영향으로 꼽은 아티스트 중 가장 먼저 언급하는 이름이 데이비드 보위이며, 연극적인 아트 팝 감각에서 그 계보가 이어진다.",
+          "note": "아비게일 모리스가 Florence + the Machine, Queen과 함께 데이비드 보위를 영감의 원천으로 꼽았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "The High-Femme Rebellion of the Last Dinner Party",
+            "url": "https://www.rollingstone.com/music/music-features/last-dinner-party-indie-rock-sexism-1234980587/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "the-rolling-stones",
@@ -98026,12 +99435,19 @@
         },
         {
           "targetBandId": "wet-leg",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "라이브 무대에서 즐겁게 연주하는 에너지가 후배 밴드에게 영감을 준 영국 인디 선배 밴드다.",
+          "kind": "shared-scene",
+          "strength": 1,
+          "note": "2022년 1월 IDLES의 브릭스턴 공연 서포트를 Wet Leg이 맡았다.",
+          "source": {
+            "label": "Triumphant: Idles, at the O2 Brixton Academy, reviewed",
+            "url": "https://spectator.com/article/triumphant-idles-at-the-o2-brixton-academy-reviewed/",
+            "publisher": "The Spectator",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         }
       ],
       "sources": [
@@ -98567,12 +99983,19 @@
       "relations": [
         {
           "targetBandId": "deftones",
-          "kind": "influenced-by",
+          "kind": "sounds-like",
           "strength": 2,
-          "note": "몽환적인 분위기와 헤비 사운드를 결합하는 방식에서 데프톤즈의 영향이 평단에서 자주 지적된다.",
+          "note": "몽환적인 분위기와 헤비 사운드를 섞는 방식 때문에 평론가들이 Deftones를 Sleep Token의 영향 후보로 거론한다.",
+          "source": {
+            "label": "Sleep Token — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sleep_Token",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25"
         },
         {
           "targetBandId": "architects",
@@ -99096,19 +100519,33 @@
           "targetBandId": "bring-me-the-horizon",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "노아 세바스찬이 브링 미 더 호라이즌을 창작 태도의 원천으로 꼽았고, 투어와 무대 합동 공연도 함께했다.",
+          "note": "Bad Omens가 영향으로 Bring Me the Horizon을 꼽았고, 초기작은 Sempiternal(2013)과 자주 비교됐다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Omens — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Omens",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         },
         {
           "targetBandId": "deftones",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "노아 세바스찬이 가장 좋아하는 밴드 중 하나로 데프톤즈를 꼽았다.",
+          "note": "Bad Omens가 꼽은 영향 목록에 Deftones가 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-10-15T09:28:01.806Z"
+          "reviewedAt": "2026-12-25",
+          "source": {
+            "label": "Bad Omens — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Omens",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-25",
+            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
+          }
         }
       ],
       "sources": [
