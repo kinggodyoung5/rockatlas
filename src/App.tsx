@@ -78,6 +78,11 @@ function getBandIdFromHash() {
   return decodeURIComponent(match[1])
 }
 
+/** 페이지 전환은 즉시 맨 위로. 부드러운 스크롤(html의 scroll-behavior)은 상세를 불러오는 동안 높이가 바뀌면 끊겨 새 페이지 중간이 잠깐 보인다. */
+function jumpToTop() {
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+}
+
 function ExplorerApp() {
   const [route, setRoute] = useState<ExplorerRoute>(() => parseExplorerRoute())
   const routeRef = useRef(route)
@@ -167,12 +172,7 @@ function ExplorerApp() {
       const restoredJourney = decodeJourney(typeof event.state?.hitchJourney === 'string' ? event.state.hitchJourney : '')
       if (nextBandId && restoredJourney.length) restoreJourney(restoredJourney)
       const savedScrollY = typeof event.state?.rockAtlasScrollY === 'number' ? event.state.rockAtlasScrollY : 0
-      const restoreScroll = () => {
-        const previousBehavior = document.documentElement.style.scrollBehavior
-        document.documentElement.style.scrollBehavior = 'auto'
-        window.scrollTo(0, savedScrollY)
-        document.documentElement.style.scrollBehavior = previousBehavior
-      }
+      const restoreScroll = () => window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' })
       window.requestAnimationFrame(() => window.requestAnimationFrame(restoreScroll))
       window.setTimeout(restoreScroll, 180)
     }
@@ -214,7 +214,7 @@ function ExplorerApp() {
     setRoute(next)
     setSelectedBandId(null)
     setSelectedBand(null)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    jumpToTop()
   }, [])
 
   const goHome = useCallback(() => updateRoute(defaultRoute()), [updateRoute])
@@ -242,7 +242,7 @@ function ExplorerApp() {
     window.history.pushState({ rockAtlasNavigation: true, rockAtlasScrollY: 0, bandId: band.id, hitchJourney: encodeJourney(nextJourney) }, '', `${window.location.pathname}${window.location.search}#band=${encodeURIComponent(band.id)}`)
     setSelectedBandId(band.id)
     setSelectedBand(band)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    jumpToTop()
   }, [])
 
   const openBand = useCallback((band: Band, listIds?: string[]) => {
@@ -288,7 +288,7 @@ function ExplorerApp() {
     window.history.replaceState({}, '', `${window.location.pathname}${window.location.search}`)
     setSelectedBandId(null)
     setSelectedBand(null)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    jumpToTop()
   }, [])
 
   const surpriseMe = () => openBand(bands[Math.floor(Math.random() * bands.length)])
@@ -440,7 +440,7 @@ function ExplorerApp() {
   </>
   return (
     <div className={appClassName} style={themeStyle}>
-      {fontFaceRule && <style>{fontFaceRule}</style>}<a className="skip-link" href="#top">본문으로 건너뛰기</a>
+      {fontFaceRule && <style>{fontFaceRule}</style>}<a className="skip-link" href="#top" onClick={(event) => { event.preventDefault(); const main = document.querySelector<HTMLElement>('main'); main?.focus(); main?.scrollIntoView() }}>본문으로 건너뛰기</a>
       <header className="site-header shell"><a className="site-banner-link" href="./" onClick={(event) => { event.preventDefault(); goHome() }} aria-label="Rock Atlas 홈">{siteBanner(siteContent.headerTagline, siteContent.brandSuffix)}</a><nav id="main-navigation" className="main-nav" aria-label="주요 메뉴">{navLink('home', '장르', goHome)}{navLink('bands', '모든 밴드', goBands)}{navLink('moods', '느낌으로 찾기', goMoods)}{navLink('profile', '내 취향', goProfile)}<button onClick={() => { surpriseMe(); setMobileMenu(false) }}><Shuffle size={15} /> 랜덤 탐험</button>{siteContent.suggestionLinkUrl && <a className="suggestion-link" href={siteContent.suggestionLinkUrl} target="_blank" rel="noreferrer" onClick={() => setMobileMenu(false)}><MessageSquarePlus size={15} /> {siteContent.suggestionButtonLabel}</a>}{studioAvailable && <a href="?studio=1">Studio</a>}</nav><nav id="mobile-quick-nav" className={mobileMenu ? 'mobile-quick-nav is-open' : 'mobile-quick-nav'} aria-label="모바일 메뉴">{navLink('bands', '이름으로 검색', goBandsSearch)}{navLink('bands', '모든 밴드 보기', goBands)}{navLink('moods', '느낌으로 찾기', goMoods)}{navLink('profile', '내 취향', goProfile)}</nav><button className="header-search-button" onClick={() => setSearchOpen(true)} aria-label="검색 (/ 또는 Ctrl+K)" title="검색 (/ 또는 Ctrl+K)"><Search size={18} /></button><button className="menu-button" onClick={() => setMobileMenu(!mobileMenu)} aria-label={mobileMenu ? '메뉴 닫기' : '메뉴 열기'} aria-expanded={mobileMenu} aria-controls="mobile-quick-nav">{mobileMenu ? <X /> : <Menu />}</button></header>
       {content}
       {searchOverlay}

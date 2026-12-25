@@ -53,6 +53,13 @@ function memberLine(member: Member) {
   return [member.role, member.activeYears, member.deceased ? `${member.deceased}년 별세` : ''].filter(Boolean).join(' · ')
 }
 
+/** 구역 바로가기: 기본 앵커 이동은 주소를 #crew 등으로 바꿔 밴드 페이지가 닫히므로 막고 직접 스크롤한다. */
+function jumpToSection(event: React.MouseEvent<HTMLElement>) {
+  const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]')
+  if (!link) return
+  event.preventDefault()
+  document.getElementById(link.hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
 const sourceLinkOrder = ['Wikipedia', 'MusicBrainz', 'Wikidata'] as const
 const formatReviewDate = (value?: string) => value && /^\d{4}-\d{2}-\d{2}/.test(value) ? value.slice(0, 10).replace(/-/g, '.') : undefined
 const albumTypeLabels = { studio: '정규 음반', ep: 'EP', live: '라이브 음반', compilation: '편집 음반' } as const
@@ -129,14 +136,15 @@ export function BandDetail({
     return () => window.removeEventListener('keydown', onKey)
   }, [nextBand, onNavigate, prevBand])
   useEffect(() => {
-    if (!focusTrackId) return
+    // 상세를 불러오는 동안에는 곡 목록이 없으므로, 다 불러온 뒤 다시 찾는다.
+    if (!focusTrackId || loading) return
     const row = document.getElementById(`track-${focusTrackId}`)
     if (!row) return
     row.scrollIntoView({ behavior: 'smooth', block: 'center' })
     row.classList.add('is-focused')
     const timer = window.setTimeout(() => row.classList.remove('is-focused'), 2400)
     return () => window.clearTimeout(timer)
-  }, [band.id, focusTrackId])
+  }, [band.id, focusTrackId, loading])
   const taxonomyGenre = band.taxonomyV2 ? taxonomyGenreById[band.taxonomyV2.primaryGenreId] : undefined
   const genreColor = taxonomyGenre?.color ?? '#e86335'
   const taxonomySubgenres = band.taxonomyV2.subgenreIds.map((id) => taxonomySubgenreById[id]?.name ?? id)
@@ -171,7 +179,7 @@ export function BandDetail({
   const youtubeChannel = band.sources.find((source) => source.publisher === 'YouTube' && source.official)
 
   return (
-    <main className="detail-page" style={{ '--genre-color': genreColor } as React.CSSProperties}>
+    <main className="detail-page" tabIndex={-1} style={{ '--genre-color': genreColor } as React.CSSProperties}>
       <div className="detail-topbar shell">
         <button className="back-button" onClick={onBack}><ArrowLeft size={17} /> 이전 페이지</button>
         <span>ROCK ATLAS / {(taxonomyGenre?.englishName ?? '').toUpperCase()}</span>
@@ -190,9 +198,10 @@ export function BandDetail({
         </div>
         <div className="detail-portrait">
           <BandImage band={band} eager />
-          <a href={imageCredit.sourceUrl} target="_blank" rel="noreferrer" className="image-credit" title={imageCredit.creator ? `${imageCredit.creator} · ${imageCredit.license}` : undefined}>
+          {/* 목록 색인의 밴드에는 사진 권리 검수 정보가 없어, 상세를 불러오기 전에는 "검토 필요"로 잘못 보인다. */}
+          {!loading && <a href={imageCredit.sourceUrl} target="_blank" rel="noreferrer" className="image-credit" title={imageCredit.creator ? `${imageCredit.creator} · ${imageCredit.license}` : undefined}>
             {imageCredit.reviewStatus === 'verified' ? `사진: ${imageCredit.creator} · ${imageCredit.license}` : '사진 출처 · 라이선스 검토 필요'} <ExternalLink size={12} />
-          </a>
+          </a>}
         </div>
         <div className="detail-intro">
           <button className={`favorite-button detail-favorite ${isFavorite ? 'is-active' : ''}`} onClick={() => onToggleFavorite(band.id)} aria-pressed={isFavorite}>
@@ -213,7 +222,8 @@ export function BandDetail({
       </section>
 
       {loading ? <div className="detail-loading shell" aria-live="polite">밴드 항해 기록을 불러오는 중입니다…</div> : <>
-      <nav className="detail-section-nav shell" aria-label="이 페이지의 구역">
+      {/* 주소의 #band=… 를 바꾸면 앱이 밴드 페이지를 닫으므로, 해시를 건드리지 않고 구역으로만 스크롤한다. */}
+      <nav className="detail-section-nav shell" aria-label="이 페이지의 구역" onClick={jumpToSection}>
         <a href="#sound">소리</a><a href="#footprint">발자취</a><a href="#crew">사람들</a><a href="#hitchhiking">히치하이킹</a><a href="#connections">이어진 밴드</a>
       </nav>
 
