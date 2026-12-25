@@ -13,12 +13,14 @@
 - 남은 확인거리: 출처는 있지만 근거가 커버곡 중심인 영향 관계 — Metallica ← Thin Lizzy, Echo & the Bunnymen ← The Doors, Trivium ← Iron Maiden, Bauhaus ← David Bowie, Europe ← Thin Lizzy. 밴드가 직접 영향을 말한 문장을 찾아 보강하거나 낮춘다.
 - 다시 뽑기: `node -e "const c=require('./src/data/catalog.json');for(const b of c.bands)for(const r of b.relations)if(r.kind.startsWith('influenc')&&!r.source?.url)console.log(b.id,r.kind,r.targetBandId)"`
 
-## 2. 미검수 관계 (341건)
+## 2. 미검수 관계 — 2026-12-25 검수 완료
 
-- `reviewStatus: 'draft'`인 관계. 문장을 확인하고 사실이면 `reviewed`로 바꾼다. 틀린 문장은 고치거나 삭제.
-- 양방향 관계는 짝도 함께 본다(`npm run audit:relations`로 역방향 확인).
+- `draft` 247건(157쌍: 같은 장면 101, 닮은 소리 56)을 한 쌍씩 확인해 모두 `reviewed`로 바꿨다. 남은 `draft` 0건.
+- 고친 것: 자동 생성 문구("공통 요소: …") 15쌍을 사운드 설명으로 다시 씀, 한쪽이 잘린 설명 6쌍을 반대쪽 전체 문장·출처로 맞춤, 양쪽이 서로 다른 설명 정리(예: Bowie–Queen은 "Under Pressure" 협업으로 통일).
+- 종류 변경: Suede–Oasis `sounds-like` → `shared-scene`(설명이 장면 서술), Rush–The Police `shared-scene` → `sounds-like`.
+- 이번에는 `member-link`로 바꾸지 않았다. 4번 항목(멤버를 언급하는 `shared-scene` 고르기)에 남김.
 
-## 3. 15자 미만 관계 설명 (31건)
+## 3. 15자 미만 관계 설명 (29건)
 
 - `validate:data` 경고에 나온다. 근거가 드러나는 한 문장으로 다시 쓴다.
 - 예: "헤비 리프의 원형" → "토니 아이오미의 다운튜닝 리프가 초기 스래시 리프 작법의 출발점이 됐다."

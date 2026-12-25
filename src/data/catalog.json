@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T02:54:02.483Z",
+  "updatedAt": "2026-12-25T04:14:20.266Z",
   "bands": [
     {
       "id": "wintersun",
@@ -888,8 +888,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "기타리스트 Ahrue Luster는 Machine Head 활동 후 Ill Niño에 합류해 2003년부터 2019년까지 연주했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "ill-nino"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "ill-nino",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -5371,8 +5373,10 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 말 록 음악과 인디 댄스 문화의 결합을 함께 이끈 대표적 동시대 밴드다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "the-stone-roses"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "the-stone-roses",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "jesus-and-mary-chain",
@@ -6531,9 +6535,17 @@
           "targetBandId": "architects",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "Architects의 Sam Carter는 Bring Me the Horizon의 'The Sadness Will Never End'",
-          "reviewStatus": "draft",
-          "mirroredFrom": "architects"
+          "note": "Architects의 Sam Carter는 Bring Me the Horizon의 'The Sadness Will Never End'(2008)에 게스트 보컬로 참여했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "architects",
+          "source": {
+            "label": "Architects — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Architects_(British_band)",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -9336,8 +9348,10 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "힙합 랩 음악 요소와 헤비니스 하드 록 리프를 결합하는 사운드 구성을 공유한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "papa-roach"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "papa-roach",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "korn",
@@ -9614,16 +9628,20 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "몽환적인 분위기와 감성적인 드림 팝 사운드의 질감을 공유한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "mazzy-star"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "mazzy-star",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-xx",
           "kind": "sounds-like",
           "strength": 3,
           "note": "절제된 템포와 공간감을 살린 몽환적인 팝/인디 사운드 질감을 공유한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "the-xx"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "the-xx",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cigarettes-after-sex",
@@ -9948,8 +9966,10 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "시각적이고 파격적인 쇼맨십과 글램 록에 기반을 둔 캐치한 하드 록 사운드를 공유한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "kiss"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "kiss",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mo-tley-cru-e",
@@ -10284,7 +10304,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 정통 스래시 메탈의 틀을 깨고 묵직한 그루브 메탈 스타일을 구축하며 헤비 메탈 신의 변화를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "slipknot",
@@ -11103,14 +11125,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "80년대 팝적인 멜로디 감각과 세련된 보컬 하모니를 결합한 하드 록 사운드의 스타일을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "iron-maiden",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반 브리티시 헤비 메탈 부흥기(NWOBHM)에서 함께 출발하며 글로벌 대중화를 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "boston",
@@ -11133,8 +11159,10 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 라디오 프렌들리한 하드 록과 아레나 메탈의 전성기를 함께 이끌며 대중적 성과를 거두었다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "scorpions"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "scorpions",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dio",
@@ -11536,7 +11564,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "절제된 템포와 공간감을 살린 몽환적인 팝/인디 사운드 질감을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-cure",
@@ -11787,14 +11817,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "트래비스 바커의 프로듀싱을 바탕으로 2000년대 에너제틱한 팝 펑크 사운드의 구조와 캐치한 멜로디를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "yungblud",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "2020년대 메인스트림 팝 펑크 및 이모 록 리바이벌 붐을 일으키며 협업과 행보를 함께했다.",
-          "reviewStatus": "draft"
+          "note": "2020년대 팝 펑크 부흥기에 함께 활동했고, 2019년 싱글 \"I Think I'm Okay\"를 함께 냈다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -12453,14 +12487,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "유쾌한 파티 분위기와 포크 멜로디를 결합한 헤비 메탈 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "turisas",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 후반 유럽 포크/파워 메탈 페스티벌 씬에서 컨셉추얼한 메탈 음악으로 활약한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -12775,7 +12813,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초반 영국 크리에이션 레코드를 중심으로 슈게이징 씬의 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cigarettes-after-sex",
@@ -13079,21 +13119,27 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "핀란드를 기반으로 포크 음악 요소와 익스트림 메탈을 유기적으로 결합하며 씬의 성장을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "korpiklaani",
           "kind": "sounds-like",
           "strength": 3,
           "note": "아코디언과 바이올린 등 전통 악기를 앞세워 경쾌하면서도 강렬한 포크 메탈 사운드를 구성한 점을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "alestorm",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 후반 유럽 포크/파워 메탈 페스티벌 씬에서 컨셉추얼한 메탈 음악으로 활약한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -13692,7 +13738,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "몽환적인 분위기와 감성적인 드림 팝 사운드의 질감을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cigarettes-after-sex",
@@ -13967,14 +14015,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 뉴욕을 중심으로 포스트 펑크 리바이벌 붐을 일으킨 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "joy-division",
           "kind": "sounds-like",
           "strength": 3,
           "note": "특유의 차갑고 어두운 고딕 포스트 펑크 질감과 낮은 보컬 톤에서 강한 유사성을 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "yeah-yeah-yeahs",
@@ -14303,7 +14355,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "다채로운 악기 구성과 아방가르드하면서도 캐치한 인디 록/아트 록의 감성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "florence-the-machine",
@@ -14604,14 +14658,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 영국 인디 및 포스트 펑크 씬에서 특유의 어둡고 감성적인 분위기를 형성하며 대중성을 확보했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "r-e-m",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "찰랑거리는 기타 사운드와 문학적인 가사를 바탕으로 1980년대 얼터너티브 록의 부흥을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "note": "1980년대 찰랑거리는 쟁글 기타와 문학적인 가사로 얼터너티브 록의 바탕을 닦은 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-cranberries",
@@ -14898,14 +14956,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반 브리티시 헤비 메탈의 부흥을 함께 주도하며 현대적 메탈 사운드의 틀을 세웠다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "metallica",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "속도감 있는 베이스·기타 폭주 리프와 공격적인 보컬 톤에서 스래시 메탈 형성에 직접적인 영향을 주고받은 사운드적 유사성이 드러난다.",
-          "reviewStatus": "draft"
+          "note": "질주하는 템포, 거친 베이스·기타 리프와 공격적인 보컬이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "king-gizzard-the-lizard-wizard",
@@ -14928,16 +14990,20 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Saxon은 초기 활동기에 Motörhead의 공연을 지원했으며, 두 팀은 영국 헤비메탈 공연 신에서 긴 인연을 맺었다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "saxon"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "saxon",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "venom",
           "kind": "sounds-like",
           "strength": 2,
           "note": "거친 보컬·왜곡된 베이스·빠른 로큰롤 리듬이라는 공통점이 있다. Venom은 이를 더 음산하고 과격한 방향으로 확장한 음악적 비교 대상이다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "venom"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "venom",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "king-diamond",
@@ -15464,7 +15530,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 메인스트림 팝 펑크 씬의 전성기를 함께 이끌며 대중적 입지를 다졌다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sum-41",
@@ -15780,15 +15848,19 @@
           "targetBandId": "green-day",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 중반 캘리포니아 주 신을 기반으로 팝 펑크 장르의 글로벌 주류화를 이끈 대표적인 밴드로 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "note": "1990년대 중반 캘리포니아 펑크 록을 주류로 끌어올린 동시대 밴드다. 1994년 Smash와 Dookie가 함께 크게 성공했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "blink-182",
           "kind": "sounds-like",
           "strength": 3,
           "note": "빠른 질주감과 캐치한 멜로디, 위트 있는 가사 구성의 스케이트 팝 펑크 사운드 특징을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "bad-religion",
@@ -16184,14 +16256,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "1970~80년대 정통 헤비 메탈/하드 록의 날카로운 트윈 기타 리프와 하이톤 보컬 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "def-leppard",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 라디오 프렌들리한 하드 록과 아레나 메탈의 전성기를 함께 이끌며 대중적 성과를 거두었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "accept",
@@ -16676,8 +16752,10 @@
           "targetBandId": "the-velvet-underground",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1960년대 미국 아방가르드 및 사이케델릭 씬에서 어두운 예술성과 어두운 시적 감성을 제시한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "note": "1960년대 후반 미국 록에 어둡고 시적인 감성을 들여온 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "steppenwolf",
@@ -17011,14 +17089,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1960년대 브리티시 인베이전과 모드 문화를 함께 이끌며 영국적 정체성을 음악에 녹여냈다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-beatles",
           "kind": "sounds-like",
           "strength": 3,
           "note": "1960년대 영국 특유의 멜로디컬한 팝 록 감성과 유쾌한 음악적 위트를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -17514,7 +17596,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "남부 블루스 및 컨트리 감성을 현대적 록 사운드로 풀어내며 대중적 성과를 거둔 행보를 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "nickelback",
@@ -17853,8 +17937,10 @@
           "targetBandId": "nightwish",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "오케스트라 편곡과 클래식 스타일 여성 보컬을 메인으로 내세운 심포닉 메탈 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "note": "오케스트라·합창 편곡과 클래식 창법의 여성 보컬을 앞세운 심포닉 메탈 구성이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "within-temptation",
@@ -18221,7 +18307,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "화려한 멜로딕 기타 솔로와 익스트림한 그로울링 보컬이 결합된 사운드 구조에서 유사성을 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "in-flames",
@@ -18237,8 +18325,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Jinjer는 Arch Enemy의 Will to Power 유럽 투어에 지원 밴드로 참여하며 국제적인 공연 활동을 넓혔다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "jinjer"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "jinjer",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "amon-amarth",
@@ -18667,8 +18757,10 @@
           "targetBandId": "epica",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "웅장한 합창단·오케스트라 편곡과 강렬한 심포닉 메탈 사운드 구조를 공유한다.",
-          "reviewStatus": "draft"
+          "note": "오케스트라·합창 편곡과 클래식 창법의 여성 보컬을 앞세운 심포닉 메탈 구성이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "evanescence",
@@ -19513,14 +19605,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 후반 포스트 록 붐을 일으키며 보컬 없는 대곡 위주의 서사적 악기 연주를 정립한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sigur-ros",
           "kind": "sounds-like",
           "strength": 3,
           "note": "현악기 악상과 노이즈가 고조되며 극적인 사운드스케이프를 형성하는 장대성에서 상통한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -19824,14 +19920,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 후반과 2000년대 포스트 록 씬의 부흥을 이끌며 서사적인 시네마틱 록 사운드를 구축한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "godspeed-you-black-emperor",
           "kind": "sounds-like",
           "strength": 3,
           "note": "현악기 악상과 노이즈가 고조되며 극적인 사운드스케이프를 형성하는 장대성에서 상통한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "explosions-in-the-sky",
@@ -20175,7 +20275,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 가라지 록 리바이벌과 인디 록 씬의 부흥을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-black-keys",
@@ -20473,22 +20575,28 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "화려한 베이스 연주와 정교한 타임 시그니처를 중심으로 프로그레시브 록 사운드를 구성한 점이 유사하다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dream-theater",
           "kind": "shared-scene",
           "strength": 3,
           "note": "복잡한 기교와 테크니컬한 연주력을 바탕으로 하드 록과 프로그레시브 음악의 대중화를 이끈 궤적을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-police",
-          "kind": "shared-scene",
+          "kind": "sounds-like",
           "strength": 3,
-          "note": "3인조 트리오 구성에서 정교한 테크닉과 뉴 웨이브 요소를 접목하는 시도를 공유했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "the-police"
+          "note": "3인조 편성에 1980년대 초 뉴웨이브·레게 리듬을 들여온 연주가 닮았다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "the-police",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cream",
@@ -20990,14 +21098,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 메인스트림 록 씬을 함께 이끌었으며 데이브 그롤과의 드럼 세션 협업 등 긴밀한 관계를 맺어왔다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "arctic-monkeys",
           "kind": "sounds-like",
           "strength": 3,
           "note": "조시 호미의 프로듀싱을 거치며 육중한 기타 리프와 정교한 리듬 섹션이 강조된 록 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "royal-blood",
@@ -21020,8 +21132,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Screaming Trees의 보컬 Mark Lanegan은 이후 Queens of the Stone Age의 여러 음반과 공연에 참여했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "screaming-trees"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "screaming-trees",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "a-perfect-circle",
@@ -21379,7 +21493,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "LA 최고 수준의 스튜디오 세션 연주자들이 중심이 되어 치밀하고 완성도 높은 스튜디오 음악을 선보인 궤적을 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "journey",
@@ -21797,8 +21913,10 @@
           "targetBandId": "boston",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1970년대 후반 미국 라디오와 아레나 공연장을 점령하며 라디오 프렌들리한 록 시대를 이끈 행보를 함께한다.",
-          "reviewStatus": "draft"
+          "note": "1970년대 후반~1980년대 미국 라디오와 아레나 공연장을 휩쓴 아레나 록의 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "foreigner",
@@ -22571,14 +22689,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 미국 아레나 록과 하드 록 황금기를 함께 이끌며 폭발적인 동시대를 누렸다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "alice-cooper",
           "kind": "sounds-like",
           "strength": 3,
           "note": "시각적이고 파격적인 쇼맨십과 글램 록에 기반을 둔 캐치한 하드 록 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -23073,9 +23195,11 @@
           "targetBandId": "noel-gallagher-s-high-flying-birds",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "오아시스에서 갈라져 나와 형은 하이플라잉버즈로, 동생은 비디아이로.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "noel-gallagher-s-high-flying-birds"
+          "note": "2009년 Oasis 해체 후 리암 갤러거는 Beady Eye를, 노엘 갤러거는 High Flying Birds를 만들었다. Gem Archer는 이후 두 밴드에서 모두 연주했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "noel-gallagher-s-high-flying-birds",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ride",
@@ -23341,14 +23465,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 대학 라디오 및 포스트펑크/인디 씬에서 출발해 세계적인 메이저 록 밴드로 성장한 궤적을 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-smiths",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "1980년대 아르페지오 쟁글 기타 선율과 독특한 인디 팝 정서를 공유한다.",
-          "reviewStatus": "draft"
+          "note": "1980년대 찰랑거리는 쟁글 기타와 문학적인 가사로 얼터너티브 록의 바탕을 닦은 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-national",
@@ -23828,8 +23956,10 @@
           "targetBandId": "queen",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1980년대 록 씬을 함께 이끌며 대형 히트 싱글 'Under Pressure'를 협업 제작했다.",
-          "reviewStatus": "draft"
+          "note": "1981년 싱글 \"Under Pressure\"를 함께 만들어 영국 차트 1위에 올렸다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "nine-inch-nails",
@@ -24497,8 +24627,10 @@
           "targetBandId": "the-doors",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1960년대 미국 아방가르드 및 사이케델릭 씬에서 어두운 예술성과 어두운 시적 감성을 제시한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "note": "1960년대 후반 미국 록에 어둡고 시적인 감성을 들여온 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -24769,8 +24901,10 @@
           "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "프론트맨 마일스 케네디가 메인 보컬리스트로 병행 활동하는 프로젝트 하드 록 밴드다.",
-          "reviewStatus": "draft"
+          "note": "보컬 마일스 케네디가 두 밴드에서 프론트맨으로 병행 활동한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "volbeat",
@@ -25159,7 +25293,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반과 80년대 미국 하드 록 씬의 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "chickenfoot",
@@ -25834,7 +25970,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 말 록 음악과 인디 댄스 문화의 결합을 함께 이끈 대표적 동시대 밴드다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -26094,14 +26232,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "스피디한 에픽 포크 메탈 리듬과 캐치한 멜로디성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "korpiklaani",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "에픽 포크 메탈 씬을 이끄는 콤비네이션. 유럽 메탈 페스티벌의 단골 헤드라인업이다.",
-          "reviewStatus": "draft"
+          "note": "경쾌한 포크 선율과 술자리 같은 분위기를 메탈에 얹는 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -26413,8 +26555,10 @@
           "targetBandId": "journey",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1970년대 후반과 1980년대 미국 아레나 록과 메인스트림 팝 록 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "note": "1970년대 후반~1980년대 미국 라디오와 아레나 공연장을 휩쓴 아레나 록의 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "def-leppard",
@@ -26716,8 +26860,10 @@
           "targetBandId": "red-hot-chili-peppers",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "드러머 채드 스미스가 이 밴드와 병행하여 활동하는 슈퍼그룹 프로젝트 밴드다.",
-          "reviewStatus": "draft"
+          "note": "드러머 채드 스미스가 Red Hot Chili Peppers 활동과 병행해 Chickenfoot에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "deep-purple",
@@ -27228,15 +27374,19 @@
           "targetBandId": "guns-n-roses",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "리더이자 기타리스트 슬래시가 2016년 건스 앤 로지스 재결합에 합류해 병행 활동하는 하드 록 밴드다.",
-          "reviewStatus": "draft"
+          "note": "기타리스트 슬래시가 2016년 Guns N' Roses에 복귀한 뒤에도 이 밴드 활동을 병행한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "alter-bridge",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "보컬이자 기타리스트 마일스 케네디가 이 밴드와 병행하여 프론트맨으로 활동하는 하드 록 밴드다.",
-          "reviewStatus": "draft"
+          "note": "보컬 마일스 케네디가 두 밴드에서 프론트맨으로 병행 활동한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dirty-honey",
@@ -27545,8 +27695,10 @@
           "targetBandId": "beady-eye",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "오아시스 해체 후 동생 리암 갤러거가 결성했던 밴드로 동시대 영국 록 신을 나눠 이끌었다.",
-          "reviewStatus": "draft"
+          "note": "2009년 Oasis 해체 후 리암 갤러거는 Beady Eye를, 노엘 갤러거는 High Flying Birds를 만들었다. Gem Archer는 이후 두 밴드에서 모두 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -28195,8 +28347,10 @@
           "targetBandId": "machine-gun-kelly",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "2020년대 팝 펑크 음악 및 모던 얼터너티브 씬의 부흥을 함께 이끌며 긴밀히 협업했다.",
-          "reviewStatus": "draft"
+          "note": "2020년대 팝 펑크 부흥기에 함께 활동했고, 2019년 싱글 \"I Think I'm Okay\"를 함께 냈다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -28443,15 +28597,19 @@
           "targetBandId": "the-clash",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1970년대 후반 영국 펑크/포스트 펑크 씬에서 레게 리듬을 록에 접목하는 경향을 함께 주도했다.",
-          "reviewStatus": "draft"
+          "note": "1970년대 후반 영국 펑크·포스트펑크 신에서 레게 리듬을 록에 접목한 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "rush",
-          "kind": "shared-scene",
+          "kind": "sounds-like",
           "strength": 3,
-          "note": "3인조 트리오 구성에서 정교한 테크닉과 뉴 웨이브 요소를 접목하는 시도를 공유했다.",
-          "reviewStatus": "draft"
+          "note": "3인조 편성에 1980년대 초 뉴웨이브·레게 리듬을 들여온 연주가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sting",
@@ -28749,14 +28907,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 누메탈 장르의 대중적 전성기를 이끌며 씬을 공유했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "limp-bizkit",
           "kind": "sounds-like",
           "strength": 3,
           "note": "힙합 랩 음악 요소와 헤비니스 하드 록 리프를 결합하는 사운드 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "faith-no-more",
@@ -29107,7 +29269,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 말과 1980년대 초 영국 포스트 펑크 및 고딕 록 운동의 성장을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-velvet-underground",
@@ -29145,7 +29309,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "특유의 차갑고 어두운 고딕 포스트 펑크 질감과 낮은 보컬 톤에서 강한 유사성을 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "echo-and-the-bunnymen",
@@ -29380,7 +29546,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2010년대 후반 미국 인디 팝 및 팝 록 씬에서 세련된 감성으로 함께 입지를 다졌다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "foster-the-people",
@@ -29640,7 +29808,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 팝 록 멜로디와 그루비한 댄서블 프로덕션 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "rascal-flatts",
@@ -30209,7 +30379,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "거친 헤비니스 기타 사운드와 몽환적인 드림 팝 질감을 자유롭게 혼합하는 면모를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -30472,7 +30644,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초 영국 레이블 Creation Records에서 슈게이징 신을 함께 개척하고 발전시켰다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "oasis",
@@ -30855,14 +31029,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 중반 얼터너티브 메탈 및 누메탈 씬의 흥행을 함께 끌어올린 동시대 선구자다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "turnstile",
           "kind": "sounds-like",
           "strength": 3,
           "note": "거친 헤비니스 기타 사운드와 몽환적인 드림 팝 질감을 자유롭게 혼합하는 면모를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "faith-no-more",
@@ -30917,8 +31095,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Incubus와 Deftones는 2015년 북미 공동 헤드라이너 투어를 진행했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "incubus"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "incubus",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -31526,7 +31706,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 개러지 록 리바이벌 신을 함께 이끌며 전 세계적인 주목을 받았다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "lynyrd-skynyrd",
@@ -32306,14 +32488,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 영국 차트에서 피아노 및 팝 록을 기반으로 서정적인 인기를 끈 동시대 밴드다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "maroon-5",
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 팝 록 멜로디와 대중적인 훅 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -32644,14 +32830,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 메탈 신의 대중적 전성기를 이끌며 묵직한 현대 메탈 사운드의 기반을 마련했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sepultura",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 정통 스래시 메탈의 틀을 깨고 묵직한 그루브 메탈 스타일을 구축하며 헤비 메탈 신의 변화를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "lamb-of-god",
@@ -33101,7 +33291,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 이모 팝 및 팝 펑크의 대중적 전성기를 이끈 대표적 동시대 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-used",
@@ -33393,14 +33585,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 헤비메탈과 얼터너티브 록 신의 대중적 부흥을 함께 주도했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "rage-against-the-machine",
           "kind": "sounds-like",
           "strength": 3,
           "note": "사회적·정치적 메시지를 담은 가사와 강렬하고 공격적인 하드코어 록 에너지를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dead-kennedys",
@@ -33744,23 +33940,29 @@
           "targetBandId": "equilibrium",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "에픽 포크 메탈 씬을 이끄는 콤비네이션. 유럽 메탈 페스티벌의 단골 헤드라인업이다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "equilibrium"
+          "note": "경쾌한 포크 선율과 술자리 같은 분위기를 메탈에 얹는 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "equilibrium",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "alestorm",
           "kind": "sounds-like",
           "strength": 3,
           "note": "유쾌한 파티 분위기와 포크 멜로디를 결합한 헤비 메탈 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "turisas",
           "kind": "sounds-like",
           "strength": 3,
           "note": "아코디언과 바이올린 등 전통 악기를 앞세워 경쾌하면서도 강렬한 포크 메탈 사운드를 구성한 점을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -34147,7 +34349,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 영국 브릿팝 및 얼터너티브 록 부흥을 함께 주도한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "guns-n-roses",
@@ -34552,14 +34756,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "80년대 스타일의 감각적인 신스 팝 사운드와 리드미컬한 인디 팝 멜로디 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "twin-xl",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2010년대 후반 미국 인디 팝 및 팝 록 씬에서 세련된 감성으로 함께 입지를 다졌다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -36836,14 +37044,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 감성적인 포스트 브릿팝과 피아노 기반 인디 록 신을 함께 형성한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "keane",
           "kind": "sounds-like",
           "strength": 3,
           "note": "서정적인 피아노 멜로디와 호소력 짙은 멜랑콜리한 보컬 중심의 곡 구조를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "travis",
@@ -37868,7 +38080,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 가라지 록 및 포스트 펑크 리바이블 신을 함께 이끈 대표적 동시대 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "talking-heads",
@@ -37891,7 +38105,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 영국 인디 록 및 인디 댄스 신에서 거대한 상업적 성공을 공유한 연관성이 있다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "bloc-party",
@@ -38194,7 +38410,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "80년대 스타일의 감각적인 신스 팝 사운드와 리드미컬한 인디 팝 멜로디 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "wolf-alice",
@@ -38497,8 +38715,10 @@
           "targetBandId": "the-strokes",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "2000년대 뉴욕 인디 록 신의 부흥과 감각적인 가라지 리바이블 열풍을 이끈 연관성이 있다.",
-          "reviewStatus": "draft"
+          "note": "2000년대 뉴욕 인디 록 신에서 나온 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mumford-sons",
@@ -38827,7 +39047,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 파워 팝 멜로디와 이모 팝 스타일의 정교한 기타 훅을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-cars",
@@ -39290,7 +39512,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 파워 팝 멜로디와 이모 팝 스타일의 정교한 기타 훅을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "paramore",
@@ -39625,7 +39849,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 영국 인디 록 및 가라지 록 리바이블 붐을 함께 이끌었던 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "foo-fighters",
@@ -39923,7 +40149,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중후반 팝 펑크와 에모 붐을 함께 이끌며 차트를 석권한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "bloc-party",
@@ -40571,7 +40799,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 신스 팝과 포스트 펑크 리바이블 사운드로 동시에 대중적 주목을 받은 동시대 경쟁 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "depeche-mode",
@@ -40880,35 +41110,45 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 뉴욕을 중심으로 포스트 펑크 리바이벌 붐을 일으킨 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-white-stripes",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 가라지 록 리바이벌과 인디 록 씬의 부흥을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "kings-of-leon",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 개러지 록 리바이벌 신을 함께 이끌며 전 세계적인 주목을 받았다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "franz-ferdinand",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 가라지 록 및 포스트 펑크 리바이블 신을 함께 이끈 대표적 동시대 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "vampire-weekend",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "2000년대 뉴욕 인디 록 신의 부흥과 감각적인 가라지 리바이블 열풍을 이끈 연관성이 있다.",
-          "reviewStatus": "draft"
+          "note": "2000년대 뉴욕 인디 록 신에서 나온 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "yeah-yeah-yeahs",
@@ -41764,7 +42004,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2010년대 대중적인 팝 멜로디와 웅장한 록 아레나 앤섬 사운드를 결합하여 글로벌 히트를 기록한 동시대 밴드들이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "coldplay",
@@ -42702,7 +42944,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "다채로운 악기 구성과 아방가르드하면서도 캐치한 인디 록/아트 록의 감성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "franz-ferdinand",
@@ -43031,7 +43275,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 브릿팝 전성기를 함께 이끌며 깊은 친분과 음악적 지지를 주고받은 동시대 라이벌이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-smashing-pumpkins",
@@ -44086,7 +44332,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "대중적인 팝 멜로디와 웅장한 록 사운드를 결합하여 글로벌 히트작을 만들어낸 동시대 대표 팝 록 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -44443,8 +44691,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Mudvayne은 2001년 Slipknot이 이끈 Pledge of Allegiance 투어에 참여했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "mudvayne"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "mudvayne",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sepultura",
@@ -44797,29 +45047,37 @@
           "targetBandId": "rage-against-the-machine",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 모던 / 얼터너티브 메탈, 뉴 메탈 · 얼터너티브 메탈, 강렬하고 공격적인 · 청춘과 반항",
-          "reviewStatus": "draft"
+          "note": "1990년대 중반 힙합 리듬과 낮게 조율된 헤비 리프를 결합한 공격적인 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "papa-roach",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 누메탈 장르의 대중적 전성기를 이끌며 씬을 공유했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "deftones",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 중반 얼터너티브 메탈 및 누메탈 씬의 흥행을 함께 끌어올린 동시대 선구자다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "system-of-a-down",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 헤비메탈과 얼터너티브 록 신의 대중적 부흥을 함께 주도했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "slipknot",
@@ -44851,8 +45109,10 @@
           "kind": "sounds-like",
           "strength": 2,
           "note": "낮게 조율된 기타와 반복적인 리듬이라는 뉴 메탈의 공통점이 있다. Static-X는 전자 루프와 기계적인 박자의 비중이 더 크다는 음악적 비교다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "static-x"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "static-x",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "steel-panther",
@@ -45315,22 +45575,28 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 미국 아레나 록과 하드 록 황금기를 함께 이끌며 폭발적인 동시대를 누렸다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "van-halen",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반과 80년대 미국 하드 록 씬의 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "tesla",
           "kind": "sounds-like",
           "strength": 2,
           "note": "블루스 기반 기타 리프와 거친 보컬, 라이브 합주 중심의 하드 록이라는 공통점이 있다. 직접 영향관계를 단정하지 않는 음악적 비교다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "tesla"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "tesla",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "stone-temple-pilots",
@@ -46359,22 +46625,28 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 후반 LA 록 신에서 거대한 상업적 성공을 거두며 동시대 하드 록 붐을 함께 견인했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "skid-row",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 하드 / 글램 록, 글램 메탈 · 전통 헤비메탈, 빠르고 질주하는 · 떼창하고 싶은 공연장형",
-          "reviewStatus": "draft"
+          "note": "1980년대 글램 메탈의 질주하는 리프와 따라 부르기 좋은 후렴이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ratt",
           "kind": "shared-scene",
           "strength": 2,
           "note": "1980년대 로스앤젤레스 클럽 신에서 함께 성장하며 글램 메탈의 대중화를 이끈 밴드들이다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "ratt"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "ratt",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "steel-panther",
@@ -46741,21 +47013,27 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초중반 브릿팝 운동을 이끌며 영국 음악 신을 주도한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "oasis",
-          "kind": "sounds-like",
+          "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 초중반 브릿팝 운동을 이끌며 영국 음악 신을 주도한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "note": "1990년대 초중반 브릿팝 시기 영국 록을 함께 이끈 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "manic-street-preachers",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 영국 브릿팝 및 얼터너티브 록 부흥을 함께 주도한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "pulp",
@@ -47093,21 +47371,27 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "조시 호미의 프로듀싱을 거치며 육중한 기타 리프와 정교한 리듬 섹션이 강조된 록 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "franz-ferdinand",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 영국 인디 록 및 인디 댄스 신에서 거대한 상업적 성공을 공유한 연관성이 있다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-subways",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 영국 인디 록 및 가라지 록 리바이블 붐을 함께 이끌었던 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-strokes",
@@ -47496,7 +47780,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 대학 라디오 및 포스트펑크/인디 씬에서 출발해 세계적인 메이저 록 밴드로 성장한 궤적을 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -48713,15 +48999,19 @@
           "targetBandId": "oasis",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 브릿팝 라이벌 구도를 형성하며 전 세계적인 브릿팝 붐을 이끌었다.",
-          "reviewStatus": "draft"
+          "note": "1990년대 브릿팝을 대표한 라이벌이다. 1995년 같은 날 싱글을 낸 \"Battle of Britpop\"으로 유명하다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "suede",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초중반 브릿팝 운동을 이끌며 영국 음악 신을 주도한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "pulp",
@@ -49097,14 +49387,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "유쾌하고 경쾌한 후렴구 훅과 축제 분위기의 인디 록 사운드를 공유했던 동시대 영국 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-killers",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 포스트펑크 / 고딕 / 뉴웨이브, 인디 록 · 포스트펑크 리바이벌, 밝고 신나는 · 떼창하고 싶은 공연장형",
-          "reviewStatus": "draft"
+          "note": "2000년대 중반 포스트펑크 리바이벌의 밝은 신스·기타와 떼창형 후렴이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -49655,21 +49949,27 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 신스 팝과 포스트 펑크 리바이블 사운드로 동시에 대중적 주목을 받은 동시대 경쟁 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "kaiser-chiefs",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 포스트펑크 / 고딕 / 뉴웨이브, 인디 록 · 포스트펑크 리바이벌, 밝고 신나는 · 떼창하고 싶은 공연장형",
-          "reviewStatus": "draft"
+          "note": "2000년대 중반 포스트펑크 리바이벌의 밝은 신스·기타와 떼창형 후렴이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ma-neskin",
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 훅과 화려한 아레나형 스타일의 대중적 록 사운드를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -50583,7 +50883,7 @@
           "targetBandId": "daughtry",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 얼터너티브 / 그런지, 얼터너티브 록 · 팝 록, 낭만적이고 감성적인 · 우울하고 쓸쓸한",
+          "note": "감성적인 보컬과 라디오 친화적인 발라드 중심의 2000년대 미국 팝 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -50844,7 +51144,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 미국 메인스트림 씬에서 감성적인 라디오 친화적 얼터너티브 록 유행을 이끈 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "train",
@@ -51083,7 +51385,7 @@
           "targetBandId": "two-door-cinema-club",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 인디 / 브릿팝 / 개러지, 인디 록, 밝고 신나는 · 빠르고 질주하는",
+          "note": "빠르고 밝은 기타 리프와 경쾌한 리듬의 영국·아일랜드 인디 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -51092,7 +51394,7 @@
           "targetBandId": "american-authors",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 대표·보조 장르 교차, 인디 록 · 팝 록, 떼창하고 싶은 공연장형 · 밝고 신나는",
+          "note": "밝고 신나는 리듬에 떼창하기 좋은 후렴을 얹은 인디 팝 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -51101,7 +51403,7 @@
           "targetBandId": "neon-trees",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 대표·보조 장르 교차, 인디 록 · 팝 록, 떼창하고 싶은 공연장형 · 밝고 신나는",
+          "note": "경쾌한 박자와 손뼉 치며 따라 부르기 좋은 후렴의 인디 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -51111,7 +51413,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "유쾌하고 경쾌한 후렴구 훅과 축제 분위기의 인디 록 사운드를 공유했던 동시대 영국 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "kasabian",
@@ -51826,21 +52130,27 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 영국 차트에서 피아노 및 팝 록을 기반으로 서정적인 인기를 끈 동시대 밴드다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "starsailor",
           "kind": "sounds-like",
           "strength": 3,
           "note": "서정적인 피아노 멜로디와 호소력 짙은 멜랑콜리한 보컬 중심의 곡 구조를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-fray",
           "kind": "sounds-like",
           "strength": 3,
           "note": "기타보다 피아노 리프를 중심에 두고 서정적이고 감성적인 록 사운드를 구현하는 음악적 스타일을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -52117,7 +52427,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "서정적이고 드라마틱하게 고조되는 보컬 및 멜랑콜리한 록 발라드 정서를 공유하는 동시대 영국/아일랜드 씬의 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -52849,21 +53161,27 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "트래비스 바커의 프로듀싱을 바탕으로 2000년대 에너제틱한 팝 펑크 사운드의 구조와 캐치한 멜로디를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "simple-plan",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 메인스트림 팝 펑크 씬의 전성기를 함께 이끌며 대중적 입지를 다졌다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-offspring",
           "kind": "sounds-like",
           "strength": 3,
           "note": "빠른 질주감과 캐치한 멜로디, 위트 있는 가사 구성의 스케이트 팝 펑크 사운드 특징을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "yungblud",
@@ -53179,7 +53497,7 @@
           "targetBandId": "neon-trees",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 인디 팝 · 팝 록, 희망적이고 벅찬 · 떼창하고 싶은 공연장형",
+          "note": "희망찬 분위기와 크게 터지는 후렴을 앞세운 2010년대 미국 인디 팝 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53188,7 +53506,7 @@
           "targetBandId": "maroon-5",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 팝 록, 떼창하고 싶은 공연장형 · 희망적이고 벅찬",
+          "note": "희망찬 분위기와 따라 부르기 좋은 후렴을 앞세운 팝 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53197,8 +53515,10 @@
           "targetBandId": "the-fratellis",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 대표·보조 장르 교차, 인디 록 · 팝 록, 떼창하고 싶은 공연장형 · 밝고 신나는",
-          "reviewStatus": "draft"
+          "note": "밝고 신나는 리듬에 떼창하기 좋은 후렴을 얹은 인디 팝 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ajr",
@@ -53447,7 +53767,7 @@
           "targetBandId": "nirvana",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "시애틀 그런지 신을 함께 이끈 원년 밴드",
+          "note": "1980년대 후반 시애틀 그런지 신을 함께 이끈 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53456,7 +53776,7 @@
           "targetBandId": "pearl-jam",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "시애틀 그런지 신을 공유한 동시대 밴드",
+          "note": "1990년대 초 시애틀 그런지 신을 함께 이끈 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53481,8 +53801,10 @@
           "targetBandId": "foo-fighters",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "시애틀 얼터너티브 록 신을 공유",
-          "reviewStatus": "draft"
+          "note": "1990년대 시애틀 얼터너티브 록 신을 공유한다. Foo Fighters는 1994년 시애틀에서 결성됐다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "audioslave",
@@ -53502,8 +53824,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Soundgarden의 Chris Cornell과 Matt Cameron이 Temple of the Dog의 보컬·드럼으로 참여했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "temple-of-the-dog"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "temple-of-the-dog",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -53753,7 +54077,7 @@
           "targetBandId": "metallica",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
+          "note": "Slayer·Megadeth와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53762,7 +54086,7 @@
           "targetBandId": "megadeth",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
+          "note": "Metallica·Slayer와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53771,7 +54095,7 @@
           "targetBandId": "slayer",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
+          "note": "Metallica·Megadeth와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -53781,8 +54105,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "두 팀은 1980년대 뉴욕·뉴저지의 동부 스래시 신을 대표했으며, 기타리스트 Dan Spitz가 초기 Overkill을 거쳐 Anthrax에 합류했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "overkill"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "overkill",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "nuclear-assault",
@@ -54197,7 +54523,7 @@
           "targetBandId": "pearl-jam",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "시애틀 얼터너티브 록 신을 공유",
+          "note": "1990년대 시애틀 얼터너티브 록 신을 공유한다. Foo Fighters는 1994년 시애틀에서 결성됐다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -54206,7 +54532,7 @@
           "targetBandId": "soundgarden",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "시애틀 얼터너티브 록 신을 공유",
+          "note": "1990년대 시애틀 얼터너티브 록 신을 공유한다. Foo Fighters는 1994년 시애틀에서 결성됐다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -54216,7 +54542,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 메인스트림 록 씬을 함께 이끌었으며 데이브 그롤과의 드럼 세션 협업 등 긴밀한 관계를 맺어왔다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-subways",
@@ -55059,8 +55387,10 @@
           "targetBandId": "mo-tley-cru-e",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 하드 / 글램 록, 글램 메탈 · 전통 헤비메탈, 빠르고 질주하는 · 떼창하고 싶은 공연장형",
-          "reviewStatus": "draft"
+          "note": "1980년대 글램 메탈의 질주하는 리프와 따라 부르기 좋은 후렴이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dragon-force",
@@ -55413,7 +55743,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중반 이모 팝 및 팝 펑크의 대중적 전성기를 이끈 대표적 동시대 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "jimmy-eat-world",
@@ -55436,7 +55768,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중후반 팝 펑크와 에모 붐을 함께 이끌며 차트를 석권한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -55784,14 +56118,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "핀란드를 기반으로 포크 음악 요소와 익스트림 메탈을 유기적으로 결합하며 씬의 성장을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "equilibrium",
           "kind": "sounds-like",
           "strength": 3,
           "note": "스피디한 에픽 포크 메탈 리듬과 캐치한 멜로디성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "wintersun",
@@ -56109,7 +56447,7 @@
           "targetBandId": "maroon-5",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 팝 록, 떼창하고 싶은 공연장형 · 희망적이고 벅찬",
+          "note": "춤추기 좋은 리듬과 따라 부르기 좋은 후렴을 앞세운 팝 록이 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -56118,15 +56456,19 @@
           "targetBandId": "the-fratellis",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 대표·보조 장르 교차, 인디 록 · 팝 록, 떼창하고 싶은 공연장형 · 밝고 신나는",
-          "reviewStatus": "draft"
+          "note": "경쾌한 박자와 손뼉 치며 따라 부르기 좋은 후렴의 인디 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "american-authors",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 인디 팝 · 팝 록, 희망적이고 벅찬 · 떼창하고 싶은 공연장형",
-          "reviewStatus": "draft"
+          "note": "희망찬 분위기와 크게 터지는 후렴을 앞세운 2010년대 미국 인디 팝 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -56376,7 +56718,7 @@
           "targetBandId": "linkin-park",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 모던 / 얼터너티브 메탈, 랩 메탈 · 뉴 메탈, 강렬하고 공격적인 · 떼창하고 싶은 공연장형",
+          "note": "랩 보컬과 묵직한 기타 리프를 결합한 공격적인 랩 메탈 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -56402,14 +56744,18 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "사회적·정치적 메시지를 담은 가사와 강렬하고 공격적인 하드코어 록 에너지를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "korn",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 모던 / 얼터너티브 메탈, 뉴 메탈 · 얼터너티브 메탈, 강렬하고 공격적인 · 청춘과 반항",
-          "reviewStatus": "draft"
+          "note": "1990년대 중반 힙합 리듬과 낮게 조율된 헤비 리프를 결합한 공격적인 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "audioslave",
@@ -56781,7 +57127,7 @@
           "targetBandId": "rage-against-the-machine",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 모던 / 얼터너티브 메탈, 뉴 메탈 · 랩 메탈, 강렬하고 공격적인 · 떼창하고 싶은 공연장형",
+          "note": "랩 보컬과 묵직한 기타 리프를 결합한 공격적인 랩 메탈 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -56791,8 +57137,10 @@
           "kind": "sounds-like",
           "strength": 2,
           "note": "랩과 멜로디 보컬, 저음 기타와 큰 후렴을 조합한다는 공통점이 있다. P.O.D.의 레게 리듬은 차별점이며 직접 영향관계를 뜻하지 않는다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "p-o-d"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "p-o-d",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "hoobastank",
@@ -57156,8 +57504,10 @@
           "targetBandId": "the-fray",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 얼터너티브 / 그런지, 얼터너티브 록 · 팝 록, 낭만적이고 감성적인 · 우울하고 쓸쓸한",
-          "reviewStatus": "draft"
+          "note": "감성적인 보컬과 라디오 친화적인 발라드 중심의 2000년대 미국 팝 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "static-x",
@@ -57527,8 +57877,10 @@
           "targetBandId": "chickenfoot",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "드러머 채드 스미스가 소속 밴드 활동과 병행하는 하드 록 슈퍼그룹이다.",
-          "reviewStatus": "draft"
+          "note": "드러머 채드 스미스가 Red Hot Chili Peppers 활동과 병행해 Chickenfoot에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ma-neskin",
@@ -57551,15 +57903,25 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "90년대 힙합, 펑크, 록 요소를 결합하여 메인스트림을 이끈 얼터너티브 록 동료 밴드다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "jane-s-addiction",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "Dave Navarro는 Jane's Addiction 이후 Red Hot Chili Peppers에 합류해 One Hot Minute",
-          "reviewStatus": "draft",
-          "mirroredFrom": "jane-s-addiction"
+          "note": "Dave Navarro는 Jane's Addiction 이후 Red Hot Chili Peppers에 합류해 One Hot Minute(1995)에 참여했고, Flea는 1997년 Jane's Addiction 재결합 투어에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "jane-s-addiction",
+          "source": {
+            "label": "Jane's Addiction — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -57936,7 +58298,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "1960년대 영국 특유의 멜로디컬한 팝 록 감성과 유쾌한 음악적 위트를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "noel-gallagher-s-high-flying-birds",
@@ -59085,7 +59449,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1960년대 브리티시 인베이전과 모드 문화를 함께 이끌며 영국적 정체성을 음악에 녹여냈다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "jimi-hendrix-experience",
@@ -59524,7 +59890,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 영국 하드 록 및 헤비메탈 씬을 함께 이끈 대표 주자다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-black-keys",
@@ -59956,7 +60324,7 @@
           "targetBandId": "deep-purple",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 하드 / 글램 록, 하드 록, 기타 리프와 솔로 중심 · 떼창하고 싶은 공연장형",
+          "note": "기타 리프와 솔로를 중심에 둔 1970년대 하드 록 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -60443,8 +60811,10 @@
           "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "기타리스트 슬래시가 2016년 재결합 이후에도 자신의 솔로 프로젝트를 병행하고 있다.",
-          "reviewStatus": "draft"
+          "note": "기타리스트 슬래시가 2016년 Guns N' Roses에 복귀한 뒤에도 이 밴드 활동을 병행한다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "manic-street-preachers",
@@ -60483,14 +60853,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 후반 LA 록 신에서 거대한 상업적 성공을 거두며 동시대 하드 록 붐을 함께 견인했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "skid-row",
           "kind": "sounds-like",
           "strength": 3,
           "note": "거칠고 야성적인 하드 록 사운드와 강력한 프론트맨 중심의 에너지에서 많은 공통점을 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-rolling-stones",
@@ -61322,8 +61696,10 @@
           "targetBandId": "dream-theater",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 록, 복잡하고 테크니컬 · 긴 곡에 몰입하는",
-          "reviewStatus": "draft"
+          "note": "복잡한 박자와 긴 곡 구성, 테크니컬한 연주를 앞세운 프로그레시브 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "genesis",
@@ -61753,7 +62129,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "화려한 베이스 연주와 정교한 타임 시그니처를 중심으로 프로그레시브 록 사운드를 구성한 점이 유사하다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "steely-dan",
@@ -61775,8 +62153,10 @@
           "targetBandId": "dream-theater",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 록, 복잡하고 테크니컬 · 웅장하고 영화적인",
-          "reviewStatus": "draft"
+          "note": "복잡한 연주와 웅장한 대곡 구성을 중심에 둔 프로그레시브 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "genesis",
@@ -63133,8 +63513,10 @@
           "targetBandId": "the-police",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1970년대 후반 영국 펑크/포스트 펑크 씬에서 레게 리듬을 록에 접목하는 경향을 함께 주도했다.",
-          "reviewStatus": "draft"
+          "note": "1970년대 후반 영국 펑크·포스트펑크 신에서 레게 리듬을 록에 접목한 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "manic-street-preachers",
@@ -65222,8 +65604,10 @@
           "targetBandId": "soundgarden",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "시애틀 그런지 신을 함께 이끈 원년 밴드",
-          "reviewStatus": "draft"
+          "note": "1980년대 후반 시애틀 그런지 신을 함께 이끈 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ramones",
@@ -65286,9 +65670,17 @@
           "targetBandId": "melvins",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "Melvins의 드러머 Dale Crover는 Nirvana의 초기 녹음에 참여했으며 그중 일부가 Bleach",
-          "reviewStatus": "draft",
-          "mirroredFrom": "melvins"
+          "note": "Melvins의 드러머 Dale Crover는 Nirvana의 초기 녹음에 참여했으며 그중 일부가 Bleach(1989)에 실렸다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "melvins",
+          "source": {
+            "label": "Melvins — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "reviewStatus": "published",
@@ -65587,15 +65979,19 @@
           "targetBandId": "soundgarden",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "시애틀 그런지 신을 공유한 동시대 밴드",
-          "reviewStatus": "draft"
+          "note": "1990년대 초 시애틀 그런지 신을 함께 이끈 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "foo-fighters",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "시애틀 얼터너티브 록 신을 공유",
-          "reviewStatus": "draft"
+          "note": "1990년대 시애틀 얼터너티브 록 신을 공유한다. Foo Fighters는 1994년 시애틀에서 결성됐다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "stone-temple-pilots",
@@ -65611,8 +66007,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Mudhoney의 Mark Arm·Steve Turner와 Pearl Jam의 Stone Gossard·Jeff Ament는 이전에 Green River에서 함께 활동했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "mudhoney"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "mudhoney",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mother-love-bone",
@@ -66411,7 +66809,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "초기 헤비메탈 음악의 틀을 함께 확립한 3대 밴드 중 하나다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dio",
@@ -66934,7 +67334,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반 브리티시 헤비 메탈 부흥기(NWOBHM)에서 함께 출발하며 글로벌 대중화를 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "helloween",
@@ -67569,22 +67971,28 @@
           "targetBandId": "motorhead",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "속도감 있는 베이스·기타 폭주 리프와 공격적인 보컬 톤에서 스래시 메탈 형성에 직접적인 영향을 주고받은 사운드적 유사성이 드러난다.",
-          "reviewStatus": "draft"
+          "note": "질주하는 템포, 거친 베이스·기타 리프와 공격적인 보컬이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "pantera",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 메탈 신의 대중적 전성기를 이끌며 묵직한 현대 메탈 사운드의 기반을 마련했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "anthrax",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
-          "reviewStatus": "draft"
+          "note": "Slayer·Megadeth와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "death",
@@ -67705,32 +68113,46 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Exodus의 창단 기타리스트 Kirk Hammett가 1983년 Metallica로 합류했다. 두 팀은 베이 에어리어 스래시 신에서 함께 성장했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "exodus"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "exodus",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "death-angel",
           "kind": "shared-scene",
           "strength": 2,
           "note": "Metallica의 Kirk Hammett가 Death Angel의 초기 데모 Kill as One 제작을 도왔으며, 두 팀은 베이 에어리어 스래시 신의 인연을 공유한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "death-angel"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "death-angel",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "flotsam-and-jetsam",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "초기 베이시스트 Jason Newsted가 Doomsday for the Deceiver",
-          "reviewStatus": "draft",
-          "mirroredFrom": "flotsam-and-jetsam"
+          "note": "초기 베이시스트 Jason Newsted가 Doomsday for the Deceiver(1986) 발표 후 Metallica에 합류했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "flotsam-and-jetsam",
+          "source": {
+            "label": "Flotsam and Jetsam — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Flotsam_and_Jetsam_(band)",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "volbeat",
           "kind": "shared-scene",
           "strength": 2,
           "note": "Volbeat는 Metallica의 World Magnetic 투어와 이후 여러 대형 공연에서 지원 밴드로 함께했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "volbeat"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "volbeat",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "venom",
@@ -68213,8 +68635,10 @@
           "targetBandId": "dream-theater",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 메탈, 복잡하고 테크니컬 · 긴 곡에 몰입하는",
-          "reviewStatus": "draft"
+          "note": "변박과 긴 곡 구성, 정교한 연주를 앞세운 프로그레시브 메탈 사운드가 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mastodon",
@@ -68239,8 +68663,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Maynard James Keenan은 Tool과 A Perfect Circle의 보컬을 병행한다. 두 팀은 별도 밴드로 활동한다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "a-perfect-circle"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "a-perfect-circle",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mudvayne",
@@ -68579,14 +69005,16 @@
           "targetBandId": "anthrax",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
-          "reviewStatus": "draft"
+          "note": "Metallica·Megadeth와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "megadeth",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅 포의 동료",
+          "note": "Metallica·Anthrax와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "Megadeth — Wikipedia",
@@ -69040,9 +69468,17 @@
           "targetBandId": "dark-angel",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "드러머 Gene Hoglan은 Dark Angel 활동 후 Death에 합류해 Individual Thought Patterns",
-          "reviewStatus": "draft",
-          "mirroredFrom": "dark-angel"
+          "note": "드러머 Gene Hoglan은 Dark Angel 활동 후 Death에 합류해 Individual Thought Patterns(1993)와 Symbolic(1995)에 참여했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "dark-angel",
+          "source": {
+            "label": "Dark Angel — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Dark_Angel_(band)",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "testament",
@@ -69403,7 +69839,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "화려한 멜로딕 기타 솔로와 익스트림한 그로울링 보컬이 결합된 사운드 구조에서 유사성을 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dimmu-borgir",
@@ -69796,7 +70234,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1980년대 영국 인디 및 포스트 펑크 씬에서 특유의 어둡고 감성적인 분위기를 형성하며 대중성을 확보했다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "yungblud",
@@ -69819,7 +70259,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 말과 1980년대 초 영국 포스트 펑크 및 고딕 록 운동의 성장을 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "deftones",
@@ -71146,7 +71588,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "LA 최고 수준의 스튜디오 세션 연주자들이 중심이 되어 치밀하고 완성도 높은 스튜디오 음악을 선보인 궤적을 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "mamas-gun",
@@ -71522,7 +71966,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "남부 블루스 및 컨트리 감성을 현대적 록 사운드로 풀어내며 대중적 성과를 거둔 행보를 함께한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "kings-of-leon",
@@ -71952,14 +72398,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 후반 포스트 록 붐을 일으키며 보컬 없는 대곡 위주의 서사적 악기 연주를 정립한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sigur-ros",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 후반과 2000년대 포스트 록 씬의 부흥을 이끌며 서사적인 시네마틱 록 사운드를 구축한 행보를 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "explosions-in-the-sky",
@@ -72347,14 +72797,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초반 영국 크리에이션 레코드를 중심으로 슈게이징 씬의 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "ride",
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 초 영국 레이블 Creation Records에서 슈게이징 신을 함께 개척하고 발전시켰다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cocteau-twins",
@@ -72793,11 +73247,11 @@
         {
           "targetBandId": "slayer",
           "kind": "shared-scene",
-          "note": "스래시 메탈 빅 4의 동료",
+          "note": "Metallica·Anthrax와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
           "strength": 3,
-          "reviewStatus": "draft",
+          "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-18",
+          "reviewedAt": "2026-12-25T04:14:20.266Z",
           "source": {
             "label": "Megadeth — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Megadeth",
@@ -72810,8 +73264,10 @@
           "targetBandId": "anthrax",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "스래시 메탈 빅4를 함께 이룬 동시대 밴드",
-          "reviewStatus": "draft"
+          "note": "Metallica·Slayer와 함께 스래시 메탈 빅 4로 묶이는 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "wintersun",
@@ -73674,7 +74130,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2010년대 대중적인 팝 멜로디와 웅장한 록 아레나 앤섬 사운드를 결합하여 글로벌 히트를 기록한 동시대 밴드들이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "x-ambassadors",
@@ -74059,7 +74517,7 @@
           "targetBandId": "blur",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 브릿팝 주도권을 두고 벌인 치열한 라이벌 관계(Battle of Britpop, 1995).",
+          "note": "1990년대 브릿팝을 대표한 라이벌이다. 1995년 같은 날 싱글을 낸 \"Battle of Britpop\"으로 유명하다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "기존 보류 관계 이관",
           "reviewedAt": "2026-07-30"
@@ -74143,14 +74601,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 브릿팝 전성기를 함께 이끌며 깊은 친분과 음악적 지지를 주고받은 동시대 라이벌이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "suede",
-          "kind": "sounds-like",
+          "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 초중반 브릿팝 운동을 이끌며 영국 음악 신을 주도한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "note": "1990년대 초중반 브릿팝 시기 영국 록을 함께 이끈 동시대 밴드다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "pulp",
@@ -74473,8 +74935,10 @@
           "targetBandId": "david-bowie",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "Trident 스튜디오 시기 데이비드 보위와 스파이더스 프롬 마스의 공연에서 시각적·예술적 자극을 받은 동시대 연결 관계.",
-          "reviewStatus": "draft"
+          "note": "1981년 싱글 \"Under Pressure\"를 함께 만들어 영국 차트 1위에 올렸다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "muse",
@@ -74922,28 +75386,36 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "대중적인 팝 멜로디와 웅장한 록 사운드를 결합하여 글로벌 히트작을 만들어낸 동시대 대표 팝 록 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-fray",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중후반 피아노와 팝 록 멜로디를 전면에 내세워 빌보드 메인스트림 차트를 점령한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-script",
           "kind": "sounds-like",
           "strength": 3,
           "note": "피아노 팝 록 기반의 감성적인 후렴구와 앤섬 성향의 음악 스타일을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "maroon-5",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 이후 글로벌 차트를 이끈 대표적인 메인스트림 팝 록 밴드 동료다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "reviewStatus": "published",
@@ -75711,7 +76183,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 감성적인 포스트 브릿팝과 피아노 기반 인디 록 신을 함께 형성한 동시대 대표 그룹이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "bastille",
@@ -75743,21 +76217,27 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초중반 피아노와 감수성 짙은 멜로디를 전면에 내세워 포스트 브릿팝 전성기를 함께 구축한 동시대 대표 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "snow-patrol",
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 중후반 서정적인 록 발라드로 메인스트림 차트를 점령하며 감성적인 포스트 브릿팝 유행을 함께 이끈 동시대 대표 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "kodaline",
           "kind": "sounds-like",
           "strength": 3,
           "note": "감성적인 피아노 멜로디와 웅장한 후렴구 구조에서 유사한 면모를 보인다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-script",
@@ -75780,7 +76260,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "2000년대 초반 데뷔하여 팝 록 씬의 전성기를 함께 이끌었다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "reviewStatus": "published",
@@ -76152,14 +76634,18 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1970년대 후반 브리티시 헤비 메탈의 부흥을 함께 주도하며 현대적 메탈 사운드의 틀을 세웠다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "scorpions",
           "kind": "sounds-like",
           "strength": 3,
           "note": "1970~80년대 정통 헤비 메탈/하드 록의 날카로운 트윈 기타 리프와 하이톤 보컬 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "steel-panther",
@@ -76625,8 +77111,10 @@
           "targetBandId": "the-fratellis",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 인디 / 브릿팝 / 개러지, 인디 록, 밝고 신나는 · 빠르고 질주하는",
-          "reviewStatus": "draft"
+          "note": "빠르고 밝은 기타 리프와 경쾌한 리듬의 영국·아일랜드 인디 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "foster-the-people",
@@ -76932,8 +77420,10 @@
           "targetBandId": "the-offspring",
           "kind": "shared-scene",
           "strength": 3,
-          "note": "1990년대 캘리포니아 펑크 록의 주류 부활과 대중화를 함께 이끈 동료 밴드.",
-          "reviewStatus": "draft"
+          "note": "1990년대 중반 캘리포니아 펑크 록을 주류로 끌어올린 동시대 밴드다. 1994년 Smash와 Dookie가 함께 크게 성공했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "my-chemical-romance",
@@ -76956,7 +77446,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "1990년대 후반부터 2000년대 팝 펑크 장르의 대중적 전성기를 함께 이끌며 투어를 함께한 동시대 라이벌이자 동료 밴드이다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sum-41",
@@ -77732,7 +78224,9 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "80년대 팝적인 멜로디 감각과 세련된 보컬 하모니를 결합한 하드 록 사운드의 스타일을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "skid-row",
@@ -77759,8 +78253,10 @@
           "kind": "sounds-like",
           "strength": 2,
           "note": "1980년대 작품에서 큰 후렴·건반·파워 발라드를 결합한 아레나 하드 록의 공통점을 들을 수 있다. 직접 영향관계를 뜻하지 않는 음악적 비교다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "europe"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "europe",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "reviewStatus": "published",
@@ -78207,7 +78703,7 @@
           "targetBandId": "tool",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 메탈, 복잡하고 테크니컬 · 긴 곡에 몰입하는",
+          "note": "변박과 긴 곡 구성, 정교한 연주를 앞세운 프로그레시브 메탈 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -78216,7 +78712,7 @@
           "targetBandId": "yes",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 록, 복잡하고 테크니컬 · 웅장하고 영화적인",
+          "note": "복잡한 연주와 웅장한 대곡 구성을 중심에 둔 프로그레시브 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -78225,7 +78721,7 @@
           "targetBandId": "king-crimson",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 프로그레시브 / 사이키델릭, 프로그레시브 록, 복잡하고 테크니컬 · 긴 곡에 몰입하는",
+          "note": "복잡한 박자와 긴 곡 구성, 테크니컬한 연주를 앞세운 프로그레시브 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -78235,15 +78731,19 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "복잡한 기교와 테크니컬한 연주력을 바탕으로 하드 록과 프로그레시브 음악의 대중화를 이끈 궤적을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "queensryche",
           "kind": "sounds-like",
           "strength": 2,
           "note": "서사적 앨범 구성과 정교한 기타 연주를 함께 쓰는 프로그레시브 메탈의 공통점이 있다. 직접 영향관계를 단정하지 않는 음악적 비교다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "queensryche"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "queensryche",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "extreme",
@@ -78706,7 +79206,7 @@
           "targetBandId": "acdc",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 하드 / 글램 록, 하드 록, 기타 리프와 솔로 중심 · 떼창하고 싶은 공연장형",
+          "note": "기타 리프와 솔로를 중심에 둔 1970년대 하드 록 사운드가 닮았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
           "reviewedAt": "2026-07-26T00:32:47.754Z"
@@ -79277,7 +79777,9 @@
           "kind": "shared-scene",
           "strength": 3,
           "note": "동시대 아일랜드 출신으로 서정적인 모던 록·팝 씬을 이끄는 동료 밴드다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -80349,28 +80851,36 @@
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 팝 록 멜로디와 그루비한 댄서블 프로덕션 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "the-feeling",
           "kind": "sounds-like",
           "strength": 3,
           "note": "캐치한 팝 록 멜로디와 대중적인 훅 구성을 공유한다.",
-          "reviewStatus": "draft"
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "american-authors",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 팝 록, 떼창하고 싶은 공연장형 · 희망적이고 벅찬",
-          "reviewStatus": "draft"
+          "note": "희망찬 분위기와 따라 부르기 좋은 후렴을 앞세운 팝 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "neon-trees",
           "kind": "sounds-like",
           "strength": 3,
-          "note": "공통 요소: 같은 팝 / 소프트 록, 팝 록, 떼창하고 싶은 공연장형 · 희망적이고 벅찬",
-          "reviewStatus": "draft"
+          "note": "춤추기 좋은 리듬과 따라 부르기 좋은 후렴을 앞세운 팝 록이 닮았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -90551,8 +91061,10 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Lorna Shore는 2023년 Gojira와 Mastodon의 북미 공동 투어 The Mega-Monsters Tour에 지원 밴드로 참여했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "lorna-shore"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "lorna-shore",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "alter-bridge",
@@ -90859,8 +91371,10 @@
           "kind": "sounds-like",
           "strength": 2,
           "note": "무거운 중간 템포 리프와 외치는 후렴, 멜로디 보컬을 결합한 2000년대 미국 메탈의 공통점을 비교한 연결이다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "drowning-pool"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "drowning-pool",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         }
       ],
       "sources": [
@@ -93142,8 +93656,10 @@
           "kind": "sounds-like",
           "strength": 2,
           "note": "여러 보컬 음색과 건반, 메탈과 비메탈 요소를 섞는 편곡의 공통점을 비교한다. 직접적인 계보를 확정하는 연결은 아니다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "mushroomhead"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "mushroomhead",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "dead-kennedys",
@@ -94822,16 +95338,20 @@
           "kind": "shared-scene",
           "strength": 2,
           "note": "Kreator·Sodom·Destruction·Tankard는 독일 스래시 메탈의 주요 네 밴드로 함께 거론된다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "sodom"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "sodom",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "destruction",
           "kind": "shared-scene",
           "strength": 2,
           "note": "Kreator·Destruction·Sodom·Tankard는 1980년대 독일 스래시 메탈의 대표적인 네 팀으로 같은 장면을 형성했다.",
-          "reviewStatus": "draft",
-          "mirroredFrom": "destruction"
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "destruction",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "cannibal-corpse",
@@ -101975,9 +102495,17 @@
           "targetBandId": "coal-chamber",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "Ozzy Osbourne은 Coal Chamber의 Peter Gabriel 커버곡 'Shock the Monkey'",
-          "reviewStatus": "draft",
-          "mirroredFrom": "coal-chamber"
+          "note": "Ozzy Osbourne은 Coal Chamber의 Peter Gabriel 커버곡 'Shock the Monkey'(1999)에 게스트 보컬로 참여했다.",
+          "reviewStatus": "reviewed",
+          "mirroredFrom": "coal-chamber",
+          "source": {
+            "label": "Coal Chamber — 관계 검토",
+            "url": "https://en.wikipedia.org/wiki/Coal_Chamber",
+            "publisher": "Wikipedia",
+            "note": "본문의 이력·멤버·투어 기록 기준"
+          },
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "whitesnake",

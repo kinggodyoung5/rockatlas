@@ -1442,3 +1442,20 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: normalize 0, audit:relations, validate:data(오류 0, 경고 109), validate:taxonomy, tsc, 테스트 133/133, 빌드 통과(목록 인덱스 281 KB, 메인 124 KB).
 
 **다음**: 남은 계획 항목 보고(P7-2 보류 중, P7-3, P8, 백로그 2번 이하). 커버곡 중심 근거 5건은 `docs/CONTENT_BACKLOG.md` 1번에 남김. `main` 배포는 계속 보류.
+
+## 57. 2026-12-25 미검수 관계 검수와 main 배포
+
+운영자 지시: 미검수 관계를 검수한 뒤 배포.
+
+- `reviewStatus: 'draft'` 관계 247건(157쌍: `shared-scene` 101, `sounds-like` 56)을 한 쌍씩 확인해 전부 `reviewed`로 바꿨다. 남은 `draft` 0.
+- 자동 생성 문구("공통 요소: …") 15쌍 + 이미 검수된 2쌍(RATM–Linkin Park, AC/DC–Deep Purple)을 사운드 설명으로 다시 씀. 잘린 설명 6쌍은 반대쪽 전체 문장·출처로 맞춤. 근거 없는 수식(예: "유럽 메탈 페스티벌 단골 헤드라인업")과 종류에 안 맞는 서술(닮은 소리에 "영향을 주고받은")을 걷어냄.
+- 종류 변경 2쌍: Suede–Oasis → `shared-scene`, Rush–The Police → `sounds-like`. 멤버를 언급하는 `shared-scene`의 `member-link` 전환은 하지 않음(백로그 4번).
+- 스크립트: 세션 스크래치패드 `review-drafts.mjs`(저장소에 넣지 않음).
+
+**결과**: 관계 1,182개, `draft` 0, 15자 미만 설명 29, 역방향 누락 0, 종류 불일치 0.
+
+**검증**: normalize 0, audit:relations, validate:data(오류 0, 경고 107), validate:taxonomy, tsc, 테스트 133/133, 빌드 통과.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시 후 운영자 지시로 `main`에 병합·푸시(GitHub Pages 배포 워크플로).
+
+**다음**: Google Search Console에 sitemap 등록(운영자). 백로그 3번(15자 미만 설명 29건) 이하, P7-2는 보류 중.
