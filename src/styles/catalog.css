@@ -15,6 +15,9 @@
 .filter-chips button em { margin-left: 4px; color: #8b888e; font-style: normal; }
 .filter-chips button.is-prominent { border-color: #5a585e; }
 .filter-chips button:hover, .filter-chips button.active { border-color: var(--active-genre, var(--orange)); color: white; background: color-mix(in srgb, var(--active-genre, var(--orange)) 18%, transparent); }
+.filter-chips button.subgenre-toggle { display: inline-flex; align-items: center; gap: 4px; color: #d6d3d8; border-color: #5a585e; }
+.filter-chips button.subgenre-toggle svg { transition: transform .2s; }
+.filter-chips button.subgenre-toggle.is-open svg { transform: rotate(180deg); }
 .filter-reset { display: inline-flex; align-items: center; gap: 7px; min-height: 39px; border: 0; background: transparent; color: #99969b; cursor: pointer; font-size: 12px; }
 .filter-reset:hover { color: var(--orange); }
 .catalog-results { padding-top: 55px; }
