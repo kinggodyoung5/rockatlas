@@ -252,6 +252,9 @@ function ExplorerApp() {
     navigateToBand(band, journeySteps, nextJourney)
   }, [journeySteps, navigateToBand, startJourney])
 
+  /** 용어 사전·장르 설명의 "들어 볼 곡": 밴드를 열고 그 곡으로 스크롤한다. */
+  const openTrack = useCallback((band: Band, trackId: string) => { setFocusTrackId(trackId); openBand(band) }, [openBand])
+
   // 통합 검색 (plan P5-3): `/` 또는 Ctrl/Cmd+K. 입력 중일 때 `/`는 무시한다.
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -426,9 +429,9 @@ function ExplorerApp() {
 
   const activeGenreId = route.genreId === 'all' ? taxonomyGenres[0].id : route.genreId
   const content = route.view === 'home' ? homeMain
-    : route.view === 'genre' ? <GenreExplorerPage bands={bands} genreId={activeGenreId} subgenreId={route.subgenreId} moodId={route.quickMoodId} favoriteIds={favoriteIds} onBack={goBackToPreviousPage} onSelectBand={openBand} onToggleFavorite={toggleFavorite} onFilter={(patch) => updateRoute({ subgenreId: patch.subgenreId ?? route.subgenreId, quickMoodId: patch.moodId ?? route.quickMoodId }, true)} onGlossary={goGlossary} />
+    : route.view === 'genre' ? <GenreExplorerPage bands={bands} genreId={activeGenreId} subgenreId={route.subgenreId} moodId={route.quickMoodId} favoriteIds={favoriteIds} onBack={goBackToPreviousPage} onSelectBand={openBand} onToggleFavorite={toggleFavorite} onFilter={(patch) => updateRoute({ subgenreId: patch.subgenreId ?? route.subgenreId, quickMoodId: patch.moodId ?? route.quickMoodId }, true)} onGlossary={goGlossary} onSelectTrack={openTrack} />
       : route.view === 'bands' ? <AllBandsPage bands={bands} query={route.query} genreId={route.genreId} subgenreId={route.subgenreId} eraId={route.eraId} countryCode={route.countryCode} sort={route.sort} favoriteIds={favoriteIds} sectionLabel={siteContent.allBandsSectionLabel} sectionTitle={siteContent.allBandsSectionTitle} sectionDescription={siteContent.allBandsSectionDescription} searchFocusToken={searchFocusToken} onFilter={(patch) => updateRoute(patch, true)} onSelectBand={openBand} onToggleFavorite={toggleFavorite} />
-        : route.view === 'glossary' ? <GlossaryPage bands={bands} onBack={goBackToPreviousPage} onSubgenre={(genreId, subgenreId) => updateRoute({ ...defaultRoute(), view: 'genre', genreId, subgenreId })} onMood={(moodId) => updateRoute({ ...defaultRoute(), view: 'moods', selectedMoodIds: [moodId] })} onSelectBand={openBand} />
+        : route.view === 'glossary' ? <GlossaryPage bands={bands} onBack={goBackToPreviousPage} onSubgenre={(genreId, subgenreId) => updateRoute({ ...defaultRoute(), view: 'genre', genreId, subgenreId })} onMood={(moodId) => updateRoute({ ...defaultRoute(), view: 'moods', selectedMoodIds: [moodId] })} onSelectBand={openBand} onSelectTrack={openTrack} />
         : route.view === 'profile' ? <TasteProfilePage key={`profile-${profilePickerToken}-${route.profileIds.join('.')}`} bands={bands} favoriteIds={favoriteIds} historyIds={historyIds} journeyIds={journeySteps.map((step) => step.bandId)} sharedIds={route.profileIds} startWithPicker={profilePickerToken > 0} onSelectBand={openBand} onToggleFavorite={toggleFavorite} onAddFavorites={addFavorites} onMoods={goMoods} onShare={(url) => { setProfileShareUrl(url); setShareOpen(true) }} onExport={exportState} onImport={importState} />
         : <MoodFinderPage bands={bands} selectedMoodIds={route.selectedMoodIds} excludeMoodId={route.excludeMoodId} genreId={route.genreId} eraId={route.eraId} countryCode={route.countryCode} favoriteIds={favoriteIds} sectionLabel={siteContent.moodSectionLabel} sectionTitle={siteContent.moodSectionTitle} sectionDescription={siteContent.moodSectionDescription} onFilter={(patch) => updateRoute(patch, true)} onSelectBand={openBand} onToggleFavorite={toggleFavorite} />
 

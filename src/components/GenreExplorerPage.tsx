@@ -1,10 +1,12 @@
 import { ArrowLeft, ChevronDown, RotateCcw } from 'lucide-react'
 import { useState } from 'react'
 import { taxonomyGenreById, taxonomyMoodById, taxonomySubgenreById } from '../data/taxonomy'
+import { useSubgenreGuide } from '../data/subgenreGuide'
 import type { Band } from '../types/music'
 import type { GenreTaxonomyId, MoodId } from '../types/taxonomy'
 import { BandCard } from './BandCard'
 import { GenreGuide } from './GenreGuide'
+import { SubgenreNote } from './SubgenreNote'
 
 interface GenreExplorerPageProps {
   bands: Band[]
@@ -18,9 +20,11 @@ interface GenreExplorerPageProps {
   onToggleFavorite: (bandId: string) => void
   onFilter: (patch: { subgenreId?: string | 'all'; moodId?: MoodId | 'all' }) => void
   onGlossary: () => void
+  onSelectTrack: (band: Band, trackId: string) => void
 }
 
-export function GenreExplorerPage({ bands, genreId, subgenreId, moodId, favoriteIds, onBack, onSelectBand, onToggleFavorite, onFilter, onGlossary }: GenreExplorerPageProps) {
+export function GenreExplorerPage({ bands, genreId, subgenreId, moodId, favoriteIds, onBack, onSelectBand, onToggleFavorite, onFilter, onGlossary, onSelectTrack }: GenreExplorerPageProps) {
+  const guide = useSubgenreGuide()
   const genre = taxonomyGenreById[genreId]
   const genreBands = bands.filter((band) => band.taxonomyV2?.primaryGenreId === genreId)
   const subgenreCounts = new Map<string, number>()
@@ -41,6 +45,8 @@ export function GenreExplorerPage({ bands, genreId, subgenreId, moodId, favorite
   const [lastGenreId, setLastGenreId] = useState(genreId)
   if (lastGenreId !== genreId) { setLastGenreId(genreId); setShowSubgenres(subgenreId !== 'all') }
   const activeSubgenre = subgenreId !== 'all' ? taxonomySubgenreById[subgenreId] : undefined
+  const activeGuide = subgenreId !== 'all' ? guide?.[subgenreId] : undefined
+  const bandById = new Map(bands.map((band) => [band.id, band]))
   return (
     <main id="top" className="catalog-page" tabIndex={-1} style={{ '--active-genre': genre.color } as React.CSSProperties}>
       <section className="catalog-hero shell">
@@ -54,6 +60,10 @@ export function GenreExplorerPage({ bands, genreId, subgenreId, moodId, favorite
         <div className="filter-block"><span>빠른 분위기</span><div className="filter-chips"><button className={moodId === 'all' ? 'active' : ''} onClick={() => onFilter({ moodId: 'all' })}>전체</button>{genre.quickMoodIds.map((id) => <button key={id} className={moodId === id ? 'active' : ''} onClick={() => onFilter({ moodId: id })}>{taxonomyMoodById[id].name}</button>)}</div></div>
         {(subgenreId !== 'all' || moodId !== 'all') && <button className="filter-reset" onClick={() => onFilter({ subgenreId: 'all', moodId: 'all' })}><RotateCcw size={14} /> 필터 초기화</button>}
       </section>
+      {activeSubgenre && activeGuide && <section className="subgenre-panel shell" aria-label={`${activeSubgenre.name} 설명`}>
+        <h2>{activeSubgenre.name} <small>{activeSubgenre.englishName}</small></h2>
+        <SubgenreNote entry={activeGuide} bandById={bandById} onSelectTrack={onSelectTrack} />
+      </section>}
       <section className="catalog-results shell"><div className="result-heading"><h2>{visible.length}개의 밴드</h2></div>{visible.length ? <div className="band-grid">{visible.map((band, index) => <BandCard key={band.id} band={band} index={index} onSelect={(band) => onSelectBand(band, listIds)} isFavorite={favoriteIds.includes(band.id)} onToggleFavorite={onToggleFavorite} />)}</div> : <div className="empty-state"><p>이 좌표에는 아직 등록된 밴드가 없습니다.</p><button onClick={() => onFilter({ subgenreId: 'all', moodId: 'all' })}>필터 초기화</button></div>}</section>
     </main>
   )

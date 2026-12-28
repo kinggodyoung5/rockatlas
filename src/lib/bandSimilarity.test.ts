@@ -82,7 +82,7 @@ describe('band similarity', () => {
 
   it('keeps the prototype neighbours (regression)', () => {
     const top = (id: string, count: number) => similarBands(publicBands.find((item) => item.id === id)!, publicBands).slice(0, count).map((item) => item.band.id)
-    expect(top('megadeth', 5)).toEqual(expect.arrayContaining(['metallica', 'motorhead', 'anthrax']))
+    expect(top('megadeth', 5)).toEqual(expect.arrayContaining(['metallica', 'anthrax', 'testament']))
     expect(top('the-strokes', 3)).toEqual(['arctic-monkeys', 'the-vaccines', 'the-libertines'])
     expect(top('coldplay', 3)).toEqual(['snow-patrol', 'starsailor', 'keane'])
   })

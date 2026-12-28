@@ -347,8 +347,7 @@
           "subgenreIds": [
             "groove-metal",
             "thrash-metal",
-            "metalcore",
-            "alternative-metal"
+            "metalcore"
           ]
         }
       ],
@@ -552,8 +551,7 @@
         "subgenreIds": [
           "groove-metal",
           "thrash-metal",
-          "metalcore",
-          "alternative-metal"
+          "metalcore"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -704,7 +702,6 @@
           "subgenreIds": [
             "groove-metal",
             "thrash-metal",
-            "traditional-heavy-metal",
             "alternative-metal",
             "nu-metal"
           ]
@@ -940,7 +937,6 @@
         "subgenreIds": [
           "groove-metal",
           "thrash-metal",
-          "traditional-heavy-metal",
           "alternative-metal",
           "nu-metal"
         ],
@@ -3402,10 +3398,7 @@
           "era": "2000s",
           "subgenreIds": [
             "glam-metal",
-            "hair-metal",
-            "hard-rock",
-            "traditional-heavy-metal",
-            "arena-rock"
+            "hard-rock"
           ]
         }
       ],
@@ -3647,10 +3640,7 @@
         ],
         "subgenreIds": [
           "glam-metal",
-          "hair-metal",
-          "hard-rock",
-          "traditional-heavy-metal",
-          "arena-rock"
+          "hard-rock"
         ],
         "moodScores": {
           "bright-upbeat": 5,
@@ -6372,8 +6362,7 @@
             "metalcore",
             "alternative-metal",
             "electronicore",
-            "post-hardcore",
-            "nu-metal"
+            "post-hardcore"
           ]
         }
       ],
@@ -6594,8 +6583,7 @@
           "metalcore",
           "alternative-metal",
           "electronicore",
-          "post-hardcore",
-          "nu-metal"
+          "post-hardcore"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -8544,8 +8532,7 @@
             "hard-rock",
             "glam-metal",
             "funk-metal",
-            "arena-rock",
-            "traditional-heavy-metal"
+            "arena-rock"
           ]
         }
       ],
@@ -8777,8 +8764,7 @@
           "hard-rock",
           "glam-metal",
           "funk-metal",
-          "arena-rock",
-          "traditional-heavy-metal"
+          "arena-rock"
         ],
         "moodScores": {
           "groovy-danceable": 4,
@@ -8882,7 +8868,6 @@
             "gothic-metal",
             "symphonic-metal",
             "alternative-metal",
-            "gothic-rock",
             "piano-rock"
           ]
         }
@@ -9116,7 +9101,6 @@
           "gothic-metal",
           "symphonic-metal",
           "alternative-metal",
-          "gothic-rock",
           "piano-rock",
           "nu-metal"
         ],
@@ -10987,7 +10971,8 @@
           "subgenreIds": [
             "hard-rock",
             "glam-metal",
-            "traditional-heavy-metal"
+            "traditional-heavy-metal",
+            "nwobhm"
           ]
         }
       ],
@@ -11268,7 +11253,8 @@
           "hard-rock",
           "glam-metal",
           "traditional-heavy-metal",
-          "aor"
+          "aor",
+          "nwobhm"
         ],
         "moodScores": {
           "anthemic-live": 5,
@@ -14829,8 +14815,7 @@
           "subgenreIds": [
             "speed-metal",
             "traditional-heavy-metal",
-            "hard-rock",
-            "thrash-metal"
+            "hard-rock"
           ]
         }
       ],
@@ -15078,8 +15063,7 @@
         "subgenreIds": [
           "speed-metal",
           "traditional-heavy-metal",
-          "hard-rock",
-          "thrash-metal"
+          "hard-rock"
         ],
         "moodScores": {
           "fast-driving": 5,
@@ -17777,8 +17761,7 @@
           "era": "2000s",
           "subgenreIds": [
             "symphonic-metal",
-            "gothic-metal",
-            "death-metal"
+            "gothic-metal"
           ],
           "note": "The Phantom Agony(2003)의 고딕 성향 심포닉 메탈에서 The Divine Conspiracy(2007)를 거치며 데스 메탈과 프로그레시브 메탈 요소가 핵심 어법으로 강화됐다."
         },
@@ -17786,8 +17769,7 @@
           "era": "2010s",
           "subgenreIds": [
             "symphonic-metal",
-            "progressive-metal",
-            "death-metal"
+            "progressive-metal"
           ],
           "note": "Design Your Universe(2009) 이후의 대형 오케스트레이션과 프로그레시브 구성, 데스 메탈 대비를 장기적인 밴드 문법으로 정착시켰다."
         }
@@ -17998,8 +17980,7 @@
         "subgenreIds": [
           "symphonic-metal",
           "progressive-metal",
-          "gothic-metal",
-          "death-metal"
+          "gothic-metal"
         ],
         "moodScores": {
           "epic-cinematic": 5,
@@ -18136,9 +18117,7 @@
         {
           "era": "1990s",
           "subgenreIds": [
-            "melodic-death-metal",
-            "thrash-metal",
-            "traditional-heavy-metal"
+            "melodic-death-metal"
           ]
         }
       ],
@@ -18389,9 +18368,7 @@
           "traditional-power-thrash-metal"
         ],
         "subgenreIds": [
-          "melodic-death-metal",
-          "thrash-metal",
-          "traditional-heavy-metal"
+          "melodic-death-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -19006,8 +18983,7 @@
         {
           "era": "1980s",
           "subgenreIds": [
-            "death-metal",
-            "thrash-metal"
+            "death-metal"
           ]
         }
       ],
@@ -19242,8 +19218,7 @@
           "traditional-power-thrash-metal"
         ],
         "subgenreIds": [
-          "death-metal",
-          "thrash-metal"
+          "death-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -21355,7 +21330,7 @@
             "soft-rock",
             "hard-rock",
             "progressive-rock",
-            "adult-oriented-rock"
+            "aor"
           ]
         }
       ],
@@ -21562,7 +21537,7 @@
           "soft-rock",
           "hard-rock",
           "progressive-rock",
-          "adult-oriented-rock"
+          "aor"
         ],
         "moodScores": {
           "bright-upbeat": 4,
@@ -23808,7 +23783,7 @@
           "era": "2010s",
           "subgenreIds": [
             "art-rock",
-            "experimental-alternative"
+            "experimental-rock"
           ],
           "note": "Blackstar(2016)에서 재즈 연주와 전자음향을 결합한 실험적 아트 록으로 마지막 변화를 남겼다."
         }
@@ -25834,7 +25809,8 @@
           "subgenreIds": [
             "indie-rock",
             "britpop",
-            "neo-psychedelia"
+            "neo-psychedelia",
+            "madchester"
           ]
         }
       ],
@@ -26020,7 +25996,8 @@
         "subgenreIds": [
           "indie-rock",
           "britpop",
-          "neo-psychedelia"
+          "neo-psychedelia",
+          "madchester"
         ],
         "moodScores": {
           "groovy-danceable": 5,
@@ -26734,8 +26711,7 @@
           "era": "2000s",
           "subgenreIds": [
             "hard-rock",
-            "blues-rock",
-            "traditional-heavy-metal"
+            "blues-rock"
           ]
         }
       ],
@@ -26943,8 +26919,7 @@
         ],
         "subgenreIds": [
           "hard-rock",
-          "blues-rock",
-          "traditional-heavy-metal"
+          "blues-rock"
         ],
         "moodScores": {
           "riff-solo-driven": 5,
@@ -29147,9 +29122,7 @@
           "subgenreIds": [
             "post-punk",
             "gothic-rock",
-            "new-wave",
-            "coldwave",
-            "darkwave"
+            "new-wave"
           ]
         }
       ],
@@ -29368,9 +29341,7 @@
         "subgenreIds": [
           "post-punk",
           "gothic-rock",
-          "new-wave",
-          "coldwave",
-          "darkwave"
+          "new-wave"
         ],
         "moodScores": {
           "dark-gloomy": 5,
@@ -30236,9 +30207,7 @@
           "era": "2010s",
           "subgenreIds": [
             "hardcore-punk",
-            "alternative-rock",
-            "post-hardcore",
-            "dream-pop"
+            "alternative-rock"
           ]
         }
       ],
@@ -30435,9 +30404,7 @@
         ],
         "subgenreIds": [
           "hardcore-punk",
-          "alternative-rock",
-          "post-hardcore",
-          "dream-pop"
+          "alternative-rock"
         ],
         "moodScores": {
           "youth-rebellious": 5,
@@ -30858,7 +30825,6 @@
           "era": "2000s",
           "subgenreIds": [
             "alternative-metal",
-            "art-metal",
             "ambient-rock"
           ],
           "note": "White Pony(2000)부터 공간감 있는 전자음향·앰비언트·포스트록 질감을 도입해 뉴 메탈 바깥의 실험적 헤비 사운드로 이동했다."
@@ -30867,8 +30833,7 @@
           "era": "2010s",
           "subgenreIds": [
             "alternative-metal",
-            "shoegaze",
-            "dream-pop"
+            "shoegaze"
           ],
           "note": "Diamond Eyes(2010)와 Koi No Yokan(2012) 이후 무거운 리프와 슈게이즈·드림 팝의 몽환적 층을 장기적인 핵심 대비로 정착시켰다."
         }
@@ -31153,7 +31118,6 @@
         "subgenreIds": [
           "alternative-metal",
           "nu-metal",
-          "dream-pop",
           "shoegaze"
         ],
         "moodScores": {
@@ -31965,8 +31929,7 @@
           "subgenreIds": [
             "hard-rock",
             "glam-metal",
-            "soft-rock",
-            "blues-rock"
+            "soft-rock"
           ]
         }
       ],
@@ -32203,8 +32166,7 @@
         "subgenreIds": [
           "hard-rock",
           "glam-metal",
-          "soft-rock",
-          "blues-rock"
+          "soft-rock"
         ],
         "moodScores": {
           "technical-complex": 5,
@@ -32669,8 +32631,7 @@
           "subgenreIds": [
             "groove-metal",
             "thrash-metal",
-            "traditional-heavy-metal",
-            "power-metal"
+            "traditional-heavy-metal"
           ]
         }
       ],
@@ -32984,8 +32945,7 @@
         "subgenreIds": [
           "groove-metal",
           "thrash-metal",
-          "traditional-heavy-metal",
-          "power-metal"
+          "traditional-heavy-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -33452,8 +33412,7 @@
           "era": "1990s",
           "subgenreIds": [
             "alternative-metal",
-            "nu-metal",
-            "hardcore-punk"
+            "nu-metal"
           ]
         }
       ],
@@ -33667,8 +33626,7 @@
         ],
         "subgenreIds": [
           "alternative-metal",
-          "nu-metal",
-          "hardcore-punk"
+          "nu-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -37230,7 +37188,6 @@
           "era": "2000s",
           "subgenreIds": [
             "folk-rock",
-            "indie-rock",
             "indie-folk"
           ]
         }
@@ -37468,7 +37425,6 @@
         ],
         "subgenreIds": [
           "folk-rock",
-          "indie-rock",
           "indie-folk"
         ],
         "moodScores": {
@@ -39146,7 +39102,6 @@
         "subgenreIds": [
           "alternative-rock",
           "pop-punk",
-          "emo",
           "power-pop"
         ],
         "moodScores": {
@@ -40366,8 +40321,7 @@
           "era": "2000s",
           "subgenreIds": [
             "roots-rock",
-            "blues-rock",
-            "indie-rock"
+            "blues-rock"
           ]
         }
       ],
@@ -40602,8 +40556,7 @@
         ],
         "subgenreIds": [
           "roots-rock",
-          "blues-rock",
-          "indie-rock"
+          "blues-rock"
         ],
         "moodScores": {
           "acoustic-organic": 4,
@@ -54807,8 +54760,7 @@
           "subgenreIds": [
             "pop-punk",
             "alternative-metal",
-            "skate-punk",
-            "thrash-metal"
+            "skate-punk"
           ]
         }
       ],
@@ -55079,8 +55031,7 @@
         "subgenreIds": [
           "pop-punk",
           "alternative-metal",
-          "skate-punk",
-          "thrash-metal"
+          "skate-punk"
         ],
         "moodScores": {
           "fast-driving": 5,
@@ -56610,8 +56561,7 @@
             "rap-metal",
             "rap-rock",
             "funk-metal",
-            "alternative-metal",
-            "nu-metal"
+            "alternative-metal"
           ]
         }
       ],
@@ -56853,8 +56803,7 @@
           "rap-metal",
           "rap-rock",
           "funk-metal",
-          "alternative-metal",
-          "nu-metal"
+          "alternative-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 5,
@@ -57352,8 +57301,7 @@
           "subgenreIds": [
             "post-grunge",
             "hard-rock",
-            "alternative-rock",
-            "radio-rock"
+            "alternative-rock"
           ]
         }
       ],
@@ -57586,7 +57534,6 @@
           "post-grunge",
           "hard-rock",
           "alternative-rock",
-          "radio-rock",
           "pop-rock"
         ],
         "moodScores": {
@@ -60981,8 +60928,7 @@
         "secondaryGenreIds": [],
         "subgenreIds": [
           "hard-rock",
-          "glam-metal",
-          "blues-rock"
+          "glam-metal"
         ],
         "moodScores": {
           "aggressive-heavy": 4,
@@ -62541,7 +62487,6 @@
         {
           "era": "1990s",
           "subgenreIds": [
-            "neo-prog",
             "psychedelic-rock"
           ],
           "note": "The Sky Moves Sideways(1995)에서 스티븐 윌슨이 이끄는 사이키델릭·네오 프로그 사운드로 출발했다."
@@ -62788,7 +62733,6 @@
           "modern-alternative-metal"
         ],
         "subgenreIds": [
-          "neo-prog",
           "post-prog",
           "progressive-metal"
         ],
@@ -63739,8 +63683,7 @@
         {
           "era": "1970s",
           "subgenreIds": [
-            "punk-rock",
-            "anarcho-punk"
+            "punk-rock"
           ]
         }
       ],
@@ -63970,8 +63913,7 @@
         "primaryGenreId": "punk-emo",
         "secondaryGenreIds": [],
         "subgenreIds": [
-          "punk-rock",
-          "anarcho-punk"
+          "punk-rock"
         ],
         "moodScores": {
           "fast-driving": 4,
@@ -68484,8 +68426,7 @@
         {
           "era": "2000s",
           "subgenreIds": [
-            "progressive-metal",
-            "art-metal"
+            "progressive-metal"
           ],
           "note": "Lateralus(2001)와 10,000 Days(2006)에서 긴 곡 구조와 수학적 리듬을 전면화한 프로그레시브·아트 메탈로 심화했다."
         }
@@ -68754,8 +68695,7 @@
         ],
         "subgenreIds": [
           "progressive-metal",
-          "alternative-metal",
-          "art-metal"
+          "alternative-metal"
         ],
         "moodScores": {
           "massive-heavy": 5,
@@ -80307,8 +80247,7 @@
           "era": "2000s",
           "subgenreIds": [
             "pop-rock",
-            "alternative-rock",
-            "indie-rock"
+            "alternative-rock"
           ]
         }
       ],
@@ -80540,7 +80479,6 @@
         "subgenreIds": [
           "pop-rock",
           "alternative-rock",
-          "indie-rock",
           "soft-rock"
         ],
         "moodScores": {
@@ -84645,8 +84583,7 @@
           "era": "1980s",
           "subgenreIds": [
             "punk-rock",
-            "hardcore-punk",
-            "proto-punk"
+            "hardcore-punk"
           ]
         }
       ],
@@ -84833,8 +84770,7 @@
         "secondaryGenreIds": [],
         "subgenreIds": [
           "punk-rock",
-          "hardcore-punk",
-          "proto-punk"
+          "hardcore-punk"
         ],
         "moodScores": {
           "aggressive-heavy": 4,
@@ -92233,8 +92169,7 @@
           "era": "1980s",
           "subgenreIds": [
             "hardcore-punk",
-            "punk-rock",
-            "anarcho-punk"
+            "punk-rock"
           ]
         }
       ],
@@ -92470,8 +92405,7 @@
         "secondaryGenreIds": [],
         "subgenreIds": [
           "hardcore-punk",
-          "punk-rock",
-          "anarcho-punk"
+          "punk-rock"
         ],
         "moodScores": {
           "fast-driving": 5,
@@ -93480,7 +93414,7 @@
           "subgenreIds": [
             "alternative-rock",
             "funk-rock",
-            "experimental-alternative",
+            "experimental-rock",
             "alternative-metal"
           ]
         }
@@ -93724,7 +93658,7 @@
         "subgenreIds": [
           "alternative-rock",
           "funk-rock",
-          "experimental-alternative",
+          "experimental-rock",
           "alternative-metal"
         ],
         "moodScores": {
@@ -98742,8 +98676,7 @@
         {
           "era": "2010s",
           "subgenreIds": [
-            "hard-rock",
-            "sleaze-rock"
+            "hard-rock"
           ]
         }
       ],
@@ -98940,8 +98873,7 @@
         "primaryGenreId": "hard-glam-rock",
         "secondaryGenreIds": [],
         "subgenreIds": [
-          "hard-rock",
-          "sleaze-rock"
+          "hard-rock"
         ],
         "moodScores": {
           "riff-solo-driven": 5,
@@ -108986,8 +108918,7 @@
           "era": "1990s",
           "subgenreIds": [
             "grunge",
-            "hard-rock",
-            "blues-rock"
+            "hard-rock"
           ],
           "note": "Temple of the Dog(1991) 등 대표작에서 확인되는 핵심 사운드를 기준으로 정리. 일시적인 앨범 실험은 별도 시대 변화로 나누지 않았다."
         }
@@ -109204,8 +109135,7 @@
         ],
         "subgenreIds": [
           "grunge",
-          "hard-rock",
-          "blues-rock"
+          "hard-rock"
         ],
         "moodScores": {
           "romantic-emotional": 5,
@@ -109247,7 +109177,7 @@
           "subgenreIds": [
             "sludge-metal",
             "noise-rock",
-            "experimental-alternative"
+            "experimental-rock"
           ],
           "note": "Houdini(1993) 등 대표작에서 확인되는 핵심 사운드를 기준으로 정리. 일시적인 앨범 실험은 별도 시대 변화로 나누지 않았다."
         }
@@ -109510,7 +109440,7 @@
         "subgenreIds": [
           "sludge-metal",
           "noise-rock",
-          "experimental-alternative"
+          "experimental-rock"
         ],
         "moodScores": {
           "massive-heavy": 5,

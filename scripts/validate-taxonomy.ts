@@ -16,7 +16,7 @@ interface BandTaxonomyV2 {
   moodScores: Record<string, number>
   reviewStatus: string
 }
-interface CatalogFile { bands: Array<{ id: string; taxonomyV2?: BandTaxonomyV2 }> }
+interface CatalogFile { bands: Array<{ id: string; taxonomyV2?: BandTaxonomyV2; tracks?: Array<{ id: string; title: string }> }> }
 
 const source = new URL('../src/data/taxonomy.v2.json', import.meta.url)
 const taxonomy = JSON.parse(await readFile(source, 'utf8')) as TaxonomyFile
@@ -104,9 +104,27 @@ for (const band of catalog.bands) {
   if (!['draft', 'reviewed'].includes(draft.reviewStatus)) errors.push(`${band.id}: 잘못된 taxonomy 검수 상태`)
 }
 
+// 세부 장르 설명(src/data/subgenreGuide.json): 용어 사전·장르 페이지에 보인다.
+interface GuideEntry { description?: string; aside?: string; listen?: Array<{ bandId: string; trackId: string; title: string }>; sources?: Array<{ label?: string; url?: string }>; reviewStatus?: string }
+const guide = JSON.parse(await readFile(new URL('../src/data/subgenreGuide.json', import.meta.url), 'utf8')) as { entries: Record<string, GuideEntry> }
+const bandsById = new Map(catalog.bands.map((band) => [band.id, band]))
+for (const [id, entry] of Object.entries(guide.entries)) {
+  if (!subgenreIds.has(id)) errors.push(`세부 장르 설명: 존재하지 않는 세부 장르 ${id}`)
+  if (!entry.description?.trim()) errors.push(`세부 장르 설명 ${id}: 기본 설명 누락`)
+  if (!entry.sources?.length || entry.sources.some((item) => !item.url?.startsWith('https://') || !item.label)) errors.push(`세부 장르 설명 ${id}: 출처 누락·형식 오류`)
+  if (!['draft', 'reviewed'].includes(entry.reviewStatus ?? '')) errors.push(`세부 장르 설명 ${id}: 잘못된 검수 상태`)
+  for (const item of entry.listen ?? []) {
+    const track = bandsById.get(item.bandId)?.tracks?.find((candidate) => candidate.id === item.trackId)
+    if (!track) errors.push(`세부 장르 설명 ${id}: 들어 볼 곡 ${item.bandId}/${item.trackId} 없음`)
+    else if (track.title !== item.title) errors.push(`세부 장르 설명 ${id}: 곡 제목 불일치 ${item.bandId}/${item.trackId} "${item.title}" ≠ "${track.title}"`)
+    else if (!bandsById.get(item.bandId)?.taxonomyV2?.subgenreIds.includes(id)) errors.push(`세부 장르 설명 ${id}: 들어 볼 곡의 밴드 ${item.bandId}에 이 세부 장르 태그가 없음`)
+  }
+}
+
 console.log('ROCK ATLAS taxonomy v2 검사')
 console.log(`상위 장르 ${taxonomy.genres.length} · 세부 장르 ${taxonomy.subgenres.length} · 분위기 ${taxonomy.moods.length} · 그룹 ${groups.size}`)
 console.log(`taxonomy v2 밴드 ${migratedBands}/${catalog.bands.length}`)
+console.log(`세부 장르 설명 ${Object.keys(guide.entries).length}개`)
 if (errors.length) {
   for (const error of errors) console.error(`오류: ${error}`)
   process.exitCode = 1

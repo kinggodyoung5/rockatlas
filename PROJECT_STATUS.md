@@ -1496,3 +1496,20 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: tsc, 테스트 133/133(한 번 일시 실패 후 3회 연속 통과 — 불안정한 테스트 가능성), 빌드 통과.
 
 **Git**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 승인 대기.
+
+## 61. 2026-12-28 세부 장르 설명(용어 사전)과 태그 정리
+
+운영자 요청: 잘못된 세부 장르 태그 정리, 사용 중인 세부 장르 전체 설명 작성(샘플 10개 말투 유지), "범위 메모"를 "여담"으로(기본 설명 + 여담에 논쟁·반론·부가 설명), 가독성 고려.
+
+- **세부 장르 설명**: `src/data/subgenreGuide.json`(111개 = 실제 밴드가 쓰는 세부 장르 전부, 모두 `reviewStatus: "draft"`). 항목마다 설명 2~3문장, 필요한 곳에 여담, 들어 볼 곡 1~3곡(그 태그를 가진 밴드의 카탈로그 곡), 위키백과 출처. 메인 번들이 아니라 별도 청크로 지연 로딩(`src/data/subgenreGuide.ts`).
+- **화면**: 용어 사전 세부 장르 칸이 설명 → 여담(구분 상자) → 곡 버튼 순으로 보이고(`SubgenreNote.tsx`), 장르 페이지에서 세부 장르를 고르면 결과 위에 같은 설명 패널. 곡 버튼은 밴드 상세의 해당 곡으로 이동.
+- **검증 추가**: `validate:taxonomy`가 설명 항목의 세부 장르 존재, 출처 https, 곡 존재·제목 일치, 곡 밴드가 그 태그를 가졌는지 검사.
+- **태그 정리(위키백과 정보상자 장르와 대조)**: 29건 제거(예: Guns N' Roses·Temple of the Dog·Mr. Big blues-rock, Weezer emo, Turnstile post-hardcore·dream-pop, Deftones dream-pop, RATM·BMTH nu-metal, SOAD hardcore-punk, Misfits proto-punk, Cannibal Corpse·Sum 41·Arch Enemy·Motörhead thrash-metal, Pantera power-metal, Epica death-metal, Evanescence gothic-rock, Mumford & Sons·Alabama Shakes·The Script indie-rock 등), Def Leppard에 nwobhm 추가, The Stone Roses에 madchester 추가. 1~2개 밴드만 쓰던 중복·근거 약한 태그 정리: hair-metal→glam-metal, adult-oriented-rock→aor, experimental-alternative→experimental-rock, coldwave·darkwave(Joy Division)·anarcho-punk(Sex Pistols·Dead Kennedys)·radio-rock·neo-prog·sleaze-rock·art-metal 제거. 사용 세부 장르 122→111.
+- `bandSimilarity` 회귀 테스트 기대값 조정: Motörhead의 thrash 태그 제거로 Megadeth 이웃이 Testament·Kreator로 바뀜(정상).
+- 샘플 문서 `docs/prototypes/subgenre-glossary-sample-10.md`의 "범위 메모"를 "여담"으로.
+
+**검증**: normalize·audit·validate:data·validate:taxonomy·validate:uploads, tsc, 테스트 133/133, 빌드(메인 코드 126 KB) 통과. 미리보기에서 모바일 375px·데스크톱 용어 사전(설명 111개, 가로 넘침 없음), 곡 버튼 → 해당 곡 이동, 장르 페이지 세부 장르 패널 확인.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 60·61번 `main` 배포는 운영자 승인 대기.
+
+**다음**: 운영자가 설명 초안 검토(어색한 문장·여담 논조) 후 `main` 배포 승인. 미재현 "지도에 없는 곳" 제보 상세 대기. 그 뒤 백로그 3번(15자 미만 설명 29건).

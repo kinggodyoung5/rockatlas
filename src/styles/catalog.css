@@ -113,6 +113,22 @@
 .glossary-genre dt small { color: #858287; font-size: 11px; }
 .glossary-genre dd { margin: 8px 0 0; }
 .glossary-genre dd p { margin: 0 0 6px; color: #cfccd2; font-size: 13px; line-height: 1.6; }
+.glossary-genre dl.glossary-subgenres { grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 10px; }
+.glossary-genre dl.glossary-subgenres > div { padding: 16px 18px; }
+.subgenre-note { display: grid; gap: 10px; max-width: 72ch; }
+.subgenre-note p { margin: 0; }
+.subgenre-note-body { color: #dcd9de; font-size: 14px; line-height: 1.75; }
+.subgenre-note-aside { padding: 9px 12px; border-left: 2px solid color-mix(in srgb, var(--active-genre, var(--orange)) 55%, #3a383e); background: #ffffff08; color: #a9a6ad; font-size: 13px; line-height: 1.7; }
+.subgenre-note-aside b { margin-right: 8px; color: #d6d3d8; font-size: 12px; font-weight: 700; }
+.subgenre-note-listen { display: grid; gap: 6px; }
+.subgenre-note-listen > span { color: #858287; font: 800 11px/1 Arial; letter-spacing: .08em; }
+.subgenre-note-listen ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.subgenre-note-listen button { padding: 6px 10px; border: 1px solid #2f2d33; background: transparent; color: #bdbac0; font-size: 12px; cursor: pointer; text-align: left; }
+.subgenre-note-listen button strong { color: #ecebef; font-weight: 700; }
+.subgenre-note-listen button:hover { border-color: var(--active-genre, var(--orange)); color: #fff; }
+.subgenre-panel { margin-top: -6px; margin-bottom: 34px; padding: 20px 22px; border: 1px solid #2a292e; border-left: 3px solid var(--active-genre, var(--orange)); background: #101013; }
+.subgenre-panel h2 { margin: 0 0 12px; font-size: 20px; }
+.subgenre-panel h2 small { margin-left: 8px; color: #858287; font-size: 12px; font-weight: 400; }
 .glossary-examples { color: #858287; font-size: 12px; }
 .glossary-examples button { padding: 0; border: 0; background: none; color: #bdbac0; font-size: 12px; cursor: pointer; text-decoration: underline; text-decoration-color: #4a484e; }
 .site-footer p a { color: inherit; text-decoration: underline; }

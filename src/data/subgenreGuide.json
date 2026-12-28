@@ -1,0 +1,2772 @@
+{
+  "_note": "세부 장르 설명. description=기본 설명, aside=여담(논쟁·반론·부가 설명), listen=이 카탈로그에서 들어 볼 곡. 초안은 reviewStatus draft.",
+  "entries": {
+    "acid-rock": {
+      "description": "사이키델릭 록 가운데 특히 무겁고 거칠게 왜곡된 기타와 긴 즉흥 연주를 앞세운 쪽을 가리키는 말. 1960년대 후반 미국에서 쓰였다.",
+      "aside": "사이키델릭 록과 거의 같은 뜻으로 섞어 쓰는 경우가 많다. 이름의 \"애시드\"는 환각제 LSD를 가리킨다.",
+      "listen": [
+        {
+          "bandId": "jimi-hendrix-experience",
+          "trackId": "voodoo-child-slight-return",
+          "title": "Voodoo Child (Slight Return)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Acid rock",
+          "url": "https://en.wikipedia.org/wiki/Acid_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "alternative-metal": {
+      "description": "메탈의 무거운 기타에 얼터너티브 록·펑크(funk)·힙합·인더스트리얼 등의 요소를 섞어, 전통 메탈의 틀을 벗어난 음악. 1980년대 말~1990년대 미국에서 Faith No More, Jane's Addiction, Tool 등이 길을 열었다.",
+      "aside": "\"전통 메탈이 아닌 메탈\"을 두루 묶는 이름이라 범위가 아주 넓다. 뉴 메탈은 이 흐름에서 갈라져 나온 한 갈래다.",
+      "listen": [
+        {
+          "bandId": "faith-no-more",
+          "trackId": "epic",
+          "title": "Epic"
+        },
+        {
+          "bandId": "deftones",
+          "trackId": "change-in-the-house-of-flies",
+          "title": "Change (In the House of Flies)"
+        },
+        {
+          "bandId": "system-of-a-down",
+          "trackId": "chop-suey",
+          "title": "Chop Suey!"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Alternative metal",
+          "url": "https://en.wikipedia.org/wiki/Alternative_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "alternative-rock": {
+      "description": "1980년대 미국 대학 라디오와 독립 레이블에서 자라, 주류 록과 다른 길을 걷던 록을 두루 가리키는 말. 1991년 Nirvana의 성공 이후 오히려 주류의 중심이 됐다.",
+      "aside": "\"주류의 대안\"이라는 뜻으로 출발했는데 1990년대에 주류 그 자체가 되면서, 이 이름이 무엇을 가리키는지 점점 흐려졌다. 지금은 1990년대 이후 기타 록 대부분을 묶는 아주 넓은 우산에 가깝다.",
+      "listen": [
+        {
+          "bandId": "r-e-m",
+          "trackId": "losing-my-religion",
+          "title": "Losing My Religion"
+        },
+        {
+          "bandId": "radiohead",
+          "trackId": "creep",
+          "title": "Creep"
+        },
+        {
+          "bandId": "the-smashing-pumpkins",
+          "trackId": "1979",
+          "title": "1979"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Alternative rock",
+          "url": "https://en.wikipedia.org/wiki/Alternative_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "ambient-rock": {
+      "description": "록 밴드의 소리를 쓰되 리듬과 선율보다 공간을 채우는 분위기와 질감을 앞세운 음악. 느리게 번지는 기타와 잔향이 중심이다.",
+      "aside": "정식으로 자리 잡은 장르 이름이라기보다 앰비언트 음악의 영향을 받은 록을 두루 부르는 말이다. 포스트록·드림 팝과 겹치는 부분이 많다.",
+      "listen": [
+        {
+          "bandId": "slowdive",
+          "trackId": "when-the-sun-hits",
+          "title": "When the Sun Hits"
+        },
+        {
+          "bandId": "sigur-ros",
+          "trackId": "svefn-g-englar",
+          "title": "Svefn-g-englar"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Ambient music",
+          "url": "https://en.wikipedia.org/wiki/Ambient_music"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "aor": {
+      "description": "매끈하게 다듬은 녹음, 큰 후렴, 감성적인 발라드를 앞세운 1970~80년대 미국 주류 록. 라디오에서 앨범 수록곡을 통째로 틀어 주던 방송 형식과 함께 자랐다.",
+      "aside": "AOR은 두 가지로 풀린다. 미국에서는 주로 \"앨범 지향 록(Album-Oriented Rock)\" 라디오 형식을, 영국·유럽에서는 \"성인 지향 록(Adult-Oriented Rock)\" 스타일을 가리킬 때가 많다. 가리키는 음악은 거의 겹친다.",
+      "listen": [
+        {
+          "bandId": "foreigner",
+          "trackId": "cold-as-ice",
+          "title": "Cold as Ice"
+        },
+        {
+          "bandId": "toto",
+          "trackId": "hold-the-line",
+          "title": "Hold the Line"
+        },
+        {
+          "bandId": "dire-straits",
+          "trackId": "sultans-of-swing",
+          "title": "Sultans of Swing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Album-oriented rock",
+          "url": "https://en.wikipedia.org/wiki/Album-oriented_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "arena-rock": {
+      "description": "대형 경기장 공연을 염두에 둔 록. 수만 명이 따라 부를 수 있는 큰 후렴, 웅장한 편곡, 화려한 조명과 무대 연출이 특징이다. 1970년대 중후반 미국에서 정점을 찍었다.",
+      "aside": "처음에는 상업적이고 겉만 화려하다며 평론가들이 낮춰 부르던 말이었다. 지금은 Queen이나 U2처럼 큰 무대에 맞는 스타일을 가리키는 중립적인 말로도 쓰인다.",
+      "listen": [
+        {
+          "bandId": "queen",
+          "trackId": "we-will-rock-you",
+          "title": "We Will Rock You"
+        },
+        {
+          "bandId": "journey",
+          "trackId": "separate-ways-worlds-apart",
+          "title": "Separate Ways (Worlds Apart)"
+        },
+        {
+          "bandId": "bon-jovi",
+          "trackId": "livin-on-a-prayer",
+          "title": "Livin' On A Prayer"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Arena rock",
+          "url": "https://en.wikipedia.org/wiki/Arena_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "art-rock": {
+      "description": "록을 예술적 실험의 도구로 보는 흐름. 현대 미술·문학·클래식 등에서 아이디어를 가져와, 낯선 구성과 소리, 개념적인 가사를 시도한다.",
+      "aside": "프로그레시브 록과 자주 겹치지만 꼭 같지는 않다. 프로그레시브 록이 긴 곡과 연주 기교 쪽이라면, 아트 록은 개념과 분위기의 실험을 더 넓게 가리킨다.",
+      "listen": [
+        {
+          "bandId": "david-bowie",
+          "trackId": "heroes",
+          "title": "Heroes"
+        },
+        {
+          "bandId": "radiohead",
+          "trackId": "karma-police",
+          "title": "Karma Police"
+        },
+        {
+          "bandId": "the-velvet-underground",
+          "trackId": "heroin",
+          "title": "Heroin"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Art rock",
+          "url": "https://en.wikipedia.org/wiki/Art_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "black-metal": {
+      "description": "빠른 템포, 날카롭게 긁는 비명 같은 보컬, 트레몰로 피킹으로 몰아치는 왜곡 기타, 일부러 거칠게 남긴 녹음과 음산한 분위기가 특징인 익스트림 메탈. 이름은 Venom의 1982년 앨범 「Black Metal」에서 왔고, 오늘날의 모습은 1990년대 초 노르웨이의 \"2차 물결\"에서 굳어졌다.",
+      "aside": "1980년대 \"1차 물결\" 밴드까지 포함하느냐, 노르웨이식 스타일만 가리키느냐에 따라 범위가 달라진다. 1990년대 노르웨이 신은 교회 방화와 살인 사건으로 악명이 높아, 음악과 사건을 떼어 놓고 보기 어렵다는 점도 늘 따라붙는다.",
+      "listen": [
+        {
+          "bandId": "venom",
+          "trackId": "black-metal",
+          "title": "Black Metal"
+        },
+        {
+          "bandId": "dimmu-borgir",
+          "trackId": "mourning-palace",
+          "title": "Mourning Palace"
+        },
+        {
+          "bandId": "behemoth",
+          "trackId": "ov-fire-and-the-void",
+          "title": "Ov Fire and the Void"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Black metal",
+          "url": "https://en.wikipedia.org/wiki/Black_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "blackened-death-metal": {
+      "description": "데스 메탈의 무게와 그로울링에 블랙 메탈의 트레몰로 리프와 음산한 분위기를 섞은 메탈. 폴란드 Behemoth가 대표한다.",
+      "listen": [
+        {
+          "bandId": "behemoth",
+          "trackId": "conquer-all",
+          "title": "Conquer All"
+        },
+        {
+          "bandId": "lorna-shore",
+          "trackId": "to-the-hellfire",
+          "title": "To the Hellfire"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Blackened death metal",
+          "url": "https://en.wikipedia.org/wiki/Blackened_death_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "blues-rock": {
+      "description": "블루스의 코드 진행과 음계, 즉흥 연주를 전기 기타 중심의 록 밴드 편성으로 크게 연주하는 음악. 1960년대 초 영국과 미국의 록 밴드들이 시카고 일렉트릭 블루스를 더 빠르고 거칠게 연주하며 시작했고, 하드 록·서던 록·초기 헤비메탈의 바탕이 됐다.",
+      "aside": "1960년대 영국 밴드들이 미국 흑인 블루스를 다시 미국에 들려준 셈이라, 이 흐름을 두고 \"블루스를 대중에게 알렸다\"는 평과 \"원작자의 몫을 가져갔다\"는 비판이 함께 따라다닌다.",
+      "listen": [
+        {
+          "bandId": "the-rolling-stones",
+          "trackId": "gimme-shelter",
+          "title": "Gimme Shelter"
+        },
+        {
+          "bandId": "cream",
+          "trackId": "crossroads",
+          "title": "Crossroads"
+        },
+        {
+          "bandId": "the-black-keys",
+          "trackId": "lonely-boy",
+          "title": "Lonely Boy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Blues rock",
+          "url": "https://en.wikipedia.org/wiki/Blues_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "britpop": {
+      "description": "1990년대 중반 영국에서 일어난 기타 팝·록 흐름. 1960년대 영국 록(The Beatles, The Kinks)의 선율과 영국적인 가사를 되살려, 미국 그런지에 맞서는 \"영국다운\" 음악을 내세웠다.",
+      "aside": "1995년 Blur와 Oasis가 같은 날 싱글을 내며 벌인 \"브릿팝 전쟁\"이 상징적인 사건이다. 당시 정치권의 \"쿨 브리타니아\" 바람과 엮여, 음악 흐름이라기보다 언론이 키운 현상이라는 시각도 있다.",
+      "listen": [
+        {
+          "bandId": "oasis",
+          "trackId": "dont-look-back-in-anger",
+          "title": "Don't Look Back In Anger"
+        },
+        {
+          "bandId": "blur",
+          "trackId": "parklife",
+          "title": "Parklife"
+        },
+        {
+          "bandId": "pulp",
+          "trackId": "common-people",
+          "title": "Common People"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Britpop",
+          "url": "https://en.wikipedia.org/wiki/Britpop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "chamber-pop": {
+      "description": "현악기·관악기·피아노 같은 실내악 편성을 록·팝에 들여와 섬세하고 풍성하게 편곡한 음악. 1990년대 인디 신에서 이름이 붙었다.",
+      "aside": "\"바로크 팝\"과 거의 같은 뜻으로 쓰인다. 굳이 나누면 바로크 팝은 1960년대, 챔버 팝은 1990년대 이후 흐름을 가리킬 때가 많다.",
+      "listen": [
+        {
+          "bandId": "arcade-fire",
+          "trackId": "wake-up",
+          "title": "Wake Up"
+        },
+        {
+          "bandId": "the-national",
+          "trackId": "fake-empire",
+          "title": "Fake Empire"
+        },
+        {
+          "bandId": "the-last-dinner-party",
+          "trackId": "nothing-matters",
+          "title": "Nothing Matters"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Chamber pop",
+          "url": "https://en.wikipedia.org/wiki/Chamber_pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "classic-rock": {
+      "description": "1960년대 중반부터 1980년대 무렵까지의 록 명곡과 그 시대 밴드들을 아우르는 말. 하나의 음악 양식이라기보다 \"시대를 넘어 사랑받는 록\"을 묶는 이름에 가깝다.",
+      "aside": "원래는 1980년대 미국 라디오가 옛 록 명곡만 트는 방송 형식을 부르던 이름이다. 그래서 장르라기보다 라디오 편성 용어라는 시각이 많다.",
+      "listen": [
+        {
+          "bandId": "the-beatles",
+          "trackId": "come-together",
+          "title": "Come Together"
+        },
+        {
+          "bandId": "fleetwood-mac",
+          "trackId": "go-your-own-way",
+          "title": "Go Your Own Way"
+        },
+        {
+          "bandId": "rush",
+          "trackId": "tom-sawyer",
+          "title": "Tom Sawyer"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Classic rock",
+          "url": "https://en.wikipedia.org/wiki/Classic_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "college-rock": {
+      "description": "1980년대 미국 대학 라디오가 즐겨 튼 독립 레이블 록을 부르던 말. 얼터너티브 록이라는 이름이 자리 잡기 전의 이름으로, R.E.M.이 대표한다.",
+      "aside": "음악 양식보다 \"어디서 주로 틀어 줬나\"로 붙은 이름이다. 1990년대 들어 얼터너티브 록이라는 말에 자리를 내줬다.",
+      "listen": [
+        {
+          "bandId": "r-e-m",
+          "trackId": "man-on-the-moon",
+          "title": "Man on the Moon"
+        },
+        {
+          "bandId": "pavement",
+          "trackId": "cut-your-hair",
+          "title": "Cut Your Hair"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: College rock",
+          "url": "https://en.wikipedia.org/wiki/College_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "country-rock": {
+      "description": "컨트리 음악의 선율과 악기(스틸 기타, 밴조 등)를 록 밴드 사운드와 섞은 음악. 1960년대 말 미국 서부 해안에서 시작해 1970년대 Eagles를 통해 크게 대중화됐다.",
+      "listen": [
+        {
+          "bandId": "eagles",
+          "trackId": "take-it-easy",
+          "title": "Take It Easy"
+        },
+        {
+          "bandId": "creedence-clearwater-revival",
+          "trackId": "have-you-ever-seen-the-rain",
+          "title": "Have You Ever Seen the Rain?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Country rock",
+          "url": "https://en.wikipedia.org/wiki/Country_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "dance-punk": {
+      "description": "포스트펑크의 날카로운 기타와 디스코·전자음악의 춤추기 좋은 비트를 섞은 음악. 2000년대 초 뉴욕과 영국에서 다시 크게 유행했다.",
+      "listen": [
+        {
+          "bandId": "bloc-party",
+          "trackId": "banquet",
+          "title": "Banquet"
+        },
+        {
+          "bandId": "yeah-yeah-yeahs",
+          "trackId": "heads-will-roll",
+          "title": "Heads Will Roll"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Dance-punk",
+          "url": "https://en.wikipedia.org/wiki/Dance-punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "dance-rock": {
+      "description": "록 밴드 편성으로 춤추기 좋은 리듬을 연주하는 음악. 디스코·펑크(funk)·전자음악의 그루브를 기타와 드럼으로 풀어낸다.",
+      "listen": [
+        {
+          "bandId": "franz-ferdinand",
+          "trackId": "take-me-out",
+          "title": "Take Me Out"
+        },
+        {
+          "bandId": "talking-heads",
+          "trackId": "burning-down-the-house",
+          "title": "Burning Down the House"
+        },
+        {
+          "bandId": "new-order",
+          "trackId": "true-faith",
+          "title": "True Faith"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Dance-rock",
+          "url": "https://en.wikipedia.org/wiki/Dance-rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "death-metal": {
+      "description": "스래시 메탈을 더 무겁고 극단적으로 밀어붙인 메탈. 낮게 긁는 그로울링 보컬, 낮게 조율한 기타, 블래스트비트 드럼, 복잡한 곡 구성이 특징이다. 1980년대 중후반 미국 플로리다와 스웨덴을 중심으로 자랐다.",
+      "aside": "\"데스\"라는 이름은 Death의 데모나 Possessed의 곡 제목에서 왔다는 설이 있어, 누가 장르 이름의 원조인지 지금도 이야기가 갈린다.",
+      "listen": [
+        {
+          "bandId": "death",
+          "trackId": "pull-plug",
+          "title": "Pull the Plug"
+        },
+        {
+          "bandId": "cannibal-corpse",
+          "trackId": "hammer-smashed-face",
+          "title": "Hammer Smashed Face"
+        },
+        {
+          "bandId": "gojira",
+          "trackId": "flying-whales",
+          "title": "Flying Whales"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Death metal",
+          "url": "https://en.wikipedia.org/wiki/Death_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "deathcore": {
+      "description": "데스 메탈의 극단적인 무게와 보컬에 메탈코어의 브레이크다운을 결합한 메탈. 2000년대 중반 미국에서 자랐다.",
+      "listen": [
+        {
+          "bandId": "lorna-shore",
+          "trackId": "pain-remains-i-dancing-like-flames",
+          "title": "Pain Remains I: Dancing Like Flames"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Deathcore",
+          "url": "https://en.wikipedia.org/wiki/Deathcore"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "djent": {
+      "description": "낮게 조율한 확장음역 기타로 끊어 치는 리프, 복잡하게 엇갈리는 리듬을 앞세운 프로그레시브 메탈의 한 갈래. 스웨덴 Meshuggah의 소리에서 출발했고, 이름은 그 리프 소리를 흉내 낸 의성어다.",
+      "aside": "처음에는 장르라기보다 특정한 기타 소리를 가리키는 말이었다. 그래서 \"장르냐, 연주 기법이냐\"를 두고 팬들 사이에서도 의견이 갈린다.",
+      "listen": [
+        {
+          "bandId": "meshuggah",
+          "trackId": "bleed",
+          "title": "Bleed"
+        },
+        {
+          "bandId": "spiritbox",
+          "trackId": "holy-roller",
+          "title": "Holy Roller"
+        },
+        {
+          "bandId": "architects",
+          "trackId": "animals",
+          "title": "Animals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Djent",
+          "url": "https://en.wikipedia.org/wiki/Djent"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "doom-metal": {
+      "description": "아주 느린 템포와 무겁고 낮은 리프, 비탄과 절망의 분위기를 앞세운 메탈. Black Sabbath의 초기 곡들이 원형이며, 1980년대 Candlemass 등이 장르로 굳혔다.",
+      "listen": [
+        {
+          "bandId": "black-sabbath",
+          "trackId": "war-pigs",
+          "title": "War Pigs"
+        },
+        {
+          "bandId": "opeth",
+          "trackId": "the-drapery-falls",
+          "title": "The Drapery Falls"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Doom metal",
+          "url": "https://en.wikipedia.org/wiki/Doom_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "dream-pop": {
+      "description": "공간을 가득 채우는 잔향, 부드럽게 번지는 기타와 신시사이저, 속삭이듯 흐릿한 보컬로 꿈속 같은 분위기를 만드는 팝. 1980년대 영국 Cocteau Twins가 원형으로 꼽힌다.",
+      "aside": "슈게이즈와 섞어 쓰이는 경우가 많다. 굳이 나누면 슈게이즈는 기타 소음의 벽 쪽, 드림 팝은 선율과 분위기 쪽에 더 무게를 둔다.",
+      "listen": [
+        {
+          "bandId": "cocteau-twins",
+          "trackId": "heaven-or-las-vegas",
+          "title": "Heaven or Las Vegas"
+        },
+        {
+          "bandId": "beach-house",
+          "trackId": "space-song",
+          "title": "Space Song"
+        },
+        {
+          "bandId": "mazzy-star",
+          "trackId": "fade-into-you",
+          "title": "Fade Into You"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Dream pop",
+          "url": "https://en.wikipedia.org/wiki/Dream_pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "electronic-rock": {
+      "description": "록에 전자음악의 소리와 작법(샘플링, 프로그래밍된 비트, 신시사이저)을 본격적으로 끌어들인 음악. 밴드에 따라 록 쪽에, 또는 전자음악 쪽에 더 가깝다.",
+      "listen": [
+        {
+          "bandId": "radiohead",
+          "trackId": "paranoid-android",
+          "title": "Paranoid Android"
+        },
+        {
+          "bandId": "primal-scream",
+          "trackId": "loaded",
+          "title": "Loaded"
+        },
+        {
+          "bandId": "kasabian",
+          "trackId": "club-foot",
+          "title": "Club Foot"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Electronic rock",
+          "url": "https://en.wikipedia.org/wiki/Electronic_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "electronicore": {
+      "description": "메탈코어에 신시사이저와 전자 댄스 음악의 비트를 섞은 음악. 2000년대 후반에 자리 잡았다.",
+      "listen": [
+        {
+          "bandId": "bring-me-the-horizon",
+          "trackId": "can-you-feel-my-heart",
+          "title": "Can You Feel My Heart"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Electronicore",
+          "url": "https://en.wikipedia.org/wiki/Electronicore"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "electropop": {
+      "description": "신시사이저와 전자 비트를 중심에 둔 팝. 밴드 연주보다 프로그래밍된 소리가 곡을 이끌며, 춤추기 좋은 리듬과 선명한 후렴이 특징이다.",
+      "aside": "신스팝과 거의 같은 뜻으로 쓰이기도 한다. 굳이 나누면 신스팝은 1980년대 흐름, 일렉트로팝은 2000년대 이후의 더 넓은 전자 팝을 가리킬 때가 많다.",
+      "listen": [
+        {
+          "bandId": "the-1975",
+          "trackId": "somebody-else",
+          "title": "Somebody Else"
+        },
+        {
+          "bandId": "imagine-dragons",
+          "trackId": "thunder",
+          "title": "Thunder"
+        },
+        {
+          "bandId": "ajr",
+          "trackId": "bang",
+          "title": "Bang!"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Electropop",
+          "url": "https://en.wikipedia.org/wiki/Electropop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "emo": {
+      "description": "하드코어 펑크의 음악적 바탕에 감정적이고 고백적인 가사를 얹은 록. 1980년대 중반 워싱턴 D.C. 하드코어 신의 \"이모셔널 하드코어\"에서 시작해 1990년대 인디 록·팝펑크로 퍼졌다.",
+      "aside": "시대마다 가리키는 음악이 크게 달라 논쟁이 가장 많은 이름 중 하나다. 1980년대 D.C. 하드코어, 1990년대 미드웨스트 이모, 2000년대 주류 팝펑크·스크리모가 모두 \"이모\"로 불렸고, 2000년대에는 패션과 하위문화를 가리키는 말로도 쓰였다. My Chemical Romance처럼 이 꼬리표를 거부한 밴드도 많다.",
+      "listen": [
+        {
+          "bandId": "jimmy-eat-world",
+          "trackId": "the-middle",
+          "title": "The Middle"
+        },
+        {
+          "bandId": "my-chemical-romance",
+          "trackId": "helena",
+          "title": "Helena"
+        },
+        {
+          "bandId": "fall-out-boy",
+          "trackId": "sugar-we-re-goin-down",
+          "title": "Sugar, We're Goin Down"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Emo",
+          "url": "https://en.wikipedia.org/wiki/Emo"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "ethereal-wave": {
+      "description": "고딕 록과 포스트펑크에서 갈라져 나온, 천상의 소리처럼 맑고 몽환적인 음악. 반짝이는 기타 잔향과 높이 떠다니는 여성 보컬이 특징이다. Cocteau Twins와 4AD 레이블이 중심이었다.",
+      "listen": [
+        {
+          "bandId": "cocteau-twins",
+          "trackId": "sugar-hiccup",
+          "title": "Sugar Hiccup"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Ethereal wave",
+          "url": "https://en.wikipedia.org/wiki/Ethereal_wave"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "experimental-rock": {
+      "description": "록의 관습적인 곡 구조와 소리를 일부러 벗어나는 음악. 소음, 즉흥, 낯선 악기와 녹음 방식 등 무엇이든 실험의 재료가 된다.",
+      "aside": "특정한 소리가 아니라 태도를 가리키는 말이라, 아방가르드 록·노이즈 록·포스트록 등과 경계가 거의 없다.",
+      "listen": [
+        {
+          "bandId": "the-velvet-underground",
+          "trackId": "heroin",
+          "title": "Heroin"
+        },
+        {
+          "bandId": "king-crimson",
+          "trackId": "starless",
+          "title": "Starless"
+        },
+        {
+          "bandId": "faith-no-more",
+          "trackId": "epic",
+          "title": "Epic"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Experimental rock",
+          "url": "https://en.wikipedia.org/wiki/Experimental_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "folk-metal": {
+      "description": "메탈에 각 지역의 민속 음악 선율과 전통 악기(아코디언, 바이올린, 백파이프 등)를 섞은 음악. 1990년대 유럽, 특히 북유럽에서 크게 자랐다.",
+      "aside": "술자리 노래처럼 유쾌한 밴드부터 신화와 역사를 진지하게 다루는 밴드까지 분위기의 폭이 아주 넓다.",
+      "listen": [
+        {
+          "bandId": "korpiklaani",
+          "trackId": "wooden-pints",
+          "title": "Wooden Pints"
+        },
+        {
+          "bandId": "ensiferum",
+          "trackId": "in-my-sword-i-trust",
+          "title": "In My Sword I Trust"
+        },
+        {
+          "bandId": "turisas",
+          "trackId": "battle-metal",
+          "title": "Battle Metal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Folk metal",
+          "url": "https://en.wikipedia.org/wiki/Folk_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "folk-pop": {
+      "description": "포크의 어쿠스틱 기타와 담백한 노래에 팝의 선율 감각을 더한 음악. 조용한 편곡과 화음이 중심이다.",
+      "listen": [
+        {
+          "bandId": "kings-of-convenience",
+          "trackId": "i-d-rather-dance-with-you",
+          "title": "I'd Rather Dance With You"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Folk-pop",
+          "url": "https://en.wikipedia.org/wiki/Folk-pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "folk-rock": {
+      "description": "포크의 선율과 가사 전통에 전기 기타와 드럼을 더한 록. 1965년 무렵 미국에서 Bob Dylan의 전기 기타 전향과 The Byrds를 계기로 자리 잡았고, 영국에서는 전통 민요를 록으로 편곡한 흐름이 따로 생겼다.",
+      "aside": "1965년 Bob Dylan이 뉴포트 포크 페스티벌에서 전기 기타를 들자 포크 팬 일부가 야유를 보낸 일은, \"어디까지가 포크인가\"를 두고 벌어진 가장 유명한 논쟁으로 남아 있다.",
+      "listen": [
+        {
+          "bandId": "the-kinks",
+          "trackId": "waterloo-sunset",
+          "title": "Waterloo Sunset"
+        },
+        {
+          "bandId": "r-e-m",
+          "trackId": "losing-my-religion",
+          "title": "Losing My Religion"
+        },
+        {
+          "bandId": "mumford-sons",
+          "trackId": "little-lion-man",
+          "title": "Little Lion Man"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Folk rock",
+          "url": "https://en.wikipedia.org/wiki/Folk_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "funk-metal": {
+      "description": "펑크(funk)의 튀는 베이스와 리듬을 메탈의 무거운 기타와 섞은 음악. 1980년대 말~1990년대 초 미국에서 유행했다.",
+      "listen": [
+        {
+          "bandId": "extreme",
+          "trackId": "get-the-funk-out",
+          "title": "Get the Funk Out"
+        },
+        {
+          "bandId": "rage-against-the-machine",
+          "trackId": "bulls-on-parade",
+          "title": "Bulls on Parade"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Funk metal",
+          "url": "https://en.wikipedia.org/wiki/Funk_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "funk-rock": {
+      "description": "펑크(funk)의 끊어 치는 기타, 튀는 베이스, 그루브 있는 리듬을 록의 음량과 섞은 음악. 1970년대에 시작해 1980~90년대 Red Hot Chili Peppers 등이 크게 키웠다.",
+      "listen": [
+        {
+          "bandId": "red-hot-chili-peppers",
+          "trackId": "can-t-stop",
+          "title": "Can't Stop"
+        },
+        {
+          "bandId": "jane-s-addiction",
+          "trackId": "been-caught-stealing",
+          "title": "Been Caught Stealing"
+        },
+        {
+          "bandId": "incubus",
+          "trackId": "pardon-me",
+          "title": "Pardon Me"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Funk rock",
+          "url": "https://en.wikipedia.org/wiki/Funk_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "garage-punk": {
+      "description": "1960년대 개러지 록의 거칠고 날것인 녹음과 펑크의 공격성을 합친 음악. 지저분하게 일그러진 기타와 단순하고 시끄러운 곡이 특징이다.",
+      "listen": [
+        {
+          "bandId": "mudhoney",
+          "trackId": "touch-me-i-m-sick",
+          "title": "Touch Me I'm Sick"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Garage rock",
+          "url": "https://en.wikipedia.org/wiki/Garage_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "garage-rock": {
+      "description": "1960년대 미국의 아마추어 밴드들이 차고에서 연습하며 만든 거칠고 단순한 록. 정제되지 않은 녹음과 퍼즈 기타가 특징이며 펑크의 조상으로 꼽힌다.",
+      "aside": "원래는 1960년대 무명 밴드들을 가리키던 말이지만, 지금은 그 소리를 이어받은 후대 밴드에게도 넓게 쓰인다.",
+      "listen": [
+        {
+          "bandId": "the-black-keys",
+          "trackId": "tighten-up",
+          "title": "Tighten Up"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Garage rock",
+          "url": "https://en.wikipedia.org/wiki/Garage_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "garage-rock-revival": {
+      "description": "2000년대 초 1960년대 개러지 록과 펑크의 날것 같은 소리를 되살린 흐름. 단출한 편성, 거친 기타, 짧고 힘 있는 곡이 특징이며 The Strokes와 The White Stripes가 앞장섰다.",
+      "aside": "언론이 \"록이 돌아왔다(The Return of Rock)\"며 크게 띄운 흐름이라, 밴드 이름 앞에 \"The\"만 붙으면 다 이 계열로 묶였다는 농담도 있었다. 포스트펑크 리바이벌과 겹치는 밴드가 많다.",
+      "listen": [
+        {
+          "bandId": "the-white-stripes",
+          "trackId": "seven-nation-army",
+          "title": "Seven Nation Army"
+        },
+        {
+          "bandId": "the-strokes",
+          "trackId": "reptilia",
+          "title": "Reptilia"
+        },
+        {
+          "bandId": "yeah-yeah-yeahs",
+          "trackId": "maps",
+          "title": "Maps"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Garage rock",
+          "url": "https://en.wikipedia.org/wiki/Garage_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "glam-metal": {
+      "description": "1980년대 미국에서 크게 유행한 메탈. 헤비메탈의 기타 사운드에 팝처럼 귀에 붙는 후렴과 파워 발라드를 얹었고, 부풀린 머리와 화장, 화려한 무대 의상이 상징이다.",
+      "aside": "\"헤어 메탈\"이라는 별명은 주로 깎아내리는 뜻으로 쓰인다. 1990년대 초 그런지가 뜨면서 이 장르는 급격히 밀려났고, 그 시절을 비꼬는 패러디 밴드(Steel Panther)까지 나왔다.",
+      "listen": [
+        {
+          "bandId": "mo-tley-cru-e",
+          "trackId": "kickstart-my-heart",
+          "title": "Kickstart My Heart"
+        },
+        {
+          "bandId": "def-leppard",
+          "trackId": "pour-some-sugar-on-me",
+          "title": "Pour Some Sugar on Me"
+        },
+        {
+          "bandId": "skid-row",
+          "trackId": "18-and-life",
+          "title": "18 and Life"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Glam metal",
+          "url": "https://en.wikipedia.org/wiki/Glam_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "glam-rock": {
+      "description": "1970년대 초 영국에서 꽃핀 록. 반짝이는 의상과 화장, 성별 경계를 흐리는 연출로 무대를 연극처럼 꾸몄고, 음악은 단순하고 신나는 로큰롤 리듬부터 예술적인 곡까지 폭이 넓다. David Bowie와 T. Rex가 대표한다.",
+      "aside": "이름은 같은 \"글램\"이지만 1980년대 미국의 글램 메탈과는 다른 흐름이다. 앞의 것이 영국의 예술적·연극적 록이라면, 뒤의 것은 헤비메탈 쪽에 가깝다.",
+      "listen": [
+        {
+          "bandId": "david-bowie",
+          "trackId": "starman",
+          "title": "Starman"
+        },
+        {
+          "bandId": "queen",
+          "trackId": "bohemian-rhapsody",
+          "title": "Bohemian Rhapsody"
+        },
+        {
+          "bandId": "suede",
+          "trackId": "animal-nitrate",
+          "title": "Animal Nitrate"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Glam rock",
+          "url": "https://en.wikipedia.org/wiki/Glam_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "gothic-metal": {
+      "description": "고딕 록의 어둡고 낭만적인 분위기를 메탈에 결합한 음악. 느리고 무거운 리프, 키보드, 그리고 낮은 남성 보컬과 맑은 여성 보컬의 대비가 특징이다.",
+      "listen": [
+        {
+          "bandId": "evanescence",
+          "trackId": "going-under",
+          "title": "Going Under"
+        },
+        {
+          "bandId": "within-temptation",
+          "trackId": "angels",
+          "title": "Angels"
+        },
+        {
+          "bandId": "nightwish",
+          "trackId": "nemo",
+          "title": "Nemo"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Gothic metal",
+          "url": "https://en.wikipedia.org/wiki/Gothic_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "gothic-rock": {
+      "description": "포스트펑크에서 갈라져 나온 어둡고 음산한 록. 깊게 울리는 베이스, 메아리진 기타, 낮고 연극적인 보컬, 죽음과 낭만을 다룬 가사가 특징이다. 1980년 전후 영국에서 Bauhaus, Siouxsie and the Banshees 등이 이끌었다.",
+      "aside": "The Cure의 Robert Smith처럼 \"고스\"라는 꼬리표를 싫어한 밴드가 많다. 음악 장르이면서 검은 옷과 화장으로 대표되는 하위문화의 이름이기도 하다.",
+      "listen": [
+        {
+          "bandId": "bauhaus",
+          "trackId": "bela-lugosi-s-dead",
+          "title": "Bela Lugosi's Dead"
+        },
+        {
+          "bandId": "siouxsie-and-the-banshees",
+          "trackId": "cities-in-dust",
+          "title": "Cities in Dust"
+        },
+        {
+          "bandId": "the-cure",
+          "trackId": "lovesong",
+          "title": "Lovesong"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Gothic rock",
+          "url": "https://en.wikipedia.org/wiki/Gothic_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "groove-metal": {
+      "description": "스래시 메탈의 무게를 유지하되 속도를 늦추고, 중간 템포의 묵직하고 끊어 치는 그루브를 앞세운 메탈. 1990년대 초 Pantera와 Sepultura가 이끌었다.",
+      "aside": "\"포스트 스래시\"라고도 불린다. 1990년대 뉴 메탈과 2000년대 미국 메탈에 큰 영향을 줬다.",
+      "listen": [
+        {
+          "bandId": "pantera",
+          "trackId": "walk",
+          "title": "Walk"
+        },
+        {
+          "bandId": "sepultura",
+          "trackId": "roots-bloody-roots",
+          "title": "Roots Bloody Roots"
+        },
+        {
+          "bandId": "lamb-of-god",
+          "trackId": "laid-to-rest",
+          "title": "Laid to Rest"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Groove metal",
+          "url": "https://en.wikipedia.org/wiki/Groove_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "grunge": {
+      "description": "1980년대 중후반 미국 시애틀에서 나온 록. 펑크의 거친 태도와 헤비메탈의 무거운 기타를 섞었고, 지저분하게 일그러진 소리와 우울하고 냉소적인 가사가 특징이다. 1991년 Nirvana의 「Nevermind」로 세계적인 흐름이 됐다.",
+      "aside": "정작 시애틀 밴드들은 이 꼬리표를 반기지 않았다. 음악적으로는 Nirvana, Pearl Jam, Soundgarden, Alice in Chains의 소리가 꽤 달라서, 하나의 장르라기보다 한 도시의 장면을 묶은 이름이라는 시각도 있다.",
+      "listen": [
+        {
+          "bandId": "nirvana",
+          "trackId": "smells-like",
+          "title": "Smells Like Teen Spirit"
+        },
+        {
+          "bandId": "pearl-jam",
+          "trackId": "alive",
+          "title": "Alive"
+        },
+        {
+          "bandId": "soundgarden",
+          "trackId": "black-hole-sun",
+          "title": "Black Hole Sun"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Grunge",
+          "url": "https://en.wikipedia.org/wiki/Grunge"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "hard-rock": {
+      "description": "블루스 록을 더 크고 무겁게 증폭한 록. 일렉트릭 기타의 강한 리프와 솔로, 힘 있는 보컬과 드럼이 중심이다. 1960년대 말 영국에서 자리 잡아 헤비메탈의 바로 앞 단계가 됐다.",
+      "aside": "하드 록과 헤비메탈의 경계는 지금도 자주 다툼거리다. 같은 밴드를 두고 어떤 이는 하드 록, 어떤 이는 메탈이라 부르는 일이 흔하다.",
+      "listen": [
+        {
+          "bandId": "led-zeppelin",
+          "trackId": "whole-lotta-love",
+          "title": "Whole Lotta Love"
+        },
+        {
+          "bandId": "acdc",
+          "trackId": "back-in-black",
+          "title": "Back in Black"
+        },
+        {
+          "bandId": "guns-n-roses",
+          "trackId": "welcome-jungle",
+          "title": "Welcome to the Jungle"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Hard rock",
+          "url": "https://en.wikipedia.org/wiki/Hard_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "hardcore-punk": {
+      "description": "펑크를 더 빠르고 짧고 공격적으로 밀어붙인 음악. 1970년대 말~1980년대 초 미국에서 시작했고, 직접 만들기(DIY) 정신과 소규모 공연장 문화가 중심이다.",
+      "aside": "음악뿐 아니라 직접 레이블을 차리고 공연을 기획하는 공동체 문화로 유명하다. 이 문화에서 이모, 포스트하드코어, 메탈코어 같은 여러 장르가 갈라져 나왔다.",
+      "listen": [
+        {
+          "bandId": "dead-kennedys",
+          "trackId": "holiday-in-cambodia",
+          "title": "Holiday in Cambodia"
+        },
+        {
+          "bandId": "bad-religion",
+          "trackId": "american-jesus",
+          "title": "American Jesus"
+        },
+        {
+          "bandId": "turnstile",
+          "trackId": "mystery",
+          "title": "MYSTERY"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Hardcore punk",
+          "url": "https://en.wikipedia.org/wiki/Hardcore_punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "heartland-rock": {
+      "description": "미국 중서부와 소도시의 평범한 사람들, 노동과 일상의 이야기를 담백한 로큰롤로 노래하는 록. 1970~80년대 Bruce Springsteen, Tom Petty, John Mellencamp가 대표한다.",
+      "listen": [
+        {
+          "bandId": "tom-petty-and-the-heartbreakers",
+          "trackId": "refugee",
+          "title": "Refugee"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Heartland rock",
+          "url": "https://en.wikipedia.org/wiki/Heartland_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "indie-folk": {
+      "description": "포크의 어쿠스틱 악기와 담백한 노래를 바탕으로, 인디 록의 감성과 녹음 방식을 더한 음악. 1990년대 이후 독립 레이블을 중심으로 퍼졌다.",
+      "aside": "2010년대 초 Mumford & Sons 같은 밴드가 큰 상업적 성공을 거두면서, 밴조와 떼창을 앞세운 \"스톰프 앤 홀러\" 스타일까지 인디 포크로 묶이는 데 반감을 보이는 팬도 있었다.",
+      "listen": [
+        {
+          "bandId": "kings-of-convenience",
+          "trackId": "homesick",
+          "title": "Homesick"
+        },
+        {
+          "bandId": "mumford-sons",
+          "trackId": "the-cave",
+          "title": "The Cave"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Indie folk",
+          "url": "https://en.wikipedia.org/wiki/Indie_folk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "indie-pop": {
+      "description": "인디 록의 독립적인 태도에 팝의 달콤한 선율과 가벼운 편곡을 더한 음악. 1980년대 영국의 기타 팝에서 시작해 지금은 전자음을 섞은 팝까지 넓게 가리킨다.",
+      "aside": "처음엔 소박하고 수수한 기타 팝을 뜻했지만, 2010년대 이후에는 차트 상위권의 대형 밴드까지 \"인디 팝\"으로 불리면서 뜻이 많이 흐려졌다.",
+      "listen": [
+        {
+          "bandId": "the-smiths",
+          "trackId": "this-charming-man",
+          "title": "This Charming Man"
+        },
+        {
+          "bandId": "vampire-weekend",
+          "trackId": "a-punk",
+          "title": "A-Punk"
+        },
+        {
+          "bandId": "two-door-cinema-club",
+          "trackId": "what-you-know",
+          "title": "What You Know"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Indie pop",
+          "url": "https://en.wikipedia.org/wiki/Indie_pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "indie-rock": {
+      "description": "원래 독립 레이블에서 낸 록을 가리키던 말이었는데, 1990년대 이후에는 그런 밴드들의 소리와 태도를 가리키는 말로 넓어졌다. 1980년대 영국·미국·뉴질랜드에서 시작했다.",
+      "aside": "메이저 레이블 밴드도 인디 록으로 불리면서, 이 이름이 유통 방식인지 음악 양식인지가 계속 논쟁거리다. 이 카탈로그에서도 가장 넓게 쓰인 세부 장르 중 하나다.",
+      "listen": [
+        {
+          "bandId": "pixies",
+          "trackId": "where-is-mind",
+          "title": "Where Is My Mind?"
+        },
+        {
+          "bandId": "the-strokes",
+          "trackId": "last-nite",
+          "title": "Last Nite"
+        },
+        {
+          "bandId": "arctic-monkeys",
+          "trackId": "i-bet-you-look-good-on-the-dancefloor",
+          "title": "I Bet You Look Good on the Dancefloor"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Indie rock",
+          "url": "https://en.wikipedia.org/wiki/Indie_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "industrial-metal": {
+      "description": "메탈의 기타 리프에 인더스트리얼 음악의 기계적인 비트, 샘플, 전자 노이즈를 결합한 음악. 1980년대 말~1990년대 Ministry, Nine Inch Nails, Rammstein 등이 키웠다.",
+      "listen": [
+        {
+          "bandId": "rammstein",
+          "trackId": "du-hast",
+          "title": "Du hast"
+        },
+        {
+          "bandId": "nine-inch-nails",
+          "trackId": "closer",
+          "title": "Closer"
+        },
+        {
+          "bandId": "static-x",
+          "trackId": "push-it",
+          "title": "Push It"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Industrial metal",
+          "url": "https://en.wikipedia.org/wiki/Industrial_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "industrial-rock": {
+      "description": "인더스트리얼 음악의 기계적인 소리와 전자 노이즈를 록 밴드 편성과 결합한 음악. Nine Inch Nails가 1990년대 주류로 끌어올렸다.",
+      "listen": [
+        {
+          "bandId": "nine-inch-nails",
+          "trackId": "hurt",
+          "title": "Hurt"
+        },
+        {
+          "bandId": "the-prodigy",
+          "trackId": "firestarter",
+          "title": "Firestarter"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Industrial rock",
+          "url": "https://en.wikipedia.org/wiki/Industrial_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "instrumental-rock": {
+      "description": "보컬 없이 악기 연주만으로 이끌어 가는 록. 1950~60년대 기타 인스트루멘털부터 현대 포스트록까지 폭넓게 쓰인다.",
+      "listen": [
+        {
+          "bandId": "mogwai",
+          "trackId": "auto-rock",
+          "title": "Auto Rock"
+        },
+        {
+          "bandId": "explosions-in-the-sky",
+          "trackId": "the-only-moment-we-were-alone",
+          "title": "The Only Moment We Were Alone"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Instrumental rock",
+          "url": "https://en.wikipedia.org/wiki/Instrumental_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "jangle-pop": {
+      "description": "맑게 찰랑거리는 기타 아르페지오(흔히 12현 기타)와 밝은 선율이 특징인 기타 팝. 1960년대 The Byrds의 소리를 1980년대 R.E.M.과 The Smiths가 이어받았다.",
+      "listen": [
+        {
+          "bandId": "r-e-m",
+          "trackId": "man-on-the-moon",
+          "title": "Man on the Moon"
+        },
+        {
+          "bandId": "peach-pit",
+          "trackId": "alrighty-aphrodite",
+          "title": "Alrighty Aphrodite"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Jangle pop",
+          "url": "https://en.wikipedia.org/wiki/Jangle_pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "jazz-rock": {
+      "description": "재즈의 화성과 즉흥 연주, 복잡한 리듬을 록의 편성과 음량으로 풀어낸 음악. 1960년대 말에 시작해 1970년대 크게 번졌다.",
+      "aside": "\"재즈 퓨전\"과 거의 겹치는 말이다. 재즈 쪽에서 출발하면 퓨전, 록 쪽에서 출발하면 재즈 록이라 부르는 경향이 있다.",
+      "listen": [
+        {
+          "bandId": "steely-dan",
+          "trackId": "deacon-blues",
+          "title": "Deacon Blues"
+        },
+        {
+          "bandId": "sting",
+          "trackId": "englishman-in-new-york",
+          "title": "Englishman in New York"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Jazz fusion",
+          "url": "https://en.wikipedia.org/wiki/Jazz_fusion"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "madchester": {
+      "description": "1980년대 말~1990년대 초 영국 맨체스터에서 일어난 흐름. 기타 록에 애시드 하우스와 레이브 문화의 춤추는 리듬을 섞었다. The Stone Roses와 Happy Mondays가 대표한다.",
+      "aside": "클럽 하시엔다와 레이브 문화가 중심이었고, 마약 문화와도 깊이 얽혀 있었다. 짧게 타올랐지만 브릿팝의 바로 앞 세대로 큰 영향을 남겼다.",
+      "listen": [
+        {
+          "bandId": "the-stone-roses",
+          "trackId": "fools-gold",
+          "title": "Fools Gold"
+        },
+        {
+          "bandId": "primal-scream",
+          "trackId": "loaded",
+          "title": "Loaded"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Madchester",
+          "url": "https://en.wikipedia.org/wiki/Madchester"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "melodic-death-metal": {
+      "description": "데스 메탈의 그로울링 보컬과 무게에 NWOBHM식 선율 있는 트윈 기타를 더한 메탈. 1990년대 스웨덴 예테보리에서 In Flames 등이 원형을 만들어 \"예테보리 사운드\"라고도 한다.",
+      "aside": "선율을 강조한 만큼 정통 데스 메탈 팬들에게는 \"무르다\"는 소리를 듣기도 했지만, 2000년대 메탈코어에 가장 큰 영향을 준 장르로 꼽힌다.",
+      "listen": [
+        {
+          "bandId": "in-flames",
+          "trackId": "only-for-the-weak",
+          "title": "Only for the Weak"
+        },
+        {
+          "bandId": "arch-enemy",
+          "trackId": "nemesis",
+          "title": "Nemesis"
+        },
+        {
+          "bandId": "children-of-bodom",
+          "trackId": "dead-yet",
+          "title": "Are You Dead Yet?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Melodic death metal",
+          "url": "https://en.wikipedia.org/wiki/Melodic_death_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "metalcore": {
+      "description": "하드코어 펑크의 리듬과 태도에 메탈의 리프를 결합한 음악. 무겁게 늦춰지는 \"브레이크다운\"과 비명·멜로디 보컬의 교차가 특징이며, 2000년대 미국에서 크게 유행했다.",
+      "aside": "1990년대 언더그라운드 메탈코어와 2000년대 멜로딕 데스 메탈의 영향을 받은 주류 메탈코어는 소리가 꽤 달라서, 같은 이름 아래 세대 차가 크다.",
+      "listen": [
+        {
+          "bandId": "killswitch-engage",
+          "trackId": "my-curse",
+          "title": "My Curse"
+        },
+        {
+          "bandId": "bullet-for-my-valentine",
+          "trackId": "tears-don-t-fall",
+          "title": "Tears Don't Fall"
+        },
+        {
+          "bandId": "architects",
+          "trackId": "doomsday",
+          "title": "Doomsday"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Metalcore",
+          "url": "https://en.wikipedia.org/wiki/Metalcore"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "mod-rock": {
+      "description": "1960년대 영국 모드(Mod) 하위문화와 함께 자란 록. 리듬 앤 블루스와 소울을 날카로운 기타와 에너지 넘치는 무대로 풀어냈고, 세련된 옷차림과 스쿠터 문화가 상징이다.",
+      "aside": "1970년대 말에는 The Jam 등을 중심으로 \"모드 리바이벌\"이 일어났다. 영화 「콰드로페니아」(1979)가 이 부활에 불을 붙였다.",
+      "listen": [
+        {
+          "bandId": "the-who",
+          "trackId": "wont-get-fooled",
+          "title": "Won't Get Fooled Again"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Mod revival",
+          "url": "https://en.wikipedia.org/wiki/Mod_revival"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "neo-psychedelia": {
+      "description": "1960년대 사이키델릭 록의 소리와 분위기를 1980년대 이후 다시 불러온 흐름. 몽환적인 기타 이펙트와 복고적인 선율이 특징이다.",
+      "listen": [
+        {
+          "bandId": "echo-and-the-bunnymen",
+          "trackId": "the-killing-moon",
+          "title": "The Killing Moon"
+        },
+        {
+          "bandId": "the-stone-roses",
+          "trackId": "i-wanna-be-adored",
+          "title": "I Wanna Be Adored"
+        },
+        {
+          "bandId": "tame-impala",
+          "trackId": "feels-like-we-only-go-backwards",
+          "title": "Feels Like We Only Go Backwards"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Neo-psychedelia",
+          "url": "https://en.wikipedia.org/wiki/Neo-psychedelia"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "neoclassical-metal": {
+      "description": "바로크·클래식 음악의 화성과 선율, 음계를 빠른 기타 속주에 녹인 메탈. 1980년대 Yngwie Malmsteen 이후 기교 중심의 기타리스트들이 크게 키웠다.",
+      "aside": "화려한 속주 경쟁으로 흐르면서 \"감정 없이 손가락만 빠르다\"는 비판도 꾸준히 받았다.",
+      "listen": [
+        {
+          "bandId": "rainbow",
+          "trackId": "stargazer",
+          "title": "Stargazer"
+        },
+        {
+          "bandId": "racer-x",
+          "trackId": "technical-difficulties",
+          "title": "Technical Difficulties"
+        },
+        {
+          "bandId": "stratovarius",
+          "trackId": "black-diamond",
+          "title": "Black Diamond"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Neoclassical metal",
+          "url": "https://en.wikipedia.org/wiki/Neoclassical_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "neue-deutsche-harte": {
+      "description": "1990년대 독일에서 나온 메탈. 인더스트리얼 메탈의 기계적인 리프와 전자음, 군가처럼 딱딱 끊어지는 독일어 보컬이 특징이다. Rammstein이 대표한다.",
+      "aside": "이름은 \"새로운 독일의 강함\"이라는 뜻이다. 무대 연출과 이미지 때문에 정치적 오해를 사는 일이 잦았고, 밴드들은 극우와의 연관을 여러 차례 공개적으로 부인했다.",
+      "listen": [
+        {
+          "bandId": "rammstein",
+          "trackId": "sonne",
+          "title": "Sonne"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Neue Deutsche Härte",
+          "url": "https://en.wikipedia.org/wiki/Neue_Deutsche_H%C3%A4rte"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "new-wave": {
+      "description": "1970년대 말 펑크 직후에 나온, 펑크의 에너지를 이어받되 더 세련되고 대중적인 팝·록. 신시사이저, 독특한 리듬, 개성 강한 패션과 뮤직비디오가 특징이다.",
+      "aside": "처음에는 펑크와 거의 같은 뜻이었다가, 음반사들이 \"펑크보다 덜 위험한 것\"을 팔려고 쓰면서 따로 떨어져 나왔다. 그래서 범위가 아주 넓다.",
+      "listen": [
+        {
+          "bandId": "the-cars",
+          "trackId": "drive",
+          "title": "Drive"
+        },
+        {
+          "bandId": "talking-heads",
+          "trackId": "once-in-a-lifetime",
+          "title": "Once in a Lifetime"
+        },
+        {
+          "bandId": "depeche-mode",
+          "trackId": "just-can-t-get-enough",
+          "title": "Just Can't Get Enough"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: New Wave",
+          "url": "https://en.wikipedia.org/wiki/New_Wave"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "no-wave": {
+      "description": "1970년대 말 뉴욕에서 나온 짧고 과격한 실험 음악 흐름. 펑크의 날것에 소음, 불협화음, 프리재즈를 섞어 \"뉴웨이브\"의 상업성에 정면으로 반발했다.",
+      "listen": [
+        {
+          "bandId": "sonic-youth",
+          "trackId": "teen-age-riot",
+          "title": "Teen Age Riot"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: No wave",
+          "url": "https://en.wikipedia.org/wiki/No_wave"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "noise-pop": {
+      "description": "달콤한 팝 선율을 시끄럽게 일그러진 기타 소음 속에 넣은 음악. 1980년대 중반 The Jesus and Mary Chain이 원형을 만들었고, 슈게이즈로 이어졌다.",
+      "listen": [
+        {
+          "bandId": "jesus-and-mary-chain",
+          "trackId": "just-like-honey",
+          "title": "Just Like Honey"
+        },
+        {
+          "bandId": "pixies",
+          "trackId": "debaser",
+          "title": "Debaser"
+        },
+        {
+          "bandId": "wolf-alice",
+          "trackId": "bros",
+          "title": "Bros"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Noise Pop",
+          "url": "https://en.wikipedia.org/wiki/Noise_Pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "noise-rock": {
+      "description": "소음과 불협화음, 피드백을 곡의 재료로 적극적으로 쓰는 록. 펑크와 실험음악 사이에서 1980년대 미국 언더그라운드를 중심으로 자랐다.",
+      "listen": [
+        {
+          "bandId": "sonic-youth",
+          "trackId": "kool-thing",
+          "title": "Kool Thing"
+        },
+        {
+          "bandId": "melvins",
+          "trackId": "honey-bucket",
+          "title": "Honey Bucket"
+        },
+        {
+          "bandId": "mudhoney",
+          "trackId": "suck-you-dry",
+          "title": "Suck You Dry"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Noise rock",
+          "url": "https://en.wikipedia.org/wiki/Noise_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "nu-metal": {
+      "description": "얼터너티브 메탈에 힙합·펑크(funk)·인더스트리얼 요소를 섞은 미국 메탈. 기타 솔로보다 낮게 조율한 기타의 당김음 리듬을 앞세우고, 랩·노래·비명을 오가는 보컬과 때로 DJ 스크래치를 쓴다. Korn이 개척자로 꼽히며 Linkin Park의 「Hybrid Theory」(2000) 무렵 정점을 찍었다.",
+      "aside": "많은 메탈 팬이 \"진짜 메탈\"로 인정하지 않았던 장르이고, Deftones·System of a Down처럼 이 꼬리표를 거부하거나 경계에 걸친 밴드가 많다. 2020년대 들어 다시 재평가와 부활 바람이 불었다.",
+      "listen": [
+        {
+          "bandId": "korn",
+          "trackId": "freak-on-a-leash",
+          "title": "Freak on a Leash"
+        },
+        {
+          "bandId": "linkin-park",
+          "trackId": "in-the-end",
+          "title": "In the End"
+        },
+        {
+          "bandId": "slipknot",
+          "trackId": "duality",
+          "title": "Duality"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Nu metal",
+          "url": "https://en.wikipedia.org/wiki/Nu_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "nwobhm": {
+      "description": "1970년대 중후반 영국에서 일어난 헤비메탈 흐름. 1979년 영국 음악지 Sounds가 붙인 이름으로, 초기 헤비메탈에 펑크의 속도와 직접 만들어 내는(DIY) 태도를 더했다. 신화·판타지·공포를 다룬 가사가 많다.",
+      "aside": "정식 이름은 \"New Wave of British Heavy Metal\"이다. 당시에는 지역 언론이 부풀린 유행이라는 비판도 있었지만, Iron Maiden과 Def Leppard가 세계적인 밴드가 되면서 메탈 역사의 분기점으로 자리 잡았다.",
+      "listen": [
+        {
+          "bandId": "iron-maiden",
+          "trackId": "trooper",
+          "title": "The Trooper"
+        },
+        {
+          "bandId": "saxon",
+          "trackId": "wheels-of-steel",
+          "title": "Wheels of Steel"
+        },
+        {
+          "bandId": "def-leppard",
+          "trackId": "photograph",
+          "title": "Photograph"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: New wave of British heavy metal",
+          "url": "https://en.wikipedia.org/wiki/New_wave_of_British_heavy_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "pagan-metal": {
+      "description": "기독교 이전 유럽의 토착 신앙과 민속을 주제로 한 메탈. 포크 메탈·블랙 메탈의 소리를 바탕으로 한다.",
+      "aside": "바이킹 메탈처럼 주제로 묶인 이름이라 소리의 폭이 넓다. 일부 신에서 극우 민족주의와 엮이는 문제가 있어, 많은 밴드가 거리를 두려 한다.",
+      "listen": [
+        {
+          "bandId": "korpiklaani",
+          "trackId": "vodka",
+          "title": "Vodka"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Pagan metal",
+          "url": "https://en.wikipedia.org/wiki/Pagan_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "piano-rock": {
+      "description": "기타 대신 피아노가 곡의 중심을 잡는 록. 피아노 리프와 화음 위에 밴드 연주를 얹어, 서정적이거나 극적인 분위기를 만든다.",
+      "aside": "정식 장르라기보다 편성을 가리키는 말에 가깝다. 2000년대 Keane처럼 아예 기타 없이 활동한 밴드가 나오면서 자주 쓰이게 됐다.",
+      "listen": [
+        {
+          "bandId": "keane",
+          "trackId": "everybody-s-changing",
+          "title": "Everybody's Changing"
+        },
+        {
+          "bandId": "the-fray",
+          "trackId": "how-to-save-a-life",
+          "title": "How to Save a Life"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Keane (band)",
+          "url": "https://en.wikipedia.org/wiki/Keane_(band)"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "pop-punk": {
+      "description": "펑크 록의 빠른 템포와 단순한 코드 진행에 팝처럼 귀에 붙는 선율과 후렴을 얹은 음악. 1990년대 중반 Green Day와 The Offspring의 성공으로 주류에 올랐고, 2000년대 초 blink-182 등과 함께 전성기를 맞았다.",
+      "aside": "\"펑크의 반골 정신을 팔아먹었다\"는 펑크 팬들의 비판을 오래 받았지만, 2020년대 들어 다시 크게 유행하며 세대를 이어 가고 있다.",
+      "listen": [
+        {
+          "bandId": "green-day",
+          "trackId": "basket-case",
+          "title": "Basket Case"
+        },
+        {
+          "bandId": "blink-182",
+          "trackId": "all-the-small-things",
+          "title": "All the Small Things"
+        },
+        {
+          "bandId": "paramore",
+          "trackId": "misery-business",
+          "title": "Misery Business"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Pop-punk",
+          "url": "https://en.wikipedia.org/wiki/Pop-punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "pop-rock": {
+      "description": "록 밴드의 악기 편성에 팝의 짧고 귀에 붙는 곡 구조와 선명한 후렴을 앞세운 음악. 라디오와 차트를 겨냥한 다듬어진 소리가 특징이다.",
+      "aside": "범위가 매우 넓어서, 기타 밴드가 낸 히트곡이면 대부분 이 이름으로 묶일 수 있다. 그래서 장르라기보다 \"대중적인 록\"이라는 성격 표시에 가깝다는 말도 듣는다.",
+      "listen": [
+        {
+          "bandId": "the-beatles",
+          "trackId": "hey-jude",
+          "title": "Hey Jude"
+        },
+        {
+          "bandId": "coldplay",
+          "trackId": "viva-la-vida",
+          "title": "Viva La Vida"
+        },
+        {
+          "bandId": "maroon-5",
+          "trackId": "this-love",
+          "title": "This Love"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Pop rock",
+          "url": "https://en.wikipedia.org/wiki/Pop_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-britpop": {
+      "description": "1990년대 후반 브릿팝 열기가 식은 뒤 나온 영국 기타 록. 브릿팝의 과장된 자신감 대신 내성적이고 서정적인 정서, 넓게 퍼지는 기타와 피아노를 앞세웠다.",
+      "aside": "평론가들이 묶어 부른 이름이라 밴드들 스스로는 잘 쓰지 않는다. \"무난하고 밋밋하다\"는 비판을 받기도 했지만, Coldplay처럼 세계적인 밴드가 이 흐름에서 나왔다.",
+      "listen": [
+        {
+          "bandId": "travis",
+          "trackId": "why-does-it-always-rain-on-me",
+          "title": "Why Does It Always Rain on Me?"
+        },
+        {
+          "bandId": "coldplay",
+          "trackId": "yellow",
+          "title": "Yellow"
+        },
+        {
+          "bandId": "keane",
+          "trackId": "somewhere-only-we-know",
+          "title": "Somewhere Only We Know"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-Britpop",
+          "url": "https://en.wikipedia.org/wiki/Post-Britpop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-grunge": {
+      "description": "그런지의 두꺼운 왜곡 기타를 이어받되 덜 거칠고 라디오 친화적으로 다듬은 록. 중간 템포, 팝 곡 구조, 매끈한 녹음이 특징이며 1990년대 후반~2000년대 미국 주류 록 라디오에서 크게 성공했다.",
+      "aside": "처음에는 그런지를 흉내 낸 밴드를 깎아내리는 말로 쓰였고, 지금도 음악 양식보다 시대·시장 꼬리표에 가깝다는 시각이 있다.",
+      "listen": [
+        {
+          "bandId": "nickelback",
+          "trackId": "how-you-remind-me",
+          "title": "How You Remind Me"
+        },
+        {
+          "bandId": "shinedown",
+          "trackId": "second-chance",
+          "title": "Second Chance"
+        },
+        {
+          "bandId": "daughtry",
+          "trackId": "it-s-not-over",
+          "title": "It's Not Over"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-grunge",
+          "url": "https://en.wikipedia.org/wiki/Post-grunge"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-hardcore": {
+      "description": "하드코어 펑크의 공격성과 강도는 유지하면서 더 다양한 곡 구성과 표현을 시도한 음악. 1980년대 Hüsker Dü, Minutemen에서 시작해 Fugazi 등을 거치며 넓어졌다.",
+      "aside": "\"포스트펑크\"처럼 아주 넓은 밴드들에 붙는 이름이다. 1980~90년대 언더그라운드 밴드와, 비명과 멜로디 보컬을 오가는 2000년대 이후 주류 밴드가 같은 이름으로 불려 어느 쪽을 기준으로 삼느냐에 따라 전혀 다른 소리를 떠올리게 된다.",
+      "listen": [
+        {
+          "bandId": "the-used",
+          "trackId": "buried-myself-alive",
+          "title": "Buried Myself Alive"
+        },
+        {
+          "bandId": "my-chemical-romance",
+          "trackId": "welcome-to-the-black-parade",
+          "title": "Welcome to the Black Parade"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-hardcore",
+          "url": "https://en.wikipedia.org/wiki/Post-hardcore"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-prog": {
+      "description": "1990년대 이후 프로그레시브 록의 긴 구성과 분위기를 이어받되, 얼터너티브·전자음악·메탈의 소리를 섞어 새롭게 풀어낸 흐름.",
+      "aside": "평론가들 사이에서 쓰이는 이름이라 정착 정도는 낮다. \"모던 프로그\"라고 부르는 사람도 많다.",
+      "listen": [
+        {
+          "bandId": "porcupine-tree",
+          "trackId": "trains",
+          "title": "Trains"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-progressive",
+          "url": "https://en.wikipedia.org/wiki/Post-progressive"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-punk": {
+      "description": "펑크가 터뜨린 자유를 바탕으로, 더 어둡고 실험적인 소리를 찾은 1970년대 말~1980년대 초 음악. 두드러진 베이스, 차가운 기타, 덥(dub)과 전자음악의 영향이 특징이다.",
+      "aside": "처음에는 \"펑크 이후에 나온 실험적인 밴드들\"을 두루 부르던 느슨한 이름이었다. 그래서 Joy Division처럼 어두운 밴드부터 Talking Heads처럼 춤추는 밴드까지 모두 들어간다.",
+      "listen": [
+        {
+          "bandId": "joy-division",
+          "trackId": "love-will-tear-us-apart",
+          "title": "Love Will Tear Us Apart"
+        },
+        {
+          "bandId": "the-cure",
+          "trackId": "just-like-heaven",
+          "title": "Just Like Heaven"
+        },
+        {
+          "bandId": "siouxsie-and-the-banshees",
+          "trackId": "spellbound",
+          "title": "Spellbound"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-punk",
+          "url": "https://en.wikipedia.org/wiki/Post-punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-punk-revival": {
+      "description": "2000년대 초 포스트펑크와 뉴웨이브의 날카로운 기타, 춤추기 좋은 리듬을 되살린 흐름. 뉴욕과 영국을 중심으로 Interpol, Franz Ferdinand, Bloc Party 등이 이끌었다.",
+      "aside": "개러지 록 리바이벌과 같은 시기에 같은 언론의 관심 속에서 떠올라, 두 이름에 함께 묶이는 밴드가 많다.",
+      "listen": [
+        {
+          "bandId": "interpol",
+          "trackId": "obstacle-1",
+          "title": "Obstacle 1"
+        },
+        {
+          "bandId": "franz-ferdinand",
+          "trackId": "take-me-out",
+          "title": "Take Me Out"
+        },
+        {
+          "bandId": "the-killers",
+          "trackId": "mr-brightside",
+          "title": "Mr. Brightside"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-punk revival",
+          "url": "https://en.wikipedia.org/wiki/Post-punk_revival"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "post-rock": {
+      "description": "록 밴드의 악기를 쓰되, 노래와 후렴 중심의 록 구조 대신 음색과 질감, 점점 고조되는 긴 전개를 앞세운 음악. 보컬이 없는 곡이 많다. 1990년대 중반에 이름이 붙었다.",
+      "aside": "정작 이 이름으로 불린 밴드들은 대부분 꼬리표를 싫어했다. \"조용히 시작해 폭발하는 크레센도 공식\"이 너무 많이 반복된다는 비판도 받는다.",
+      "listen": [
+        {
+          "bandId": "mogwai",
+          "trackId": "take-me-somewhere-nice",
+          "title": "Take Me Somewhere Nice"
+        },
+        {
+          "bandId": "sigur-ros",
+          "trackId": "hoppipolla",
+          "title": "Hoppípolla"
+        },
+        {
+          "bandId": "explosions-in-the-sky",
+          "trackId": "your-hand-in-mine",
+          "title": "Your Hand in Mine"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Post-rock",
+          "url": "https://en.wikipedia.org/wiki/Post-rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "power-metal": {
+      "description": "빠른 템포, 높고 맑은 보컬, 선율이 선명한 기타와 키보드로 웅장하고 희망찬 분위기를 내는 메탈. 판타지와 영웅 서사를 다룬 가사가 많다. 1980년대 독일 Helloween이 유럽식 파워 메탈의 원형으로 꼽힌다.",
+      "aside": "미국에서는 1980년대에 더 거칠고 무거운 스래시 쪽 메탈을 \"파워 메탈\"이라 부르기도 해서, 같은 이름이 지역에 따라 다른 소리를 가리킨다.",
+      "listen": [
+        {
+          "bandId": "helloween",
+          "trackId": "i-want-out",
+          "title": "I Want Out"
+        },
+        {
+          "bandId": "blind-guardian",
+          "trackId": "mirror-mirror",
+          "title": "Mirror Mirror"
+        },
+        {
+          "bandId": "dragon-force",
+          "trackId": "through-the-fire-and-flames",
+          "title": "Through the Fire and Flames"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Power metal",
+          "url": "https://en.wikipedia.org/wiki/Power_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "power-pop": {
+      "description": "짧고 경쾌한 곡, 선명한 화음과 후렴, 힘 있는 기타를 앞세운 팝 성향의 록. 1960년대 The Who와 The Beatles의 영향 아래 1970년대 미국에서 이름이 붙었다.",
+      "aside": "\"평론가는 사랑하고 차트는 외면하는 장르\"라는 농담이 따라붙는다. 실제로 이 이름으로 큰 히트를 낸 밴드보다 숨은 명반이 더 많이 회자된다.",
+      "listen": [
+        {
+          "bandId": "weezer",
+          "trackId": "buddy-holly",
+          "title": "Buddy Holly"
+        },
+        {
+          "bandId": "the-cars",
+          "trackId": "you-might-think",
+          "title": "You Might Think"
+        },
+        {
+          "bandId": "the-vaccines",
+          "trackId": "if-you-wanna",
+          "title": "If You Wanna"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Power pop",
+          "url": "https://en.wikipedia.org/wiki/Power_pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "progressive-death-metal": {
+      "description": "데스 메탈의 무게에 프로그레시브 록의 긴 구성, 조용한 어쿠스틱 대목, 다양한 음색을 섞은 메탈. Opeth가 대표한다.",
+      "listen": [
+        {
+          "bandId": "opeth",
+          "trackId": "blackwater-park",
+          "title": "Blackwater Park"
+        },
+        {
+          "bandId": "death",
+          "trackId": "lack-comprehension",
+          "title": "Lack of Comprehension"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Progressive metal",
+          "url": "https://en.wikipedia.org/wiki/Progressive_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "progressive-metal": {
+      "description": "헤비메탈의 무거운 사운드에 프로그레시브 록의 긴 구성, 변박, 높은 연주 기교를 결합한 메탈. 1980년대 말 Dream Theater, Queensrÿche 등을 통해 자리 잡았다.",
+      "aside": "범위가 넓어 Dream Theater 같은 기교파부터 Meshuggah·Gojira 같은 리듬 중심 밴드까지 모두 이 이름으로 불린다. 그래서 \"프로그 메탈\"만으로는 소리를 짐작하기 어렵다는 말이 있다.",
+      "listen": [
+        {
+          "bandId": "dream-theater",
+          "trackId": "pull-me-under",
+          "title": "Pull Me Under"
+        },
+        {
+          "bandId": "tool",
+          "trackId": "schism",
+          "title": "Schism"
+        },
+        {
+          "bandId": "opeth",
+          "trackId": "ghost-of-perdition",
+          "title": "Ghost of Perdition"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Progressive metal",
+          "url": "https://en.wikipedia.org/wiki/Progressive_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "progressive-rock": {
+      "description": "록에 클래식·재즈의 작곡 기법을 들여와, 긴 곡과 변박, 여러 악장으로 이어지는 구성을 시도한 음악. 1960년대 말 영국에서 시작해 1970년대 초 전성기를 맞았다.",
+      "aside": "1970년대 후반 펑크가 \"부풀려지고 젠체하는 음악\"의 대표로 삼아 공격한 장르다. 이후 오랫동안 평가가 엇갈렸지만, 메탈과 포스트록 등 후대 장르에 깊은 영향을 남겼다.",
+      "listen": [
+        {
+          "bandId": "yes",
+          "trackId": "roundabout",
+          "title": "Roundabout"
+        },
+        {
+          "bandId": "king-crimson",
+          "trackId": "schizoid-man",
+          "title": "21st Century Schizoid Man"
+        },
+        {
+          "bandId": "rush",
+          "trackId": "2112-overture-the-temples-of-syrinx",
+          "title": "2112: Overture / The Temples of Syrinx"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Progressive rock",
+          "url": "https://en.wikipedia.org/wiki/Progressive_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "proto-metal": {
+      "description": "헤비메탈이라는 이름이 굳어지기 전, 1960년대 말~1970년대 초에 메탈의 바탕을 미리 보여 준 무겁고 거친 록. 왜곡된 기타 리프와 큰 음량, 어두운 분위기가 특징이다.",
+      "aside": "지나고 나서 붙인 이름이라 어느 밴드까지 넣느냐가 사람마다 다르다. Black Sabbath를 첫 메탈 밴드로 보면, 그 전후의 무거운 록 밴드들이 이 칸에 들어온다.",
+      "listen": [
+        {
+          "bandId": "steppenwolf",
+          "trackId": "born-to-be-wild",
+          "title": "Born to Be Wild"
+        },
+        {
+          "bandId": "deep-purple",
+          "trackId": "highway-star",
+          "title": "Highway Star"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Heavy metal music before 1970",
+          "url": "https://en.wikipedia.org/wiki/Heavy_metal_music_before_1970"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "psychedelic-rock": {
+      "description": "환각 체험에서 영감을 받아, 소리로 의식의 변화를 표현하려 한 록. 긴 즉흥 연주, 역재생과 이펙트, 인도 음악의 선율 등이 특징이다. 1960년대 중후반 미국 서부와 영국에서 꽃피었다.",
+      "aside": "반문화 운동과 강하게 묶여 있던 장르라, 음악 이야기를 하다 보면 마약 문화에 대한 평가도 함께 따라오곤 한다.",
+      "listen": [
+        {
+          "bandId": "jimi-hendrix-experience",
+          "trackId": "purple-haze",
+          "title": "Purple Haze"
+        },
+        {
+          "bandId": "pink-floyd",
+          "trackId": "time",
+          "title": "Time"
+        },
+        {
+          "bandId": "tame-impala",
+          "trackId": "elephant",
+          "title": "Elephant"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Psychedelic rock",
+          "url": "https://en.wikipedia.org/wiki/Psychedelic_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "punk-rock": {
+      "description": "짧고 빠른 곡, 단순한 코드, 거칠고 직설적인 노래로 기성 록의 화려함에 반발한 음악. 1970년대 중반 뉴욕(Ramones)과 런던(Sex Pistols, The Clash)에서 거의 동시에 폭발했다.",
+      "aside": "음악만큼 태도와 정신(직접 만들기, 기성 체제에 대한 반항)이 중요한 장르라, \"누가 진짜 펑크인가\"를 두고 끝없는 논쟁이 이어진다.",
+      "listen": [
+        {
+          "bandId": "ramones",
+          "trackId": "blitzkrieg-bop",
+          "title": "Blitzkrieg Bop"
+        },
+        {
+          "bandId": "sex-pistols",
+          "trackId": "anarchy-uk",
+          "title": "Anarchy in the U.K."
+        },
+        {
+          "bandId": "the-clash",
+          "trackId": "london-calling",
+          "title": "London Calling"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Punk Rock",
+          "url": "https://en.wikipedia.org/wiki/Punk_Rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "rap-metal": {
+      "description": "랩 보컬과 메탈의 무거운 기타 리프를 결합한 음악. 1990년대 초 Rage Against the Machine 등이 이끌었고, 뉴 메탈의 바탕이 됐다.",
+      "aside": "뉴 메탈과 겹치는 부분이 많다. 보통 랩 메탈이 더 앞선 흐름, 뉴 메탈이 그 뒤에 더 다양한 요소를 섞은 흐름으로 본다.",
+      "listen": [
+        {
+          "bandId": "rage-against-the-machine",
+          "trackId": "killing-in-the-name",
+          "title": "Killing in the Name"
+        },
+        {
+          "bandId": "p-o-d",
+          "trackId": "alive",
+          "title": "Alive"
+        },
+        {
+          "bandId": "limp-bizkit",
+          "trackId": "break-stuff",
+          "title": "Break Stuff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Rap metal",
+          "url": "https://en.wikipedia.org/wiki/Rap_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "rap-rock": {
+      "description": "랩 보컬을 록 밴드의 연주 위에 얹은 음악. 1980년대 Run-DMC와 Aerosmith의 협업, Beastie Boys 등을 거쳐 1990년대에 크게 번졌다.",
+      "listen": [
+        {
+          "bandId": "rage-against-the-machine",
+          "trackId": "bulls-on-parade",
+          "title": "Bulls on Parade"
+        },
+        {
+          "bandId": "linkin-park",
+          "trackId": "faint",
+          "title": "Faint"
+        },
+        {
+          "bandId": "limp-bizkit",
+          "trackId": "rollin-air-raid-vehicle",
+          "title": "Rollin' (Air Raid Vehicle)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Rap rock",
+          "url": "https://en.wikipedia.org/wiki/Rap_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "reggae-rock": {
+      "description": "레게의 엇박 리듬과 베이스 라인을 록에 섞은 음악. 1970년대 말 영국 펑크·뉴웨이브 밴드들이 자메이카 음악을 받아들이며 퍼졌다.",
+      "aside": "The Police는 레게와 록을 섞은 스타일을 스스로 \"화이트 레게\"라고 부르기도 했다. 이 말은 지금 보면 문화 차용 논쟁과 맞닿아 있다.",
+      "listen": [
+        {
+          "bandId": "the-police",
+          "trackId": "roxanne",
+          "title": "Roxanne"
+        },
+        {
+          "bandId": "the-clash",
+          "trackId": "should-i-stay",
+          "title": "Should I Stay or Should I Go"
+        },
+        {
+          "bandId": "p-o-d",
+          "trackId": "youth-of-the-nation",
+          "title": "Youth of the Nation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Reggae rock",
+          "url": "https://en.wikipedia.org/wiki/Reggae_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "rock-opera": {
+      "description": "한 앨범이나 공연 전체가 하나의 이야기를 따라가도록 만든 록 작품. 인물과 줄거리가 있고 곡들이 장면처럼 이어진다. The Who의 「Tommy」(1969)가 대표작이다.",
+      "aside": "「Tommy」보다 앞선 시도가 있었다는 주장도 있어 \"최초의 록 오페라\"가 무엇인지는 의견이 갈린다. 콘셉트 앨범과의 경계도 흐린 편이다.",
+      "listen": [
+        {
+          "bandId": "the-who",
+          "trackId": "baba-oriley",
+          "title": "Baba O'Riley"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Rock opera",
+          "url": "https://en.wikipedia.org/wiki/Rock_opera"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "rockabilly": {
+      "description": "1950년대 미국 남부에서 컨트리(힐빌리)와 리듬 앤 블루스가 만나 생긴 초기 로큰롤의 한 갈래. 통통 튀는 업라이트 베이스, 메아리 효과를 건 보컬, 경쾌한 기타가 특징이다.",
+      "aside": "이 카탈로그의 Volbeat는 로커빌리 그 자체라기보다, 로커빌리의 리듬과 엘비스풍 창법을 메탈에 섞은 경우다.",
+      "listen": [
+        {
+          "bandId": "volbeat",
+          "trackId": "lola-montez",
+          "title": "Lola Montez"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Rockabilly",
+          "url": "https://en.wikipedia.org/wiki/Rockabilly"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "roots-rock": {
+      "description": "블루스·컨트리·포크·로큰롤 같은 미국 대중음악의 뿌리로 돌아가려는 록. 화려한 편곡이나 전자음보다 소박한 밴드 연주와 노래 자체를 앞세운다.",
+      "aside": "특정한 소리보다 \"뿌리로 돌아간다\"는 태도를 가리키는 말이라, 시대마다 어떤 밴드를 넣느냐가 꽤 자유롭다.",
+      "listen": [
+        {
+          "bandId": "creedence-clearwater-revival",
+          "trackId": "proud-mary",
+          "title": "Proud Mary"
+        },
+        {
+          "bandId": "tom-petty-and-the-heartbreakers",
+          "trackId": "american-girl",
+          "title": "American Girl"
+        },
+        {
+          "bandId": "alabama-shakes",
+          "trackId": "hold-on",
+          "title": "Hold On"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Roots rock",
+          "url": "https://en.wikipedia.org/wiki/Roots_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "screamo": {
+      "description": "이모에서 갈라져 나와, 비명을 지르듯 내지르는 보컬과 급격한 강약 변화로 감정을 극단까지 밀어붙인 음악. 1990년대 초 미국 샌디에이고의 언더그라운드 밴드들에서 시작했다.",
+      "aside": "2000년대 들어 멜로디 보컬과 비명을 섞은 주류 밴드들까지 \"스크리모\"로 불리자, 원래 언더그라운드 팬들은 이를 다른 것으로 구분하려 했다.",
+      "listen": [
+        {
+          "bandId": "the-used",
+          "trackId": "the-taste-of-ink",
+          "title": "The Taste of Ink"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Screamo",
+          "url": "https://en.wikipedia.org/wiki/Screamo"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "shoegaze": {
+      "description": "기타 이펙트와 왜곡을 겹겹이 쌓은 몽환적인 소리의 벽, 그 안에 묻히듯 부르는 보컬이 특징. 1980년대 말~1990년대 초 런던과 템스 밸리 일대에서 My Bloody Valentine의 영향을 받은 밴드들이 중심이 됐다. 이름은 공연 중 발밑의 이펙터만 내려다보는 모습을 비꼰 영국 음악 언론의 표현에서 왔다.",
+      "aside": "\"드림 팝\"과 섞어 쓰이기도 하고, 2000년대 이후 여러 재해석이 나오며 범위가 넓어졌다. Deftones처럼 메탈 밴드가 슈게이즈의 질감을 빌려 오는 경우도 늘었다.",
+      "listen": [
+        {
+          "bandId": "my-bloody-valentine",
+          "trackId": "only-shallow",
+          "title": "Only Shallow"
+        },
+        {
+          "bandId": "slowdive",
+          "trackId": "alison",
+          "title": "Alison"
+        },
+        {
+          "bandId": "ride",
+          "trackId": "vapour-trail",
+          "title": "Vapour Trail"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Shoegaze",
+          "url": "https://en.wikipedia.org/wiki/Shoegaze"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "ska-punk": {
+      "description": "자메이카 스카의 경쾌한 엇박 기타와 관악기를 펑크의 속도와 섞은 음악. 1980~90년대 미국과 영국에서 유행했다.",
+      "listen": [
+        {
+          "bandId": "rancid",
+          "trackId": "time-bomb",
+          "title": "Time Bomb"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Ska punk",
+          "url": "https://en.wikipedia.org/wiki/Ska_punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "skate-punk": {
+      "description": "스케이트보드 문화와 함께 자란 빠르고 경쾌한 펑크. 질주하는 드럼과 멜로디 있는 후렴이 특징이며, 1990년대 미국 캘리포니아에서 크게 유행했다.",
+      "listen": [
+        {
+          "bandId": "the-offspring",
+          "trackId": "self-esteem",
+          "title": "Self Esteem"
+        },
+        {
+          "bandId": "sum-41",
+          "trackId": "fat-lip",
+          "title": "Fat Lip"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Skate punk",
+          "url": "https://en.wikipedia.org/wiki/Skate_punk"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "slowcore": {
+      "description": "아주 느린 템포, 절제된 연주, 쓸쓸하고 내성적인 분위기를 가진 인디 록. 1990년대 초 미국에서 이름이 붙었다.",
+      "aside": "\"새드코어\"라고도 불린다. 밴드들 스스로는 이 이름을 그다지 반기지 않았다.",
+      "listen": [
+        {
+          "bandId": "mazzy-star",
+          "trackId": "into-dust",
+          "title": "Into Dust"
+        },
+        {
+          "bandId": "cigarettes-after-sex",
+          "trackId": "apocalypse",
+          "title": "Apocalypse"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Slowcore",
+          "url": "https://en.wikipedia.org/wiki/Slowcore"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "sludge-metal": {
+      "description": "둠 메탈의 느리고 무거운 리프에 하드코어 펑크의 거친 공격성을 섞은 메탈. 진흙처럼 끈적하고 탁한 소리가 특징이며, 1980년대 말 미국 Melvins와 뉴올리언스 밴드들이 원형을 만들었다.",
+      "aside": "Melvins는 슬러지 메탈의 시조이자 그런지에도 큰 영향을 준 밴드라, 두 장르를 잇는 다리로 자주 이야기된다.",
+      "listen": [
+        {
+          "bandId": "melvins",
+          "trackId": "hooch",
+          "title": "Hooch"
+        },
+        {
+          "bandId": "mastodon",
+          "trackId": "oblivion",
+          "title": "Oblivion"
+        },
+        {
+          "bandId": "alice-in-chains",
+          "trackId": "would",
+          "title": "Would?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Sludge metal",
+          "url": "https://en.wikipedia.org/wiki/Sludge_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "soft-rock": {
+      "description": "록의 편성을 쓰되 음량과 거친 질감을 줄이고, 부드러운 선율과 화음, 감성적인 발라드를 앞세운 음악. 1970년대 미국 라디오에서 크게 유행했다.",
+      "aside": "한때는 \"물렁한 록\"이라며 평론가들의 놀림감이었지만, 2000년대 이후 \"요트 록\" 같은 별명과 함께 다시 재평가받았다.",
+      "listen": [
+        {
+          "bandId": "fleetwood-mac",
+          "trackId": "dreams",
+          "title": "Dreams"
+        },
+        {
+          "bandId": "eagles",
+          "trackId": "desperado",
+          "title": "Desperado"
+        },
+        {
+          "bandId": "toto",
+          "trackId": "africa",
+          "title": "Africa"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Soft Rock",
+          "url": "https://en.wikipedia.org/wiki/Soft_Rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "southern-rock": {
+      "description": "미국 남부에서 나온 록. 블루스 록에 컨트리와 부기의 리듬을 섞고, 두세 대의 기타가 주고받는 긴 솔로와 남부 특유의 정서를 담은 가사가 특징이다. 1970년대 Allman Brothers Band와 Lynyrd Skynyrd가 대표한다.",
+      "aside": "남부 정체성을 앞세운 장르라 공연 무대의 남부연합 깃발이 오랫동안 논란이 됐고, 여러 밴드가 나중에 이 상징을 내려놓았다.",
+      "listen": [
+        {
+          "bandId": "lynyrd-skynyrd",
+          "trackId": "sweet-home-alabama",
+          "title": "Sweet Home Alabama"
+        },
+        {
+          "bandId": "lynyrd-skynyrd",
+          "trackId": "free-bird",
+          "title": "Free Bird"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Southern rock",
+          "url": "https://en.wikipedia.org/wiki/Southern_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "space-rock": {
+      "description": "길게 늘어지는 기타와 신시사이저 소리, 반복되는 리듬으로 우주를 떠다니는 듯한 느낌을 주는 록. 1960~70년대 Pink Floyd와 Hawkwind에서 시작했다.",
+      "listen": [
+        {
+          "bandId": "pink-floyd",
+          "trackId": "wish-you-here",
+          "title": "Wish You Were Here"
+        },
+        {
+          "bandId": "muse",
+          "trackId": "supermassive-black-hole",
+          "title": "Supermassive Black Hole"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Space rock",
+          "url": "https://en.wikipedia.org/wiki/Space_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "speed-metal": {
+      "description": "전통 헤비메탈을 더 빠르게 몰아붙인 메탈. 질주하는 템포, 빠른 기타 리프와 솔로가 특징이며 1980년대 초에 자리 잡아 스래시 메탈과 파워 메탈로 이어졌다.",
+      "aside": "스래시 메탈과 경계가 흐리다. 보통 스피드 메탈이 선율과 고음 보컬을 더 살린 쪽, 스래시가 더 거칠고 공격적인 쪽으로 나뉜다.",
+      "listen": [
+        {
+          "bandId": "motorhead",
+          "trackId": "ace-of-spades",
+          "title": "Ace of Spades"
+        },
+        {
+          "bandId": "accept",
+          "trackId": "fast-as-a-shark",
+          "title": "Fast as a Shark"
+        },
+        {
+          "bandId": "helloween",
+          "trackId": "eagle-fly-free",
+          "title": "Eagle Fly Free"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Speed metal",
+          "url": "https://en.wikipedia.org/wiki/Speed_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "stoner-rock": {
+      "description": "느리고 묵직한 퍼즈 기타 리프, 반복되는 그루브, 사막처럼 건조하고 몽롱한 분위기를 가진 록. 1990년대 미국 캘리포니아 사막 지역의 Kyuss가 원조로 꼽힌다.",
+      "aside": "\"데저트 록\"이라고도 불린다. 이름 때문에 마리화나 문화와 엮여 이야기되지만, 음악적으로는 Black Sabbath의 무거운 리프에서 내려온 계보로 본다.",
+      "listen": [
+        {
+          "bandId": "queens-of-the-stone-age",
+          "trackId": "no-one-knows",
+          "title": "No One Knows"
+        },
+        {
+          "bandId": "mastodon",
+          "trackId": "blood-and-thunder",
+          "title": "Blood and Thunder"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Stoner rock",
+          "url": "https://en.wikipedia.org/wiki/Stoner_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "symphonic-black-metal": {
+      "description": "블랙 메탈에 키보드와 오케스트라 편곡을 더해 웅장하고 극적인 분위기를 낸 메탈. 1990년대 중후반 노르웨이 Dimmu Borgir와 Emperor 등이 키웠다.",
+      "aside": "정통 블랙 메탈 팬들은 \"너무 매끈하고 상업적\"이라며 블랙 메탈로 인정하지 않기도 한다.",
+      "listen": [
+        {
+          "bandId": "dimmu-borgir",
+          "trackId": "progenies-of-the-great-apocalypse",
+          "title": "Progenies of the Great Apocalypse"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Symphonic black metal",
+          "url": "https://en.wikipedia.org/wiki/Symphonic_black_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "symphonic-metal": {
+      "description": "오케스트라·합창 편곡과 클래식 창법의 보컬을 메탈과 결합한 음악. 웅장하고 영화 음악 같은 분위기가 특징이며, 1990년대 후반 핀란드 Nightwish와 네덜란드 Within Temptation 등이 이끌었다.",
+      "aside": "여성 오페라 보컬을 앞세운 밴드가 많아 한때 \"여성 보컬 메탈\"과 거의 같은 뜻처럼 쓰였는데, 성별로 장르를 묶는 데 대한 반론도 있다.",
+      "listen": [
+        {
+          "bandId": "nightwish",
+          "trackId": "ghost-love-score",
+          "title": "Ghost Love Score"
+        },
+        {
+          "bandId": "epica",
+          "trackId": "cry-for-the-moon",
+          "title": "Cry for the Moon"
+        },
+        {
+          "bandId": "within-temptation",
+          "trackId": "ice-queen",
+          "title": "Ice Queen"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Symphonic metal",
+          "url": "https://en.wikipedia.org/wiki/Symphonic_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "symphonic-prog": {
+      "description": "클래식 교향곡처럼 웅장한 구성과 키보드(오르간, 멜로트론, 신시사이저)를 앞세운 프로그레시브 록. 1970년대 Yes와 Genesis가 대표한다.",
+      "listen": [
+        {
+          "bandId": "yes",
+          "trackId": "close-edge",
+          "title": "Close to the Edge"
+        },
+        {
+          "bandId": "genesis",
+          "trackId": "supper-s-ready",
+          "title": "Supper's Ready"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Progressive rock",
+          "url": "https://en.wikipedia.org/wiki/Progressive_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "synth-rock": {
+      "description": "록 밴드의 기타·드럼 편성에 신시사이저를 크게 섞은 록. 1970년대 말 뉴웨이브와 함께 퍼졌고, 차가운 전자음과 록의 추진력을 함께 낸다.",
+      "listen": [
+        {
+          "bandId": "the-cars",
+          "trackId": "just-what-i-needed",
+          "title": "Just What I Needed"
+        },
+        {
+          "bandId": "neon-trees",
+          "trackId": "animal",
+          "title": "Animal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Electronic rock",
+          "url": "https://en.wikipedia.org/wiki/Electronic_rock"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "synthpop": {
+      "description": "신시사이저를 주 악기로 쓰는 팝. 1970년대 말~1980년대 초 영국을 중심으로, 기계적인 비트와 차가운 음색에 선명한 팝 선율을 얹었다.",
+      "aside": "등장 당시에는 \"진짜 악기를 안 쓰는 음악\"이라는 반감도 있었지만, 지금은 1980년대를 대표하는 소리이자 2010년대 복고 유행의 단골 재료가 됐다.",
+      "listen": [
+        {
+          "bandId": "depeche-mode",
+          "trackId": "enjoy-the-silence",
+          "title": "Enjoy the Silence"
+        },
+        {
+          "bandId": "new-order",
+          "trackId": "blue-monday",
+          "title": "Blue Monday"
+        },
+        {
+          "bandId": "the-killers",
+          "trackId": "somebody-told-me",
+          "title": "Somebody Told Me"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Synth-pop",
+          "url": "https://en.wikipedia.org/wiki/Synth-pop"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "technical-death-metal": {
+      "description": "데스 메탈에 변박, 복잡한 리프, 재즈 퓨전에 가까운 고난도 연주를 더한 메탈. 1990년대 초 Death의 후기작 등이 길을 열었다.",
+      "listen": [
+        {
+          "bandId": "death",
+          "trackId": "lack-comprehension",
+          "title": "Lack of Comprehension"
+        },
+        {
+          "bandId": "gojira",
+          "trackId": "silvera",
+          "title": "Silvera"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Technical death metal",
+          "url": "https://en.wikipedia.org/wiki/Technical_death_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "thrash-metal": {
+      "description": "빠른 템포와 낮은 음역에서 짧게 끊어 치는 리프, 속주 기타 솔로가 특징인 공격적인 메탈. 1980년대 초중반 NWOBHM의 기타 작법에 하드코어 펑크의 속도를 더해 자리 잡았고, Metallica·Slayer·Megadeth·Anthrax가 미국 스래시의 \"빅 4\"로 불린다.",
+      "aside": "미국 샌프란시스코 베이 에어리어, 뉴욕·뉴저지, 독일(Kreator·Sodom·Destruction) 등 지역마다 색깔이 달라서 지역 이름을 붙여 나눠 부르기도 한다.",
+      "listen": [
+        {
+          "bandId": "metallica",
+          "trackId": "master-puppets",
+          "title": "Master of Puppets"
+        },
+        {
+          "bandId": "slayer",
+          "trackId": "raining-blood",
+          "title": "Raining Blood"
+        },
+        {
+          "bandId": "kreator",
+          "trackId": "pleasure-to-kill",
+          "title": "Pleasure to Kill"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Thrash metal",
+          "url": "https://en.wikipedia.org/wiki/Thrash_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "traditional-heavy-metal": {
+      "description": "1970~80년대에 자리 잡은 고전적인 헤비메탈. 무겁게 일그러진 기타 리프, 두 대의 기타가 주고받는 솔로, 높게 내지르는 보컬, 힘찬 드럼이 중심이다. Black Sabbath, Judas Priest, Iron Maiden이 기준점이다.",
+      "aside": "\"헤비메탈\"이 지금은 모든 메탈을 아우르는 큰 말이 되어서, 갈라져 나온 수많은 하위 장르와 구분하려고 \"전통\"이나 \"클래식\"을 붙여 부른다.",
+      "listen": [
+        {
+          "bandId": "judas-priest",
+          "trackId": "breaking-the-law",
+          "title": "Breaking the Law"
+        },
+        {
+          "bandId": "iron-maiden",
+          "trackId": "number-beast",
+          "title": "The Number of the Beast"
+        },
+        {
+          "bandId": "black-sabbath",
+          "trackId": "paranoid",
+          "title": "Paranoid"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Heavy metal music",
+          "url": "https://en.wikipedia.org/wiki/Heavy_metal_music"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    "viking-metal": {
+      "description": "북유럽 신화와 바이킹 역사를 주제로 한 메탈. 웅장한 합창과 서사적인 곡 전개가 특징이며, 1980년대 말 스웨덴 Bathory에서 시작했다.",
+      "aside": "음악 양식보다 가사 주제로 묶인 이름이다. 그래서 바이킹 메탈로 불리는 밴드도 소리는 멜로딕 데스, 포크 메탈, 블랙 메탈 등 제각각이다.",
+      "listen": [
+        {
+          "bandId": "amon-amarth",
+          "trackId": "twilight-of-the-thunder-god",
+          "title": "Twilight of the Thunder God"
+        },
+        {
+          "bandId": "ensiferum",
+          "trackId": "lai-lai-hei",
+          "title": "Lai Lai Hei"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Viking metal",
+          "url": "https://en.wikipedia.org/wiki/Viking_metal"
+        }
+      ],
+      "reviewStatus": "draft"
+    }
+  }
+}
