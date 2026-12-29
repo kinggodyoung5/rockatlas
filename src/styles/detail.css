@@ -51,7 +51,6 @@
 .member-columns p { display: grid; gap: 3px; border-bottom: 1px solid var(--line); padding-bottom: 9px; }
 .member-columns strong { font-size: 14px; }
 .member-columns span { color: #858287; font-size: 12px; }
-.sources-section > p { color: #8e8c8f; font-size: 12px; line-height: 1.7; max-width: 510px; }
 .review-progress { height: 3px; margin-top: 24px; overflow: hidden; background: #2a292d; }
 .review-progress > span { display: block; height: 100%; background: var(--genre-color); transition: width .25s; }
 .review-checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 18px; margin: 20px 0 0; padding: 0; list-style: none; }
@@ -246,16 +245,8 @@ ol.career-timeline { list-style: none; padding: 0; }
 .trivia-section ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .trivia-section li { border-left: 2px solid var(--genre-color); padding-left: 14px; }
 .trivia-section li p { margin: 0 0 6px; font-size: 15px; line-height: 1.6; }
-.trivia-section a, .sources-section a { color: #a9a6ad; font-size: 12px; display: inline-flex; gap: 4px; align-items: center; }
-.sources-section { margin: 40px 0 70px; padding-top: 28px; border-top: 1px solid var(--line); }
-.sources-section h2 { margin: 6px 0 20px; font-size: 22px; }
-.sources-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-.sources-grid h3 { margin: 0 0 10px; color: #8b888e; font: 800 12px/1 Arial; letter-spacing: .12em; }
-.sources-grid ul { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 6px; }
-.sources-grid p { margin: 0 0 8px; color: #bdbac0; font-size: 13px; line-height: 1.55; overflow-wrap: anywhere; }
-.sources-grid a:hover { color: #fff; }
-.report-link { padding: 6px 10px; border: 1px solid var(--line); }
-@media (max-width: 760px) { .sources-grid { grid-template-columns: 1fr; gap: 18px; } .timeline-toggle { margin-left: 0; } 
+.trivia-section a { color: #a9a6ad; font-size: 12px; display: inline-flex; gap: 4px; align-items: center; }
+@media (max-width: 760px) { .timeline-toggle { margin-left: 0; } 
 }
 .career-timeline time { color: var(--genre-color); font: 800 12px/1.7 Arial; }
 .career-timeline span strong, .career-timeline span small { display: block; }

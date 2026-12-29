@@ -1,4 +1,4 @@
-import { ArrowLeft, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, Flag, Heart, MapPin, Search, Share2, Users } from 'lucide-react'
+import { ArrowLeft, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, Heart, MapPin, Search, Share2, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { buildBandTimeline } from '../lib/bandTimeline'
 import { eraById } from '../data/eras'
@@ -60,8 +60,6 @@ function jumpToSection(event: React.MouseEvent<HTMLElement>) {
   event.preventDefault()
   document.getElementById(link.hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
-const sourceLinkOrder = ['Wikipedia', 'MusicBrainz', 'Wikidata'] as const
-const formatReviewDate = (value?: string) => value && /^\d{4}-\d{2}-\d{2}/.test(value) ? value.slice(0, 10).replace(/-/g, '.') : undefined
 const albumTypeLabels = { studio: '정규 음반', ep: 'EP', live: '라이브 음반', compilation: '편집 음반' } as const
 
 interface BandDetailProps {
@@ -77,7 +75,6 @@ interface BandDetailProps {
   onShare: () => void
   bandDetailCopy: BandDetailCopy
   /** "잘못된 정보 알리기" 링크(사이트 설정의 제안 폼). 없으면 링크를 숨긴다. */
-  reportUrl?: string
   /** 검색에서 곡을 골라 들어왔으면 그 대표곡으로 스크롤한다. */
   focusTrackId?: string
   onSearch?: () => void
@@ -96,7 +93,6 @@ const defaultSectionCopy = {
   soundLabel: '01 / SOUND', soundTitle: '어떤 음악을 하나요?',
   footprintLabel: '02 / FOOTPRINT', footprintTitle: '연표로 보는 발자취',
   crewLabel: '03 / CREW', crewTitle: '이 밴드의 사람들',
-  sourcesTitle: '출처와 검수',
 }
 
 export function BandDetail({
@@ -111,7 +107,6 @@ export function BandDetail({
   onShareJourney,
   onShare,
   bandDetailCopy,
-  reportUrl,
   focusTrackId,
   onSearch,
   loading = false,
@@ -171,11 +166,7 @@ export function BandDetail({
   const timeline = buildBandTimeline(band, { essentialOnly: !showAllAlbums })
   const hiddenAlbumCount = essentialAlbums.length ? (band.albums?.length ?? 0) - essentialAlbums.length : 0
   const stillActive = isStillActive(band.activeYears)
-  const sourceLinks = sourceLinkOrder
-    .map((publisher) => band.sources.find((source) => source.publisher === publisher && source.url))
-    .filter((source): source is NonNullable<typeof source> => Boolean(source))
   const trivia = (band.trivia ?? []).filter((item) => item.source?.url)
-  const reviewedOn = formatReviewDate(band.reviewedAt)
   const youtubeChannel = band.sources.find((source) => source.publisher === 'YouTube' && source.official)
 
   return (
@@ -336,30 +327,6 @@ export function BandDetail({
         />
         <div id="connections" className="detail-anchor" />
         <RelationMap band={band} onSelect={(target) => onTravelBand(target, 'connection')} visitedIds={visitedIds} copy={bandDetailCopy} />
-
-        <section className="sources-section" aria-labelledby="sources-title">
-          <span className="section-no">SOURCES</span>
-          <h2 id="sources-title">{copy.sourcesTitle}</h2>
-          <div className="sources-grid">
-            <div>
-              <h3>참고한 자료</h3>
-              <ul>{sourceLinks.map((source) => <li key={source.publisher}><a href={source.url} target="_blank" rel="noreferrer">{source.publisher} <ExternalLink size={12} /></a></li>)}</ul>
-              {(band.albums?.length ?? 0) > 0 && <p>음반 목록과 발매 연도는 MusicBrainz 기준입니다.</p>}
-            </div>
-            <div>
-              <h3>사진</h3>
-              <p>{imageCredit.reviewStatus === 'verified'
-                ? <>{imageCredit.creator ?? '저작자 미상'} · {imageCredit.licenseUrl ? <a href={imageCredit.licenseUrl} target="_blank" rel="noreferrer">{imageCredit.license}</a> : imageCredit.license}</>
-                : '출처·라이선스 검토 중'}</p>
-              <a href={imageCredit.sourceUrl} target="_blank" rel="noreferrer">원본 파일 <ExternalLink size={12} /></a>
-            </div>
-            <div>
-              <h3>검수</h3>
-              <p>{reviewedOn ? `마지막 검수 ${reviewedOn}` : '검수 기록 없음'}</p>
-              {reportUrl && <a className="report-link" href={reportUrl} target="_blank" rel="noreferrer" title={`${band.name} 정보에 대한 제안`}><Flag size={13} /> 잘못된 정보 알리기</a>}
-            </div>
-          </div>
-        </section>
       </div>
       </>}
     </main>

@@ -385,7 +385,6 @@ function ExplorerApp() {
           setShareOpen(true)
         }}
         bandDetailCopy={siteContent.bandDetailCopy}
-        reportUrl={siteContent.suggestionLinkUrl || undefined}
         loading={bandLoading}
         onMood={(moodId) => { updateRoute({ ...defaultRoute(), view: 'moods', selectedMoodIds: [moodId] }) }}
         onSubgenre={(genreId, subgenreId) => { updateRoute({ ...defaultRoute(), view: 'genre', genreId, subgenreId }) }}
