@@ -50,5 +50,5 @@ export function buildBandTimeline(band: Pick<Band, 'formed' | 'tracks' | 'albums
 export function tracksMissingFromAlbums(band: Pick<Band, 'tracks' | 'albums'>) {
   if (!band.albums?.length) return []
   const titles = new Set(band.albums.map((album) => normalizeAlbumTitle(album.title)))
-  return band.tracks.filter((track) => track.album && track.releaseType !== 'single' && !titles.has(normalizeAlbumTitle(track.album)))
+  return band.tracks.filter((track) => track.album && !track.releaseType && !titles.has(normalizeAlbumTitle(track.album)))
 }

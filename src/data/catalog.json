@@ -5162,7 +5162,8 @@
             "channelName": "RascalFlattsVEVO"
           },
           "reviewedBy": "Studio operator",
-          "reviewedAt": "2026-08-05T09:27:58.507Z"
+          "reviewedAt": "2026-08-05T09:27:58.507Z",
+          "releaseType": "soundtrack"
         }
       ],
       "relations": [
@@ -7196,7 +7197,6 @@
           "id": "don-t-look-back-into-the-sun",
           "title": "Don't Look Back Into the Sun",
           "year": 2003,
-          "album": "Don't Look Back into the Sun (single)",
           "guide": "신나는 기타 연주와 대중적이고 경쾌한 멜로디 라인이 시원하게 질주한다.",
           "youtubeId": "jLYsIESNtUc",
           "source": {
@@ -7209,7 +7209,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
-          "reviewedAt": "2026-08-05T09:20:48.076Z"
+          "reviewedAt": "2026-08-05T09:20:48.076Z",
+          "releaseType": "single"
         }
       ],
       "relations": [
@@ -14202,6 +14203,18 @@
           }
         },
         {
+          "title": "Substance 1987",
+          "year": 1987,
+          "type": "compilation",
+          "source": {
+            "label": "New Order — Substance 1987 (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/95f78ba6-4cdb-3c88-972a-4ef3220f7ad1",
+            "publisher": "MusicBrainz",
+            "externalId": "95f78ba6-4cdb-3c88-972a-4ef3220f7ad1",
+            "accessedAt": "2026-12-30"
+          }
+        },
+        {
           "title": "Technique",
           "year": 1989,
           "type": "studio",
@@ -15592,6 +15605,18 @@
           },
           "essential": true,
           "note": "'This Charming Man' 시기의 밴드를 알 수 있는 데뷔작"
+        },
+        {
+          "title": "Hatful of Hollow",
+          "year": 1984,
+          "type": "compilation",
+          "source": {
+            "label": "The Smiths — Hatful of Hollow (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/f81500a3-d01a-30e7-8ec9-75f672e9a775",
+            "publisher": "MusicBrainz",
+            "externalId": "f81500a3-d01a-30e7-8ec9-75f672e9a775",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "Meat Is Murder",
@@ -20842,7 +20867,7 @@
           "id": "storm",
           "title": "Storm",
           "year": 2000,
-          "album": "Lift Your Skinny Fists Like Antennas to Heaven",
+          "album": "Lift Yr. Skinny Fists Like Antennas to Heaven!",
           "guide": "느린 어쿠스틱 현악 선율에서 시작해 점차 장엄하고 폭발적인 드럼과 기타의 노이즈로 치닫는 서사를 감상한다.",
           "youtubeId": "AnFFEF2gOYU",
           "source": {
@@ -20992,6 +21017,18 @@
           },
           "essential": true,
           "note": "종말의 풍경 같은 분위기를 담은 첫 정규 음반"
+        },
+        {
+          "title": "Slow Riot for New Zerø Kanada",
+          "year": 1999,
+          "type": "ep",
+          "source": {
+            "label": "Godspeed You! Black Emperor — Slow Riot for New Zerø Kanada (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/7a474ed2-8f4a-3295-8943-68818da3af3e",
+            "publisher": "MusicBrainz",
+            "externalId": "7a474ed2-8f4a-3295-8943-68818da3af3e",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "Lift Yr. Skinny Fists Like Antennas to Heaven!",
@@ -29061,7 +29098,7 @@
           "id": "big-foot",
           "title": "Big Foot",
           "year": 2011,
-          "album": "Chickenfoot III",
+          "album": "III",
           "guide": "질주하는 드럼 비트와 조 Satriani의 화려한 기타 솔로가 돋보이는 에너제틱한 대표작이다.",
           "youtubeId": "YtPEztmvRRA",
           "source": {
@@ -30524,7 +30561,6 @@
           "id": "11-minutes",
           "title": "11 Minutes",
           "year": 2019,
-          "album": "11 Minutes",
           "guide": "할시(Halsey) 및 트래비스 바커(Travis Barker)와의 협업작으로 캐치한 얼터너티브 팝 펑크 훅이 돋보이는 대표 히트곡이다.",
           "youtubeId": "2m6nGyM8kTs",
           "source": {
@@ -30537,7 +30573,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
-          "reviewedAt": "2026-07-30T15:24:44.505Z"
+          "reviewedAt": "2026-07-30T15:24:44.505Z",
+          "releaseType": "single"
         },
         {
           "id": "parents",
@@ -30695,6 +30732,18 @@
           },
           "essential": true,
           "note": "거친 에너지의 데뷔작"
+        },
+        {
+          "title": "the underrated youth",
+          "year": 2019,
+          "type": "ep",
+          "source": {
+            "label": "Yungblud — the underrated youth (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/700b070f-f796-42cf-b97a-ac416b36ca88",
+            "publisher": "MusicBrainz",
+            "externalId": "700b070f-f796-42cf-b97a-ac416b36ca88",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "weird!",
@@ -31564,7 +31613,7 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
           "reviewedAt": "2026-07-30T13:28:49.828Z",
-          "album": "Love Will Tear Us Apart (싱글)"
+          "releaseType": "single"
         },
         {
           "id": "disorder",
@@ -31602,7 +31651,7 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
           "reviewedAt": "2026-07-30T13:29:15.163Z",
-          "album": "Atmosphere (싱글)"
+          "releaseType": "single"
         }
       ],
       "relations": [
@@ -31859,8 +31908,8 @@
         {
           "id": "good",
           "title": "Good",
-          "year": 2019,
-          "album": "How to Be a Human",
+          "year": 2018,
+          "album": "How to Talk to Strangers",
           "guide": "중독성 있는 신스 멜로디와 청량한 코러스가 돋보이는 밴드의 가장 대표적인 데뷔 히트곡이다.",
           "youtubeId": "QFcmOLavlQM",
           "source": {
@@ -31880,8 +31929,8 @@
         {
           "id": "lemonade",
           "title": "Lemonade",
-          "year": 2020,
-          "album": "Lemonade",
+          "year": 2023,
+          "album": "H Y P E R F A N T A S I A",
           "guide": "밝고 신나는 비트와 여름날의 감성을 자극하는 캐치한 팝 록 훅이 인상적이다.",
           "youtubeId": "28BLVxOifwQ",
           "source": {
@@ -31901,8 +31950,8 @@
         {
           "id": "problematic",
           "title": "Problematic",
-          "year": 2021,
-          "album": "Problematic",
+          "year": 2020,
+          "album": "H Y P E R F A N T A S I A",
           "guide": "세련된 전자음 질감과 캐머런 워커의 감각적인 보컬 퍼포먼스가 어우러지는 싱글이다.",
           "youtubeId": "5w8ekyoRZf4",
           "source": {
@@ -36621,8 +36670,8 @@
           "reviewedBy": "Studio operator",
           "reviewedAt": "2026-07-31T11:50:31.114Z",
           "year": 2016,
-          "album": "A Man With A Plan (싱글)",
-          "guide": "경쾌한 아코디언과 바이올린 선율이 어우러진 흥겨운 포크 메탈 넘버다."
+          "guide": "경쾌한 아코디언과 바이올린 선율이 어우러진 흥겨운 포크 메탈 넘버다.",
+          "releaseType": "single"
         }
       ],
       "relations": [
@@ -37563,6 +37612,18 @@
       "reviewedBy": "Codex catalog review",
       "reviewedAt": "2026-07-28T14:29:50.376Z",
       "albums": [
+        {
+          "title": "Make Out",
+          "year": 2015,
+          "type": "ep",
+          "source": {
+            "label": "LANY — Make Out (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/eed49d70-18e9-4f02-b38a-26eac02f37e8",
+            "publisher": "MusicBrainz",
+            "externalId": "eed49d70-18e9-4f02-b38a-26eac02f37e8",
+            "accessedAt": "2026-12-30"
+          }
+        },
         {
           "title": "LANY",
           "year": 2017,
@@ -44957,7 +45018,6 @@
           "id": "happier",
           "title": "Happier",
           "year": 2018,
-          "album": "Happier",
           "guide": "마시멜로와의 협업으로 탄생한 경쾌한 신스팝 비트와 아련한 멜로디 라인이 매력적이다.",
           "youtubeId": "m7Bc3pLyij0",
           "source": {
@@ -44970,7 +45030,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
-          "reviewedAt": "2026-07-28T14:01:37.553Z"
+          "reviewedAt": "2026-07-28T14:01:37.553Z",
+          "releaseType": "single"
         },
         {
           "id": "good-grief",
@@ -46692,11 +46753,11 @@
         },
         {
           "id": "50-ways-to-say-goodbye",
-          "title": "50Ways to Say Goodbye",
+          "title": "50 Ways to Say Goodbye",
           "youtubeId": "GSBFehvLJDc",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "50Ways to Say Goodbye — YouTube",
+            "label": "50 Ways to Say Goodbye — YouTube",
             "url": "https://www.youtube.com/watch?v=GSBFehvLJDc",
             "publisher": "YouTube",
             "official": false,
@@ -46706,7 +46767,7 @@
           "reviewedBy": "Studio operator",
           "reviewedAt": "2026-07-28T13:55:37.614Z",
           "year": 2012,
-          "album": "California 19",
+          "album": "California 37",
           "guide": "마리아치풍 브라스 사운드와 유쾌하면서도 블랙 유머가 담긴 가사의 대비가 인상적인 곡이다."
         }
       ],
@@ -48732,7 +48793,7 @@
           "id": "i-don-t-want-to-miss-a-thing",
           "title": "I Don't Want to Miss a Thing",
           "year": 1998,
-          "album": "Armageddon OST",
+          "album": "Armageddon: The Album",
           "guide": "웅장한 오케스트라 현악 편곡 위에 호소력 짙은 보컬이 어우러지는 대작 록 발라드 사운드가 특징이다.",
           "youtubeId": "JkK8g6FMEXE",
           "source": {
@@ -48745,7 +48806,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Studio operator",
-          "reviewedAt": "2026-07-28T10:30:07.444Z"
+          "reviewedAt": "2026-07-28T10:30:07.444Z",
+          "releaseType": "soundtrack"
         }
       ],
       "relations": [
@@ -49244,7 +49306,7 @@
           "id": "gila-monster",
           "title": "Gila Monster",
           "year": 2023,
-          "album": "PetroDragonic Apocalypse",
+          "album": "PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
           "guide": "강렬한 스래시 메탈 리프와 정교하고 묵직한 드럼 비트가 폭발하는 사운드를 자랑한다.",
           "youtubeId": "YQX2CsMCB9M",
           "source": {
@@ -53208,7 +53270,7 @@
             "note": "검색으로 확인한 공식/대표 업로드 영상"
           },
           "year": 2017,
-          "album": "Chosen (EP)",
+          "album": "Chosen",
           "guide": "1967년 프랭키 발리 원곡을 밴드 특유의 록 사운드로 재해석한 커버로, 2021년 SNS를 통해 전 세계적으로 다시 주목받았다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T00:22:55.250Z"
@@ -53304,6 +53366,18 @@
       "reviewedBy": "Studio operator",
       "reviewedAt": "2026-07-25T14:46:25.272Z",
       "albums": [
+        {
+          "title": "Chosen",
+          "year": 2017,
+          "type": "ep",
+          "source": {
+            "label": "Måneskin — Chosen (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/cefe7298-2d05-4456-85aa-93fd635d2aee",
+            "publisher": "MusicBrainz",
+            "externalId": "cefe7298-2d05-4456-85aa-93fd635d2aee",
+            "accessedAt": "2026-12-30"
+          }
+        },
         {
           "title": "Il ballo della vita",
           "year": 2018,
@@ -60137,7 +60211,8 @@
           "album": "Big Hero 6 (Original Motion Picture Soundtrack)",
           "guide": "영화 '빅 히어로 6'의 엔딩곡으로 쓰이며 널리 알려진, 희망적이고 웅장한 후렴이 특징인 곡이다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-07-26T08:49:02.254Z"
+          "reviewedAt": "2026-07-26T08:49:02.254Z",
+          "releaseType": "soundtrack"
         }
       ],
       "relations": [
@@ -60921,7 +60996,8 @@
           "album": "Iron Man 3: Heroes Fall – Music Inspired by the Motion Picture",
           "guide": "영화 '아이언맨 3'에서 영감을 받은 컴필레이션에 수록된 곡으로, 신스팝 특유의 경쾌한 리듬이 특징이다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-07-26T08:49:02.254Z"
+          "reviewedAt": "2026-07-26T08:49:02.254Z",
+          "releaseType": "soundtrack"
         }
       ],
       "relations": [
@@ -63016,7 +63092,7 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "단순한 피아노 코드로 시작해 후반부의 대규모 떼창 코다로 확장되는, 밴드의 가장 상업적으로 성공한 싱글이다.",
-          "album": "Hey Jude (싱글)"
+          "releaseType": "single"
         },
         {
           "id": "a-day-in-the-life",
@@ -69851,7 +69927,7 @@
           "id": "god-save-queen",
           "title": "God Save the Queen",
           "year": 1977,
-          "album": "Never Mind the Bollocks",
+          "album": "Never Mind the Bollocks Here’s the Sex Pistols",
           "youtubeId": "TlrvTKhdX9k",
           "source": {
             "label": "God Save the Queen — YouTube",
@@ -82630,7 +82706,7 @@
           "guide": "현악 편곡이 돋보이는 스탠드얼론 싱글로, 밴드 초기의 자유분방한 태도를 담은 곡이다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T08:49:02.254Z",
-          "album": "Whatever (싱글)"
+          "releaseType": "single"
         },
         {
           "id": "stand-by-me",
@@ -83647,7 +83723,8 @@
           "album": "Top Gun: Maverick (Music from the Motion Picture)",
           "guide": "영화 '탑건: 매버릭'에 삽입되며 세계적으로 히트한, 경쾌하고 낙관적인 팝 록 트랙이다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-07-26T08:49:02.254Z"
+          "reviewedAt": "2026-07-26T08:49:02.254Z",
+          "releaseType": "soundtrack"
         },
         {
           "id": "good-life",
@@ -85561,7 +85638,7 @@
             "note": "검색으로 확인한 공식/대표 업로드 영상"
           },
           "year": 2013,
-          "album": "Changing of the Seasons (EP)",
+          "album": "Changing of the Seasons",
           "guide": "매디언이 프로듀싱에 참여한 곡으로, 신스와 기타가 경쾌하게 어우러지는 인디 록 트랙이다.",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T08:49:02.254Z"
@@ -85730,6 +85807,18 @@
           },
           "essential": true,
           "note": "'Sleep Alone'이 실린 두 번째 음반"
+        },
+        {
+          "title": "Changing of the Seasons",
+          "year": 2013,
+          "type": "ep",
+          "source": {
+            "label": "Two Door Cinema Club — Changing of the Seasons (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/4f43054f-1bef-4133-bed0-ab5f2f73c65a",
+            "publisher": "MusicBrainz",
+            "externalId": "4f43054f-1bef-4133-bed0-ab5f2f73c65a",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "Gameshow",
@@ -94312,7 +94401,6 @@
           "id": "die-die-my-darling",
           "title": "Die, Die My Darling",
           "year": 1984,
-          "album": "Earth A.D.",
           "guide": "속도감을 극한까지 끌어올린 후기 대표곡으로, 하드코어와 스래시 메탈의 경계에 서 있다.",
           "youtubeId": "rE11yXfKDNU",
           "source": {
@@ -94327,7 +94415,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-09-29"
+          "reviewedAt": "2026-09-29",
+          "releaseType": "single"
         }
       ],
       "relations": [
@@ -107045,7 +107134,7 @@
           "id": "cloud-connected",
           "title": "Cloud Connected",
           "year": 2002,
-          "album": "Reroute to Remain",
+          "album": "Reroute to Remain: Fourteen Songs of Conscious Insanity",
           "guide": "현대적인 프로덕션과 클린 보컬이 도입된 전환기의 대표 싱글이다.",
           "youtubeId": "B7iIS91fMAc",
           "source": {
@@ -108455,6 +108544,18 @@
           "note": "'Cirice'가 실린, 웅장함이 무르익은 음반"
         },
         {
+          "title": "Popestar",
+          "year": 2016,
+          "type": "ep",
+          "source": {
+            "label": "Ghost — Popestar (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/a555d6b8-1086-458e-a638-c84eb25b262d",
+            "publisher": "MusicBrainz",
+            "externalId": "a555d6b8-1086-458e-a638-c84eb25b262d",
+            "accessedAt": "2026-12-30"
+          }
+        },
+        {
           "title": "Prequelle",
           "year": 2018,
           "type": "studio",
@@ -109856,6 +109957,18 @@
       "reviewedAt": "2026-11-22T02:52:48.026Z",
       "albums": [
         {
+          "title": "From the Fires",
+          "year": 2017,
+          "type": "ep",
+          "source": {
+            "label": "Greta Van Fleet — From the Fires (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/870a817f-ce8d-403f-98be-9ce16f9a291b",
+            "publisher": "MusicBrainz",
+            "externalId": "870a817f-ce8d-403f-98be-9ce16f9a291b",
+            "accessedAt": "2026-12-30"
+          }
+        },
+        {
           "title": "Anthem of the Peaceful Army",
           "year": 2018,
           "type": "studio",
@@ -110132,6 +110245,18 @@
       "reviewedBy": "ROCK ATLAS editorial",
       "reviewedAt": "2026-11-22T02:52:48.026Z",
       "albums": [
+        {
+          "title": "Dirty Honey (EP)",
+          "year": 2019,
+          "type": "ep",
+          "source": {
+            "label": "Dirty Honey — Dirty Honey (EP) (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/08fba14c-433c-4bfb-a398-e028292b0284",
+            "publisher": "MusicBrainz",
+            "externalId": "08fba14c-433c-4bfb-a398-e028292b0284",
+            "accessedAt": "2026-12-30"
+          }
+        },
         {
           "title": "Dirty Honey",
           "year": 2021,
@@ -113586,6 +113711,18 @@
           },
           "essential": true,
           "note": "'Love Song'이 실린 대표작"
+        },
+        {
+          "title": "Five Man Acoustical Jam",
+          "year": 1990,
+          "type": "live",
+          "source": {
+            "label": "Tesla — Five Man Acoustical Jam (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/14c922e8-b56a-388b-b83c-e06d65e08b2e",
+            "publisher": "MusicBrainz",
+            "externalId": "14c922e8-b56a-388b-b83c-e06d65e08b2e",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "Psychotic Supper",
@@ -118089,6 +118226,18 @@
           }
         },
         {
+          "title": "Mad Butcher",
+          "year": 1987,
+          "type": "ep",
+          "source": {
+            "label": "Destruction — Mad Butcher (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/6be5a01c-545e-3cfd-9dff-3ca6c3913207",
+            "publisher": "MusicBrainz",
+            "externalId": "6be5a01c-545e-3cfd-9dff-3ca6c3913207",
+            "accessedAt": "2026-12-30"
+          }
+        },
+        {
           "title": "Cracked Brain",
           "year": 1990,
           "type": "studio",
@@ -120073,7 +120222,6 @@
           "id": "touch-me-i-m-sick",
           "title": "Touch Me I'm Sick",
           "year": 1988,
-          "album": "Touch Me I'm Sick (single)",
           "guide": "퍼즈 기타와 짧은 구조, 신경질적인 보컬로 초기 그런지의 거친 질감을 보여준다.",
           "youtubeId": "_nGsT_qFMBs",
           "source": {
@@ -120086,13 +120234,13 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z"
+          "reviewedAt": "2026-10-25T00:05:09.281Z",
+          "releaseType": "single"
         },
         {
           "id": "sweet-young-thing-ain-t-sweet-no-more",
           "title": "Sweet Young Thing Ain't Sweet No More",
           "year": 1988,
-          "album": "Touch Me I'm Sick (single)",
           "guide": "느슨하면서 불편한 기타 소리와 비틀린 보컬이 초기 싱글의 다른 얼굴을 드러낸다.",
           "youtubeId": "KQUhGGQNB-4",
           "source": {
@@ -120105,7 +120253,8 @@
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z"
+          "reviewedAt": "2026-10-25T00:05:09.281Z",
+          "releaseType": "single"
         },
         {
           "id": "suck-you-dry",
@@ -120974,6 +121123,18 @@
       "reviewedBy": "ROCK ATLAS editorial",
       "reviewedAt": "2026-11-22T02:52:48.026Z",
       "albums": [
+        {
+          "title": "Shine",
+          "year": 1989,
+          "type": "ep",
+          "source": {
+            "label": "Mother Love Bone — Shine (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/80c24996-6928-37e0-8a23-cde3fe0317f9",
+            "publisher": "MusicBrainz",
+            "externalId": "80c24996-6928-37e0-8a23-cde3fe0317f9",
+            "accessedAt": "2026-12-30"
+          }
+        },
         {
           "title": "Apple",
           "year": 1990,
@@ -127231,6 +127392,18 @@
           "note": "'Pit of Consciousness'가 실린, 거침과 노래의 대비가 돋보이는 음반"
         },
         {
+          "title": "Micro",
+          "year": 2019,
+          "type": "ep",
+          "source": {
+            "label": "Jinjer — Micro (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/aa7bad17-fb98-4e2b-b462-d203afefdf09",
+            "publisher": "MusicBrainz",
+            "externalId": "aa7bad17-fb98-4e2b-b462-d203afefdf09",
+            "accessedAt": "2026-12-30"
+          }
+        },
+        {
           "title": "Wallflowers",
           "year": 2021,
           "type": "studio",
@@ -127590,6 +127763,18 @@
           },
           "essential": true,
           "note": "웅장한 관현악을 키운 음반"
+        },
+        {
+          "title": "...And I Return to Nothingness",
+          "year": 2021,
+          "type": "ep",
+          "source": {
+            "label": "Lorna Shore — ...And I Return to Nothingness (MusicBrainz)",
+            "url": "https://musicbrainz.org/release-group/9d298e93-08c7-4c7b-9e0b-efaf907d468e",
+            "publisher": "MusicBrainz",
+            "externalId": "9d298e93-08c7-4c7b-9e0b-efaf907d468e",
+            "accessedAt": "2026-12-30"
+          }
         },
         {
           "title": "Pain Remains",

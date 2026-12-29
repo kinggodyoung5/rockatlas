@@ -102,8 +102,9 @@ export interface Track extends ReviewRecord {
   year?: number
   album?: string
   /** Set for a track released outside any album (a stand-alone single), so the UI can say so
-   *  instead of treating the missing album as unfinished data. */
-  releaseType?: 'single'
+   *  instead of treating the missing album as unfinished data. 'soundtrack' keeps the film album
+   *  name even though it is not one of the band's own albums. */
+  releaseType?: 'single' | 'soundtrack'
   guide?: string
   youtubeId: string
   source: SourceRef
