@@ -10,6 +10,7 @@
 
 - 출처 없던 영향 관계 96쌍(양쪽 192건)을 한 쌍씩 위키백과·인터뷰 문장과 대조했다. 결과: 출처를 달아 유지 68, `sounds-like`(평론가 비교뿐) 14, `shared-scene`(투어·레이블·협업) 11, `member-link` 2(Deep Purple–Chickenfoot 조 새트리아니, Bon Jovi–Skid Row 데이브 세이보), 삭제 1(NIN → The Prodigy). 커버 한 곡만 근거였던 Lynyrd Skynyrd → Metallica도 삭제.
 - 지금 영향 관계 177쌍은 모두 출처가 있다(계획서 목표 80%).
+- **2026-12-30 2차 보강**: 위키백과 밴드 문서의 "영향" 문장을 훑어 511쌍을 추가했다(177 → 688쌍). 한 쌍이 멤버 연결과 영향을 함께 가질 수 있다. 영향을 준 밴드가 비어 있는 68팀은 문서에 카탈로그 밴드가 영향으로 나오지 않는 경우다(초기 밴드는 블루스·로큰롤 음악가가 뿌리).
 - 남은 확인거리: 출처는 있지만 근거가 커버곡 중심인 영향 관계 — Metallica ← Thin Lizzy, Echo & the Bunnymen ← The Doors, Trivium ← Iron Maiden, Bauhaus ← David Bowie, Europe ← Thin Lizzy. 밴드가 직접 영향을 말한 문장을 찾아 보강하거나 낮춘다.
 - 다시 뽑기: `node -e "const c=require('./src/data/catalog.json');for(const b of c.bands)for(const r of b.relations)if(r.kind.startsWith('influenc')&&!r.source?.url)console.log(b.id,r.kind,r.targetBandId)"`
 

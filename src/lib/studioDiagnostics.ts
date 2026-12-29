@@ -19,8 +19,9 @@ export function getStudioDiagnostics(bands: Band[]): StudioDiagnostic[] {
     band.relations.forEach((relation) => {
       if (relation.targetBandId === band.id) issues.push({ bandId: band.id, severity: 'error', message: `${band.name}: 자기 자신을 관계 대상으로 지정했습니다.` })
       if (!bandIds.has(relation.targetBandId)) issues.push({ bandId: band.id, severity: 'error', message: `${band.name}: 존재하지 않는 관계 대상 ${relation.targetBandId}` })
-      if (relationTargets.has(relation.targetBandId)) issues.push({ bandId: band.id, severity: 'warning', message: `${band.name}: ${relation.targetBandId} 관계가 중복됩니다.` })
-      relationTargets.add(relation.targetBandId)
+      const relationKey = `${relation.targetBandId}:${relation.kind}`
+      if (relationTargets.has(relationKey)) issues.push({ bandId: band.id, severity: 'warning', message: `${band.name}: ${relation.targetBandId} 관계가 중복됩니다.` })
+      relationTargets.add(relationKey)
     })
 
     if (band.reviewStatus !== 'draft' && band.tracks.some((track) => !/^https:\/\//.test(track.source.url))) issues.push({ bandId: band.id, severity: 'warning', message: `${band.name}: 열 수 없는 대표곡 외부 링크가 있습니다.` })

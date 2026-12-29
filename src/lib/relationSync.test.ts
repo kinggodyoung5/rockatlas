@@ -105,4 +105,17 @@ describe('syncMirroredRelation', () => {
     const result = syncMirroredRelation([band('alpha'), band('beta')], 'alpha', 'ALPHA', undefined, blank)
     expect(result.bands.find((item) => item.id === 'beta')?.relations[0].note).toBe('ALPHA와(과) 연결된 밴드다. (설명 보완 필요)')
   })
+
+  it('멤버 연결이 있는 쌍에도 영향 관계를 따로 만들고, 지울 때 멤버 연결은 남긴다', () => {
+    const link: Relation = { targetBandId: 'alpha', kind: 'member-link', strength: 2, note: '같은 멤버', people: ['A'], linkType: 'moved', reviewStatus: 'reviewed', mirroredFrom: 'alpha' }
+    const added = syncMirroredRelation([band('alpha'), band('beta', [link])], 'alpha', 'ALPHA', undefined, forward)
+    expect(added.bands[1].relations.map((relation) => relation.kind)).toEqual(['member-link', 'influenced'])
+    expect(syncMirroredRelation(added.bands, 'alpha', 'ALPHA', forward, undefined).bands[1].relations).toEqual([link])
+  })
+
+  it('종류를 바꾸면 직접 쓴 반대편 관계도 같은 종류로 바꾼다', () => {
+    const manual: Relation = { targetBandId: 'alpha', kind: 'influenced', strength: 2, note: '직접 쓴 설명', reviewStatus: 'reviewed' }
+    const result = syncMirroredRelation([band('alpha'), band('beta', [manual])], 'alpha', 'ALPHA', forward, { ...forward, kind: 'shared-scene' })
+    expect(result.bands[1].relations).toEqual([{ ...manual, kind: 'shared-scene', reviewStatus: 'draft' }])
+  })
 })

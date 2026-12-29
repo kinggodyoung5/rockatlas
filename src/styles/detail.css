@@ -288,10 +288,10 @@ ol.career-timeline { list-style: none; padding: 0; }
 .lineage-col-root .lineage-card:hover { border-color: var(--lineage-root); }
 .lineage-col-branch .lineage-card:hover { border-color: var(--lineage-branch); }
 .lineage-card i { position: absolute; left: 11px; top: 15px; width: 10px; height: 10px; border-radius: 50%; background: var(--planet); box-shadow: 0 0 0 2px rgba(255, 255, 255, .08), 0 0 10px var(--planet); }
-.lineage-card-head { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
-.lineage-card-head strong { overflow: hidden; text-overflow: ellipsis; font-size: 15px; }
+.lineage-card-head { display: flex; align-items: baseline; gap: 6px; }
+.lineage-card-head strong { font-size: 15px; overflow-wrap: anywhere; }
 .lineage-card-head small { color: #9a97ad; font-size: 12px; }
-.lineage-card-note { display: -webkit-box; margin-top: 3px; overflow: hidden; color: #c4c0d6; font-size: 12px; line-height: 1.5; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+.lineage-card-note { display: block; margin-top: 3px; color: #c4c0d6; font-size: 12px; line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere; }
 .lineage-center { display: flex; align-items: center; justify-content: center; align-self: stretch; }
 .lineage-star { width: 100%; padding: 22px 14px; border: 1px solid color-mix(in srgb, var(--lineage-star) 70%, white 10%); border-radius: 50%; text-align: center;
   background: radial-gradient(circle at 50% 38%, color-mix(in srgb, var(--lineage-star) 55%, #000) 0, #1a1733 62%, #110f22 100%);
@@ -320,6 +320,5 @@ ol.career-timeline { list-style: none; padding: 0; }
 .lineage.is-narrow .lineage-card::after { content: ""; position: absolute; left: -17px; top: 25px; width: 8px; height: 8px; border-radius: 50%; }
 .lineage.is-narrow .lineage-col-root .lineage-card::after { background: var(--lineage-root); box-shadow: 0 0 8px var(--lineage-root); }
 .lineage.is-narrow .lineage-col-branch .lineage-card::after { background: var(--lineage-branch); box-shadow: 0 0 8px var(--lineage-branch); }
-.lineage.is-narrow .lineage-card-note { -webkit-line-clamp: 2; }
 .lineage.is-narrow .lineage-center { margin: 22px 0; }
 .lineage.is-narrow .lineage-members { margin-top: 20px; }

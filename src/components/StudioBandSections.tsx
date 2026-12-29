@@ -6,7 +6,7 @@ import { useEffect, useId, useState } from 'react'
 import { Check, ExternalLink, Plus, Save, Sparkles } from 'lucide-react'
 import type { Band, MemberLinkType, Relation, RelationKind } from '../types/music'
 import { memberLinkLabels, relationLabels } from '../lib/relationLabels'
-import { albumsToText, membersToText, milestonesToText, parseAlbums, parseMembers, parseMilestones, parseTracks, tracksToText } from '../lib/studioBandUtils'
+import { albumsToText, membersToText, milestonesToText, parseAlbums, parseMembers, parseMilestones, parseTracks, parseTrivia, tracksToText, triviaToText } from '../lib/studioBandUtils'
 import { YoutubeTrackFinder, type YoutubeCandidate } from './YoutubeTrackFinder'
 
 /** 이름을 입력해 필터링하며 고르는 밴드 선택 입력. 목록은 알파벳순으로 정렬해 전달한다. */
@@ -49,16 +49,17 @@ export function StudioMembersAndTracks({ draft, selectedId, tracksRevision, chan
       <div className="studio-section-heading"><span>03</span><div><h3>멤버와 대표곡</h3><p>표 형식 대신 한 줄씩 입력하면 자동으로 구조화합니다.</p></div></div>
       <div className="studio-dual-fields">
         <label>멤버 <small>이름 | 역할 | current/former/touring | 활동연도 | 사망 연도(선택) | 숨김(선택, 과거 멤버를 더보기 안에 넣기)</small><textarea key={`${selectedId}-members`} defaultValue={membersToText(draft.members)} onBlur={(event) => change({ members: parseMembers(event.target.value) })} rows={8} /></label>
-        <label>대표곡 <small>제목 | YouTube ID 또는 URL | 연도 | 앨범 | 한 줄 감상 안내</small><textarea key={`${selectedId}-tracks-${tracksRevision}`} defaultValue={tracksToText(draft.tracks)} onBlur={(event) => change({ tracks: parseTracks(event.target.value, draft.tracks, draft.name) })} rows={8} placeholder="Paranoid | dQw4w9WgXcQ | 1970 | Paranoid | 압축적인 리프와 속도감에 주목" /></label>
+        <label>대표곡 <small>제목 | YouTube ID 또는 URL | 연도 | 앨범(없으면 싱글, 영화 음반은 사운드트랙: 이름) | 한 줄 감상 안내</small><textarea key={`${selectedId}-tracks-${tracksRevision}`} defaultValue={tracksToText(draft.tracks)} onBlur={(event) => change({ tracks: parseTracks(event.target.value, draft.tracks, draft.name) })} rows={8} placeholder="Paranoid | dQw4w9WgXcQ | 1970 | Paranoid | 압축적인 리프와 속도감에 주목" /></label>
       </div>
       {draft.tracks.length > 0 && <YoutubeTrackFinder bandName={draft.name} tracks={draft.tracks} onSelect={onSelectYoutube} channelId={officialChannelId(draft)} />}
     </section>
 
     <section className="studio-form-section">
-      <div className="studio-section-heading"><span>03B</span><div><h3>음반과 연표</h3><p>음반 목록·연도는 <code>scripts/collect-albums.ts</code>로 MusicBrainz에서 가져옵니다. 여기서는 입문 추천(*)과 한 줄 해설을 달고, 결성·멤버 변동·재결합 같은 사건을 적습니다.</p></div></div>
+      <div className="studio-section-heading"><span>03B</span><div><h3>음반·연표·알고 계셨나요</h3><p>음반 목록·연도는 <code>scripts/collect-albums.ts</code>로 MusicBrainz에서 가져옵니다. 여기서는 입문 추천(*)과 한 줄 해설을 달고, 결성·멤버 변동·재결합 같은 사건을 적습니다.</p></div></div>
       <div className="studio-dual-fields">
         <label>음반 <small>제목 | 연도 | studio/ep/live/compilation | 입문 추천이면 * | 한 줄 해설</small><textarea key={`${selectedId}-albums`} defaultValue={albumsToText(draft.albums)} onBlur={(event) => change({ albums: parseAlbums(event.target.value, draft.albums) })} rows={8} placeholder="Master of Puppets | 1986 | studio | * | 스래시 메탈의 작곡 문법을 완성한 음반" /></label>
         <label>연표 <small>연도 | formed/lineup/hiatus/reunion/event/award | 내용</small><textarea key={`${selectedId}-milestones`} defaultValue={milestonesToText(draft.milestones)} onBlur={(event) => change({ milestones: parseMilestones(event.target.value, draft.milestones) })} rows={8} placeholder="1986 | lineup | 베이시스트 클리프 버턴이 투어 버스 사고로 사망" /></label>
+        <label className="studio-grid-span">알고 계셨나요 <small>내용 | 출처 이름 | 출처 주소(https://…). 한 줄에 하나씩, 출처를 비우면 밴드의 위키백과 문서로 채웁니다. 출처는 밴드 화면에 보이지 않습니다.</small><textarea key={`${selectedId}-trivia`} defaultValue={triviaToText(draft.trivia)} onBlur={(event) => change({ trivia: parseTrivia(event.target.value, draft.trivia, draft.sources) })} rows={5} placeholder="밴드 이름은 신시사이저 이름에서 왔다." /></label>
       </div>
     </section>
   </>

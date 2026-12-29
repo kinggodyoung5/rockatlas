@@ -45,7 +45,6 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
       <div className="section-heading compact">
         <span className="eyebrow"><GitBranch size={15} /> {copy.relationEyebrow}</span>
         <h2 id="relation-title">{copy.relationTitle}</h2>
-        <p>{copy.relationDescription}</p>
       </div>
       {hasLineage(lineage) && (
         <div className="relation-view-switch" role="group" aria-label="보기 방식">
@@ -72,7 +71,7 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
                     const nextBands = target.relations
                       .filter((next) => next.kind !== 'member-link' || item.kind === 'member-link')
                       .map((next) => bandById[next.targetBandId])
-                      .filter((next): next is Band => Boolean(next) && next.id !== band.id)
+                      .filter((next, index, all): next is Band => Boolean(next) && next.id !== band.id && all.indexOf(next) === index)
                       .slice(0, 2)
                     return (
                       <button key={`${item.targetBandId}-${item.kind}`} className="relation-node" onClick={() => onSelect(target)}>

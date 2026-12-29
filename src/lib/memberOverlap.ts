@@ -48,8 +48,8 @@ export function findMemberOverlaps(bands: Band[], decisions: MemberLinkDecisionR
   }
 
   const byId = new Map(bands.map((band) => [band.id, band]))
-  // Any existing relation counts: when a pair already has an influence or scene relation the operator
-  // keeps that one (a pair holds a single relation), so the overlap is no longer a new candidate.
+  // Any existing relation counts. A pair may hold a member link next to an influence, but pairs that are
+  // already connected are not offered again here; add the member link by hand in the band editor if needed.
   const linked = (left: string, right: string) => byId.get(left)?.relations.some((relation) => relation.targetBandId === right)
     || byId.get(right)?.relations.some((relation) => relation.targetBandId === left)
   const candidates = new Map<string, MemberOverlapCandidate>()

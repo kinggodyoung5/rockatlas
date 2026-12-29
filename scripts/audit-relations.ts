@@ -20,7 +20,9 @@ for (const band of bands) {
   for (const relation of band.relations) {
     const target = bandById.get(relation.targetBandId)
     if (!target) continue
-    const reverse = target.relations.find((candidate) => candidate.targetBandId === band.id)
+    // 한 쌍이 여러 종류의 관계를 가질 수 있으므로 짝이 맞는 종류를 먼저 찾는다.
+    const back = target.relations.filter((candidate) => candidate.targetBandId === band.id)
+    const reverse = back.find((candidate) => compatibleReverseKinds[relation.kind].includes(candidate.kind)) ?? back[0]
     const label = `${band.name} → ${target.name} (${relation.kind})`
     const pairKey = [band.id, target.id].sort().join('::')
     const pairRelations = pairs.get(pairKey) ?? []

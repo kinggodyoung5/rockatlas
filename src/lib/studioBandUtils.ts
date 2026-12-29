@@ -1,5 +1,5 @@
 import { eras } from '../data/eras'
-import type { Album, Band, BandEraTag, BandTaxonomyV2, EraId, Member, Milestone, MilestoneType, Track } from '../types/music'
+import type { Album, Band, BandEraTag, BandTaxonomyV2, EraId, Member, Milestone, MilestoneType, SourceRef, Track, Trivia } from '../types/music'
 import type { SubgenreId } from '../types/taxonomy'
 import { slugify } from './bandIntake'
 
@@ -82,11 +82,35 @@ export const milestonesToText = (milestones: Milestone[] = []) => milestones.map
 export function parseMilestones(value: string, current: Milestone[] = []): Milestone[] {
   const types = new Set<MilestoneType>(['formed', 'lineup', 'hiatus', 'reunion', 'event', 'award'])
   return value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([year, , text]) => /^\d{4}$/.test(year ?? '') && Boolean(text)).map(([year, type, text]) => {
-    const existing = current.find((item) => item.year === Number(year) && item.text === text)
+    // 문장만 고쳐도 출처를 잃지 않도록, 같은 해·같은 종류가 하나뿐이면 그 출처를 이어 쓴다.
+    const sameSlot = current.filter((item) => item.year === Number(year) && item.type === type)
+    const existing = current.find((item) => item.year === Number(year) && item.text === text) ?? (sameSlot.length === 1 ? sameSlot[0] : undefined)
     return { year: Number(year), type: types.has(type as MilestoneType) ? type as MilestoneType : 'event', text, ...(existing?.source ? { source: existing.source } : {}) }
   }).sort((a, b) => a.year - b.year)
 }
-export const tracksToText = (tracks: Track[]) => tracks.map((track) => [track.title, track.youtubeId, track.year ?? '', track.album ?? '', track.guide ?? ''].join(' | ')).join('\n')
+
+/** 알고 계셨나요 한 줄: 내용 | 출처 이름 | 출처 주소. 출처를 비우면 밴드의 영문 위키백과 문서를 쓴다. */
+export const triviaToText = (trivia: Trivia[] = []) => trivia.map((item) => [item.text, item.source.label, item.source.url].join(' | ')).join('\n')
+
+export function parseTrivia(value: string, current: Trivia[] = [], bandSources: SourceRef[] = []): Trivia[] {
+  const wikipedia = bandSources.find((source) => /en\.wikipedia\.org/.test(source.url) && !/List_of/.test(source.url)) ?? bandSources.find((source) => source.publisher === 'Wikipedia')
+  return value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([text]) => Boolean(text)).map(([text, label, url]) => {
+    const known = url ? [...current.map((item) => item.source), ...bandSources].find((source) => source.url === url) : current.find((item) => item.text === text)?.source ?? wikipedia
+    if (known) return { text, source: label ? { ...known, label } : known }
+    return { text, source: { label: label || '출처', url: url ?? '', publisher: 'Editorial' } }
+  })
+}
+
+/** 대표곡의 앨범 칸은 음반이 없는 곡도 적을 수 있다: "싱글", "사운드트랙: 음반 이름". */
+const trackAlbumToText = (track: Track) => track.releaseType === 'single' ? '싱글' : track.releaseType === 'soundtrack' ? `사운드트랙: ${track.album ?? ''}` : track.album ?? ''
+
+function parseTrackAlbum(value: string | undefined): Pick<Track, 'album' | 'releaseType'> {
+  if (value === '싱글') return { releaseType: 'single' }
+  const soundtrack = value?.match(/^사운드트랙\s*:\s*(.+)$/)
+  return soundtrack ? { album: soundtrack[1], releaseType: 'soundtrack' } : { album: value || undefined }
+}
+
+export const tracksToText = (tracks: Track[]) => tracks.map((track) => [track.title, track.youtubeId, track.year ?? '', trackAlbumToText(track), track.guide ?? ''].join(' | ')).join('\n')
 
 const youtubeIdFromInput = (value: string | undefined) => {
   const trimmed = (value ?? '').trim()
@@ -127,13 +151,14 @@ export function parseTracks(value: string, current: Track[], bandName: string): 
     usedIds.add(id)
     if (existing) {
       const videoChanged = existing.youtubeId !== youtubeId
+      const { releaseType: _releaseType, ...kept } = existing
       return {
-        ...existing,
+        ...kept,
         id,
         title,
         youtubeId,
         year: Number(year) || undefined,
-        album: album || undefined,
+        ...parseTrackAlbum(album),
         guide: guide || undefined,
         reviewStatus: videoChanged ? 'draft' : existing.reviewStatus,
         source: videoChanged ? {
@@ -153,7 +178,7 @@ export function parseTracks(value: string, current: Track[], bandName: string): 
       title,
       youtubeId,
       year: Number(year) || undefined,
-      album: album || undefined,
+      ...parseTrackAlbum(album),
       guide: guide || undefined,
       reviewStatus: 'draft',
       source: {

@@ -31,7 +31,7 @@ export function resolvePendingRelations(bandsList: Band[], pendingList: PendingR
       continue
     }
 
-    if (!source.relations.some((relation) => relation.targetBandId === pending.targetBandId)) {
+    if (!source.relations.some((relation) => relation.targetBandId === pending.targetBandId && relation.kind === pending.kind)) {
       const forward: Relation = {
         targetBandId: pending.targetBandId,
         kind: pending.kind,
@@ -43,7 +43,7 @@ export function resolvePendingRelations(bandsList: Band[], pendingList: PendingR
       bands = bands.map((band) => band.id === source.id ? { ...band, relations: [...band.relations, forward] } : band)
     }
 
-    if (!target.relations.some((relation) => relation.targetBandId === pending.sourceBandId)) {
+    if (!target.relations.some((relation) => relation.targetBandId === pending.sourceBandId && relation.kind === inverseRelationKind(pending.kind))) {
       const mirrored: Relation = {
         targetBandId: pending.sourceBandId,
         kind: inverseRelationKind(pending.kind),
@@ -61,6 +61,8 @@ export function resolvePendingRelations(bandsList: Band[], pendingList: PendingR
   return { bands, remaining, resolvedCount }
 }
 
+/** A pair may hold several relations of different kinds (e.g. a member link and an influence), so every
+ *  lookup on the other side matches the inverse kind too — never just the band id. */
 export function syncMirroredRelation(
   bandsList: Band[],
   ownBandId: string,
@@ -74,7 +76,7 @@ export function syncMirroredRelation(
   if (previous) {
     const oldTarget = bands.find((band) => band.id === previous.targetBandId)
     if (oldTarget) {
-      const filtered = oldTarget.relations.filter((relation) => !(relation.targetBandId === ownBandId && relation.mirroredFrom === ownBandId))
+      const filtered = oldTarget.relations.filter((relation) => !(relation.targetBandId === ownBandId && relation.mirroredFrom === ownBandId && relation.kind === inverseRelationKind(previous.kind)))
       if (filtered.length !== oldTarget.relations.length) {
         bands = bands.map((band) => band.id === oldTarget.id ? { ...band, relations: filtered } : band)
         changed = true
@@ -84,10 +86,24 @@ export function syncMirroredRelation(
 
   if (next && next.targetBandId !== ownBandId) {
     const newTarget = bands.find((band) => band.id === next.targetBandId)
-    if (newTarget && !newTarget.relations.some((relation) => relation.targetBandId === ownBandId)) {
+    const nextKind = inverseRelationKind(next.kind)
+    const covered = newTarget?.relations.some((relation) => relation.targetBandId === ownBandId && relation.kind === nextKind)
+    // Changing the kind of an existing relation changes the same fact on the other side: convert the
+    // hand-written counterpart instead of leaving it behind with the old kind.
+    const counterpart = previous && previous.targetBandId === next.targetBandId && previous.kind !== next.kind
+      ? newTarget?.relations.find((relation) => relation.targetBandId === ownBandId && relation.kind === inverseRelationKind(previous.kind))
+      : undefined
+    if (newTarget && !covered && counterpart) {
+      const converted: Relation = { ...counterpart, kind: nextKind, reviewStatus: 'draft' }
+      delete converted.people
+      delete converted.linkType
+      if (next.kind === 'member-link') Object.assign(converted, { people: next.people, linkType: next.linkType })
+      bands = bands.map((band) => band.id === newTarget.id ? { ...band, relations: band.relations.map((relation) => relation === counterpart ? converted : relation) } : band)
+      changed = true
+    } else if (newTarget && !covered) {
       const mirrored: Relation = {
         targetBandId: ownBandId,
-        kind: inverseRelationKind(next.kind),
+        kind: nextKind,
         strength: next.strength,
         note: mirroredNote(next.note, ownBandName),
         // A member link is the same fact from both sides: copy who connects the bands and how.

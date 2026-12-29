@@ -120,8 +120,10 @@ for (const band of bands) {
   const relationTargets = new Set<string>()
   for (const relation of band.relations) {
     if (relation.targetBandId === band.id) errors.push(`${band.id}: 자기 자신을 가리키는 관계`)
-    if (relationTargets.has(relation.targetBandId)) errors.push(`${band.id}: 중복 관계 ${relation.targetBandId}`)
-    relationTargets.add(relation.targetBandId)
+    // 한 쌍이 성격이 다른 관계를 함께 가질 수 있다(예: 멤버 연결 + 영향). 같은 종류만 중복으로 본다.
+    const relationKey = `${relation.targetBandId} (${relation.kind})`
+    if (relationTargets.has(relationKey)) errors.push(`${band.id}: 중복 관계 ${relationKey}`)
+    relationTargets.add(relationKey)
     if (relation.reviewStatus !== 'draft') {
       if (!relation.reviewedBy || !relation.reviewedAt) errors.push(`${band.id} → ${relation.targetBandId}: 검수자·검수 시각 누락`)
       if (relation.source && !/^https:\/\//.test(relation.source.url)) errors.push(`${band.id} → ${relation.targetBandId}: 관계 출처 URL 형식 오류`)
@@ -148,8 +150,8 @@ for (const band of bands) {
   for (const relation of band.relations) {
     if (!bandIds.has(relation.targetBandId)) errors.push(`${band.id}: 존재하지 않는 관계 대상 ${relation.targetBandId}`)
     if (relation.kind === 'member-link') {
-      const reverse = bands.find((item) => item.id === relation.targetBandId)?.relations.find((item) => item.targetBandId === band.id)
-      if (reverse?.kind === 'member-link' && (reverse.linkType !== relation.linkType || [...(reverse.people ?? [])].sort().join('|') !== [...(relation.people ?? [])].sort().join('|'))) {
+      const reverse = bands.find((item) => item.id === relation.targetBandId)?.relations.find((item) => item.targetBandId === band.id && item.kind === 'member-link')
+      if (reverse && (reverse.linkType !== relation.linkType || [...(reverse.people ?? [])].sort().join('|') !== [...(relation.people ?? [])].sort().join('|'))) {
         errors.push(`${band.id} ↔ ${relation.targetBandId}: 멤버 연결 양쪽의 사람·종류가 다름`)
       }
     }

@@ -85,7 +85,7 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
 
   const gradientId = useMemo(() => `lineage-${band.id}`, [band.id])
   const card = (item: LineageItem) => (
-    <button key={item.band.id} className="lineage-card" data-strength={item.relation.strength} style={{ '--planet': genreColor(item.band) } as React.CSSProperties} onClick={() => onSelect(item.band)} title={item.relation.note}>
+    <button key={item.band.id} className="lineage-card" data-strength={item.relation.strength} style={{ '--planet': genreColor(item.band) } as React.CSSProperties} onClick={() => onSelect(item.band)}>
       <i aria-hidden="true" />
       <span className="lineage-card-head"><strong>{item.band.name}</strong><small>{item.band.formed}</small></span>
       {item.relation.note && <span className="lineage-card-note">{item.relation.note}</span>}

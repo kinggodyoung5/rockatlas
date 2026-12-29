@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { albumsToText, membersToText, milestonesToText, parseAlbums, parseMembers, parseMilestones } from './studioBandUtils'
+import { albumsToText, membersToText, milestonesToText, parseAlbums, parseMembers, parseMilestones, parseTracks, parseTrivia, tracksToText, triviaToText } from './studioBandUtils'
 
 describe('Studio 한 줄 입력 (P4)', () => {
   it('음반: 추천 표시·해설을 읽고, 같은 제목+연도의 출처는 지킨다', () => {
@@ -29,5 +29,32 @@ describe('Studio 한 줄 입력 (P4)', () => {
     const members = parseMembers('A | 드럼 | former | 1984 | | 숨김\nB | 베이스 | current | 1981–현재 | | 숨김\nC | 기타 | former')
     expect(members.map((member) => member.minor)).toEqual([true, undefined, undefined])
     expect(parseMembers(membersToText(members))).toEqual(members)
+  })
+
+  it('연표: 문장만 고치면 출처를 이어 쓴다', () => {
+    const source = { label: 'W', url: 'https://en.wikipedia.org/wiki/X', publisher: 'Wikipedia' as const }
+    expect(parseMilestones('1981 | formed | 로스앤젤레스에서 결성', [{ year: 1981, type: 'formed', text: '결성', source }])[0].source).toEqual(source)
+  })
+
+  it('알고 계셨나요: 출처를 비우면 위키백과로 채우고, 왕복해도 그대로다', () => {
+    const wiki = { label: 'X — Wikipedia', url: 'https://en.wikipedia.org/wiki/X', publisher: 'Wikipedia' as const, accessedAt: '2026-12-30' }
+    const parsed = parseTrivia('이름은 악기에서 왔다.\n인터뷰에서 밝혔다. | 인터뷰 | https://example.com/a\n', [], [wiki])
+    expect(parsed).toEqual([
+      { text: '이름은 악기에서 왔다.', source: wiki },
+      { text: '인터뷰에서 밝혔다.', source: { label: '인터뷰', url: 'https://example.com/a', publisher: 'Editorial' } },
+    ])
+    expect(parseTrivia(triviaToText(parsed), parsed, [wiki])).toEqual(parsed)
+  })
+
+  it('대표곡: 싱글·사운드트랙 표시가 왕복해도 남고, 앨범을 적으면 풀린다', () => {
+    const base = { reviewStatus: 'draft' as const, source: { label: 'Y', url: 'https://www.youtube.com/watch?v=aaaaaaaaaaa', publisher: 'YouTube' as const, official: true } }
+    const tracks = [
+      { ...base, id: 'a', title: 'A', youtubeId: 'aaaaaaaaaaa', releaseType: 'single' as const },
+      { ...base, id: 'b', title: 'B', youtubeId: 'bbbbbbbbbbb', album: 'Film', releaseType: 'soundtrack' as const },
+    ]
+    const parsed = parseTracks(tracksToText(tracks), tracks, 'X')
+    expect(parsed.map((track) => [track.releaseType, track.album])).toEqual([['single', undefined], ['soundtrack', 'Film']])
+    expect(parseTracks('A | aaaaaaaaaaa | | Real Album', tracks, 'X')[0]).toMatchObject({ album: 'Real Album' })
+    expect(parseTracks('A | aaaaaaaaaaa | | Real Album', tracks, 'X')[0].releaseType).toBeUndefined()
   })
 })
