@@ -1,6 +1,6 @@
 /**
  * 검색엔진과 공유용 정적 페이지 (plan P6-2).
- * - 밴드 페이지 `bands/<id>/`: 앱 상세와 같은 정보(소개·소리·멤버·대표곡·음반·이어진 밴드·출처)를 HTML 본문으로.
+ * - 밴드 페이지 `bands/<id>/`: 앱 상세와 같은 정보(소개·소리·멤버·대표곡·음반·이어진 밴드)를 HTML 본문으로.
  *   자동 이동은 하지 않는다 — JS 이동은 검색엔진이 리다이렉트로 보고, 이동 대상(`#band=`)은 해시가 지워져
  *   홈으로 합쳐지기 때문이다. 대신 "지도에서 보기" 버튼으로 앱 상세를 연다.
  * - 장르 페이지 `genres/<id>/`, sitemap.xml, robots.txt.
@@ -94,7 +94,6 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   ${albums.length ? `<h2>정규 음반</h2><ul>${albums.map((album) => `<li>${escapeHtml(album.year)} — ${escapeHtml(album.title)}${album.note ? ` <small>${escapeHtml(album.note)}</small>` : ''}</li>`).join('')}</ul><p><small>음반 목록과 발매 연도는 MusicBrainz 기준입니다.</small></p>` : ''}
   ${members.length ? `<h2>이 밴드의 사람들</h2><ul>${current.map(memberLine).join('')}</ul>${former.length ? `<p><small>거쳐간 멤버</small></p><ul>${former.map(memberLine).join('')}</ul>` : ''}` : ''}
   ${relations.length ? `<h2>이어진 밴드</h2><ul>${relations.map((relation) => `<li><a href="../${encodeURIComponent(relation.targetBandId)}/">${escapeHtml(bandById.get(relation.targetBandId)?.name)}</a> <small>${escapeHtml(relationLabels[relation.kind] ?? '')}</small> — ${escapeHtml(relation.note)}</li>`).join('')}</ul>` : ''}
-  ${sources.length ? `<h2>출처</h2><ul>${['Wikipedia', 'MusicBrainz', 'Wikidata'].map((publisher) => sources.find((source) => source.publisher === publisher)).filter(Boolean).map((source) => `<li><a href="${escapeHtml(source!.url)}" rel="nofollow noopener">${escapeHtml(source!.publisher)}</a></li>`).join('')}</ul>` : ''}
   <footer>ROCK ATLAS — 락의 세계를 여행하는 히치하이커를 위한 안내서. <a href="../../">지도 첫 화면</a></footer>
 </main>
 </body>
