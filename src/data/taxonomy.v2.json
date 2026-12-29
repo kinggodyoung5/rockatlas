@@ -33,7 +33,59 @@
         "warm-comforting",
         "riff-solo-driven"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "the-beatles",
+        "creedence-clearwater-revival",
+        "fleetwood-mac"
+      ],
+      "history": "1950년대 미국에서 블루스와 컨트리, 리듬 앤드 블루스가 섞여 로큰롤이 태어났다. 이 음악에 빠진 영국의 십 대들이 직접 밴드를 만들었고, 1964년 비틀스가 미국 텔레비전에 나온 뒤 영국 밴드들이 미국 차트를 휩쓸었다. 이 사건을 '브리티시 인베이전'이라고 부른다.\n\n1960년대 후반이 되자 록은 춤곡을 넘어섰다. 비틀스는 스튜디오에서 새로운 소리를 실험했고, 크림과 지미 헨드릭스는 블루스를 크고 거칠게 키웠다. 노래 몇 곡을 모은 묶음이던 음반도 하나의 작품으로 대접받기 시작했다.\n\n1970년대에는 뿌리로 돌아가려는 흐름도 커졌다. 크리던스 클리어워터 리바이벌과 레너드 스키너드는 미국 남부의 색을, 이글스는 컨트리의 편안함을 록에 담았다. 플리트우드 맥의 'Rumours'는 이 시대를 대표하는 히트작이 됐다.\n\n'클래식 록'은 처음부터 있던 장르 이름이 아니다. 훗날 미국 라디오 방송국들이 이 시절 노래를 묶어 틀면서 굳어진 말이다. 블랙 키스와 앨라배마 셰이크스, 그레타 밴 플릿처럼 옛 소리를 오늘에 되살리는 밴드도 꾸준히 나온다.",
+      "starterBandIds": [
+        "the-beatles",
+        "creedence-clearwater-revival",
+        "fleetwood-mac",
+        "the-rolling-stones",
+        "the-black-keys"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "the-beatles",
+          "title": "Sgt. Pepper’s Lonely Hearts Club Band",
+          "year": 1967,
+          "note": "음반 전체를 하나의 작품으로 듣게 만든 전환점이다."
+        },
+        {
+          "bandId": "the-rolling-stones",
+          "title": "Exile on Main St.",
+          "year": 1972,
+          "note": "블루스와 컨트리, 가스펠을 거칠게 뒤섞은 록의 교과서다."
+        },
+        {
+          "bandId": "jimi-hendrix-experience",
+          "title": "Are You Experienced",
+          "year": 1967,
+          "note": "전기 기타로 낼 수 있는 소리의 범위를 바꿔 놓았다."
+        },
+        {
+          "bandId": "fleetwood-mac",
+          "title": "Rumours",
+          "year": 1977,
+          "note": "멤버들의 이별 이야기를 누구나 따라 부를 노래로 만들었다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Classic rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Classic_rock"
+        },
+        {
+          "label": "British Invasion — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/British_Invasion"
+        },
+        {
+          "label": "Roots rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roots_rock"
+        }
+      ]
     },
     {
       "id": "hard-glam-rock",
@@ -60,7 +112,59 @@
         "anthemic-live",
         "massive-heavy"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "queen",
+        "acdc",
+        "led-zeppelin"
+      ],
+      "history": "1960년대 말 영국 밴드들이 미국 블루스를 더 크고 무겁게 연주하면서 하드 록의 틀이 잡혔다. 레드 제플린과 딥 퍼플은 묵직한 기타 리프와 높이 치솟는 보컬, 긴 솔로로 1970년대 록의 표준을 만들었다.\n\n같은 시기 다른 한쪽에서는 화려한 옷과 분장을 앞세운 글램 록이 인기를 끌었다. 앨리스 쿠퍼는 공포 연극 같은 무대로, 키스는 분장과 불꽃으로 공연을 거대한 쇼로 바꾸었다. 퀸은 오페라까지 끌어들여 하드 록의 폭을 넓혔다.\n\n1978년 밴 헤일런의 데뷔 음반은 기타 연주의 기준을 새로 세웠다. 1980년대에는 MTV와 함께 머틀리 크루, 본 조비, 데프 레퍼드처럼 큰 머리와 큰 후렴을 내세운 밴드가 차트를 채웠다. 흔히 '글램 메탈' 또는 '헤어 메탈'이라고 부르는 음악이다.\n\n1987년 건스 앤 로지스는 그 화려함에 거리의 거친 기운을 되돌려 놓았다. 1990년대 초 그런지가 등장하며 유행은 저물었지만, 관객이 함께 외치는 커다란 후렴은 고스트와 볼비트 같은 밴드에 그대로 이어진다.",
+      "starterBandIds": [
+        "queen",
+        "acdc",
+        "led-zeppelin",
+        "guns-n-roses",
+        "van-halen"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "led-zeppelin",
+          "title": "Led Zeppelin IV",
+          "year": 1971,
+          "note": "블루스와 포크, 무거운 리프가 한 장에 모두 담겼다."
+        },
+        {
+          "bandId": "acdc",
+          "title": "Back in Black",
+          "year": 1980,
+          "note": "군더더기 없는 리프만으로 역사에 남을 판매량을 올렸다."
+        },
+        {
+          "bandId": "van-halen",
+          "title": "Van Halen",
+          "year": 1978,
+          "note": "기타 연주자들의 목표를 하룻밤 사이에 바꿔 놓은 데뷔작이다."
+        },
+        {
+          "bandId": "guns-n-roses",
+          "title": "Appetite for Destruction",
+          "year": 1987,
+          "note": "매끈해진 하드 록에 위험한 분위기를 되돌려 주었다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hard rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hard_rock"
+        },
+        {
+          "label": "Glam rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Glam_rock"
+        },
+        {
+          "label": "Glam metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Glam_metal"
+        }
+      ]
     },
     {
       "id": "pop-soft-rock",
@@ -94,7 +198,59 @@
         "hopeful-uplifting",
         "anthemic-live"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "coldplay",
+        "maroon-5",
+        "imagine-dragons"
+      ],
+      "history": "록이 점점 시끄러워지던 1970년대 초, 반대로 부드러워지는 길을 택한 음악가들이 있었다. 소리는 낮추고 선율과 화음, 깔끔한 연주에 힘을 쏟은 이 음악은 라디오에서 큰 사랑을 받았고 '소프트 록'이라고 불렸다.\n\n스틸리 댄은 재즈 화음과 완벽에 가까운 녹음으로, 토토는 이름난 세션 연주자들의 솜씨로 이 흐름의 수준을 끌어올렸다. 1980년대에는 카스와 포리너가 신시사이저를 더해 록과 팝의 경계를 더욱 흐릿하게 만들었다.\n\n2000년 콜드플레이의 데뷔 음반 이후, 피아노와 넓게 울리는 기타를 앞세운 감성적인 노래가 큰 공연장을 채웠다. 마룬 5와 원리퍼블릭, 더 스크립트는 여기에 알앤비와 힙합의 리듬을 섞었다.\n\n2010년대의 이매진 드래곤스와 바스틸, The 1975에 이르면 전자음과 밴드 연주를 굳이 나누지 않는다. '이것도 록인가'라는 말이 늘 따라다니지만, 록을 처음 듣는 사람에게 가장 넓게 열린 문이기도 하다.",
+      "starterBandIds": [
+        "coldplay",
+        "maroon-5",
+        "imagine-dragons",
+        "toto",
+        "steely-dan"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "steely-dan",
+          "title": "Aja",
+          "year": 1977,
+          "note": "재즈와 팝을 더없이 정교하게 녹음한 음반이다."
+        },
+        {
+          "bandId": "toto",
+          "title": "Toto IV",
+          "year": 1982,
+          "note": "솜씨 좋은 연주자들이 만든 히트곡 모음 같은 음반이다."
+        },
+        {
+          "bandId": "u2",
+          "title": "The Joshua Tree",
+          "year": 1987,
+          "note": "넓게 울리는 기타로 경기장을 채우는 록의 본보기가 됐다."
+        },
+        {
+          "bandId": "coldplay",
+          "title": "A Rush of Blood to the Head",
+          "year": 2002,
+          "note": "2000년대 감성적인 밴드 음악의 방향을 정했다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Soft rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Soft_rock"
+        },
+        {
+          "label": "Pop rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pop_rock"
+        },
+        {
+          "label": "Yacht rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yacht_rock"
+        }
+      ]
     },
     {
       "id": "progressive-art-psychedelic",
@@ -130,11 +286,63 @@
         "cosmic-psychedelic",
         "long-form-immersive"
       ],
-      "featuredBandIds": [],
+      "featuredBandIds": [
+        "pink-floyd",
+        "radiohead",
+        "tame-impala"
+      ],
       "cardSubgenreLabels": [
         "프로그레시브 록/메탈",
         "아트 록",
         "사이키델릭 록"
+      ],
+      "history": "1960년대 중반, 록 음악가들은 현실을 벗어난 듯한 소리를 찾기 시작했다. 메아리치는 기타와 거꾸로 돌린 테이프, 인도 악기까지 쓴 이 음악이 사이키델릭 록이다. 도어스와 초기 핑크 플로이드가 이 시기를 대표한다. 벨벳 언더그라운드는 뉴욕의 미술계와 어울리며 전혀 다른 실험을 했다.\n\n1969년 킹 크림슨의 데뷔 음반은 여기에 클래식과 재즈의 구성을 끌어들였다. 이어 예스와 제네시스가 한 면을 가득 채우는 긴 곡과 이야기가 있는 음반을 내놓으며 프로그레시브 록의 전성기를 열었다. 1973년 핑크 플로이드의 'The Dark Side of the Moon'은 실험적인 음악도 크게 팔릴 수 있음을 증명했다.\n\n1970년대 후반 펑크가 등장하자 길고 어려운 음악은 낡은 것으로 몰렸다. 그래도 맥은 끊기지 않았다. 러시는 곡을 짧게 다듬으며 살아남았고, 드림 시어터와 퀸스라이크는 복잡한 구성을 메탈과 결합했다.\n\n1997년 라디오헤드의 'OK Computer' 이후 실험은 다시 록의 한가운데로 돌아왔다. 툴은 어긋난 박자로 묵직한 긴장을 만들었고, 테임 임팔라와 킹 기저드 앤드 더 리저드 위저드는 사이키델릭을 지금의 소리로 되살렸다.",
+      "starterBandIds": [
+        "pink-floyd",
+        "radiohead",
+        "tame-impala",
+        "david-bowie",
+        "king-crimson"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "king-crimson",
+          "title": "In the Court of the Crimson King",
+          "year": 1969,
+          "note": "프로그레시브 록의 출발점으로 꼽히는 데뷔작이다."
+        },
+        {
+          "bandId": "pink-floyd",
+          "title": "The Dark Side of the Moon",
+          "year": 1973,
+          "note": "실험과 대중성을 함께 잡은 음반이다."
+        },
+        {
+          "bandId": "david-bowie",
+          "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+          "year": 1972,
+          "note": "가상의 록 스타를 내세워 음반을 연극처럼 만들었다."
+        },
+        {
+          "bandId": "radiohead",
+          "title": "OK Computer",
+          "year": 1997,
+          "note": "1990년대 말 록에 실험의 자리를 되찾아 주었다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Progressive rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Progressive_rock"
+        },
+        {
+          "label": "Psychedelic rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Psychedelic_rock"
+        },
+        {
+          "label": "Art rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Art_rock"
+        }
       ]
     },
     {
@@ -170,7 +378,59 @@
         "youth-rebellious",
         "aggressive-heavy"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "green-day",
+        "ramones",
+        "the-clash"
+      ],
+      "history": "1970년대 중반, 록은 점점 길고 화려하고 비싸졌다. 1976년 라몬스의 데뷔 음반은 정반대였다. 두 분 남짓한 곡과 몇 개 안 되는 코드, 빠른 속도만으로 충분하다고 말하는 듯했다.\n\n같은 시기 영국에서는 섹스 피스톨스가 분노를, 클래시가 사회에 대한 생각을 펑크에 실었다. 연주를 잘하지 못해도 직접 밴드를 만들고 음반을 낸다는 태도는 음악만큼이나 큰 유산이 됐다. 미국에서는 데드 케네디스와 배드 릴리전, 미스피츠가 더 빠르고 거친 길을 열었다.\n\n1994년 그린 데이의 'Dookie'와 오프스프링의 'Smash'가 크게 성공하며 펑크는 다시 라디오로 돌아왔다. 블링크-182와 섬 41은 여기에 장난기와 달콤한 멜로디를 더했고, 이런 음악을 팝펑크라고 부르게 됐다.\n\n이모는 1980년대 워싱턴 D.C.의 하드코어 펑크에서 감정을 솔직하게 드러내던 밴드들로부터 시작됐다. 2000년대에 마이 케미컬 로맨스와 폴 아웃 보이, 파라모어를 만나 세계적인 유행이 됐다. 다만 이 밴드들을 이모라고 불러도 되는지는 지금도 의견이 갈린다.",
+      "starterBandIds": [
+        "green-day",
+        "ramones",
+        "the-clash",
+        "my-chemical-romance",
+        "blink-182"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "ramones",
+          "title": "Ramones",
+          "year": 1976,
+          "note": "펑크의 빠르기와 길이, 태도를 정한 음반이다."
+        },
+        {
+          "bandId": "the-clash",
+          "title": "London Calling",
+          "year": 1979,
+          "note": "레게와 로커빌리까지 품으며 펑크의 범위를 넓혔다."
+        },
+        {
+          "bandId": "green-day",
+          "title": "Dookie",
+          "year": 1994,
+          "note": "1990년대 펑크 유행에 불을 붙였다."
+        },
+        {
+          "bandId": "my-chemical-romance",
+          "title": "The Black Parade",
+          "year": 2006,
+          "note": "이모를 한 편의 거대한 록 오페라로 만들었다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Punk rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Punk_rock"
+        },
+        {
+          "label": "Pop-punk — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pop-punk"
+        },
+        {
+          "label": "Emo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emo"
+        }
+      ]
     },
     {
       "id": "indie-britpop-garage",
@@ -200,7 +460,59 @@
         "bright-upbeat",
         "cold-urban"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "oasis",
+        "the-strokes",
+        "arctic-monkeys"
+      ],
+      "history": "'인디'는 본래 소리가 아니라 음반을 내는 방식을 가리키는 말이었다. 펑크 이후 영국에서는 작은 독립 음반사들이 늘어났고, 그곳에서 나온 기타 음악을 인디라고 부르기 시작했다. 1980년대의 스미스는 이 흐름을 대표하는 밴드다.\n\n1980년대 말 맨체스터에서는 스톤 로지스가 기타 음악에 춤추기 좋은 리듬을 섞었다. 1990년대 중반에는 영국다운 말투와 풍경을 내세운 브릿팝이 전성기를 맞았다. 1995년 오아시스와 블러가 같은 날 싱글을 내며 벌인 경쟁은 저녁 뉴스에 나올 만큼 큰 화제였다. 스웨이드와 펄프도 이 시대의 주인공이다.\n\n2001년 스트록스의 데뷔 음반은 군살을 뺀 거친 기타 소리로 분위기를 다시 바꾸었다. 화이트 스트라이프스와 예 예 예스, 프란츠 퍼디난드가 뒤를 이었고, 2006년에는 악틱 몽키스가 인터넷에서 퍼진 입소문을 타고 단숨에 정상에 올랐다.\n\n이제 인디는 독립 음반사와 상관없이 하나의 분위기를 뜻하는 말로도 쓰인다. 아케이드 파이어의 웅장함과 더 엑스엑스의 고요함이 한 이름 아래 놓이는 까닭이다.",
+      "starterBandIds": [
+        "oasis",
+        "the-strokes",
+        "arctic-monkeys",
+        "the-smiths",
+        "arcade-fire"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "the-smiths",
+          "title": "The Queen Is Dead",
+          "year": 1986,
+          "note": "영국 인디 음악의 기준이 된 음반이다."
+        },
+        {
+          "bandId": "oasis",
+          "title": "(What’s the Story) Morning Glory?",
+          "year": 1995,
+          "note": "브릿팝의 전성기를 상징한다."
+        },
+        {
+          "bandId": "the-strokes",
+          "title": "Is This It",
+          "year": 2001,
+          "note": "2000년대 기타 록의 유행을 다시 시작했다."
+        },
+        {
+          "bandId": "arctic-monkeys",
+          "title": "Whatever People Say I Am, That’s What I’m Not",
+          "year": 2005,
+          "note": "평범한 밤 풍경을 빠른 말과 기타로 옮긴 데뷔작이다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Indie rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Indie_rock"
+        },
+        {
+          "label": "Britpop — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Britpop"
+        },
+        {
+          "label": "Garage rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Garage_rock"
+        }
+      ]
     },
     {
       "id": "post-punk-goth-new-wave",
@@ -234,7 +546,59 @@
         "dark-gloomy",
         "electronic-synth"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "the-cure",
+        "joy-division",
+        "the-killers"
+      ],
+      "history": "펑크가 \"누구나 할 수 있다\"고 외친 뒤, 1970년대 말의 젊은 밴드들은 \"그럼 무엇이든 해 보자\"로 나아갔다. 펑크의 태도는 간직한 채 펑크와 레게, 전자음, 예술 실험을 끌어들인 음악이 포스트펑크다.\n\n조이 디비전은 차갑고 텅 빈 소리로 불안을 그렸고, 토킹 헤즈는 아프리카 리듬을 받아들였다. 더 밝고 팝에 가까운 쪽은 뉴웨이브라고 불렸다. 폴리스와 디페시 모드가 여기서 출발해 세계적인 밴드로 자랐다.\n\n1979년 바우하우스의 'Bela Lugosi's Dead'는 흔히 고딕 록의 시작으로 꼽힌다. 수지 앤드 더 밴시스와 큐어는 어둡고 연극적인 분위기를 더 깊게 파고들었다. 정작 이 밴드들은 '고스'라는 꼬리표를 반기지 않은 경우가 많았다.\n\n2000년대 초 인터폴과 킬러스가 이 시절의 소리를 다시 불러냈다. 2010년대 후반부터는 아이들스와 폰테인스 D.C.가 말하듯 내뱉는 보컬과 날 선 기타로 새 물결을 이끌고 있다.",
+      "starterBandIds": [
+        "the-cure",
+        "joy-division",
+        "the-killers",
+        "talking-heads",
+        "depeche-mode"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "joy-division",
+          "title": "Unknown Pleasures",
+          "year": 1979,
+          "note": "차갑고 넓은 공간감으로 포스트펑크의 얼굴이 됐다."
+        },
+        {
+          "bandId": "talking-heads",
+          "title": "Remain in Light",
+          "year": 1980,
+          "note": "반복되는 아프리카 리듬을 록 밴드의 언어로 옮겼다."
+        },
+        {
+          "bandId": "the-cure",
+          "title": "Disintegration",
+          "year": 1989,
+          "note": "어둡고 아름다운 분위기를 가장 크게 펼친 음반이다."
+        },
+        {
+          "bandId": "depeche-mode",
+          "title": "Violator",
+          "year": 1990,
+          "note": "전자음악이 록 못지않게 묵직할 수 있음을 보여 준다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Post-punk — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Post-punk"
+        },
+        {
+          "label": "New wave music — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/New_wave_music"
+        },
+        {
+          "label": "Gothic rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gothic_rock"
+        }
+      ]
     },
     {
       "id": "alternative-grunge",
@@ -263,7 +627,59 @@
         "noisy-wall",
         "experimental-weird"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "nirvana",
+        "foo-fighters",
+        "red-hot-chili-peppers"
+      ],
+      "history": "1980년대 미국의 주류 록이 화려해지는 동안, 대학 라디오에서는 다른 음악이 자라고 있었다. R.E.M.과 소닉 유스, 픽시스가 대표적이다. 큰 음반사와 유행의 '대안'이라는 뜻에서 얼터너티브 록이라는 이름이 붙었다.\n\n시애틀에서는 펑크의 거친 태도와 메탈의 무거움을 섞은 소리가 만들어졌다. 사운드가든과 머드허니 같은 밴드가 작은 음반사 '서브 팝'을 중심으로 활동했고, 이 음악은 그런지라고 불렸다.\n\n1991년 너바나의 'Nevermind'가 예상을 뒤엎고 크게 성공하면서 비주류와 주류의 자리가 뒤바뀌었다. 펄 잼과 앨리스 인 체인스, 스매싱 펌킨스가 잇달아 세계적인 밴드가 됐다. 레드 핫 칠리 페퍼스와 페이스 노 모어는 펑크(funk)와 랩을 섞으며 다른 길을 냈다.\n\n1994년 커트 코베인이 세상을 떠난 뒤 그런지의 열기는 빠르게 식었다. 그 소리를 다듬은 니켈백 등의 음악은 포스트그런지로 불렸고, 푸 파이터스와 뮤즈, 퀸스 오브 더 스톤 에이지는 각자의 방식으로 큰 무대를 이어 갔다.",
+      "starterBandIds": [
+        "nirvana",
+        "foo-fighters",
+        "red-hot-chili-peppers",
+        "pixies",
+        "the-smashing-pumpkins"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "pixies",
+          "title": "Doolittle",
+          "year": 1989,
+          "note": "조용하다가 갑자기 폭발하는 구성으로 다음 세대에 큰 영향을 주었다."
+        },
+        {
+          "bandId": "nirvana",
+          "title": "Nevermind",
+          "year": 1991,
+          "note": "얼터너티브 록을 하루아침에 주류로 만들었다."
+        },
+        {
+          "bandId": "pearl-jam",
+          "title": "Ten",
+          "year": 1991,
+          "note": "그런지에 1970년대 록의 힘을 더한 데뷔작이다."
+        },
+        {
+          "bandId": "the-smashing-pumpkins",
+          "title": "Siamese Dream",
+          "year": 1993,
+          "note": "겹겹이 쌓은 기타로 거칠면서도 꿈같은 소리를 냈다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alternative rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alternative_rock"
+        },
+        {
+          "label": "Grunge — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grunge"
+        },
+        {
+          "label": "Post-grunge — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Post-grunge"
+        }
+      ]
     },
     {
       "id": "shoegaze-dream-post",
@@ -292,7 +708,59 @@
         "noisy-wall",
         "long-form-immersive"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "beach-house",
+        "slowdive",
+        "my-bloody-valentine"
+      ],
+      "history": "1980년대 영국에서는 기타를 '소리의 안개'처럼 쓰는 밴드들이 나타났다. 콕토 트윈스는 알아듣기 어려운 노랫말과 메아리치는 기타로 드림팝의 바탕을 놓았다. 지저스 앤드 메리 체인은 달콤한 노래 위에 귀를 찢는 잡음을 덮었다.\n\n1980년대 말에는 마이 블러디 밸런타인과 라이드, 슬로다이브가 등장했다. 무대에서 발밑의 효과 장치만 내려다보며 연주한다고 해서 언론이 '슈게이즈(신발 바라보기)'라는 별명을 붙였다. 처음에는 놀리는 말에 가까웠다.\n\n1991년 'Loveless'가 정점을 찍었지만, 곧 그런지와 브릿팝에 밀려 관심에서 멀어졌다. 한편 1990년대에는 록 악기로 록이 아닌 음악을 만드는 포스트록이 자랐다. 모과이와 갓스피드 유! 블랙 엠퍼러, 시규어 로스, 익스플로전스 인 더 스카이는 노래 없이도 긴 이야기를 들려준다.\n\n2000년대 이후 인터넷에서 옛 음반을 찾아 듣는 새 팬이 늘면서, 해체했던 밴드들이 잇달아 돌아왔다. 비치 하우스와 시가렛츠 애프터 섹스는 이 몽롱한 소리를 요즘 젊은 청취자에게 이어 준다.",
+      "starterBandIds": [
+        "beach-house",
+        "slowdive",
+        "my-bloody-valentine",
+        "sigur-ros",
+        "mogwai"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "cocteau-twins",
+          "title": "Heaven or Las Vegas",
+          "year": 1990,
+          "note": "드림팝을 가장 또렷하고 아름답게 들려준다."
+        },
+        {
+          "bandId": "my-bloody-valentine",
+          "title": "Loveless",
+          "year": 1991,
+          "note": "기타 소리의 벽으로 슈게이즈의 기준을 세웠다."
+        },
+        {
+          "bandId": "slowdive",
+          "title": "Souvlaki",
+          "year": 1993,
+          "note": "나올 때는 외면받았지만 나중에 명반으로 다시 평가받았다."
+        },
+        {
+          "bandId": "sigur-ros",
+          "title": "Ágætis byrjun",
+          "year": 1999,
+          "note": "포스트록이 얼마나 따뜻하고 웅장할 수 있는지 보여 준다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Shoegaze — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shoegaze"
+        },
+        {
+          "label": "Dream pop — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dream_pop"
+        },
+        {
+          "label": "Post-rock — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Post-rock"
+        }
+      ]
     },
     {
       "id": "traditional-power-thrash-metal",
@@ -319,7 +787,59 @@
         "riff-solo-driven",
         "aggressive-heavy"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "metallica",
+        "iron-maiden",
+        "black-sabbath"
+      ],
+      "history": "헤비메탈의 시작으로는 흔히 1970년 블랙 사바스의 데뷔 음반을 꼽는다. 느리고 음산한 리프와 어두운 가사가 그전의 록과 뚜렷하게 달랐다. 이어 주다스 프리스트가 블루스의 흔적을 걷어 내고 두 대의 기타를 앞세워 메탈만의 모습을 갖추었다.\n\n1970년대 말 영국에서는 아이언 메이든과 색슨 같은 새 밴드가 쏟아져 나왔다. 이 흐름을 '브리티시 헤비메탈의 새 물결'이라고 한다. 모터헤드는 펑크 못지않은 속도로 메탈과 펑크의 팬을 모두 끌어들였다.\n\n그 빠르기에 자극받은 미국의 젊은이들은 1983년 무렵 스래시 메탈을 만들었다. 메탈리카와 슬레이어, 메가데스, 앤스랙스를 '빅 4'라고 부른다. 독일에서는 크리에이터와 소돔, 디스트럭션이 더 거친 소리를 냈고, 1986년에는 이 장르의 대표작이 잇달아 나왔다.\n\n독일의 헬로윈은 속도에 밝은 선율과 높은 보컬을 얹어 파워 메탈의 길을 열었고, 블라인드 가디언과 사바톤이 그 길을 넓혔다. 1990년대에는 판테라와 머신 헤드가 속도 대신 묵직한 박자를 앞세우며 메탈을 다음 시대로 끌고 갔다.",
+      "starterBandIds": [
+        "metallica",
+        "iron-maiden",
+        "black-sabbath",
+        "judas-priest",
+        "sabaton"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "black-sabbath",
+          "title": "Paranoid",
+          "year": 1970,
+          "note": "헤비메탈의 기본 문법을 정한 음반이다."
+        },
+        {
+          "bandId": "iron-maiden",
+          "title": "The Number of the Beast",
+          "year": 1982,
+          "note": "빠른 기타와 극적인 보컬로 영국 메탈의 전성기를 열었다."
+        },
+        {
+          "bandId": "metallica",
+          "title": "Master of Puppets",
+          "year": 1986,
+          "note": "스래시 메탈의 속도와 치밀한 구성이 가장 잘 만난 음반이다."
+        },
+        {
+          "bandId": "helloween",
+          "title": "Keeper of the Seven Keys, Part II",
+          "year": 1988,
+          "note": "파워 메탈의 밝고 웅장한 소리를 완성했다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heavy metal music — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heavy_metal_music"
+        },
+        {
+          "label": "Thrash metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thrash_metal"
+        },
+        {
+          "label": "Power metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Power_metal"
+        }
+      ]
     },
     {
       "id": "folk-symphonic-metal",
@@ -345,7 +865,59 @@
         "acoustic-organic",
         "anthemic-live"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "nightwish",
+        "within-temptation",
+        "alestorm"
+      ],
+      "history": "1990년대 유럽에서는 메탈에 다른 음악을 더해 이야기를 넓히려는 시도가 이어졌다. 한쪽은 오케스트라와 합창을, 다른 한쪽은 고향의 민속 악기와 옛이야기를 가져왔다.\n\n핀란드의 스트라토바리우스와 이탈리아의 랩소디는 빠른 파워 메탈에 클래식의 화려함을 입혔다. 1996년에 출발한 핀란드의 나이트위시와 네덜란드의 위딘 템테이션은 여성 보컬과 오케스트라를 앞세워 심포닉 메탈을 널리 알렸다. 네덜란드의 에피카는 성악 같은 노래와 거친 목소리를 맞세웠다.\n\n포크 메탈에서는 핀란드 밴드들의 활약이 두드러진다. 엔시페룸은 영웅 이야기를, 코르피클라니는 바이올린과 아코디언이 이끄는 술자리 노래를, 투리사스는 전쟁 이야기를 담았다. 스코틀랜드의 에일스톰은 해적을 주제로 삼아 유쾌한 쪽으로 밀고 나갔다.\n\n두 갈래 모두 가볍게 들어도 재미있지만, 노랫말의 배경을 알면 더 깊어진다. 북유럽 신화와 역사 속 전쟁, 판타지 이야기가 자주 등장한다.",
+      "starterBandIds": [
+        "nightwish",
+        "within-temptation",
+        "alestorm",
+        "korpiklaani",
+        "ensiferum"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "nightwish",
+          "title": "Once",
+          "year": 2004,
+          "note": "오케스트라와 메탈의 만남을 세계에 알린 히트작이다."
+        },
+        {
+          "bandId": "stratovarius",
+          "title": "Visions",
+          "year": 1997,
+          "note": "빠른 연주와 건반이 어우러진 핀란드 파워 메탈의 대표작이다."
+        },
+        {
+          "bandId": "ensiferum",
+          "title": "Ensiferum",
+          "year": 2001,
+          "note": "민속 선율과 빠른 메탈을 시원하게 엮은 데뷔작이다."
+        },
+        {
+          "bandId": "within-temptation",
+          "title": "Mother Earth",
+          "year": 2000,
+          "note": "웅장하면서도 따라 부르기 쉬운 심포닉 메탈을 들려준다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Symphonic metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Symphonic_metal"
+        },
+        {
+          "label": "Folk metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Folk_metal"
+        },
+        {
+          "label": "Power metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Power_metal"
+        }
+      ]
     },
     {
       "id": "extreme-metal",
@@ -378,7 +950,59 @@
         "dark-gloomy",
         "massive-heavy"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "in-flames",
+        "gojira",
+        "amon-amarth"
+      ],
+      "history": "1980년대 초, 더 빠르고 더 어두운 소리를 찾던 밴드들이 메탈의 한계를 밀어냈다. 영국의 베놈은 1982년 음반 'Black Metal'로 나중에 한 장르가 될 이름을 남겼다. 연주는 거칠었지만 태도와 분위기는 다음 세대에 큰 영향을 주었다.\n\n미국 플로리다에서는 데스 메탈이 자랐다. 데스가 1987년에 낸 데뷔 음반은 이 장르의 첫 음반 가운데 하나로 꼽힌다. 으르렁거리는 보컬과 낮게 조율한 기타가 특징이고, 뉴욕 버펄로에서 출발한 카니발 코프스가 뒤를 이어 널리 알려졌다.\n\n1990년대 초 노르웨이에서는 차갑고 거친 소리의 블랙 메탈이 뚜렷한 모습을 갖추었다. 일부 음악가가 저지른 교회 방화와 살인 사건으로 큰 논란도 일었다. 딤무 보르기르는 여기에 오케스트라를 더해 더 많은 사람에게 다가갔다.\n\n스웨덴 예테보리에서는 인 플레임스를 비롯한 밴드들이 데스 메탈에 또렷한 선율을 넣은 멜로딕 데스 메탈을 만들었다. 이후 오페스는 프로그레시브 록을, 고지라는 자연과 환경에 대한 생각을 담으며 극단의 음악도 여러 갈래로 자랄 수 있음을 보여 주었다.",
+      "starterBandIds": [
+        "in-flames",
+        "gojira",
+        "amon-amarth",
+        "opeth",
+        "death"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "venom",
+          "title": "Black Metal",
+          "year": 1982,
+          "note": "한 장르에 이름을 준 음반이다."
+        },
+        {
+          "bandId": "death",
+          "title": "Symbolic",
+          "year": 1995,
+          "note": "데스 메탈이 얼마나 섬세해질 수 있는지 보여 준다."
+        },
+        {
+          "bandId": "in-flames",
+          "title": "The Jester Race",
+          "year": 1996,
+          "note": "선율이 살아 있는 데스 메탈의 본보기다."
+        },
+        {
+          "bandId": "opeth",
+          "title": "Blackwater Park",
+          "year": 2001,
+          "note": "거친 목소리와 맑은 노래, 긴 구성이 한데 어우러진다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Extreme metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Extreme_metal"
+        },
+        {
+          "label": "Death metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Death_metal"
+        },
+        {
+          "label": "Black metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Black_metal"
+        }
+      ]
     },
     {
       "id": "modern-alternative-metal",
@@ -410,7 +1034,59 @@
         "electronic-synth",
         "youth-rebellious"
       ],
-      "featuredBandIds": []
+      "featuredBandIds": [
+        "linkin-park",
+        "system-of-a-down",
+        "deftones"
+      ],
+      "history": "1990년대 초, 메탈은 다른 음악과 적극적으로 섞이기 시작했다. 레이지 어게인스트 더 머신은 랩과 묵직한 리프를 묶어 사회를 비판했고, 나인 인치 네일스는 기계 같은 전자음으로 내면의 고통을 그렸다.\n\n1994년 콘의 데뷔 음반은 낮게 조율한 7현 기타와 힙합의 박자로 뉴 메탈의 문을 열었다. 데프톤스와 림프 비즈킷, 슬립낫, 시스템 오브 어 다운이 저마다 다른 색을 냈고, 2000년 린킨 파크의 'Hybrid Theory'는 이 흐름에서 가장 많이 사랑받은 음반이 됐다.\n\n2000년대에는 메탈과 하드코어 펑크를 섞은 메탈코어가 뒤를 이었다. 킬스위치 인게이지는 거친 고함과 맑은 후렴을 번갈아 쓰는 방식을 널리 퍼뜨렸다. 트리비엄과 불릿 포 마이 밸런타인, 어벤지드 세븐폴드는 옛 메탈의 기타 연주를 되살렸다. 스웨덴의 메슈가는 어긋난 박자로 '젠트'라는 새 갈래에 큰 영향을 주었다.\n\n지금은 경계가 더 흐릿하다. 브링 미 더 호라이즌과 스피릿박스, 슬립 토큰은 전자음악과 팝, 알앤비까지 거리낌 없이 끌어온다. 한때 놀림받던 뉴 메탈도 새 세대의 관심 속에 다시 평가받고 있다.",
+      "starterBandIds": [
+        "linkin-park",
+        "system-of-a-down",
+        "deftones",
+        "slipknot",
+        "bring-me-the-horizon"
+      ],
+      "keyAlbums": [
+        {
+          "bandId": "korn",
+          "title": "Korn",
+          "year": 1994,
+          "note": "낮고 무거운 소리로 뉴 메탈의 문을 열었다."
+        },
+        {
+          "bandId": "linkin-park",
+          "title": "Hybrid Theory",
+          "year": 2000,
+          "note": "랩과 노래, 전자음을 누구나 듣기 쉽게 묶었다."
+        },
+        {
+          "bandId": "system-of-a-down",
+          "title": "Toxicity",
+          "year": 2001,
+          "note": "엉뚱함과 분노, 정치적인 노랫말이 한데 폭발한다."
+        },
+        {
+          "bandId": "killswitch-engage",
+          "title": "The End of Heartache",
+          "year": 2004,
+          "note": "고함과 맑은 후렴을 오가는 메탈코어의 틀을 다졌다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nu metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nu_metal"
+        },
+        {
+          "label": "Alternative metal — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alternative_metal"
+        },
+        {
+          "label": "Metalcore — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Metalcore"
+        }
+      ]
     }
   ],
   "subgenres": [

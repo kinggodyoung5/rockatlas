@@ -245,8 +245,7 @@ ol.career-timeline { list-style: none; padding: 0; }
 .timeline-toggle:hover { color: #fff; border-color: var(--genre-color); }
 .trivia-section ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .trivia-section li { border-left: 2px solid var(--genre-color); padding-left: 14px; }
-.trivia-section li p { margin: 0 0 6px; font-size: 15px; line-height: 1.6; }
-.trivia-section a { color: #a9a6ad; font-size: 12px; display: inline-flex; gap: 4px; align-items: center; }
+.trivia-section li p { margin: 0; font-size: 15px; line-height: 1.6; }
 @media (max-width: 760px) { .timeline-toggle { margin-left: 0; } 
 }
 .career-timeline time { color: var(--genre-color); font: 800 12px/1.7 Arial; }
