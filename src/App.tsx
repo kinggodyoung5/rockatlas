@@ -417,7 +417,7 @@ function ExplorerApp() {
         <div className="hero-index" aria-hidden="true">VOL. 01 / 2026</div>
       </section>
       <div className="shell"><JourneyBar historyIds={historyIds} favoriteIds={favoriteIds} onSelect={openBand} onClearHistory={clearHistory} /></div>
-      {todaysBand && <div className="shell daily-band"><span>오늘의 밴드</span><button onClick={() => openBand(todaysBand)}><strong>{todaysBand.name}</strong><small>{todaysBand.summary.split(/(?<=다\.)\s/)[0]}</small></button></div>}
+      {todaysBand && <div className="shell daily-band"><span>오늘의 밴드</span><button onClick={() => openBand(todaysBand)}><strong>{todaysBand.name}</strong><small>{todaysBand.summary.split(/(?<=[가-힣]\.)\s/)[0]}</small></button></div>}
       {siteContent.sectionOrder.map((sectionId) => {
         if (!siteContent.sectionVisibility[sectionId]) return null
         if (sectionId === 'genres') return <DiscoveryHome key="genres" bands={bands} label={siteContent.genreSectionLabel} title={siteContent.genreSectionTitle} description={siteContent.genreSectionDescription} genreVisuals={siteContent.genreVisuals} explorerVisuals={siteContent.explorerVisuals} onGenre={goGenre} onAllBands={goBands} onMoods={goMoods} />

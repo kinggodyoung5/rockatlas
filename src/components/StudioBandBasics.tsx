@@ -41,7 +41,7 @@ export function StudioBandBasics({ draft, selectedId, isExisting, passedChecks, 
         <label>결성지<input value={draft.origin} onChange={(event) => onChange({ origin: event.target.value })} placeholder="리버풀, 잉글랜드" /></label>
         <label>국가 코드<input value={draft.countryCode} maxLength={2} onChange={(event) => onChange({ countryCode: event.target.value.toUpperCase() })} placeholder="GB" /></label>
       </div>
-      <label className="studio-wide-field">업적과 발자취 중심 소개<textarea value={draft.summary} onChange={(event) => onChange({ summary: event.target.value })} rows={4} placeholder="언제 등장해 무엇을 바꾸었고 어떤 계보를 남겼는지 구체적으로 적습니다." /><small>{draft.summary.length}자 · 30자 이상 권장</small></label>
+      <label className="studio-wide-field">개요 — 이 밴드는 무엇이 다른가<textarea value={draft.summary} onChange={(event) => onChange({ summary: event.target.value })} rows={4} placeholder="첫 문장은 ‘~한 밴드.’로, 나머지는 ‘~했다’로 끝냅니다. 악기·연주 방식은 소리 설명에 적습니다." /><small>{draft.summary.length}자 · 30자 이상 권장</small></label>
       <label className="studio-wide-field">어떤 음악을 하나요?<textarea value={draft.style} onChange={(event) => onChange({ style: event.target.value })} rows={5} placeholder="리듬, 기타, 보컬, 프로덕션과 곡 전개를 청자가 상상할 수 있게 적습니다." /><small>{draft.style.length}자 · 40자 이상 권장</small></label>
     </section>
 
