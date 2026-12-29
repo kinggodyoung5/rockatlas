@@ -50185,6 +50185,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T00:26:19.730Z"
+        },
+        {
+          "id": "impossible",
+          "title": "Impossible",
+          "year": 2020,
+          "album": "Moral Panic",
+          "guide": "낮게 속삭이던 목소리가 후렴에서 단숨에 높이 뛰어오른다. 사랑에 빠진 벅찬 마음을 거창한 연주 대신 목소리 하나로 끌고 간다.",
+          "youtubeId": "Kg6aD8EGcKw",
+          "source": {
+            "label": "Nothing But Thieves — Impossible",
+            "url": "https://www.youtube.com/watch?v=Kg6aD8EGcKw",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NBTVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "welcome-to-the-dcc",
+          "title": "Welcome to the DCC",
+          "year": 2023,
+          "album": "Dead Club City",
+          "guide": "반짝이는 전자음과 춤추기 좋은 박자로 가상의 클럽 도시에 손님을 맞이한다. 밴드의 가장 화려하고 경쾌한 얼굴이다.",
+          "youtubeId": "Y3FNUvJYGpE",
+          "source": {
+            "label": "Nothing But Thieves — Welcome to the DCC",
+            "url": "https://www.youtube.com/watch?v=Y3FNUvJYGpE",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NBTVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -50802,6 +50844,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T00:26:19.730Z"
+        },
+        {
+          "id": "you-found-me",
+          "title": "You Found Me",
+          "year": 2009,
+          "album": "The Fray",
+          "guide": "힘든 순간에 신은 어디에 있었느냐고 묻는 노래다. 담담한 피아노가 점점 무거워지며 원망과 간절함이 함께 터진다.",
+          "youtubeId": "jFg_8u87zT0",
+          "source": {
+            "label": "The Fray — You Found Me",
+            "url": "https://www.youtube.com/watch?v=jFg_8u87zT0",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "thefrayVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "look-after-you",
+          "title": "Look After You",
+          "year": 2005,
+          "album": "How to Save a Life",
+          "guide": "피아노와 여린 목소리만으로 시작해 곁에 있어 달라는 마음을 천천히 키운다. 마지막에 악기가 모두 들어올 때의 울림이 크다.",
+          "youtubeId": "1iYOOuJLuaY",
+          "source": {
+            "label": "The Fray — Look After You",
+            "url": "https://www.youtube.com/watch?v=1iYOOuJLuaY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "The Fray",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -51089,6 +51173,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T00:26:19.730Z"
+        },
+        {
+          "id": "our-lives",
+          "title": "Our Lives",
+          "year": 2004,
+          "album": "Two",
+          "guide": "지금 이 순간을 붙잡자고 외치는 밝은 응원가다. 시원하게 뻗는 후렴에서 알렉스 밴드의 굵은 목소리가 힘을 낸다.",
+          "youtubeId": "Vn7CBtdM3dE",
+          "source": {
+            "label": "The Calling — Our Lives",
+            "url": "https://www.youtube.com/watch?v=Vn7CBtdM3dE",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheCallingVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "could-it-be-any-harder",
+          "title": "Could It Be Any Harder",
+          "year": 2001,
+          "album": "Camino Palmero",
+          "guide": "작별 인사도 못 하고 떠나보낸 사람을 그리워하는 발라드다. 어쿠스틱 기타와 낮은 목소리가 뒤늦은 후회를 조용히 전한다.",
+          "youtubeId": "PWp6OuMtbTw",
+          "source": {
+            "label": "The Calling — Could It Be Any Harder",
+            "url": "https://www.youtube.com/watch?v=PWp6OuMtbTw",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheCallingVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -52347,6 +52473,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-25T06:59:31.024Z"
+        },
+        {
+          "id": "open-your-eyes",
+          "title": "Open Your Eyes",
+          "year": 2006,
+          "album": "Eyes Open",
+          "guide": "같은 기타 음을 되풀이하며 아주 천천히 달아오른다. 후반에 드럼과 기타가 쏟아져 들어와 새벽 도로를 달리는 듯한 기분을 준다.",
+          "youtubeId": "fk1Q9y6VVy0",
+          "source": {
+            "label": "Snow Patrol — Open Your Eyes",
+            "url": "https://www.youtube.com/watch?v=fk1Q9y6VVy0",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SnowPatrolVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "signal-fire",
+          "title": "Signal Fire",
+          "year": 2007,
+          "releaseType": "single",
+          "guide": "영화 '스파이더맨 3'에 쓰인 노래다. 어둠 속에서 자신을 이끌어 준 사람을 신호 불빛에 비유하고, 현악기가 감정을 크게 부풀린다.",
+          "youtubeId": "11KD3gN6Bus",
+          "source": {
+            "label": "Snow Patrol — Signal Fire",
+            "url": "https://www.youtube.com/watch?v=11KD3gN6Bus",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SnowPatrolVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -53713,6 +53881,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-24T06:46:22.232Z"
+        },
+        {
+          "id": "fell-on-black-days",
+          "title": "Fell on Black Days",
+          "year": 1994,
+          "album": "Superunknown",
+          "guide": "특별한 이유 없이 찾아오는 우울을 노래한다. 느긋하지만 어딘가 어긋난 박자 위에서 크리스 코넬이 낮은 목소리와 절규를 오간다.",
+          "youtubeId": "ySzrJ4GRF7s",
+          "source": {
+            "label": "Soundgarden — Fell on Black Days",
+            "url": "https://www.youtube.com/watch?v=ySzrJ4GRF7s",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SoundgardenVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "rusty-cage",
+          "title": "Rusty Cage",
+          "year": 1991,
+          "album": "Badmotorfinger",
+          "guide": "녹슨 우리를 부수고 달아나듯 빠르게 질주하다 후반에 갑자기 느리고 무거워진다. 훗날 조니 캐시가 다시 불러 화제가 됐다.",
+          "youtubeId": "pBZs_Py-1_0",
+          "source": {
+            "label": "Soundgarden — Rusty Cage",
+            "url": "https://www.youtube.com/watch?v=pBZs_Py-1_0",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SoundgardenVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -54023,6 +54233,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-24T06:46:22.232Z"
+        },
+        {
+          "id": "indians",
+          "title": "Indians",
+          "year": 1987,
+          "album": "Among the Living",
+          "guide": "아메리카 원주민이 겪은 부당한 역사를 다룬다. 북소리를 떠올리게 하는 리듬으로 달리다가 중간에 묵직하게 느려지는 대목이 공연의 절정이다.",
+          "youtubeId": "RzpRU347BDU",
+          "source": {
+            "label": "Anthrax — Indians",
+            "url": "https://www.youtube.com/watch?v=RzpRU347BDU",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "AnthraxVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "antisocial",
+          "title": "Antisocial",
+          "year": 1988,
+          "album": "State of Euphoria",
+          "guide": "프랑스 밴드 Trust의 곡을 다시 부른 노래다. 단순하고 힘찬 구호를 다 함께 외치게 만드는 밴드의 대표적인 떼창곡이다.",
+          "youtubeId": "Hx_m7Y9nGtU",
+          "source": {
+            "label": "Anthrax — Antisocial",
+            "url": "https://www.youtube.com/watch?v=Hx_m7Y9nGtU",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Anthrax",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -56652,6 +56904,48 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-07-26T00:26:19.730Z"
+        },
+        {
+          "id": "guerrilla-radio",
+          "title": "Guerrilla Radio",
+          "year": 1999,
+          "album": "The Battle of Los Angeles",
+          "guide": "선거와 언론을 향한 불신을 선동 방송처럼 쏟아 낸다. 톰 모렐로의 기타가 하모니카 같은 소리를 내고, 마지막은 \"지금이 아니면 언제냐\"는 외침으로 치닫는다.",
+          "youtubeId": "Rm1nCYOZB-s",
+          "source": {
+            "label": "Rage Against the Machine — Guerrilla Radio",
+            "url": "https://www.youtube.com/watch?v=Rm1nCYOZB-s",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "RATMVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "sleep-now-in-the-fire",
+          "title": "Sleep Now in the Fire",
+          "year": 1999,
+          "album": "The Battle of Los Angeles",
+          "guide": "탐욕과 권력의 역사를 꼬집는 곡이다. 뉴욕 증권거래소 앞에서 뮤직비디오를 찍다가 소동이 벌어져 거래소가 문을 닫은 일화로도 유명하다.",
+          "youtubeId": "kl4wkIPiTcY",
+          "source": {
+            "label": "Rage Against the Machine — Sleep Now in the Fire",
+            "url": "https://www.youtube.com/watch?v=kl4wkIPiTcY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "RATMVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -58189,6 +58483,69 @@
           "reviewedAt": "2026-07-17",
           "guide": "단순한 피아노 코드로 시작해 후반부의 대규모 떼창 코다로 확장되는, 밴드의 가장 상업적으로 성공한 싱글이다.",
           "album": "Hey Jude (싱글)"
+        },
+        {
+          "id": "a-day-in-the-life",
+          "title": "A Day in the Life",
+          "year": 1967,
+          "album": "Sgt. Pepper’s Lonely Hearts Club Band",
+          "guide": "존 레넌의 꿈같은 노래와 폴 매카트니의 바쁜 아침 풍경을 하나로 이었다. 관현악이 소용돌이처럼 치솟은 뒤 피아노 한 음이 길게 사라진다.",
+          "youtubeId": "usNsCeOV4GM",
+          "source": {
+            "label": "The Beatles — A Day in the Life",
+            "url": "https://www.youtube.com/watch?v=usNsCeOV4GM",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheBeatlesVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "let-it-be",
+          "title": "Let It Be",
+          "year": 1970,
+          "album": "Let It Be",
+          "guide": "폴 매카트니가 꿈에서 만난 어머니의 위로를 노래로 옮겼다. 교회 음악처럼 차분한 피아노와 오르간이 힘든 마음을 가만히 다독인다.",
+          "youtubeId": "CGj85pVzRJs",
+          "source": {
+            "label": "The Beatles — Let It Be",
+            "url": "https://www.youtube.com/watch?v=CGj85pVzRJs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheBeatlesVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "here-comes-the-sun",
+          "title": "Here Comes the Sun",
+          "year": 1969,
+          "album": "Abbey Road",
+          "guide": "조지 해리슨이 긴 겨울을 지나 봄 햇살을 맞은 기쁨을 담았다. 맑은 어쿠스틱 기타와 반짝이는 전자음이 마음을 환하게 연다.",
+          "youtubeId": "KQetemT1sWc",
+          "source": {
+            "label": "The Beatles — Here Comes the Sun",
+            "url": "https://www.youtube.com/watch?v=KQetemT1sWc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheBeatlesVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -58718,6 +59075,69 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "전쟁과 폭력의 위협을 그린 가사와 메리 클레이턴의 격정적인 백보컬이 인상적인 곡이다."
+        },
+        {
+          "id": "i-can-t-get-no-satisfaction",
+          "title": "(I Can't Get No) Satisfaction",
+          "year": 1965,
+          "album": "Out of Our Heads",
+          "guide": "지글거리는 기타 몇 음만으로 누구나 알아듣는 곡이다. 광고와 욕망에 둘러싸여도 채워지지 않는 답답함을 믹 재거가 투덜대듯 뱉는다.",
+          "youtubeId": "nrIPxlFzDi0",
+          "source": {
+            "label": "The Rolling Stones — (I Can't Get No) Satisfaction",
+            "url": "https://www.youtube.com/watch?v=nrIPxlFzDi0",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "ABKCOVEVO",
+            "channelType": "label",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "sympathy-for-the-devil",
+          "title": "Sympathy for the Devil",
+          "year": 1968,
+          "album": "Beggars Banquet",
+          "guide": "악마가 자신을 소개하는 듯한 노랫말로 인간의 잔혹한 역사를 훑는다. 삼바 같은 타악기와 \"우우\" 하는 합창이 점점 달아오른다.",
+          "youtubeId": "GgnClrx8N2k",
+          "source": {
+            "label": "The Rolling Stones — Sympathy for the Devil",
+            "url": "https://www.youtube.com/watch?v=GgnClrx8N2k",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "ABKCOVEVO",
+            "channelType": "label",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "angie",
+          "title": "Angie",
+          "year": 1973,
+          "album": "Goats Head Soup",
+          "guide": "거친 밴드의 가장 쓸쓸한 이별 노래다. 어쿠스틱 기타와 피아노 위에서 믹 재거가 목이 멘 듯 이름을 부른다.",
+          "youtubeId": "RcZn2-bGXqQ",
+          "source": {
+            "label": "The Rolling Stones — Angie",
+            "url": "https://www.youtube.com/watch?v=RcZn2-bGXqQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "The Rolling Stones",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -58740,7 +59160,7 @@
         {
           "targetBandId": "acdc",
           "kind": "influenced",
-          "note": "블루스 기반 하드 록의 태도",
+          "note": "AC/DC는 초기 공연에서 The Rolling Stones의 곡을 연주했고, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -59340,13 +59760,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "8분에 이르는 대곡으로, 신시사이저와 로저 달트리의 절규하는 보컬이 결합된 정치적 냉소가 담긴 곡이다."
+        },
+        {
+          "id": "my-generation",
+          "title": "My Generation",
+          "year": 1965,
+          "album": "My Generation",
+          "guide": "젊은 세대의 분노를 말을 더듬는 창법으로 표현했다. 존 엔트위슬의 베이스 독주가 튀어나오고, 끝은 악기를 부수는 듯한 소란으로 치닫는다.",
+          "youtubeId": "qIYuXJYaZWw",
+          "source": {
+            "label": "The Who — My Generation",
+            "url": "https://www.youtube.com/watch?v=qIYuXJYaZWw",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "The Who - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "pinball-wizard",
+          "title": "Pinball Wizard",
+          "year": 1969,
+          "album": "Tommy",
+          "guide": "보고 듣고 말하지 못하는 소년이 핀볼의 고수가 되는 이야기다. 어쿠스틱 기타를 번개처럼 긁는 도입부가 곡을 단숨에 띄운다.",
+          "youtubeId": "hHc7bR6y06M",
+          "source": {
+            "label": "The Who — Pinball Wizard",
+            "url": "https://www.youtube.com/watch?v=hHc7bR6y06M",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheWhoVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "led-zeppelin",
           "kind": "shared-scene",
-          "note": "대형 공연 중심 하드 록의 선구자",
+          "note": "폭발적인 연주와 거대한 공연으로 1970년대 영국 하드 록을 대중음악의 중심에 올린 동시대 밴드다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -59362,7 +59824,7 @@
         {
           "targetBandId": "sex-pistols",
           "kind": "influenced",
-          "note": "세대 반항과 무대 에너지",
+          "note": "The Who를 비롯한 1960년대 모드 밴드의 반항적인 태도와 거친 연주가 Sex Pistols 등 초기 영국 펑크에 영감을 줬다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -59749,6 +60211,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "존 본햄의 최면적인 드럼 그루브와 중동풍 오케스트레이션이 결합된, 밴드의 가장 웅장하고 실험적인 곡 중 하나다."
+        },
+        {
+          "id": "stairway-to-heaven",
+          "title": "Stairway to Heaven",
+          "year": 1971,
+          "album": "[Led Zeppelin IV]",
+          "guide": "고요한 기타와 피리로 시작해 8분 동안 한 계단씩 올라간다. 지미 페이지의 기타 솔로를 지나 거대한 하드 록으로 폭발하는 과정이 압권이다.",
+          "youtubeId": "QkF3oxziUI4",
+          "source": {
+            "label": "Led Zeppelin — Stairway to Heaven",
+            "url": "https://www.youtube.com/watch?v=QkF3oxziUI4",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Led Zeppelin",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "immigrant-song",
+          "title": "Immigrant Song",
+          "year": 1970,
+          "album": "Led Zeppelin III",
+          "guide": "바이킹의 항해를 노래한 2분 남짓한 돌격곡이다. 말달리듯 반복되는 기타 위로 로버트 플랜트가 전쟁의 함성 같은 고음을 내지른다.",
+          "youtubeId": "P3Y8OWkiUts",
+          "source": {
+            "label": "Led Zeppelin — Immigrant Song",
+            "url": "https://www.youtube.com/watch?v=P3Y8OWkiUts",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Led Zeppelin",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -59787,7 +60291,7 @@
         {
           "targetBandId": "the-who",
           "kind": "shared-scene",
-          "note": "폭발적인 영국 라이브 록",
+          "note": "폭발적인 연주와 거대한 공연으로 1970년대 영국 하드 록을 대중음악의 중심에 올린 동시대 밴드다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -60254,7 +60758,7 @@
         {
           "targetBandId": "the-rolling-stones",
           "kind": "influenced-by",
-          "note": "블루스 록의 그루브와 태도",
+          "note": "AC/DC는 초기 공연에서 The Rolling Stones의 곡을 연주했고, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -61120,6 +61624,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "어쿠스틱 기타 인트로와 라디오 잡음 효과로 시작하는, 초기 멤버 시드 바렛을 향한 헌사로 알려진 곡이다."
+        },
+        {
+          "id": "another-brick-in-the-wall-part-2",
+          "title": "Another Brick in the Wall, Part 2",
+          "year": 1979,
+          "album": "The Wall",
+          "guide": "억압적인 교육을 향한 반항을 디스코 박자에 실었다. 실제 학생들의 합창과 데이비드 길모어의 끈적한 기타 솔로가 오래 남는다.",
+          "youtubeId": "HrxX9TBj2zY",
+          "source": {
+            "label": "Pink Floyd — Another Brick in the Wall, Part 2",
+            "url": "https://www.youtube.com/watch?v=HrxX9TBj2zY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Pink Floyd",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "shine-on-you-crazy-diamond-parts-i-v",
+          "title": "Shine On You Crazy Diamond (Parts I-V)",
+          "year": 1975,
+          "album": "Wish You Were Here",
+          "guide": "병으로 밴드를 떠난 시드 배럿에게 바친 곡이다. 새벽안개 같은 건반과 기타 네 음이 긴 여백을 채운 뒤에야 그리움 가득한 노래가 시작된다.",
+          "youtubeId": "Tu7oq3VNgpY",
+          "source": {
+            "label": "Pink Floyd — Shine On You Crazy Diamond (Parts I-V)",
+            "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Pink Floyd - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -61158,7 +61704,7 @@
         {
           "targetBandId": "radiohead",
           "kind": "influenced",
-          "note": "소외를 다루는 실험적 대형 앨범",
+          "note": "Radiohead가 영향받은 밴드 가운데 하나로 Pink Floyd가 꼽힌다. 현대인의 소외를 앨범 한 장의 흐름으로 풀어낸 점이 통한다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -61191,7 +61737,7 @@
           "targetBandId": "yes",
           "kind": "shared-scene",
           "strength": 2,
-          "note": "장편 앨범 시대의 동료",
+          "note": "앨범 전체를 하나의 긴 작품처럼 만들어 1970년대 프로그레시브 록의 큰 성공을 함께 이끈 동시대 밴드다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "Progressive rock — Wikipedia",
@@ -61571,6 +62117,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "느리게 고조되는 멜로트론과 베이스 위로 서서히 긴장감을 쌓다 폭발하는 구성으로, 밴드의 서사적인 곡 전개를 대표한다."
+        },
+        {
+          "id": "epitaph",
+          "title": "Epitaph",
+          "year": 1969,
+          "album": "In the Court of the Crimson King",
+          "guide": "세상의 끝을 지켜보는 듯한 절망을 장엄하게 노래한다. 현악기처럼 울리는 건반이 파도처럼 밀려오고, 그렉 레이크의 목소리가 비장함을 더한다.",
+          "youtubeId": "vXrpFxHfppI",
+          "source": {
+            "label": "King Crimson — Epitaph",
+            "url": "https://www.youtube.com/watch?v=vXrpFxHfppI",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "King Crimson",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "frame-by-frame",
+          "title": "Frame by Frame",
+          "year": 1981,
+          "album": "Discipline",
+          "guide": "두 대의 기타가 같은 선율을 조금씩 어긋나게 연주해 톱니바퀴처럼 맞물렸다 풀린다. 1980년대에 완전히 새로워진 밴드의 모습을 보여 준다.",
+          "youtubeId": "2HL-gGLu8Jo",
+          "source": {
+            "label": "King Crimson — Frame by Frame",
+            "url": "https://www.youtube.com/watch?v=2HL-gGLu8Jo",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "King Crimson",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -61593,7 +62181,7 @@
         {
           "targetBandId": "porcupine-tree",
           "kind": "influenced",
-          "note": "현대 프로그와 메탈의 복잡성",
+          "note": "스티븐 윌슨은 King Crimson의 옛 음반을 다시 다듬은 작업이 자신의 솔로 음악과 Porcupine Tree에 큰 영향을 줬다고 밝혔다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -61609,7 +62197,7 @@
         {
           "targetBandId": "tool",
           "kind": "influenced",
-          "note": "변박과 긴장감 있는 반복",
+          "note": "Tool 멤버들은 King Crimson의 영향을 인정했고, 엇갈리는 박자와 반복으로 긴장을 쌓는 방식을 이어받아 함께 투어까지 했다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -62020,6 +62608,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "18분에 이르는 대곡으로, 여러 개의 악장이 유기적으로 이어지는 프로그레시브 록의 정점을 보여준다."
+        },
+        {
+          "id": "owner-of-a-lonely-heart",
+          "title": "Owner of a Lonely Heart",
+          "year": 1983,
+          "album": "90125",
+          "guide": "대곡으로 유명하던 밴드가 미국 싱글 차트 1위에 오른 곡이다. 선명한 기타 리프와 갑자기 끼어드는 전자음이 당시로서는 무척 새로웠다.",
+          "youtubeId": "SVOuYquXuuc",
+          "source": {
+            "label": "Yes — Owner of a Lonely Heart",
+            "url": "https://www.youtube.com/watch?v=SVOuYquXuuc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "yesofficial",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "i-ve-seen-all-good-people",
+          "title": "I've Seen All Good People",
+          "year": 1971,
+          "album": "The Yes Album",
+          "guide": "체스에 빗댄 노랫말을 맑은 화음으로 부르다가, 후반에는 흥겨운 로큰롤로 표정을 바꾼다. 어려운 밴드라는 선입견을 덜어 주는 곡이다.",
+          "youtubeId": "WfgPEh2J9aI",
+          "source": {
+            "label": "Yes — I've Seen All Good People",
+            "url": "https://www.youtube.com/watch?v=WfgPEh2J9aI",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Yes - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -62042,7 +62672,7 @@
         {
           "targetBandId": "pink-floyd",
           "kind": "shared-scene",
-          "note": "장편 앨범 시대의 동료",
+          "note": "앨범 전체를 하나의 긴 작품처럼 만들어 1970년대 프로그레시브 록의 큰 성공을 함께 이끈 동시대 밴드다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -62568,6 +63198,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "17분에 이르는 대곡으로, 개빈 해리슨의 정교한 드러밍과 여러 곡 파트가 유기적으로 이어지는 프로그레시브 록의 정수를 보여준다."
+        },
+        {
+          "id": "lazarus",
+          "title": "Lazarus",
+          "year": 2005,
+          "album": "Deadwing",
+          "guide": "피아노와 어쿠스틱 기타가 이끄는 잔잔한 노래다. 두려움에 떠는 이를 달래는 목소리가 다정하면서도 어딘가 서늘하다.",
+          "youtubeId": "lR4cplC-ijE",
+          "source": {
+            "label": "Porcupine Tree — Lazarus",
+            "url": "https://www.youtube.com/watch?v=lR4cplC-ijE",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Porcupine Tree",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "blackest-eyes",
+          "title": "Blackest Eyes",
+          "year": 2002,
+          "album": "In Absentia",
+          "guide": "메탈처럼 무거운 기타가 몰아친 뒤 거짓말처럼 산뜻한 노래가 이어진다. 밝은 멜로디 속에 섬뜩한 이야기를 숨겨 두었다.",
+          "youtubeId": "Nfql0PyA8D0",
+          "source": {
+            "label": "Porcupine Tree — Blackest Eyes",
+            "url": "https://www.youtube.com/watch?v=Nfql0PyA8D0",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Porcupine Tree",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -62590,7 +63262,7 @@
         {
           "targetBandId": "king-crimson",
           "kind": "influenced-by",
-          "note": "복잡한 리듬과 실험성",
+          "note": "스티븐 윌슨은 King Crimson의 옛 음반을 다시 다듬은 작업이 자신의 솔로 음악과 Porcupine Tree에 큰 영향을 줬다고 밝혔다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -62638,7 +63310,7 @@
           "targetBandId": "tool",
           "kind": "sounds-like",
           "strength": 2,
-          "note": "현대 프로그와 메탈의 접점",
+          "note": "복잡한 박자와 무거운 기타, 긴 곡으로 프로그레시브 록과 메탈을 잇는 점이 닮아 현대 프로그레시브 록의 대표로 나란히 꼽힌다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "Essential prog albums — What Hi-Fi?",
@@ -62990,6 +63662,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "가볍고 중독적인 멜로디에 무기력한 심정을 담은 가사를 얹은, 밴드 특유의 유머 감각이 돋보이는 곡이다."
+        },
+        {
+          "id": "sheena-is-a-punk-rocker",
+          "title": "Sheena Is a Punk Rocker",
+          "year": 1977,
+          "album": "Rocket to Russia",
+          "guide": "파도타기 음악 같은 즐거움을 펑크의 속도로 달린다. 유행을 따르지 않고 펑크를 택한 소녀 시나를 응원하는 짧고 사랑스러운 곡이다.",
+          "youtubeId": "yCW7Aw8ugOI",
+          "source": {
+            "label": "Ramones — Sheena Is a Punk Rocker",
+            "url": "https://www.youtube.com/watch?v=yCW7Aw8ugOI",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Ramones",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "rockaway-beach",
+          "title": "Rockaway Beach",
+          "year": 1977,
+          "album": "Rocket to Russia",
+          "guide": "뉴욕의 해변으로 놀러 가자는 단순한 이야기를 2분 만에 끝낸다. 쉬지 않고 긁는 기타와 달콤한 화음이 한여름의 들뜬 기분을 만든다.",
+          "youtubeId": "NaHgb6RJITw",
+          "source": {
+            "label": "Ramones — Rockaway Beach",
+            "url": "https://www.youtube.com/watch?v=NaHgb6RJITw",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Ramones",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -63012,7 +63726,7 @@
         {
           "targetBandId": "the-clash",
           "kind": "influenced",
-          "note": "짧고 직접적인 펑크의 출발점",
+          "note": "조 스트러머는 Ramones의 데뷔 앨범이 초기 런던 펑크에 큰 충격을 줬다고 말했다. 짧고 빠르고 단순한 연주가 출발점이 됐다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -63418,13 +64132,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "단순하고 중독적인 리프와 영어·스페인어 가사가 번갈아 나오는 구성으로, 밴드의 가장 대중적인 히트곡이다."
+        },
+        {
+          "id": "rock-the-casbah",
+          "title": "Rock the Casbah",
+          "year": 1982,
+          "album": "Combat Rock",
+          "guide": "드러머 토퍼 히던이 만든 경쾌한 피아노 선율에서 출발했다. 록 음악을 금지하려는 권력자를 놀리는 노랫말이 춤추기 좋은 박자를 탄다.",
+          "youtubeId": "bJ9r8LMU9bQ",
+          "source": {
+            "label": "The Clash — Rock the Casbah",
+            "url": "https://www.youtube.com/watch?v=bJ9r8LMU9bQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "theclashVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "train-in-vain",
+          "title": "Train in Vain",
+          "year": 1979,
+          "album": "London Calling",
+          "guide": "앨범 표지에 제목이 빠진 채 마지막에 실린 노래다. 칙칙폭폭 구르는 리듬 위에서 믹 존스가 떠난 연인에게 서운함을 털어놓는다.",
+          "youtubeId": "aUzBgeI5dpc",
+          "source": {
+            "label": "The Clash — Train in Vain",
+            "url": "https://www.youtube.com/watch?v=aUzBgeI5dpc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "theclashVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "ramones",
           "kind": "influenced-by",
-          "note": "펑크의 간결함과 속도",
+          "note": "조 스트러머는 Ramones의 데뷔 앨범이 초기 런던 펑크에 큰 충격을 줬다고 말했다. 짧고 빠르고 단순한 연주가 출발점이 됐다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -63773,6 +64529,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "여왕 즉위 25주년에 맞춰 발표돼 논란을 일으킨 곡으로, 체제 비판적인 가사와 거친 사운드가 특징이다."
+        },
+        {
+          "id": "pretty-vacant",
+          "title": "Pretty Vacant",
+          "year": 1977,
+          "album": "Never Mind the Bollocks Here’s the Sex Pistols",
+          "guide": "텅 비었지만 상관없다는 배짱을 외친다. 종소리처럼 반복되는 기타로 시작해, 밴드의 곡 가운데서도 유난히 따라 부르기 쉽다.",
+          "youtubeId": "R6GDdKrQ8EI",
+          "source": {
+            "label": "Sex Pistols — Pretty Vacant",
+            "url": "https://www.youtube.com/watch?v=R6GDdKrQ8EI",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SexPistolsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "holidays-in-the-sun",
+          "title": "Holidays in the Sun",
+          "year": 1977,
+          "album": "Never Mind the Bollocks Here’s the Sex Pistols",
+          "guide": "행진하는 군화 소리로 문을 연다. 휴가지 대신 베를린 장벽을 바라본 불안을 조니 로튼이 숨 가쁘게 쏟아 낸다.",
+          "youtubeId": "2Ah1JM9mf60",
+          "source": {
+            "label": "Sex Pistols — Holidays in the Sun",
+            "url": "https://www.youtube.com/watch?v=2Ah1JM9mf60",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SexPistolsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -63811,7 +64609,7 @@
         {
           "targetBandId": "nirvana",
           "kind": "influenced",
-          "note": "반주류 태도와 거친 직접성",
+          "note": "커트 코베인은 어린 시절 Sex Pistols에 관한 기사를 읽고 펑크를 찾아 듣고 싶어졌다고 회고했다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -63828,7 +64626,7 @@
           "targetBandId": "the-who",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "세대 반항과 무대 에너지",
+          "note": "The Who를 비롯한 1960년대 모드 밴드의 반항적인 태도와 거친 연주가 Sex Pistols 등 초기 영국 펑크에 영감을 줬다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "British punk influences — Cardiff University thesis",
@@ -64150,7 +64948,7 @@
         {
           "targetBandId": "pixies",
           "kind": "influenced-by",
-          "note": "조용함과 폭발의 대비",
+          "note": "Radiohead가 초기에 영향받은 밴드로 Pixies가 꼽힌다. 조용히 흐르다 갑자기 폭발하는 대비가 초기 곡에 남아 있다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -64166,7 +64964,7 @@
         {
           "targetBandId": "pink-floyd",
           "kind": "influenced-by",
-          "note": "앨범 단위의 음향 서사",
+          "note": "Radiohead가 영향받은 밴드 가운데 하나로 Pink Floyd가 꼽힌다. 현대인의 소외를 앨범 한 장의 흐름으로 풀어낸 점이 통한다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -64589,13 +65387,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "블랙 프란시스의 절규하는 보컬과 김 딜의 백보컬이 대비되는, 초현실주의 영화에서 제목을 딴 곡이다."
+        },
+        {
+          "id": "here-comes-your-man",
+          "title": "Here Comes Your Man",
+          "year": 1989,
+          "album": "Doolittle",
+          "guide": "밴드의 노래 중 가장 밝고 친근하다. 통통 튀는 기타와 다정한 화음이 흐르지만, 노랫말에는 지진을 기다리는 떠돌이들이 나온다.",
+          "youtubeId": "tPgf_btTFlc",
+          "source": {
+            "label": "Pixies — Here Comes Your Man",
+            "url": "https://www.youtube.com/watch?v=tPgf_btTFlc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "4AD",
+            "channelType": "label",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "monkey-gone-to-heaven",
+          "title": "Monkey Gone to Heaven",
+          "year": 1989,
+          "album": "Doolittle",
+          "guide": "오염된 바다와 구멍 난 하늘을 걱정하는 노래다. 말하듯 조용히 흐르다가 \"신은 7\"이라는 외침에서 한꺼번에 폭발하고, 첼로가 쓸쓸함을 더한다.",
+          "youtubeId": "EHC9HE7vazI",
+          "source": {
+            "label": "Pixies — Monkey Gone to Heaven",
+            "url": "https://www.youtube.com/watch?v=EHC9HE7vazI",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "4AD",
+            "channelType": "label",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "nirvana",
           "kind": "influenced",
-          "note": "다이내믹 대비의 직접적인 모델",
+          "note": "커트 코베인은 'Smells Like Teen Spirit'을 만들 때 Pixies의 조용함과 폭발을 오가는 방식을 일부러 따랐다고 밝혔다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -64611,7 +65451,7 @@
         {
           "targetBandId": "radiohead",
           "kind": "influenced",
-          "note": "비정형 기타와 불안한 감정선",
+          "note": "Radiohead가 초기에 영향받은 밴드로 Pixies가 꼽힌다. 조용히 흐르다 갑자기 폭발하는 대비가 초기 곡에 남아 있다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -64985,6 +65825,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "킴 고든의 나른한 보컬과 척 디(Chuck D)의 게스트 랩이 함께 등장하는, 밴드의 가장 대중적인 곡 중 하나다."
+        },
+        {
+          "id": "100",
+          "title": "100%",
+          "year": 1992,
+          "album": "Dirty",
+          "guide": "기타 소음이 사이렌처럼 울리지만 박자는 놀랄 만큼 신난다. 살해당한 친구 조 콜을 추모하는 마음이 거친 소리 아래에 있다.",
+          "youtubeId": "N3gN9Up6hmc",
+          "source": {
+            "label": "Sonic Youth — 100%",
+            "url": "https://www.youtube.com/watch?v=N3gN9Up6hmc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SonicYouthVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "incinerate",
+          "title": "Incinerate",
+          "year": 2006,
+          "album": "Rather Ripped",
+          "guide": "소음으로 유명한 밴드의 맑고 부드러운 면을 만날 수 있다. 두 대의 기타가 햇빛처럼 얽히며 불타는 사랑을 담담하게 노래한다.",
+          "youtubeId": "rP3ovD8ZSS4",
+          "source": {
+            "label": "Sonic Youth — Incinerate",
+            "url": "https://www.youtube.com/watch?v=rP3ovD8ZSS4",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SonicYouthVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -65478,13 +66360,76 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "조용하고 음산한 벌스와 폭발적인 후렴구가 교차하는 다이내믹스로, 밴드의 마지막 정규 앨범 'In Utero'의 정서를 대표한다."
+        },
+        {
+          "id": "come-as-you-are",
+          "title": "Come As You Are",
+          "year": 1991,
+          "album": "Nevermind",
+          "guide": "물속에서 울리는 듯한 기타가 곡 전체를 이끈다. 있는 그대로 오라는 따뜻한 말이 어딘가 불안하게 들리는 것이 이 노래의 매력이다.",
+          "youtubeId": "vabnZ9-ex7o",
+          "source": {
+            "label": "Nirvana — Come As You Are",
+            "url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NirvanaVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "lithium",
+          "title": "Lithium",
+          "year": 1991,
+          "album": "Nevermind",
+          "guide": "연인을 잃고 신앙에 매달리는 사람의 흔들리는 마음을 그린다. 조용한 읊조림과 \"예\" 하는 단순한 외침이 극단적으로 오간다.",
+          "youtubeId": "pkcJEvMcnEg",
+          "source": {
+            "label": "Nirvana — Lithium",
+            "url": "https://www.youtube.com/watch?v=pkcJEvMcnEg",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NirvanaVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "all-apologies",
+          "title": "All Apologies",
+          "year": 1993,
+          "album": "In Utero",
+          "guide": "첼로가 함께하는 어쿠스틱 공연 영상이다. 모든 것이 미안하다고 되뇌는 목소리에서 밴드의 가장 여리고 평화로운 모습이 보인다.",
+          "youtubeId": "aWmkuH1k7uA",
+          "source": {
+            "label": "Nirvana — All Apologies",
+            "url": "https://www.youtube.com/watch?v=aWmkuH1k7uA",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NirvanaVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "pixies",
           "kind": "influenced-by",
-          "note": "조용함과 폭발의 다이내믹",
+          "note": "커트 코베인은 'Smells Like Teen Spirit'을 만들 때 Pixies의 조용함과 폭발을 오가는 방식을 일부러 따랐다고 밝혔다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -65571,7 +66516,7 @@
           "targetBandId": "sex-pistols",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "반주류 태도와 거친 직접성",
+          "note": "커트 코베인은 어린 시절 Sex Pistols에 관한 기사를 읽고 펑크를 찾아 듣고 싶어졌다고 회고했다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "Kurt Cobain interview archive — Live Nirvana",
@@ -65850,6 +66795,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "스톤 고사드의 묵직한 리프 위로 즉흥적인 기타 솔로가 이어지는, 라이브에서 특히 확장되는 곡으로 유명하다."
+        },
+        {
+          "id": "black",
+          "title": "Black",
+          "year": 1991,
+          "album": "Ten",
+          "guide": "떠난 사람을 놓지 못하는 마음을 노래한다. 에디 베더가 끝으로 갈수록 말 대신 흐느끼듯 소리를 토해 내고, 기타가 그 곁을 지킨다.",
+          "youtubeId": "qgaRVvAKoqQ",
+          "source": {
+            "label": "Pearl Jam — Black",
+            "url": "https://www.youtube.com/watch?v=qgaRVvAKoqQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "PearljamVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "jeremy",
+          "title": "Jeremy",
+          "year": 1991,
+          "album": "Ten",
+          "guide": "교실에서 스스로 목숨을 끊은 소년의 실화에서 나온 노래다. 종소리 같은 베이스로 시작해, 외면당한 아이의 고통을 점점 크게 알린다.",
+          "youtubeId": "bQtPzo-7AHs",
+          "source": {
+            "label": "Pearl Jam — Jeremy",
+            "url": "https://www.youtube.com/watch?v=bQtPzo-7AHs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Pearl Jam - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -65872,7 +66859,7 @@
         {
           "targetBandId": "alice-in-chains",
           "kind": "shared-scene",
-          "note": "시애틀의 공동 장면과 멤버 교류",
+          "note": "1990년대 초 시애틀에서 함께 떠올라 그런지를 세계에 알린 동시대 밴드다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -66319,13 +67306,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "영화 「싱글즈」 사운드트랙에도 삽입된 곡으로, 무겁게 짓누르는 리프와 캔트렐·스탤리의 이중창 하모니가 특징이다."
+        },
+        {
+          "id": "rooster",
+          "title": "Rooster",
+          "year": 1992,
+          "album": "Dirt",
+          "guide": "제리 캔트렐이 베트남전에 참전한 아버지의 이야기를 썼다. 낮은 허밍과 느린 기타로 숨을 죽이다가, 쓰러지지 않겠다는 후렴에서 터진다.",
+          "youtubeId": "uAE6Il6OTcs",
+          "source": {
+            "label": "Alice in Chains — Rooster",
+            "url": "https://www.youtube.com/watch?v=uAE6Il6OTcs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "AliceInChainsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "down-in-a-hole",
+          "title": "Down in a Hole",
+          "year": 1992,
+          "album": "Dirt",
+          "guide": "깊은 구덩이에 갇힌 듯한 절망을 두 사람의 화음으로 부른다. 무거운 기타 사이로 아름다운 멜로디가 흘러 슬픔이 더 짙다.",
+          "youtubeId": "f8hT3oDDf6c",
+          "source": {
+            "label": "Alice in Chains — Down in a Hole",
+            "url": "https://www.youtube.com/watch?v=f8hT3oDDf6c",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "AliceInChainsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "black-sabbath",
           "kind": "influenced-by",
-          "note": "느리고 불길한 헤비 리프",
+          "note": "레인 스테일리와 제리 캔트렐은 Black Sabbath를 중요한 영향으로 꼽았다. 느리고 불길한 기타가 그런지의 어두운 면으로 이어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -66357,7 +67386,7 @@
         {
           "targetBandId": "pearl-jam",
           "kind": "shared-scene",
-          "note": "초기 시애틀 인맥과 장면",
+          "note": "1990년대 초 시애틀에서 함께 떠올라 그런지를 세계에 알린 동시대 밴드다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -66647,6 +67676,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "사이렌 소리와 느릿한 둠 리프로 문을 열고 반전(反戰) 메시지를 담은 가사로 이어지는, 서사적 구성의 오프닝 트랙이다."
+        },
+        {
+          "id": "iron-man",
+          "title": "Iron Man",
+          "year": 1970,
+          "album": "Paranoid",
+          "guide": "쇳덩이가 걷는 듯한 기타 리프로 유명하다. 미래를 보고 돌아왔지만 외면당한 남자가 복수하는 이야기를 느리고 육중하게 들려준다.",
+          "youtubeId": "b3-QqGVt-tM",
+          "source": {
+            "label": "Black Sabbath — Iron Man",
+            "url": "https://www.youtube.com/watch?v=b3-QqGVt-tM",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Black Sabbath - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "black-sabbath",
+          "title": "Black Sabbath",
+          "year": 1970,
+          "album": "Black Sabbath",
+          "guide": "빗소리와 종소리 뒤에 불길한 세 음이 떨어진다. 침대 곁에 나타난 검은 형체의 공포를 그린, 헤비메탈의 시작을 알린 곡으로 꼽힌다.",
+          "youtubeId": "0lVdMbUx1_k",
+          "source": {
+            "label": "Black Sabbath — Black Sabbath",
+            "url": "https://www.youtube.com/watch?v=0lVdMbUx1_k",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Black Sabbath",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -66669,7 +67740,7 @@
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced",
-          "note": "영국 헤비 메탈의 토대",
+          "note": "스티브 해리스는 Black Sabbath가 Iron Maiden의 묵직한 소리에 직접 영향을 줬다고 설명했다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -66685,7 +67756,7 @@
         {
           "targetBandId": "alice-in-chains",
           "kind": "influenced",
-          "note": "그런지의 어두운 메탈 계보",
+          "note": "레인 스테일리와 제리 캔트렐은 Black Sabbath를 중요한 영향으로 꼽았다. 느리고 불길한 기타가 그런지의 어두운 면으로 이어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -66734,7 +67805,7 @@
           "targetBandId": "metallica",
           "kind": "influenced",
           "strength": 2,
-          "note": "헤비 리프의 원형",
+          "note": "Black Sabbath는 Metallica가 초기에 영향받은 밴드로 꼽힌다. 토니 아이오미의 무거운 기타 리프가 스래시 메탈의 밑바탕이 됐다.",
           "reviewStatus": "reviewed",
           "source": {
             "label": "Metallica — Wikipedia",
@@ -67220,13 +68291,76 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "브루스 디킨슨의 첫 정규 앨범 타이틀곡으로, 극적인 내레이션 인트로와 폭발적인 고음 보컬이 헤비메탈의 전형을 만들었다."
+        },
+        {
+          "id": "fear-of-the-dark",
+          "title": "Fear of the Dark",
+          "year": 1992,
+          "album": "Fear of the Dark",
+          "guide": "어두운 길을 혼자 걷는 두려움을 노래한다. 조용한 도입부의 선율을 관객 전체가 함께 부르는 장면으로 공연에서 더욱 유명해졌다.",
+          "youtubeId": "_8dXw0Yyn6E",
+          "source": {
+            "label": "Iron Maiden — Fear of the Dark",
+            "url": "https://www.youtube.com/watch?v=_8dXw0Yyn6E",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Iron Maiden - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "run-to-the-hills",
+          "title": "Run to the Hills",
+          "year": 1982,
+          "album": "The Number of the Beast",
+          "guide": "아메리카 원주민과 침략자의 시선을 번갈아 들려준다. 말발굽처럼 달리는 리듬과 브루스 디킨슨의 치솟는 후렴이 밴드의 특징을 한 번에 보여 준다.",
+          "youtubeId": "86URGgqONvA",
+          "source": {
+            "label": "Iron Maiden — Run to the Hills",
+            "url": "https://www.youtube.com/watch?v=86URGgqONvA",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Iron Maiden",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "hallowed-be-thy-name",
+          "title": "Hallowed Be Thy Name",
+          "year": 1982,
+          "album": "The Number of the Beast",
+          "guide": "교수형을 앞둔 사형수의 마지막 시간을 그린다. 종소리와 조용한 독백으로 시작해, 두 대의 기타가 삶과 죽음 사이를 내달린다.",
+          "youtubeId": "HAQQUDbuudY",
+          "source": {
+            "label": "Iron Maiden — Hallowed Be Thy Name",
+            "url": "https://www.youtube.com/watch?v=HAQQUDbuudY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Iron Maiden - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "black-sabbath",
           "kind": "influenced-by",
-          "note": "영국 메탈의 1세대 토대",
+          "note": "스티브 해리스는 Black Sabbath가 Iron Maiden의 묵직한 소리에 직접 영향을 줬다고 설명했다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -67242,7 +68376,7 @@
         {
           "targetBandId": "metallica",
           "kind": "influenced",
-          "note": "속도와 트윈 기타의 확장",
+          "note": "라스 울리히는 Iron Maiden을 Metallica에 가장 큰 영향을 준 밴드 가운데 하나로 꼽았다. 빠른 속도와 두 대의 기타가 이루는 화음이 이어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -67258,7 +68392,7 @@
         {
           "targetBandId": "children-of-bodom",
           "kind": "influenced",
-          "note": "멜로딕한 리드 기타와 질주감",
+          "note": "Children of Bodom이 초기에 영향받은 밴드로 Iron Maiden이 꼽힌다. 기타가 노래하듯 달리는 멜로디가 이어졌다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -67851,7 +68985,7 @@
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
-          "note": "NWOBHM의 속도와 기타 화음",
+          "note": "라스 울리히는 Iron Maiden을 Metallica에 가장 큰 영향을 준 밴드 가운데 하나로 꼽았다. 빠른 속도와 두 대의 기타가 이루는 화음이 이어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -67867,7 +69001,7 @@
         {
           "targetBandId": "slayer",
           "kind": "shared-scene",
-          "note": "빅 포 스래시 메탈의 동료",
+          "note": "Megadeth, Anthrax와 함께 스래시 메탈의 '빅 4'로 불리는 동료다. Metallica가 곡의 구성을 넓혔다면 Slayer는 속도와 공포를 끝까지 밀어붙였다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -67883,7 +69017,7 @@
         {
           "targetBandId": "black-sabbath",
           "kind": "influenced-by",
-          "note": "헤비 리프의 원형",
+          "note": "Black Sabbath는 Metallica가 초기에 영향받은 밴드로 꼽힌다. 토니 아이오미의 무거운 기타 리프가 스래시 메탈의 밑바탕이 됐다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -68505,13 +69639,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "느리고 음산한 분위기 속에 메이너드 제임스 키넌의 절제된 보컬이 얹힌, 밴드를 대중에 알린 초기 대표곡이다."
+        },
+        {
+          "id": "forty-six-and-2",
+          "title": "Forty Six & 2",
+          "year": 1996,
+          "album": "Ænima",
+          "guide": "꿈틀거리는 베이스가 같은 선율을 되풀이하며 긴장을 쌓는다. 자신의 어두운 면을 넘어 변하려는 의지가 마지막 드럼 연주에서 폭발한다.",
+          "youtubeId": "GIuZUCpm9hc",
+          "source": {
+            "label": "Tool — Forty Six & 2",
+            "url": "https://www.youtube.com/watch?v=GIuZUCpm9hc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TOOLVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "lateralus",
+          "title": "Lateralus",
+          "year": 2001,
+          "album": "Lateralus",
+          "guide": "노랫말의 음절 수를 피보나치 수열에 맞춰 늘였다 줄인 곡이다. 수학을 몰라도 소용돌이처럼 점점 커지는 흐름은 몸으로 느낄 수 있다.",
+          "youtubeId": "Y7JG63IuaWs",
+          "source": {
+            "label": "Tool — Lateralus",
+            "url": "https://www.youtube.com/watch?v=Y7JG63IuaWs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TOOLVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "king-crimson",
           "kind": "influenced-by",
-          "note": "변박과 반복의 긴장감",
+          "note": "Tool 멤버들은 King Crimson의 영향을 인정했고, 엇갈리는 박자와 반복으로 긴장을 쌓는 방식을 이어받아 함께 투어까지 했다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -68543,7 +69719,7 @@
         {
           "targetBandId": "porcupine-tree",
           "kind": "sounds-like",
-          "note": "현대 프로그와 메탈의 접점",
+          "note": "복잡한 박자와 무거운 기타, 긴 곡으로 프로그레시브 록과 메탈을 잇는 점이 닮아 현대 프로그레시브 록의 대표로 나란히 꼽힌다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -68874,13 +70050,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "이전보다 느려진 템포와 음산한 분위기로 전환을 시도한 곡으로, 톰 아라야의 절제된 보컬이 인상적이다."
+        },
+        {
+          "id": "angel-of-death",
+          "title": "Angel of Death",
+          "year": 1986,
+          "album": "Reign in Blood",
+          "guide": "귀를 찢는 비명으로 시작해 숨 돌릴 틈 없이 달린다. 나치의 생체 실험을 묘사한 가사로 큰 논란을 불렀고, 중반의 느린 리프가 특히 유명하다.",
+          "youtubeId": "TnRZhLRv6eM",
+          "source": {
+            "label": "Slayer — Angel of Death",
+            "url": "https://www.youtube.com/watch?v=TnRZhLRv6eM",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Slayer - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "seasons-in-the-abyss",
+          "title": "Seasons in the Abyss",
+          "year": 1990,
+          "album": "Seasons in the Abyss",
+          "guide": "속도 대신 음산한 분위기로 사로잡는다. 천천히 기어오르는 기타와 낮게 읊조리는 노래가 광기 속으로 끌고 들어간다.",
+          "youtubeId": "DECp8LKurKs",
+          "source": {
+            "label": "Slayer — Seasons in the Abyss",
+            "url": "https://www.youtube.com/watch?v=DECp8LKurKs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "SlayerVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "metallica",
           "kind": "shared-scene",
-          "note": "서로 다른 스래시 메탈의 극점",
+          "note": "Megadeth, Anthrax와 함께 스래시 메탈의 '빅 4'로 불리는 동료다. Metallica가 곡의 구성을 넓혔다면 Slayer는 속도와 공포를 끝까지 밀어붙였다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -68896,7 +70114,7 @@
         {
           "targetBandId": "death",
           "kind": "influenced",
-          "note": "데스 메탈의 속도와 공격성에 영향",
+          "note": "척 슐디너가 영향받은 밴드로 Slayer가 꼽힌다. 빠른 속도와 불길한 기타가 데스 메탈로 한층 거칠어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -68912,7 +70130,7 @@
         {
           "targetBandId": "children-of-bodom",
           "kind": "influenced",
-          "note": "극단적 속도와 기타 중심 작법",
+          "note": "Children of Bodom은 초기 인터뷰에서 Slayer를 빠른 메탈의 직접적인 영향으로 언급했다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -69322,13 +70540,55 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "앨범 'Leprosy' 수록곡으로, 원시적이면서도 구조적인 리프 전개가 초기 데스메탈의 원형을 보여준다."
+        },
+        {
+          "id": "crystal-mountain",
+          "title": "Crystal Mountain",
+          "year": 1995,
+          "album": "Symbolic",
+          "guide": "쉴 새 없이 바뀌는 리듬과 아름다운 기타 선율이 함께 있다. 남을 심판하는 위선을 비판하고, 끝에서는 어쿠스틱 기타가 뜻밖의 여운을 남긴다.",
+          "youtubeId": "8F4tT_JNl40",
+          "source": {
+            "label": "Death — Crystal Mountain",
+            "url": "https://www.youtube.com/watch?v=8F4tT_JNl40",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Death - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "the-philosopher",
+          "title": "The Philosopher",
+          "year": 1993,
+          "album": "Individual Thought Patterns",
+          "guide": "모든 것을 안다고 떠드는 사람을 꼬집는다. 미끄러지듯 노래하는 베이스와 복잡한 드럼이 맞물려, 거칠면서도 똑똑한 밴드의 특징이 드러난다.",
+          "youtubeId": "8256VJ4hkJU",
+          "source": {
+            "label": "Death — The Philosopher",
+            "url": "https://www.youtube.com/watch?v=8256VJ4hkJU",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "RelapseRecords",
+            "channelType": "label",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
         {
           "targetBandId": "slayer",
           "kind": "influenced-by",
-          "note": "스래시의 속도와 불협화음",
+          "note": "척 슐디너가 영향받은 밴드로 Slayer가 꼽힌다. 빠른 속도와 불길한 기타가 데스 메탈로 한층 거칠어졌다.",
           "strength": 3,
           "reviewStatus": "reviewed",
           "source": {
@@ -69745,7 +71005,7 @@
         {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
-          "note": "트윈 리드와 멜로딕한 질주",
+          "note": "Children of Bodom이 초기에 영향받은 밴드로 Iron Maiden이 꼽힌다. 기타가 노래하듯 달리는 멜로디가 이어졌다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -69761,7 +71021,7 @@
         {
           "targetBandId": "slayer",
           "kind": "influenced-by",
-          "note": "극단적 속도와 공격성",
+          "note": "Children of Bodom은 초기 인터뷰에서 Slayer를 빠른 메탈의 직접적인 영향으로 언급했다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
@@ -70118,6 +71378,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "단순하고 진솔한 사랑 노래로, 로버트 스미스가 결혼식 선물로 썼다고 알려진 곡이다."
+        },
+        {
+          "id": "friday-i-m-in-love",
+          "title": "Friday I'm in Love",
+          "year": 1992,
+          "album": "Wish",
+          "guide": "일주일의 우울을 지나 금요일에 사랑에 빠진다는 단순한 이야기다. 찰랑거리는 기타가 어두운 밴드의 가장 해맑은 모습을 보여 준다.",
+          "youtubeId": "mGgMZpGYiy8",
+          "source": {
+            "label": "The Cure — Friday I'm in Love",
+            "url": "https://www.youtube.com/watch?v=mGgMZpGYiy8",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheCureVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "boys-don-t-cry",
+          "title": "Boys Don't Cry",
+          "year": 1979,
+          "releaseType": "single",
+          "guide": "헤어진 뒤 울고 싶은 마음을 웃음으로 감추는 소년의 노래다. 가볍게 튀는 기타와 짧은 멜로디가 풋풋하고도 서글프다.",
+          "youtubeId": "9GkVhgIeGJQ",
+          "source": {
+            "label": "The Cure — Boys Don't Cry",
+            "url": "https://www.youtube.com/watch?v=9GkVhgIeGJQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "TheCureVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -70688,6 +71990,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "절제된 피아노와 노이즈가 서서히 쌓여가는 구성으로, 조니 캐시의 커버로도 널리 알려진 밴드의 가장 내밀한 곡이다."
+        },
+        {
+          "id": "head-like-a-hole",
+          "title": "Head Like a Hole",
+          "year": 1989,
+          "album": "Pretty Hate Machine",
+          "guide": "돈이라는 신에게 머리를 숙이지 않겠다고 외친다. 춤추기 좋은 기계 리듬으로 시작해 후렴에서 기타와 분노가 한꺼번에 쏟아진다.",
+          "youtubeId": "ao-Sahfy7Hg",
+          "source": {
+            "label": "Nine Inch Nails — Head Like a Hole",
+            "url": "https://www.youtube.com/watch?v=ao-Sahfy7Hg",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NineInchNailsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "the-hand-that-feeds",
+          "title": "The Hand That Feeds",
+          "year": 2005,
+          "album": "With Teeth",
+          "guide": "시키는 대로 따르기만 할 것이냐고 묻는 곡이다. 단순하고 빠른 비트와 까끌까끌한 전자음이 몸을 먼저 움직이게 한다.",
+          "youtubeId": "xwhBRJStz7w",
+          "source": {
+            "label": "Nine Inch Nails — The Hand That Feeds",
+            "url": "https://www.youtube.com/watch?v=xwhBRJStz7w",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "NineInchNailsVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -71150,6 +72494,48 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17",
           "guide": "카운트다운 형식의 인트로와 웅장한 신스 사운드가 결합된, 라이브에서 화려한 화염 연출로도 유명한 곡이다."
+        },
+        {
+          "id": "engel",
+          "title": "Engel",
+          "year": 1997,
+          "album": "Sehnsucht",
+          "guide": "휘파람과 여성 보컬의 맑은 후렴이 무거운 기타와 묘하게 어울린다. 천사가 되고 싶지 않다는 노랫말을 틸 린데만이 낮게 읊는다.",
+          "youtubeId": "x2rQzv8OWEY",
+          "source": {
+            "label": "Rammstein — Engel",
+            "url": "https://www.youtube.com/watch?v=x2rQzv8OWEY",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Rammstein Official",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "deutschland",
+          "title": "Deutschland",
+          "year": 2019,
+          "album": "[Rammstein]",
+          "guide": "조국을 사랑할 수도 미워할 수도 없는 마음을 외친다. 차가운 전자음과 행진 같은 리듬 위에 독일 역사의 무게를 얹었다.",
+          "youtubeId": "NeQM1c-XCDc",
+          "source": {
+            "label": "Rammstein — Deutschland",
+            "url": "https://www.youtube.com/watch?v=NeQM1c-XCDc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Rammstein Official",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -71472,6 +72858,48 @@
           "reviewedAt": "2026-07-18",
           "reviewedBy": "Codex IFrame review",
           "guide": "재즈 록의 정교한 편곡과 도널드 페이건의 냉소적인 가사가 어우러진, 앨범 'Aja'의 대표곡이다."
+        },
+        {
+          "id": "peg",
+          "title": "Peg",
+          "year": 1977,
+          "album": "Aja",
+          "guide": "배우를 꿈꾸는 여성을 그린 산뜻한 곡이다. 여러 기타리스트를 불러 본 끝에 고른 제이 그레이든의 솔로와 마이클 맥도널드의 화음이 빛난다.",
+          "youtubeId": "u_pt3khMRFs",
+          "source": {
+            "label": "Steely Dan — Peg",
+            "url": "https://www.youtube.com/watch?v=u_pt3khMRFs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Steely Dan - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "do-it-again",
+          "title": "Do It Again",
+          "year": 1972,
+          "album": "Can’t Buy a Thrill",
+          "guide": "같은 실수를 되풀이하는 도박꾼 같은 인생을 그린다. 라틴 타악기가 나른하게 구르고 전기 시타르가 낯선 색을 칠한다.",
+          "youtubeId": "yCgHTmv4YU8",
+          "source": {
+            "label": "Steely Dan — Do It Again",
+            "url": "https://www.youtube.com/watch?v=yCgHTmv4YU8",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "Steely Dan - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -71866,6 +73294,48 @@
           "reviewedAt": "2026-07-18",
           "reviewedBy": "Codex IFrame review",
           "guide": "로니 밴 잰트의 절절한 보컬로 시작해 개리 로싱턴 등의 기타 삼중주가 몰아치는 즉흥 솔로로 마무리되는, 남부 록을 대표하는 대곡이다."
+        },
+        {
+          "id": "simple-man",
+          "title": "Simple Man",
+          "year": 1973,
+          "album": "(pronounced ’lĕh-’nérd ’skin-’nérd)",
+          "guide": "소박하고 정직하게 살라는 어머니의 당부를 노래한다. 조용히 뜯는 기타로 시작해 후렴에서 묵직해지며, 세대를 넘어 위로가 되어 왔다.",
+          "youtubeId": "8eNoms9wsGc",
+          "source": {
+            "label": "Lynyrd Skynyrd — Simple Man",
+            "url": "https://www.youtube.com/watch?v=8eNoms9wsGc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "LynyrdSkynyrdVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "tuesday-s-gone",
+          "title": "Tuesday's Gone",
+          "year": 1973,
+          "album": "(pronounced ’lĕh-’nérd ’skin-’nérd)",
+          "guide": "기차를 타고 떠나며 사랑을 놓아 보내는 느린 노래다. 피아노와 기타가 창밖 풍경처럼 천천히 흘러 이별의 쓸쓸함을 길게 남긴다.",
+          "youtubeId": "LJrFxnvcWhc",
+          "source": {
+            "label": "Lynyrd Skynyrd — Tuesday's Gone",
+            "url": "https://www.youtube.com/watch?v=LJrFxnvcWhc",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "LynyrdSkynyrdVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -72282,6 +73752,48 @@
           "reviewedAt": "2026-07-18",
           "reviewedBy": "Codex IFrame review",
           "guide": "몽환적인 기타 톤과 나른한 보컬이 어우러진, 밴드 초기 포스트록 사운드의 정서를 대표하는 곡이다."
+        },
+        {
+          "id": "mogwai-fear-satan",
+          "title": "Mogwai Fear Satan",
+          "year": 1997,
+          "album": "Young Team",
+          "guide": "기타 몇 음과 쉼 없이 구르는 드럼으로 10분이 넘는 여정을 이어 간다. 소음의 파도가 물러난 자리에 플루트가 고요하게 떠오른다.",
+          "youtubeId": "gJRtMnZoYEs",
+          "source": {
+            "label": "Mogwai — Mogwai Fear Satan",
+            "url": "https://www.youtube.com/watch?v=gJRtMnZoYEs",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "mogwaiTV",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "ritchie-sacramento",
+          "title": "Ritchie Sacramento",
+          "year": 2021,
+          "album": "As the Love Continues",
+          "guide": "연주곡이 많은 밴드가 드물게 노래를 전면에 내세웠다. 세상을 떠난 음악 친구들을 기리는 마음이 시원한 기타 물결에 실린다.",
+          "youtubeId": "VWjzlJEmmxM",
+          "source": {
+            "label": "Mogwai — Ritchie Sacramento",
+            "url": "https://www.youtube.com/watch?v=VWjzlJEmmxM",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "mogwaiTV",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -72681,6 +74193,48 @@
           "reviewedAt": "2026-07-18",
           "reviewedBy": "Codex IFrame review",
           "guide": "글라이딩 기타 이펙트와 달콤하면서도 흐릿한 보컬 하모니가 특징인, 앨범 'Loveless'의 대표적인 드림팝 트랙이다."
+        },
+        {
+          "id": "sometimes",
+          "title": "Sometimes",
+          "year": 1991,
+          "album": "Loveless",
+          "guide": "두꺼운 기타 소음이 담요처럼 감싸고, 그 속에서 속삭임이 겨우 들린다. 영화 '사랑도 통역이 되나요?'에 쓰여 더 널리 사랑받았다.",
+          "youtubeId": "hSI_9P9rRt4",
+          "source": {
+            "label": "My Bloody Valentine — Sometimes",
+            "url": "https://www.youtube.com/watch?v=hSI_9P9rRt4",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "my bloody valentine - Topic",
+            "channelType": "topic",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "soon",
+          "title": "Soon",
+          "year": 1991,
+          "album": "Loveless",
+          "guide": "춤추기 좋은 비트 위에 물결치는 기타를 얹어 소음으로도 몸을 흔들게 만든다. 앨범의 마지막에서 새로운 길을 열어 보이는 곡이다.",
+          "youtubeId": "ufoWlmEwFhQ",
+          "source": {
+            "label": "My Bloody Valentine — Soon",
+            "url": "https://www.youtube.com/watch?v=ufoWlmEwFhQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "my bloody valentine",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
@@ -78156,6 +79710,69 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-19",
           "guide": "2000년대 들어 밴드를 다시 주류로 복귀시킨 곡으로, 신스와 기타가 어우러진 앤섬형 후렴구가 특징이다."
+        },
+        {
+          "id": "you-give-love-a-bad-name",
+          "title": "You Give Love a Bad Name",
+          "year": 1986,
+          "album": "Slippery When Wet",
+          "guide": "반주 없이 후렴을 외치며 시작하는 순간 분위기가 달아오른다. 상처를 준 연인을 원망하는 노래지만, 다 함께 부르면 축제가 된다.",
+          "youtubeId": "KrZHPOeOxQQ",
+          "source": {
+            "label": "Bon Jovi — You Give Love a Bad Name",
+            "url": "https://www.youtube.com/watch?v=KrZHPOeOxQQ",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "BonJoviVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "wanted-dead-or-alive",
+          "title": "Wanted Dead or Alive",
+          "year": 1986,
+          "album": "Slippery When Wet",
+          "guide": "떠도는 록 밴드의 삶을 서부의 총잡이에 빗댔다. 12줄 어쿠스틱 기타가 황야의 먼지 같은 분위기를 만들고, 후렴은 외롭고도 당당하다.",
+          "youtubeId": "SRvCvsRp5ho",
+          "source": {
+            "label": "Bon Jovi — Wanted Dead or Alive",
+            "url": "https://www.youtube.com/watch?v=SRvCvsRp5ho",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "BonJoviVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
+        },
+        {
+          "id": "always",
+          "title": "Always",
+          "year": 1994,
+          "releaseType": "single",
+          "guide": "떠난 사랑을 끝까지 기다리겠다는 절절한 발라드다. 존 본 조비가 목이 터질 듯 고음을 올리고, 현악기와 기타가 감정을 끝까지 밀어 올린다.",
+          "youtubeId": "9BMwcO6_hyA",
+          "source": {
+            "label": "Bon Jovi — Always",
+            "url": "https://www.youtube.com/watch?v=9BMwcO6_hyA",
+            "publisher": "YouTube",
+            "official": true,
+            "channelName": "BonJoviVEVO",
+            "channelType": "artist",
+            "accessedAt": "2026-12-30",
+            "note": "공식 채널·레이블 업로드 영상 확인"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial",
+          "reviewedAt": "2026-12-30"
         }
       ],
       "relations": [
