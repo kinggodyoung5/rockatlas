@@ -117,6 +117,8 @@ export function BandDetail({
   onNavigate,
 }: BandDetailProps) {
   const [showAllAlbums, setShowAllAlbums] = useState(false)
+  // 밴드를 옮기면 다시 접히도록, 펼친 밴드의 id를 기억한다.
+  const [membersOpenFor, setMembersOpenFor] = useState<string | null>(null)
   const copy = { ...defaultSectionCopy, ...Object.fromEntries(Object.entries(bandDetailCopy.sections ?? {}).filter(([, value]) => value?.trim())) }
   useEffect(() => {
     if (!onNavigate || (!prevBand && !nextBand)) return
@@ -156,6 +158,9 @@ export function BandDetail({
     : []
   const currentMembers = band.members.filter((member) => member.status !== 'former')
   const formerMembers = band.members.filter((member) => member.status === 'former')
+  const keyFormerMembers = formerMembers.filter((member) => !member.minor)
+  const minorFormerMembers = formerMembers.filter((member) => member.minor)
+  const showMinorMembers = membersOpenFor === band.id
   const imageCredit = band.image.credit
   const orderedTracks = [...band.tracks].sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity))
   const essentialAlbums = (band.albums ?? []).filter((album) => album.essential)
@@ -301,8 +306,9 @@ export function BandDetail({
               {currentMembers.map((member) => <p key={member.name}><strong>{member.name}</strong><span>{memberLine(member)}{member.status === 'touring' ? ' · 투어' : ''}</span></p>)}
             </div>
             {formerMembers.length > 0 && <div>
-              <h3>과거 핵심 멤버</h3>
-              {formerMembers.map((member) => <p key={member.name}><strong>{member.name}</strong><span>{memberLine(member)}</span></p>)}
+              <h3>{keyFormerMembers.length ? '과거 핵심 멤버' : '과거 멤버'}</h3>
+              {(showMinorMembers ? [...keyFormerMembers, ...minorFormerMembers] : keyFormerMembers).map((member) => <p key={member.name}><strong>{member.name}</strong><span>{memberLine(member)}</span></p>)}
+              {minorFormerMembers.length > 0 && <button type="button" className="timeline-toggle member-toggle" aria-expanded={showMinorMembers} onClick={() => setMembersOpenFor(showMinorMembers ? null : band.id)}>{showMinorMembers ? '접기' : `잠깐 함께한 멤버 ${minorFormerMembers.length}명 더보기`}</button>}
             </div>}
           </div>
         </section>

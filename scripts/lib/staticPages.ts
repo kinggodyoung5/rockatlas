@@ -61,7 +61,8 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   const pageImage = commonsThumb(image?.originalUrl, 960) ?? image?.displayUrl
   const members = (band.members ?? []) as Json[]
   const current = members.filter((member) => member.status !== 'former')
-  const former = members.filter((member) => member.status === 'former')
+  const former = members.filter((member) => member.status === 'former' && !member.minor)
+  const minorFormer = members.filter((member) => member.status === 'former' && member.minor)
   const tracks = (band.tracks ?? []) as Json[]
   const albums = (band.albums ?? []) as Json[]
   const relations = ((band.relations ?? []) as Json[]).filter((relation) => bandById.has(relation.targetBandId))
@@ -92,7 +93,7 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   ${band.style ? `<h2>어떤 음악을 하나요?</h2><p>${escapeHtml(band.style)}</p>` : ''}
   ${tracks.length ? `<h2>대표곡</h2><ul>${tracks.map((track) => `<li><a href="${escapeHtml(track.source?.url ?? '#')}" rel="nofollow noopener">${escapeHtml(track.title)}</a> <small>${escapeHtml([track.album, track.year].filter(Boolean).join(' · '))}</small>${track.guide ? `<br />${escapeHtml(track.guide)}` : ''}</li>`).join('')}</ul>` : ''}
   ${albums.length ? `<h2>정규 음반</h2><ul>${albums.map((album) => `<li>${escapeHtml(album.year)} — ${escapeHtml(album.title)}${album.note ? ` <small>${escapeHtml(album.note)}</small>` : ''}</li>`).join('')}</ul><p><small>음반 목록과 발매 연도는 MusicBrainz 기준입니다.</small></p>` : ''}
-  ${members.length ? `<h2>이 밴드의 사람들</h2><ul>${current.map(memberLine).join('')}</ul>${former.length ? `<p><small>거쳐간 멤버</small></p><ul>${former.map(memberLine).join('')}</ul>` : ''}` : ''}
+  ${members.length ? `<h2>이 밴드의 사람들</h2><ul>${current.map(memberLine).join('')}</ul>${former.length ? `<p><small>거쳐간 멤버</small></p><ul>${former.map(memberLine).join('')}</ul>` : ''}${minorFormer.length ? `<details><summary>잠깐 함께한 멤버 ${minorFormer.length}명 더보기</summary><ul>${minorFormer.map(memberLine).join('')}</ul></details>` : ''}` : ''}
   ${relations.length ? `<h2>이어진 밴드</h2><ul>${relations.map((relation) => `<li><a href="../${encodeURIComponent(relation.targetBandId)}/">${escapeHtml(bandById.get(relation.targetBandId)?.name)}</a> <small>${escapeHtml(relationLabels[relation.kind] ?? '')}</small> — ${escapeHtml(relation.note)}</li>`).join('')}</ul>` : ''}
   <footer>ROCK ATLAS — 락의 세계를 여행하는 히치하이커를 위한 안내서. <a href="../../">지도 첫 화면</a></footer>
 </main>

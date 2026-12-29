@@ -102,7 +102,7 @@
 |---|---|---|---|
 | bright-upbeat 밝고 신나는 | Van Halen, The Vaccines, The Kooks | The Cars, Journey, Pulp | Joy Division, Radiohead |
 | fast-driving 빠르고 질주하는 | Anthrax, Bad Religion, Dead Kennedys | Sabaton, Royal Blood, Trivium | Black Sabbath(묵직하지만 느림) |
-| groovy-danceable 춤추기 좋고 그루비한 | New Order, The Stone Roses, Franz Ferdinand | Red Hot Chili Peppers, The Black Keys, Bloc Party | Radiohead(전자음만으로 그루비가 아님) |
+| groovy-danceable 춤추기 좋고 그루비한 | Red Hot Chili Peppers, The Stone Roses, Franz Ferdinand | Yeah Yeah Yeahs, The Black Keys, Bloc Party | Radiohead(전자음만으로 그루비가 아님) |
 | aggressive-heavy 강렬하고 공격적인 | Lamb of God, Machine Head, Anthrax | Foo Fighters, Rancid, Audioslave | Nightwish, Evanescence(무겁지만 공격성은 약함) |
 | massive-heavy 묵직하고 압도적인 | Meshuggah, Gojira, Melvins | Thin Lizzy, Dio, Porcupine Tree | Coldplay |
 | slow-calm 잔잔하고 느린 | Beach House, Mazzy Star, The xx | — (기준 밴드 보강 필요) | Slowdive(몽환적이지만 노이즈가 큼) |
@@ -110,7 +110,7 @@
 | dark-gloomy 어둡고 음울한 | Bauhaus, King Diamond, Interpol | Soundgarden, Depeche Mode, Ghost | The Smiths(쓸쓸하지만 음산하지 않음) |
 | warm-comforting 따뜻하고 편안한 | Kings of Convenience, Peach Pit | Tom Petty and the Heartbreakers, Toto, Mumford & Sons | Cigarettes After Sex를 5로 주지 않는다(차분하지만 차가운 쪽) |
 | romantic-emotional 낭만적이고 감성적인 | Snow Patrol, Suede, Kodaline | Foreigner, Europe, Tesla | Interpol |
-| youth-rebellious 청춘과 반항 | The Libertines, Dead Kennedys, Mudhoney | Kings of Leon, Rage Against the Machine, Wet Leg | Eagles |
+| youth-rebellious 청춘과 반항 | The Libertines, Dead Kennedys, Mudhoney | Kings of Leon, The Smiths, Wet Leg | Eagles |
 | hopeful-uplifting 희망적이고 벅찬 | Boston, The Verve, Mumford & Sons | Fleetwood Mac, Incubus, Scorpions | Joy Division |
 | dreamy-ethereal 몽환적이고 흐릿한 | Cocteau Twins, Slowdive, Beach House | Tame Impala, Sleep Token, A Perfect Circle | Pink Floyd를 우주감(cosmic)과 혼동하지 않는다 |
 | cold-urban 차갑고 도시적인 | Interpol, Joy Division, The xx | Depeche Mode, The Cars, Bloc Party | The Strokes(도시적이지만 차갑지 않음) |

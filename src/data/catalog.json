@@ -235,14 +235,15 @@
         ],
         "moodScores": {
           "epic-cinematic": 5,
-          "technical-complex": 5,
+          "technical-complex": 4,
           "fast-driving": 4,
-          "melancholic-lonely": 4,
-          "massive-heavy": 4,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "melancholic-lonely": 3,
+          "long-form-immersive": 3,
+          "massive-heavy": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -556,8 +557,8 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "massive-heavy": 5,
-          "fast-driving": 4,
           "riff-solo-driven": 5,
+          "fast-driving": 4,
           "technical-complex": 4
         },
         "reviewStatus": "reviewed",
@@ -759,7 +760,8 @@
           "name": "Tony Costanza",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1991–1994"
+          "activeYears": "1991–1994",
+          "minor": true
         },
         {
           "name": "Logan Mader",
@@ -943,8 +945,8 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "massive-heavy": 5,
-          "fast-driving": 4,
           "riff-solo-driven": 5,
+          "fast-driving": 4,
           "anthemic-live": 4
         },
         "reviewStatus": "reviewed",
@@ -1153,7 +1155,8 @@
           "name": "Carl Canedy",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1980–1981"
+          "activeYears": "1980–1981",
+          "minor": true
         },
         {
           "name": "Ross the Boss",
@@ -1195,7 +1198,8 @@
           "name": "E. V. Martel",
           "role": "기타",
           "status": "former",
-          "activeYears": "2019–2022"
+          "activeYears": "2019–2022",
+          "minor": true
         }
       ],
       "tracks": [
@@ -2408,7 +2412,8 @@
           "dark-gloomy": 5,
           "youth-rebellious": 4,
           "electronic-synth": 4,
-          "cold-urban": 4
+          "cold-urban": 4,
+          "fast-driving": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료."
@@ -2593,7 +2598,8 @@
           "name": "Dan Logan",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2008–2008"
+          "activeYears": "2008–2008",
+          "minor": true
         },
         {
           "name": "Peter Denton",
@@ -2778,10 +2784,10 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "youth-rebellious": 4,
           "groovy-danceable": 4,
           "romantic-emotional": 4,
-          "acoustic-organic": 4
+          "acoustic-organic": 4,
+          "youth-rebellious": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료."
@@ -2954,25 +2960,29 @@
           "name": "Dieter Rubach",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1976–1976"
+          "activeYears": "1976–1976",
+          "minor": true
         },
         {
           "name": "Michael Wagener",
           "role": "기타",
           "status": "former",
-          "activeYears": "1976–1976"
+          "activeYears": "1976–1976",
+          "minor": true
         },
         {
           "name": "Frank Friedrich",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1976–1979"
+          "activeYears": "1976–1979",
+          "minor": true
         },
         {
           "name": "Gerhard Wahl",
           "role": "기타",
           "status": "former",
-          "activeYears": "1976–1979"
+          "activeYears": "1976–1979",
+          "minor": true
         },
         {
           "name": "Jörg Fischer",
@@ -2990,7 +3000,8 @@
           "name": "Jan Koemmet",
           "role": "기타",
           "status": "former",
-          "activeYears": "1982–1982"
+          "activeYears": "1982–1982",
+          "minor": true
         },
         {
           "name": "Herman Frank",
@@ -3002,13 +3013,15 @@
           "name": "Michael White",
           "role": "보컬",
           "status": "former",
-          "activeYears": "1987–1987"
+          "activeYears": "1987–1987",
+          "minor": true
         },
         {
           "name": "Rob Armitage",
           "role": "보컬",
           "status": "former",
-          "activeYears": "1987–1988"
+          "activeYears": "1987–1988",
+          "minor": true
         },
         {
           "name": "David Reece",
@@ -3020,13 +3033,15 @@
           "name": "Ken Mary",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1989–1989"
+          "activeYears": "1989–1989",
+          "minor": true
         },
         {
           "name": "Jim Stacey",
           "role": "기타",
           "status": "former",
-          "activeYears": "1989–1989"
+          "activeYears": "1989–1989",
+          "minor": true
         }
       ],
       "tracks": [
@@ -3168,9 +3183,9 @@
         ],
         "moodScores": {
           "fast-driving": 5,
-          "aggressive-heavy": 5,
           "riff-solo-driven": 5,
-          "anthemic-live": 5,
+          "aggressive-heavy": 4,
+          "anthemic-live": 4,
           "massive-heavy": 4
         },
         "reviewStatus": "reviewed",
@@ -3462,17 +3477,14 @@
           "name": "Ray Luzier",
           "role": "드럼",
           "status": "former",
-          "activeYears": "–2003"
+          "activeYears": "–2003",
+          "minor": true
         },
         {
           "name": "Michael Diamond",
           "role": "베이스",
-          "status": "former"
-        },
-        {
-          "name": "Ralph Saenz",
-          "role": "보컬",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -3649,8 +3661,8 @@
           "fast-driving": 4,
           "youth-rebellious": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -3802,19 +3814,22 @@
           "name": "Gary Driscoll",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1975"
+          "activeYears": "1975",
+          "minor": true
         },
         {
           "name": "Craig Gruber",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1975"
+          "activeYears": "1975",
+          "minor": true
         },
         {
           "name": "Mickey Lee Soule",
           "role": "키보드",
           "status": "former",
-          "activeYears": "1975"
+          "activeYears": "1975",
+          "minor": true
         },
         {
           "name": "Jimmy Bain",
@@ -3892,7 +3907,8 @@
           "name": "Paul Morris",
           "role": "키보드",
           "status": "former",
-          "activeYears": "1993–1997"
+          "activeYears": "1993–1997",
+          "minor": true
         },
         {
           "name": "Jens Johansson",
@@ -4089,10 +4105,10 @@
           "epic-cinematic": 5,
           "fast-driving": 4,
           "anthemic-live": 4,
-          "massive-heavy": 4
+          "massive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -4251,13 +4267,15 @@
           "name": "Peter Solley",
           "role": "키보드",
           "status": "former",
-          "activeYears": "1978"
+          "activeYears": "1978",
+          "minor": true
         },
         {
           "name": "Dave Dowle",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1978–1979"
+          "activeYears": "1978–1979",
+          "minor": true
         },
         {
           "name": "Bernie Marsden",
@@ -4347,13 +4365,15 @@
           "name": "Warren DeMartini",
           "role": "기타",
           "status": "former",
-          "activeYears": "1994"
+          "activeYears": "1994",
+          "minor": true
         },
         {
           "name": "Paul Mirkovich",
           "role": "키보드",
           "status": "former",
-          "activeYears": "1994"
+          "activeYears": "1994",
+          "minor": true
         },
         {
           "name": "Reb Beach",
@@ -4580,13 +4600,13 @@
         ],
         "moodScores": {
           "riff-solo-driven": 5,
-          "anthemic-live": 5,
+          "anthemic-live": 4,
           "romantic-emotional": 4,
-          "massive-heavy": 4,
-          "fast-driving": 4
+          "massive-heavy": 3,
+          "fast-driving": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -4987,11 +5007,12 @@
           "warm-comforting": 5,
           "romantic-emotional": 5,
           "hopeful-uplifting": 4,
-          "bright-upbeat": 4,
-          "anthemic-live": 4
+          "bright-upbeat": 3,
+          "anthemic-live": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -5253,7 +5274,8 @@
           "name": "Gavin Skinner",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1987–1988"
+          "activeYears": "1987–1988",
+          "minor": true
         },
         {
           "name": "Martin Duffy",
@@ -5270,32 +5292,38 @@
         {
           "name": "Paul Harte",
           "role": "기타",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jim Hunt",
           "role": "색소폰",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Duncan McKay",
           "role": "트럼펫",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Paul Mulreany",
           "role": "드럼",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Henry Olsen",
           "role": "베이스",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Toby Tomanov",
           "role": "드럼",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -5450,10 +5478,11 @@
           "cosmic-psychedelic": 4,
           "electronic-synth": 4,
           "bright-upbeat": 4,
-          "youth-rebellious": 4
+          "youth-rebellious": 3,
+          "experimental-weird": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -5708,13 +5737,15 @@
           "name": "Martin Hewes",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1986–1986"
+          "activeYears": "1986–1986",
+          "minor": true
         },
         {
           "name": "David Evans",
           "role": "기타",
           "status": "former",
-          "activeYears": "1987–1989"
+          "activeYears": "1987–1989",
+          "minor": true
         },
         {
           "name": "Ben Lurie",
@@ -5731,12 +5762,14 @@
         {
           "name": "Nick Sanderson",
           "role": "드럼",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Richard Thomas",
           "role": "드럼",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -5882,11 +5915,12 @@
           "noisy-wall": 5,
           "dark-gloomy": 4,
           "cold-urban": 4,
-          "melancholic-lonely": 4,
-          "dreamy-ethereal": 4
+          "dreamy-ethereal": 4,
+          "melancholic-lonely": 3,
+          "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -6214,13 +6248,13 @@
         ],
         "moodScores": {
           "melancholic-lonely": 5,
-          "dark-gloomy": 4,
           "slow-calm": 4,
-          "cold-urban": 4,
-          "romantic-emotional": 4
+          "dark-gloomy": 3,
+          "cold-urban": 3,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -6587,13 +6621,13 @@
         ],
         "moodScores": {
           "aggressive-heavy": 5,
-          "electronic-synth": 4,
           "anthemic-live": 5,
+          "electronic-synth": 4,
           "youth-rebellious": 4,
           "fast-driving": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -6947,12 +6981,12 @@
         ],
         "moodScores": {
           "youth-rebellious": 5,
+          "anthemic-live": 5,
           "fast-driving": 4,
-          "bright-upbeat": 4,
-          "anthemic-live": 5
+          "bright-upbeat": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -7231,13 +7265,13 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "fast-driving": 5,
-          "groovy-danceable": 4,
+          "anthemic-live": 5,
+          "fast-driving": 4,
           "youth-rebellious": 4,
-          "anthemic-live": 5
+          "groovy-danceable": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -7540,14 +7574,15 @@
           "nu-metal"
         ],
         "moodScores": {
-          "youth-rebellious": 4,
-          "melancholic-lonely": 4,
           "romantic-emotional": 4,
-          "fast-driving": 4,
-          "anthemic-live": 5
+          "anthemic-live": 4,
+          "youth-rebellious": 3,
+          "melancholic-lonely": 3,
+          "fast-driving": 3,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -7734,37 +7769,43 @@
           "name": "Kent Henry",
           "role": "기타",
           "status": "former",
-          "activeYears": "1971–1972"
+          "activeYears": "1971–1972",
+          "minor": true
         },
         {
           "name": "Tony Flynn",
           "role": "기타",
           "status": "former",
-          "activeYears": "1977–1980"
+          "activeYears": "1977–1980",
+          "minor": true
         },
         {
           "name": "Steve Riley",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1979–1979"
+          "activeYears": "1979–1979",
+          "minor": true
         },
         {
           "name": "Michael Palmer",
           "role": "기타",
           "status": "former",
-          "activeYears": "1980–1984"
+          "activeYears": "1980–1984",
+          "minor": true
         },
         {
           "name": "Steve Palmer",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1980–1984"
+          "activeYears": "1980–1984",
+          "minor": true
         },
         {
           "name": "Tim Berry",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1990–1993"
+          "activeYears": "1990–1993",
+          "minor": true
         },
         {
           "name": "George Biondo",
@@ -7779,12 +7820,14 @@
         {
           "name": "Danny Wilde",
           "role": "기타",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Bobby Cochran",
           "role": "기타",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -7922,14 +7965,15 @@
           "classic-rock"
         ],
         "moodScores": {
-          "fast-driving": 5,
           "youth-rebellious": 5,
+          "fast-driving": 4,
           "riff-solo-driven": 4,
-          "aggressive-heavy": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "aggressive-heavy": 3,
+          "cosmic-psychedelic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -8337,12 +8381,13 @@
         "moodScores": {
           "fast-driving": 5,
           "epic-cinematic": 4,
+          "anthemic-live": 4,
           "melancholic-lonely": 3,
-          "technical-complex": 4,
-          "anthemic-live": 5
+          "technical-complex": 3,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -8767,14 +8812,15 @@
           "arena-rock"
         ],
         "moodScores": {
-          "groovy-danceable": 4,
           "riff-solo-driven": 5,
+          "anthemic-live": 5,
+          "groovy-danceable": 4,
           "bright-upbeat": 4,
           "technical-complex": 4,
-          "anthemic-live": 5
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -8944,7 +8990,8 @@
           "name": "William Boyd",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2003–2006"
+          "activeYears": "2003–2006",
+          "minor": true
         },
         {
           "name": "John LeCompt",
@@ -9109,10 +9156,11 @@
           "dark-gloomy": 5,
           "melancholic-lonely": 4,
           "massive-heavy": 4,
-          "romantic-emotional": 4
+          "anthemic-live": 4,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -9405,12 +9453,12 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "youth-rebellious": 5,
+          "anthemic-live": 5,
           "groovy-danceable": 4,
-          "massive-heavy": 4,
-          "anthemic-live": 5
+          "massive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -9710,10 +9758,10 @@
           "slow-calm": 5,
           "melancholic-lonely": 4,
           "romantic-emotional": 4,
-          "warm-comforting": 4
+          "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -10020,14 +10068,15 @@
           "art-rock"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
-          "dark-gloomy": 4,
           "youth-rebellious": 5,
+          "dark-gloomy": 4,
           "riff-solo-driven": 4,
-          "anthemic-live": 5
+          "anthemic-live": 4,
+          "aggressive-heavy": 3,
+          "epic-cinematic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -10357,12 +10406,13 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "massive-heavy": 5,
-          "youth-rebellious": 4,
           "fast-driving": 4,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "youth-rebellious": 3,
+          "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -10750,15 +10800,16 @@
           "indie-rock"
         ],
         "moodScores": {
-          "youth-rebellious": 4,
-          "bright-upbeat": 4,
           "groovy-danceable": 4,
           "acoustic-organic": 4,
           "experimental-weird": 4,
-          "electronic-synth": 4
+          "electronic-synth": 4,
+          "bright-upbeat": 3,
+          "melancholic-lonely": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -11261,10 +11312,12 @@
           "bright-upbeat": 4,
           "riff-solo-driven": 4,
           "hopeful-uplifting": 4,
-          "youth-rebellious": 3
+          "groovy-danceable": 3,
+          "romantic-emotional": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -11638,13 +11691,13 @@
         ],
         "moodScores": {
           "slow-calm": 5,
-          "melancholic-lonely": 5,
           "cold-urban": 5,
+          "melancholic-lonely": 4,
           "dreamy-ethereal": 4,
           "electronic-synth": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -11870,14 +11923,14 @@
           "rap-rock"
         ],
         "moodScores": {
-          "youth-rebellious": 5,
+          "youth-rebellious": 4,
           "fast-driving": 4,
           "bright-upbeat": 4,
           "anthemic-live": 4,
           "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -12200,14 +12253,14 @@
         ],
         "moodScores": {
           "aggressive-heavy": 5,
-          "fast-driving": 4,
           "anthemic-live": 5,
+          "fast-driving": 4,
           "hopeful-uplifting": 4,
           "riff-solo-driven": 4,
-          "massive-heavy": 4
+          "massive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -12541,11 +12594,11 @@
           "bright-upbeat": 5,
           "anthemic-live": 5,
           "fast-driving": 4,
-          "youth-rebellious": 4,
+          "youth-rebellious": 3,
           "epic-cinematic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -12880,12 +12933,14 @@
         "moodScores": {
           "dreamy-ethereal": 5,
           "noisy-wall": 5,
-          "slow-calm": 4,
           "melancholic-lonely": 4,
-          "cosmic-psychedelic": 4
+          "long-form-immersive": 3,
+          "romantic-emotional": 3,
+          "slow-calm": 2,
+          "cosmic-psychedelic": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -13179,13 +13234,14 @@
         ],
         "moodScores": {
           "epic-cinematic": 5,
-          "anthemic-live": 5,
-          "aggressive-heavy": 4,
+          "anthemic-live": 4,
           "fast-driving": 4,
-          "technical-complex": 3
+          "aggressive-heavy": 3,
+          "acoustic-organic": 3,
+          "technical-complex": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -13460,11 +13516,11 @@
           "groovy-danceable": 5,
           "electronic-synth": 5,
           "cold-urban": 4,
-          "youth-rebellious": 3,
-          "anthemic-live": 4
+          "anthemic-live": 3,
+          "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -13808,10 +13864,10 @@
           "melancholic-lonely": 5,
           "slow-calm": 5,
           "acoustic-organic": 4,
-          "cosmic-psychedelic": 4
+          "cosmic-psychedelic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -14084,10 +14140,10 @@
           "cold-urban": 5,
           "dark-gloomy": 5,
           "melancholic-lonely": 4,
-          "youth-rebellious": 3
+          "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -14419,8 +14475,8 @@
           "youth-rebellious": 4,
           "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -14741,12 +14797,13 @@
         ],
         "moodScores": {
           "melancholic-lonely": 5,
+          "romantic-emotional": 4,
           "bright-upbeat": 3,
-          "youth-rebellious": 4,
-          "romantic-emotional": 4
+          "youth-rebellious": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -15068,12 +15125,12 @@
         "moodScores": {
           "fast-driving": 5,
           "aggressive-heavy": 5,
-          "youth-rebellious": 5,
-          "riff-solo-driven": 5,
+          "youth-rebellious": 4,
+          "riff-solo-driven": 4,
           "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -15602,13 +15659,13 @@
         ],
         "moodScores": {
           "youth-rebellious": 5,
+          "anthemic-live": 5,
           "bright-upbeat": 4,
           "fast-driving": 4,
-          "anthemic-live": 5,
           "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -15929,14 +15986,14 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "youth-rebellious": 5,
           "fast-driving": 5,
-          "bright-upbeat": 4,
           "anthemic-live": 5,
-          "riff-solo-driven": 4
+          "youth-rebellious": 4,
+          "bright-upbeat": 4,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -16341,12 +16398,12 @@
         "moodScores": {
           "anthemic-live": 5,
           "riff-solo-driven": 5,
-          "fast-driving": 4,
           "romantic-emotional": 4,
+          "fast-driving": 3,
           "hopeful-uplifting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -16817,10 +16874,12 @@
           "cosmic-psychedelic": 5,
           "dark-gloomy": 4,
           "melancholic-lonely": 4,
-          "groovy-danceable": 3
+          "groovy-danceable": 3,
+          "experimental-weird": 3,
+          "long-form-immersive": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -17135,12 +17194,13 @@
         ],
         "moodScores": {
           "bright-upbeat": 4,
-          "youth-rebellious": 4,
           "riff-solo-driven": 4,
-          "warm-comforting": 3
+          "youth-rebellious": 3,
+          "warm-comforting": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -17652,12 +17712,13 @@
         "moodScores": {
           "bright-upbeat": 4,
           "fast-driving": 4,
-          "youth-rebellious": 4,
           "acoustic-organic": 4,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "groovy-danceable": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -17985,12 +18046,13 @@
         "moodScores": {
           "epic-cinematic": 5,
           "technical-complex": 4,
-          "massive-heavy": 4,
-          "anthemic-live": 4,
-          "dark-gloomy": 3
+          "massive-heavy": 3,
+          "anthemic-live": 3,
+          "dark-gloomy": 3,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -18372,13 +18434,13 @@
         ],
         "moodScores": {
           "aggressive-heavy": 5,
-          "fast-driving": 4,
           "riff-solo-driven": 5,
+          "fast-driving": 4,
           "technical-complex": 4,
           "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -18838,13 +18900,13 @@
         ],
         "moodScores": {
           "epic-cinematic": 5,
-          "anthemic-live": 5,
-          "technical-complex": 4,
-          "massive-heavy": 4,
-          "romantic-emotional": 4
+          "anthemic-live": 4,
+          "romantic-emotional": 4,
+          "technical-complex": 3,
+          "massive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -19223,13 +19285,13 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "massive-heavy": 5,
-          "fast-driving": 5,
-          "technical-complex": 4,
           "dark-gloomy": 5,
-          "riff-solo-driven": 4
+          "fast-driving": 4,
+          "technical-complex": 4,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -19650,8 +19712,8 @@
           "melancholic-lonely": 4,
           "experimental-weird": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -19970,13 +20032,13 @@
         "moodScores": {
           "dreamy-ethereal": 5,
           "epic-cinematic": 5,
+          "long-form-immersive": 5,
           "slow-calm": 4,
           "melancholic-lonely": 4,
-          "noisy-wall": 4,
-          "long-form-immersive": 5
+          "noisy-wall": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -20331,13 +20393,15 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "youth-rebellious": 5,
           "riff-solo-driven": 5,
           "aggressive-heavy": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "youth-rebellious": 3,
+          "noisy-wall": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -20679,8 +20743,8 @@
           "anthemic-live": 4,
           "long-form-immersive": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -21192,14 +21256,16 @@
           "hard-rock"
         ],
         "moodScores": {
+          "riff-solo-driven": 5,
           "massive-heavy": 4,
           "groovy-danceable": 4,
-          "riff-solo-driven": 5,
-          "youth-rebellious": 4,
-          "dark-gloomy": 3
+          "dark-gloomy": 3,
+          "experimental-weird": 3,
+          "aggressive-heavy": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -21540,16 +21606,16 @@
           "aor"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
           "groovy-danceable": 4,
           "romantic-emotional": 4,
-          "warm-comforting": 3,
           "anthemic-live": 4,
           "technical-complex": 4,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "warm-comforting": 3,
+          "bright-upbeat": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -21973,11 +22039,11 @@
           "anthemic-live": 5,
           "romantic-emotional": 4,
           "hopeful-uplifting": 4,
-          "bright-upbeat": 3,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "bright-upbeat": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -22401,14 +22467,14 @@
           "southern-rock"
         ],
         "moodScores": {
-          "warm-comforting": 4,
           "acoustic-organic": 5,
+          "warm-comforting": 4,
           "romantic-emotional": 4,
-          "melancholic-lonely": 3,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -22728,15 +22794,15 @@
           "traditional-heavy-metal"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
-          "fast-driving": 4,
-          "aggressive-heavy": 3,
-          "youth-rebellious": 4,
           "anthemic-live": 5,
-          "riff-solo-driven": 4
+          "bright-upbeat": 4,
+          "youth-rebellious": 4,
+          "riff-solo-driven": 4,
+          "fast-driving": 3,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -23068,7 +23134,8 @@
           "name": "Jay Mehler",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2013–2014"
+          "activeYears": "2013–2014",
+          "minor": true
         }
       ],
       "tracks": [
@@ -23262,13 +23329,12 @@
         ],
         "moodScores": {
           "bright-upbeat": 4,
-          "fast-driving": 3,
           "youth-rebellious": 4,
           "anthemic-live": 4,
-          "romantic-emotional": 2
+          "fast-driving": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -23536,12 +23602,13 @@
         ],
         "moodScores": {
           "melancholic-lonely": 4,
-          "romantic-emotional": 4,
           "acoustic-organic": 4,
-          "anthemic-live": 3
+          "romantic-emotional": 3,
+          "anthemic-live": 3,
+          "hopeful-uplifting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -24087,10 +24154,11 @@
           "romantic-emotional": 4,
           "bright-upbeat": 4,
           "experimental-weird": 4,
-          "cold-urban": 3
+          "cold-urban": 3,
+          "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -24656,14 +24724,14 @@
           "experimental-rock"
         ],
         "moodScores": {
-          "dark-gloomy": 5,
-          "noisy-wall": 5,
+          "dark-gloomy": 4,
+          "noisy-wall": 4,
           "experimental-weird": 4,
           "cold-urban": 4,
           "cosmic-psychedelic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -24997,10 +25065,11 @@
           "anthemic-live": 5,
           "massive-heavy": 4,
           "hopeful-uplifting": 4,
-          "technical-complex": 4
+          "technical-complex": 4,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -25354,12 +25423,13 @@
         "moodScores": {
           "riff-solo-driven": 5,
           "bright-upbeat": 5,
-          "fast-driving": 4,
           "anthemic-live": 5,
-          "youth-rebellious": 4
+          "fast-driving": 4,
+          "technical-complex": 4,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -25724,11 +25794,10 @@
           "technical-complex": 5,
           "fast-driving": 5,
           "riff-solo-driven": 5,
-          "aggressive-heavy": 4,
-          "youth-rebellious": 3
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -26004,10 +26073,12 @@
           "cosmic-psychedelic": 4,
           "bright-upbeat": 4,
           "hopeful-uplifting": 4,
-          "youth-rebellious": 3
+          "dreamy-ethereal": 3,
+          "anthemic-live": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -26272,13 +26343,14 @@
         ],
         "moodScores": {
           "epic-cinematic": 5,
-          "fast-driving": 5,
-          "massive-heavy": 4,
-          "technical-complex": 4,
-          "anthemic-live": 4
+          "fast-driving": 4,
+          "anthemic-live": 4,
+          "massive-heavy": 3,
+          "technical-complex": 3,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -26616,10 +26688,10 @@
           "hopeful-uplifting": 5,
           "anthemic-live": 5,
           "bright-upbeat": 4,
-          "fast-driving": 4
+          "fast-driving": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -26923,13 +26995,15 @@
         ],
         "moodScores": {
           "riff-solo-driven": 5,
-          "fast-driving": 4,
           "anthemic-live": 4,
-          "youth-rebellious": 3,
-          "technical-complex": 3
+          "fast-driving": 3,
+          "technical-complex": 3,
+          "bright-upbeat": 3,
+          "groovy-danceable": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -27201,11 +27275,11 @@
           "riff-solo-driven": 5,
           "technical-complex": 5,
           "massive-heavy": 4,
-          "fast-driving": 5,
+          "fast-driving": 4,
           "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -27433,8 +27507,8 @@
           "aggressive-heavy": 3,
           "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -27725,14 +27799,15 @@
           "pop-rock"
         ],
         "moodScores": {
-          "hopeful-uplifting": 5,
-          "anthemic-live": 5,
+          "hopeful-uplifting": 4,
+          "anthemic-live": 4,
           "romantic-emotional": 4,
-          "bright-upbeat": 4,
-          "cosmic-psychedelic": 3
+          "bright-upbeat": 3,
+          "cosmic-psychedelic": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -27982,13 +28057,14 @@
         ],
         "moodScores": {
           "warm-comforting": 4,
-          "melancholic-lonely": 4,
-          "romantic-emotional": 5,
-          "groovy-danceable": 3,
-          "acoustic-organic": 4
+          "romantic-emotional": 4,
+          "acoustic-organic": 4,
+          "melancholic-lonely": 3,
+          "technical-complex": 3,
+          "groovy-danceable": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -28377,13 +28453,13 @@
         ],
         "moodScores": {
           "youth-rebellious": 5,
-          "fast-driving": 5,
+          "fast-driving": 4,
           "bright-upbeat": 4,
           "anthemic-live": 4,
           "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -28668,12 +28744,14 @@
         "moodScores": {
           "bright-upbeat": 4,
           "groovy-danceable": 4,
-          "romantic-emotional": 4,
-          "cold-urban": 3,
-          "youth-rebellious": 3
+          "romantic-emotional": 3,
+          "technical-complex": 3,
+          "anthemic-live": 3,
+          "cold-urban": 2,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -28966,10 +29044,11 @@
           "aggressive-heavy": 5,
           "fast-driving": 4,
           "anthemic-live": 4,
-          "massive-heavy": 3
+          "massive-heavy": 3,
+          "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -29347,11 +29426,12 @@
           "dark-gloomy": 5,
           "melancholic-lonely": 5,
           "cold-urban": 5,
-          "youth-rebellious": 4,
-          "noisy-wall": 3
+          "noisy-wall": 3,
+          "experimental-weird": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -29610,13 +29690,13 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "youth-rebellious": 4,
           "electronic-synth": 4,
           "groovy-danceable": 4,
-          "hopeful-uplifting": 3
+          "hopeful-uplifting": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -29859,8 +29939,8 @@
           "hopeful-uplifting": 4,
           "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -30126,8 +30206,8 @@
           "romantic-emotional": 4,
           "slow-calm": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -30411,10 +30491,11 @@
           "fast-driving": 5,
           "groovy-danceable": 4,
           "aggressive-heavy": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "bright-upbeat": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -30702,11 +30783,11 @@
           "noisy-wall": 5,
           "dreamy-ethereal": 5,
           "fast-driving": 4,
-          "melancholic-lonely": 4,
+          "melancholic-lonely": 3,
           "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -31127,8 +31208,8 @@
           "melancholic-lonely": 4,
           "dark-gloomy": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -31494,8 +31575,8 @@
           "melancholic-lonely": 4,
           "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -32169,15 +32250,16 @@
           "soft-rock"
         ],
         "moodScores": {
-          "technical-complex": 5,
           "riff-solo-driven": 5,
+          "technical-complex": 4,
           "bright-upbeat": 4,
-          "warm-comforting": 4,
-          "romantic-emotional": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "romantic-emotional": 3,
+          "warm-comforting": 2,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -32525,8 +32607,8 @@
           "hopeful-uplifting": 4,
           "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -32951,12 +33033,13 @@
           "aggressive-heavy": 5,
           "massive-heavy": 5,
           "riff-solo-driven": 5,
-          "youth-rebellious": 4,
-          "fast-driving": 4,
-          "anthemic-live": 4
+          "fast-driving": 3,
+          "anthemic-live": 3,
+          "groovy-danceable": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -33341,10 +33424,10 @@
           "anthemic-live": 5,
           "fast-driving": 4,
           "epic-cinematic": 4,
-          "melancholic-lonely": 3
+          "melancholic-lonely": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -33631,13 +33714,13 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "fast-driving": 5,
-          "technical-complex": 4,
           "youth-rebellious": 4,
           "experimental-weird": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "technical-complex": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -33979,14 +34062,14 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "groovy-danceable": 5,
-          "fast-driving": 5,
-          "anthemic-live": 5,
-          "youth-rebellious": 4,
-          "acoustic-organic": 4
+          "groovy-danceable": 4,
+          "fast-driving": 4,
+          "anthemic-live": 4,
+          "acoustic-organic": 4,
+          "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -34386,12 +34469,12 @@
         "moodScores": {
           "youth-rebellious": 5,
           "anthemic-live": 5,
-          "hopeful-uplifting": 4,
           "melancholic-lonely": 4,
-          "epic-cinematic": 4
+          "epic-cinematic": 4,
+          "hopeful-uplifting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -34786,13 +34869,14 @@
         ],
         "moodScores": {
           "romantic-emotional": 5,
-          "warm-comforting": 5,
           "melancholic-lonely": 4,
           "electronic-synth": 4,
-          "bright-upbeat": 3
+          "warm-comforting": 3,
+          "dreamy-ethereal": 3,
+          "bright-upbeat": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -35167,13 +35251,14 @@
         ],
         "moodScores": {
           "fast-driving": 5,
-          "epic-cinematic": 5,
-          "anthemic-live": 5,
+          "epic-cinematic": 4,
+          "anthemic-live": 4,
           "hopeful-uplifting": 4,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "bright-upbeat": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -35705,14 +35790,14 @@
         ],
         "moodScores": {
           "fast-driving": 5,
-          "epic-cinematic": 5,
-          "anthemic-live": 5,
+          "epic-cinematic": 4,
+          "anthemic-live": 4,
           "technical-complex": 4,
           "hopeful-uplifting": 4,
           "riff-solo-driven": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -36125,14 +36210,14 @@
           "pop-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 5,
           "groovy-danceable": 5,
+          "bright-upbeat": 4,
           "warm-comforting": 4,
           "romantic-emotional": 4,
           "hopeful-uplifting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -36484,8 +36569,8 @@
           "noisy-wall": 4,
           "technical-complex": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -36799,13 +36884,14 @@
         ],
         "moodScores": {
           "warm-comforting": 5,
-          "melancholic-lonely": 4,
-          "romantic-emotional": 4,
+          "melancholic-lonely": 3,
+          "romantic-emotional": 3,
           "bright-upbeat": 3,
-          "groovy-danceable": 3
+          "acoustic-organic": 3,
+          "groovy-danceable": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -37090,13 +37176,14 @@
         ],
         "moodScores": {
           "romantic-emotional": 5,
-          "melancholic-lonely": 5,
+          "melancholic-lonely": 4,
           "warm-comforting": 4,
           "hopeful-uplifting": 3,
-          "anthemic-live": 3
+          "anthemic-live": 3,
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -37431,11 +37518,11 @@
           "hopeful-uplifting": 5,
           "anthemic-live": 5,
           "acoustic-organic": 5,
-          "fast-driving": 4,
+          "fast-driving": 3,
           "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -37768,13 +37855,14 @@
         ],
         "moodScores": {
           "anthemic-live": 5,
-          "youth-rebellious": 4,
-          "fast-driving": 4,
-          "massive-heavy": 4,
-          "hopeful-uplifting": 4
+          "hopeful-uplifting": 4,
+          "fast-driving": 3,
+          "massive-heavy": 3,
+          "aggressive-heavy": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -38132,13 +38220,14 @@
         ],
         "moodScores": {
           "groovy-danceable": 5,
-          "youth-rebellious": 4,
           "bright-upbeat": 4,
           "fast-driving": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "youth-rebellious": 3,
+          "cold-urban": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -38445,14 +38534,15 @@
           "electropop"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
           "groovy-danceable": 5,
+          "bright-upbeat": 4,
           "electronic-synth": 4,
-          "cold-urban": 4,
-          "youth-rebellious": 3
+          "cold-urban": 3,
+          "youth-rebellious": 3,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Codex catalog review",
@@ -38761,13 +38851,13 @@
         "moodScores": {
           "bright-upbeat": 5,
           "groovy-danceable": 4,
-          "youth-rebellious": 4,
-          "hopeful-uplifting": 4,
+          "hopeful-uplifting": 3,
           "warm-comforting": 3,
-          "acoustic-organic": 2
+          "acoustic-organic": 3,
+          "experimental-weird": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -39107,12 +39197,13 @@
         "moodScores": {
           "bright-upbeat": 5,
           "youth-rebellious": 4,
-          "fast-driving": 4,
-          "anthemic-live": 5,
-          "warm-comforting": 3
+          "anthemic-live": 4,
+          "fast-driving": 3,
+          "riff-solo-driven": 3,
+          "warm-comforting": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -39537,14 +39628,15 @@
           "emo"
         ],
         "moodScores": {
-          "youth-rebellious": 5,
-          "fast-driving": 4,
           "anthemic-live": 5,
+          "youth-rebellious": 4,
+          "fast-driving": 4,
           "hopeful-uplifting": 4,
-          "romantic-emotional": 3
+          "romantic-emotional": 3,
+          "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -39874,12 +39966,13 @@
         "moodScores": {
           "youth-rebellious": 5,
           "fast-driving": 5,
-          "bright-upbeat": 4,
           "anthemic-live": 5,
-          "groovy-danceable": 3
+          "bright-upbeat": 4,
+          "aggressive-heavy": 3,
+          "groovy-danceable": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -40222,14 +40315,14 @@
           "new-wave"
         ],
         "moodScores": {
-          "youth-rebellious": 5,
+          "anthemic-live": 5,
+          "youth-rebellious": 4,
           "fast-driving": 4,
-          "groovy-danceable": 4,
           "bright-upbeat": 4,
-          "anthemic-live": 5
+          "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -40559,15 +40652,15 @@
           "blues-rock"
         ],
         "moodScores": {
-          "acoustic-organic": 4,
           "warm-comforting": 4,
           "groovy-danceable": 4,
-          "hopeful-uplifting": 4,
-          "romantic-emotional": 3,
-          "youth-rebellious": 3
+          "romantic-emotional": 4,
+          "acoustic-organic": 3,
+          "hopeful-uplifting": 3,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -40838,14 +40931,14 @@
           "synth-rock"
         ],
         "moodScores": {
-          "groovy-danceable": 5,
+          "groovy-danceable": 4,
           "bright-upbeat": 4,
           "electronic-synth": 4,
-          "youth-rebellious": 4,
+          "youth-rebellious": 3,
           "fast-driving": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -41209,13 +41302,14 @@
         ],
         "moodScores": {
           "youth-rebellious": 5,
-          "groovy-danceable": 4,
-          "cold-urban": 4,
-          "bright-upbeat": 3,
-          "fast-driving": 3
+          "bright-upbeat": 4,
+          "groovy-danceable": 3,
+          "fast-driving": 3,
+          "riff-solo-driven": 3,
+          "cold-urban": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -41742,8 +41836,8 @@
           "hopeful-uplifting": 4,
           "romantic-emotional": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -42020,14 +42114,14 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
-          "hopeful-uplifting": 5,
           "anthemic-live": 5,
+          "bright-upbeat": 4,
+          "hopeful-uplifting": 4,
           "electronic-synth": 4,
           "epic-cinematic": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -42314,12 +42408,12 @@
           "bright-upbeat": 5,
           "hopeful-uplifting": 4,
           "electronic-synth": 4,
-          "experimental-weird": 3,
           "anthemic-live": 4,
+          "experimental-weird": 3,
           "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -42634,12 +42728,13 @@
         "moodScores": {
           "groovy-danceable": 5,
           "anthemic-live": 5,
-          "youth-rebellious": 4,
           "fast-driving": 4,
-          "electronic-synth": 3
+          "youth-rebellious": 3,
+          "electronic-synth": 3,
+          "cosmic-psychedelic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -42979,12 +43074,11 @@
         "moodScores": {
           "groovy-danceable": 5,
           "experimental-weird": 5,
-          "bright-upbeat": 4,
-          "cold-urban": 3,
-          "youth-rebellious": 3
+          "bright-upbeat": 3,
+          "cold-urban": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -43299,14 +43393,15 @@
           "indie-rock"
         ],
         "moodScores": {
-          "melancholic-lonely": 5,
           "hopeful-uplifting": 5,
+          "melancholic-lonely": 4,
           "epic-cinematic": 4,
           "dreamy-ethereal": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "cosmic-psychedelic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -43651,14 +43746,14 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 5,
+          "bright-upbeat": 4,
           "warm-comforting": 4,
           "hopeful-uplifting": 4,
           "romantic-emotional": 4,
           "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -44039,11 +44134,12 @@
           "youth-rebellious": 5,
           "fast-driving": 4,
           "groovy-danceable": 4,
-          "hopeful-uplifting": 3,
-          "romantic-emotional": 3
+          "bright-upbeat": 3,
+          "riff-solo-driven": 3,
+          "romantic-emotional": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -44338,13 +44434,14 @@
           "electropop"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
-          "hopeful-uplifting": 5,
           "anthemic-live": 5,
+          "hopeful-uplifting": 4,
+          "romantic-emotional": 4,
+          "bright-upbeat": 3,
           "electronic-synth": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -44763,8 +44860,8 @@
           "youth-rebellious": 4,
           "fast-driving": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -45177,10 +45274,11 @@
           "aggressive-heavy": 5,
           "dark-gloomy": 4,
           "youth-rebellious": 4,
-          "experimental-weird": 3
+          "experimental-weird": 3,
+          "groovy-danceable": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -45635,14 +45733,15 @@
           "arena-rock"
         ],
         "moodScores": {
-          "fast-driving": 5,
-          "groovy-danceable": 4,
           "riff-solo-driven": 5,
           "anthemic-live": 5,
-          "youth-rebellious": 4
+          "groovy-danceable": 4,
+          "fast-driving": 3,
+          "youth-rebellious": 3,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -46082,8 +46181,8 @@
           "fast-driving": 4,
           "long-form-immersive": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -46678,14 +46777,14 @@
           "hard-rock"
         ],
         "moodScores": {
-          "fast-driving": 5,
           "youth-rebellious": 5,
+          "fast-driving": 4,
           "riff-solo-driven": 4,
           "anthemic-live": 4,
           "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -47453,11 +47552,12 @@
           "youth-rebellious": 5,
           "fast-driving": 4,
           "groovy-danceable": 4,
-          "cold-urban": 4,
-          "melancholic-lonely": 3
+          "cold-urban": 3,
+          "melancholic-lonely": 3,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -47789,11 +47889,12 @@
           "anthemic-live": 5,
           "epic-cinematic": 5,
           "hopeful-uplifting": 4,
-          "youth-rebellious": 4,
-          "romantic-emotional": 3
+          "youth-rebellious": 3,
+          "romantic-emotional": 3,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -48229,8 +48330,8 @@
           "anthemic-live": 4,
           "aggressive-heavy": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -48658,13 +48759,12 @@
         "moodScores": {
           "melancholic-lonely": 5,
           "romantic-emotional": 4,
-          "youth-rebellious": 4,
+          "youth-rebellious": 3,
           "aggressive-heavy": 3,
-          "hopeful-uplifting": 3,
-          "dreamy-ethereal": 2
+          "dreamy-ethereal": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
@@ -49042,14 +49142,15 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "fast-driving": 4,
-          "youth-rebellious": 4,
+          "anthemic-live": 4,
+          "fast-driving": 3,
           "melancholic-lonely": 3,
-          "anthemic-live": 5,
-          "groovy-danceable": 3
+          "groovy-danceable": 3,
+          "experimental-weird": 3,
+          "youth-rebellious": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -49405,13 +49506,13 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
+          "anthemic-live": 5,
           "fast-driving": 4,
-          "groovy-danceable": 4,
-          "youth-rebellious": 4,
-          "anthemic-live": 5
+          "groovy-danceable": 3,
+          "youth-rebellious": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -49717,15 +49818,15 @@
           "pop-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
-          "fast-driving": 5,
-          "groovy-danceable": 5,
           "youth-rebellious": 5,
-          "riff-solo-driven": 4,
-          "anthemic-live": 5
+          "anthemic-live": 5,
+          "bright-upbeat": 4,
+          "fast-driving": 4,
+          "groovy-danceable": 4,
+          "riff-solo-driven": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -49974,15 +50075,15 @@
           "pop-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 5,
-          "groovy-danceable": 5,
           "anthemic-live": 5,
-          "youth-rebellious": 4,
-          "romantic-emotional": 4,
-          "electronic-synth": 2
+          "bright-upbeat": 4,
+          "groovy-danceable": 4,
+          "youth-rebellious": 3,
+          "romantic-emotional": 3,
+          "electronic-synth": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -50311,13 +50412,15 @@
           "pop-rock"
         ],
         "moodScores": {
-          "massive-heavy": 4,
-          "romantic-emotional": 4,
           "anthemic-live": 5,
-          "riff-solo-driven": 4
+          "romantic-emotional": 4,
+          "riff-solo-driven": 4,
+          "massive-heavy": 3,
+          "dark-gloomy": 3,
+          "electronic-synth": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -50613,12 +50716,12 @@
         "moodScores": {
           "fast-driving": 5,
           "technical-complex": 5,
+          "riff-solo-driven": 5,
           "bright-upbeat": 4,
-          "anthemic-live": 5,
-          "riff-solo-driven": 5
+          "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -50988,8 +51091,8 @@
           "warm-comforting": 4,
           "anthemic-live": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -51291,13 +51394,14 @@
         ],
         "moodScores": {
           "romantic-emotional": 5,
-          "melancholic-lonely": 4,
           "anthemic-live": 4,
+          "melancholic-lonely": 3,
           "warm-comforting": 3,
-          "riff-solo-driven": 3
+          "acoustic-organic": 3,
+          "riff-solo-driven": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -51562,13 +51666,13 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "fast-driving": 5,
+          "anthemic-live": 5,
+          "fast-driving": 4,
           "groovy-danceable": 4,
-          "youth-rebellious": 4,
-          "anthemic-live": 5
+          "youth-rebellious": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -52281,14 +52385,14 @@
           "britpop"
         ],
         "moodScores": {
-          "melancholic-lonely": 5,
           "romantic-emotional": 5,
+          "melancholic-lonely": 4,
           "hopeful-uplifting": 4,
           "anthemic-live": 4,
           "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -52973,12 +53077,14 @@
           "pop-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 3,
-          "fast-driving": 4,
-          "romantic-emotional": 4,
-          "youth-rebellious": 3,
           "anthemic-live": 5,
-          "riff-solo-driven": 4
+          "romantic-emotional": 4,
+          "riff-solo-driven": 4,
+          "bright-upbeat": 3,
+          "melancholic-lonely": 3,
+          "fast-driving": 2,
+          "youth-rebellious": 2,
+          "aggressive-heavy": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -53373,8 +53479,8 @@
           "youth-rebellious": 4,
           "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "Studio operator",
@@ -54055,10 +54161,12 @@
           "hard-rock"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
           "riff-solo-driven": 5,
+          "aggressive-heavy": 4,
+          "massive-heavy": 4,
           "anthemic-live": 3,
-          "dark-gloomy": 3
+          "dark-gloomy": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed"
       },
@@ -55082,19 +55190,22 @@
           "name": "Mark Spicoluk",
           "role": "베이스, 백킹 보컬",
           "status": "former",
-          "activeYears": "1997–1999"
+          "activeYears": "1997–1999",
+          "minor": true
         },
         {
           "name": "Marc Costanzo",
           "role": "기타",
           "status": "former",
-          "activeYears": "1996–1997"
+          "activeYears": "1996–1997",
+          "minor": true
         },
         {
           "name": "Richard Roy",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1996–1997"
+          "activeYears": "1996–1997",
+          "minor": true
         }
       ],
       "tracks": [
@@ -55289,9 +55400,9 @@
           "fast-driving": 5,
           "aggressive-heavy": 5,
           "anthemic-live": 5,
-          "hopeful-uplifting": 4,
+          "youth-rebellious": 4,
           "bright-upbeat": 3,
-          "youth-rebellious": 4
+          "hopeful-uplifting": 2
         },
         "reviewStatus": "reviewed"
       },
@@ -55485,7 +55596,8 @@
           "name": "Tony Harnell",
           "role": "리드 보컬",
           "status": "former",
-          "activeYears": "2015"
+          "activeYears": "2015",
+          "minor": true
         },
         {
           "name": "ZP Theart",
@@ -55658,8 +55770,8 @@
         "moodScores": {
           "aggressive-heavy": 5,
           "romantic-emotional": 5,
-          "fast-driving": 4,
           "anthemic-live": 5,
+          "fast-driving": 4,
           "riff-solo-driven": 4
         },
         "reviewStatus": "reviewed"
@@ -55829,25 +55941,29 @@
           "name": "TJ Kunasch",
           "role": "리드 기타",
           "status": "former",
-          "activeYears": "2001–2002"
+          "activeYears": "2001–2002",
+          "minor": true
         },
         {
           "name": "Brandon Hamm",
           "role": "리드 기타",
           "status": "former",
-          "activeYears": "2002"
+          "activeYears": "2002",
+          "minor": true
         },
         {
           "name": "Ben Rose",
           "role": "드럼",
           "status": "former",
-          "activeYears": "2001"
+          "activeYears": "2001",
+          "minor": true
         },
         {
           "name": "Mike Pareskuwicz",
           "role": "드럼",
           "status": "former",
-          "activeYears": "2001–2003"
+          "activeYears": "2001–2003",
+          "minor": true
         }
       ],
       "tracks": [
@@ -56026,14 +56142,15 @@
         ],
         "moodScores": {
           "anthemic-live": 5,
-          "fast-driving": 5,
-          "hopeful-uplifting": 4,
+          "fast-driving": 4,
+          "bright-upbeat": 4,
+          "youth-rebellious": 4,
+          "hopeful-uplifting": 3,
           "romantic-emotional": 3,
-          "aggressive-heavy": 3,
-          "bright-upbeat": 3,
-          "youth-rebellious": 2
+          "aggressive-heavy": 2
         },
-        "reviewStatus": "draft"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
@@ -56399,8 +56516,8 @@
         "moodScores": {
           "epic-cinematic": 5,
           "fast-driving": 5,
-          "aggressive-heavy": 4,
           "anthemic-live": 5,
+          "aggressive-heavy": 4,
           "technical-complex": 4
         },
         "reviewStatus": "reviewed",
@@ -56723,12 +56840,12 @@
           "indie-pop"
         ],
         "moodScores": {
-          "hopeful-uplifting": 5,
           "fast-driving": 4,
-          "anthemic-live": 5,
+          "anthemic-live": 4,
           "bright-upbeat": 4,
-          "groovy-danceable": 2,
-          "electronic-synth": 3
+          "groovy-danceable": 4,
+          "electronic-synth": 4,
+          "youth-rebellious": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -57101,12 +57218,12 @@
         ],
         "moodScores": {
           "aggressive-heavy": 5,
-          "fast-driving": 4,
-          "anthemic-live": 5,
-          "technical-complex": 4,
-          "youth-rebellious": 3,
+          "youth-rebellious": 5,
           "riff-solo-driven": 5,
-          "groovy-danceable": 4
+          "anthemic-live": 4,
+          "groovy-danceable": 4,
+          "fast-driving": 3,
+          "technical-complex": 2
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -57470,11 +57587,11 @@
           "rap-rock"
         ],
         "moodScores": {
-          "aggressive-heavy": 5,
-          "romantic-emotional": 4,
           "melancholic-lonely": 5,
-          "fast-driving": 4,
           "anthemic-live": 5,
+          "aggressive-heavy": 4,
+          "romantic-emotional": 4,
+          "fast-driving": 4,
           "electronic-synth": 4
         },
         "reviewStatus": "reviewed",
@@ -57658,7 +57775,8 @@
           "name": "Jeremy Brady",
           "role": "리듬 기타",
           "status": "former",
-          "activeYears": "2006–2007"
+          "activeYears": "2006–2007",
+          "minor": true
         },
         {
           "name": "Joey Barnes",
@@ -57833,9 +57951,9 @@
         "moodScores": {
           "romantic-emotional": 5,
           "anthemic-live": 5,
-          "aggressive-heavy": 3,
           "hopeful-uplifting": 4,
-          "melancholic-lonely": 4
+          "melancholic-lonely": 4,
+          "aggressive-heavy": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -58213,12 +58331,14 @@
           "pop-rock"
         ],
         "moodScores": {
-          "fast-driving": 4,
-          "romantic-emotional": 4,
-          "hopeful-uplifting": 4,
           "anthemic-live": 5,
-          "bright-upbeat": 2,
-          "groovy-danceable": 3
+          "groovy-danceable": 5,
+          "romantic-emotional": 3,
+          "bright-upbeat": 3,
+          "riff-solo-driven": 3,
+          "melancholic-lonely": 3,
+          "fast-driving": 2,
+          "hopeful-uplifting": 2
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -58744,13 +58864,14 @@
         ],
         "moodScores": {
           "bright-upbeat": 4,
+          "experimental-weird": 4,
+          "anthemic-live": 4,
           "warm-comforting": 3,
           "cosmic-psychedelic": 3,
-          "experimental-weird": 4,
-          "anthemic-live": 4
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -59312,10 +59433,11 @@
           "groovy-danceable": 5,
           "riff-solo-driven": 4,
           "anthemic-live": 4,
+          "youth-rebellious": 4,
           "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -59951,14 +60073,14 @@
           "rock-opera"
         ],
         "moodScores": {
+          "anthemic-live": 5,
+          "youth-rebellious": 5,
           "aggressive-heavy": 4,
           "riff-solo-driven": 4,
-          "epic-cinematic": 3,
-          "anthemic-live": 5,
-          "youth-rebellious": 5
+          "epic-cinematic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -60462,12 +60584,14 @@
         ],
         "moodScores": {
           "massive-heavy": 5,
-          "acoustic-organic": 3,
+          "riff-solo-driven": 5,
           "epic-cinematic": 4,
-          "riff-solo-driven": 5
+          "acoustic-organic": 3,
+          "cosmic-psychedelic": 3,
+          "long-form-immersive": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -60867,14 +60991,15 @@
           "arena-rock"
         ],
         "moodScores": {
-          "fast-driving": 4,
-          "groovy-danceable": 4,
           "riff-solo-driven": 5,
           "anthemic-live": 5,
+          "fast-driving": 4,
+          "groovy-danceable": 4,
+          "aggressive-heavy": 3,
           "bright-upbeat": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -61435,15 +61560,16 @@
           "glam-metal"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
-          "romantic-emotional": 3,
           "riff-solo-driven": 5,
+          "aggressive-heavy": 4,
           "anthemic-live": 4,
-          "bright-upbeat": 2,
-          "fast-driving": 2
+          "youth-rebellious": 4,
+          "romantic-emotional": 3,
+          "fast-driving": 3,
+          "bright-upbeat": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -61837,14 +61963,15 @@
           "progressive-rock"
         ],
         "moodScores": {
-          "melancholic-lonely": 4,
-          "dreamy-ethereal": 5,
           "cosmic-psychedelic": 5,
-          "experimental-weird": 5,
-          "long-form-immersive": 5
+          "long-form-immersive": 5,
+          "melancholic-lonely": 4,
+          "experimental-weird": 4,
+          "epic-cinematic": 4,
+          "dreamy-ethereal": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -62337,13 +62464,13 @@
           "experimental-rock"
         ],
         "moodScores": {
-          "dark-gloomy": 4,
           "technical-complex": 5,
           "experimental-weird": 5,
+          "dark-gloomy": 4,
           "long-form-immersive": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -62813,13 +62940,13 @@
           "art-rock"
         ],
         "moodScores": {
-          "hopeful-uplifting": 4,
           "epic-cinematic": 5,
           "technical-complex": 5,
-          "long-form-immersive": 5
+          "long-form-immersive": 5,
+          "hopeful-uplifting": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -63409,14 +63536,14 @@
           "progressive-metal"
         ],
         "moodScores": {
-          "massive-heavy": 3,
           "melancholic-lonely": 4,
           "dreamy-ethereal": 4,
           "technical-complex": 4,
-          "long-form-immersive": 4
+          "long-form-immersive": 4,
+          "massive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -63849,13 +63976,13 @@
           "garage-punk"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
           "fast-driving": 5,
           "youth-rebellious": 5,
+          "bright-upbeat": 4,
           "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -64338,14 +64465,14 @@
           "reggae-rock"
         ],
         "moodScores": {
+          "youth-rebellious": 5,
           "fast-driving": 4,
           "groovy-danceable": 4,
-          "youth-rebellious": 5,
-          "experimental-weird": 3,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "experimental-weird": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -64714,12 +64841,12 @@
           "punk-rock"
         ],
         "moodScores": {
-          "fast-driving": 4,
           "aggressive-heavy": 5,
-          "youth-rebellious": 5
+          "youth-rebellious": 5,
+          "fast-driving": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -65167,10 +65294,10 @@
           "dreamy-ethereal": 4,
           "cold-urban": 4,
           "electronic-synth": 4,
-          "experimental-weird": 5
+          "experimental-weird": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -65601,13 +65728,14 @@
           "noise-pop"
         ],
         "moodScores": {
-          "youth-rebellious": 3,
           "noisy-wall": 4,
           "experimental-weird": 4,
-          "anthemic-live": 3
+          "youth-rebellious": 3,
+          "aggressive-heavy": 3,
+          "riff-solo-driven": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -66047,12 +66175,14 @@
           "no-wave"
         ],
         "moodScores": {
-          "cold-urban": 4,
           "noisy-wall": 5,
-          "experimental-weird": 5
+          "experimental-weird": 5,
+          "cold-urban": 3,
+          "youth-rebellious": 3,
+          "long-form-immersive": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -66642,14 +66772,14 @@
           "punk-rock"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
-          "melancholic-lonely": 5,
           "youth-rebellious": 5,
+          "aggressive-heavy": 4,
+          "melancholic-lonely": 4,
           "noisy-wall": 4,
-          "anthemic-live": 4
+          "anthemic-live": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -67045,14 +67175,15 @@
           "classic-rock"
         ],
         "moodScores": {
-          "hopeful-uplifting": 3,
-          "romantic-emotional": 4,
-          "riff-solo-driven": 4,
           "anthemic-live": 5,
+          "riff-solo-driven": 4,
+          "melancholic-lonely": 4,
+          "hopeful-uplifting": 3,
+          "romantic-emotional": 3,
           "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -67494,8 +67625,8 @@
           "dark-gloomy": 5,
           "riff-solo-driven": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -67950,11 +68081,11 @@
         "moodScores": {
           "massive-heavy": 5,
           "dark-gloomy": 5,
-          "long-form-immersive": 3,
-          "riff-solo-driven": 5
+          "riff-solo-driven": 5,
+          "long-form-immersive": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -68624,13 +68755,13 @@
           "speed-metal"
         ],
         "moodScores": {
-          "fast-driving": 4,
           "epic-cinematic": 5,
           "riff-solo-driven": 5,
-          "anthemic-live": 5
+          "anthemic-live": 5,
+          "fast-driving": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -69382,12 +69513,12 @@
         "moodScores": {
           "fast-driving": 5,
           "aggressive-heavy": 5,
-          "epic-cinematic": 4,
           "riff-solo-driven": 5,
-          "anthemic-live": 5
+          "anthemic-live": 4,
+          "epic-cinematic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -69875,13 +70006,13 @@
         ],
         "moodScores": {
           "massive-heavy": 5,
-          "dark-gloomy": 4,
           "technical-complex": 5,
-          "experimental-weird": 4,
-          "long-form-immersive": 5
+          "long-form-immersive": 5,
+          "dark-gloomy": 4,
+          "experimental-weird": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -70289,11 +70420,11 @@
         "moodScores": {
           "fast-driving": 5,
           "aggressive-heavy": 5,
-          "dark-gloomy": 4,
-          "riff-solo-driven": 5
+          "riff-solo-driven": 5,
+          "dark-gloomy": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -70767,13 +70898,14 @@
           "progressive-death-metal"
         ],
         "moodScores": {
-          "fast-driving": 4,
           "aggressive-heavy": 5,
+          "technical-complex": 5,
+          "fast-driving": 4,
           "dark-gloomy": 4,
-          "technical-complex": 5
+          "riff-solo-driven": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -71127,12 +71259,12 @@
         "moodScores": {
           "fast-driving": 5,
           "aggressive-heavy": 5,
+          "riff-solo-driven": 5,
           "epic-cinematic": 4,
-          "technical-complex": 4,
-          "riff-solo-driven": 5
+          "technical-complex": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -71719,13 +71851,14 @@
         ],
         "moodScores": {
           "melancholic-lonely": 5,
-          "dark-gloomy": 5,
+          "dark-gloomy": 4,
           "romantic-emotional": 4,
           "dreamy-ethereal": 4,
-          "cold-urban": 5
+          "cold-urban": 3,
+          "bright-upbeat": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -72238,10 +72371,12 @@
           "aggressive-heavy": 5,
           "dark-gloomy": 5,
           "electronic-synth": 5,
-          "experimental-weird": 4
+          "experimental-weird": 4,
+          "groovy-danceable": 3,
+          "melancholic-lonely": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -72657,14 +72792,15 @@
           "alternative-metal"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
           "massive-heavy": 5,
-          "electronic-synth": 5,
-          "epic-cinematic": 4,
-          "anthemic-live": 5
+          "aggressive-heavy": 4,
+          "electronic-synth": 4,
+          "anthemic-live": 4,
+          "epic-cinematic": 3,
+          "dark-gloomy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -73058,13 +73194,14 @@
           "pop-rock"
         ],
         "moodScores": {
-          "groovy-danceable": 5,
-          "cold-urban": 3,
+          "groovy-danceable": 4,
           "technical-complex": 4,
-          "experimental-weird": 2
+          "cold-urban": 3,
+          "experimental-weird": 3,
+          "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -73468,13 +73605,13 @@
           "hard-rock"
         ],
         "moodScores": {
-          "warm-comforting": 3,
-          "acoustic-organic": 4,
           "riff-solo-driven": 5,
-          "anthemic-live": 5
+          "anthemic-live": 5,
+          "acoustic-organic": 4,
+          "warm-comforting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -73945,14 +74082,15 @@
           "space-rock"
         ],
         "moodScores": {
-          "slow-calm": 4,
-          "dreamy-ethereal": 5,
-          "noisy-wall": 4,
+          "noisy-wall": 5,
           "epic-cinematic": 5,
-          "long-form-immersive": 5
+          "long-form-immersive": 5,
+          "dreamy-ethereal": 4,
+          "slow-calm": 3,
+          "experimental-weird": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -74455,13 +74593,13 @@
           "dream-pop"
         ],
         "moodScores": {
-          "romantic-emotional": 4,
           "dreamy-ethereal": 5,
           "noisy-wall": 5,
-          "experimental-weird": 4
+          "experimental-weird": 4,
+          "romantic-emotional": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -74625,13 +74763,15 @@
           "name": "Chuck Behler",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1987–1989"
+          "activeYears": "1987–1989",
+          "minor": true
         },
         {
           "name": "Jeff Young",
           "role": "기타",
           "status": "former",
-          "activeYears": "1987–1989"
+          "activeYears": "1987–1989",
+          "minor": true
         },
         {
           "name": "Chris Poland",
@@ -74867,13 +75007,13 @@
           "traditional-heavy-metal"
         ],
         "moodScores": {
-          "fast-driving": 5,
-          "aggressive-heavy": 5,
           "technical-complex": 5,
-          "riff-solo-driven": 5
+          "riff-solo-driven": 5,
+          "fast-driving": 4,
+          "aggressive-heavy": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -75356,13 +75496,14 @@
         ],
         "moodScores": {
           "melancholic-lonely": 4,
-          "warm-comforting": 3,
+          "warm-comforting": 4,
           "romantic-emotional": 4,
           "anthemic-live": 3,
-          "acoustic-organic": 2
+          "acoustic-organic": 3,
+          "hopeful-uplifting": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -75763,14 +75904,15 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 3,
-          "massive-heavy": 3,
+          "anthemic-live": 5,
+          "massive-heavy": 4,
           "hopeful-uplifting": 4,
           "electronic-synth": 4,
-          "anthemic-live": 5
+          "epic-cinematic": 3,
+          "bright-upbeat": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -76193,13 +76335,15 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
+          "anthemic-live": 5,
           "youth-rebellious": 4,
+          "hopeful-uplifting": 4,
+          "bright-upbeat": 3,
           "riff-solo-driven": 3,
-          "anthemic-live": 5
+          "acoustic-organic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -76539,15 +76683,16 @@
           "glam-rock"
         ],
         "moodScores": {
+          "epic-cinematic": 5,
+          "anthemic-live": 5,
           "bright-upbeat": 4,
           "romantic-emotional": 4,
-          "epic-cinematic": 5,
-          "technical-complex": 3,
-          "anthemic-live": 5,
-          "riff-solo-driven": 4
+          "riff-solo-driven": 4,
+          "experimental-weird": 3,
+          "technical-complex": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -76980,14 +77125,14 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 3,
+          "anthemic-live": 5,
           "romantic-emotional": 4,
           "hopeful-uplifting": 4,
-          "electronic-synth": 3,
-          "anthemic-live": 5
+          "bright-upbeat": 3,
+          "electronic-synth": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -77349,11 +77494,11 @@
           "melancholic-lonely": 5,
           "romantic-emotional": 4,
           "cold-urban": 4,
-          "electronic-synth": 4,
-          "riff-solo-driven": 2
+          "anthemic-live": 4,
+          "electronic-synth": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -77828,15 +77973,16 @@
           "post-britpop"
         ],
         "moodScores": {
-          "warm-comforting": 4,
-          "romantic-emotional": 5,
           "hopeful-uplifting": 5,
           "anthemic-live": 5,
+          "warm-comforting": 4,
+          "romantic-emotional": 4,
           "bright-upbeat": 3,
+          "dreamy-ethereal": 3,
           "acoustic-organic": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -78222,14 +78368,14 @@
           "traditional-heavy-metal"
         ],
         "moodScores": {
-          "fast-driving": 4,
-          "epic-cinematic": 4,
           "riff-solo-driven": 5,
           "anthemic-live": 5,
-          "aggressive-heavy": 3
+          "fast-driving": 4,
+          "aggressive-heavy": 4,
+          "epic-cinematic": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -78710,12 +78856,12 @@
         ],
         "moodScores": {
           "bright-upbeat": 5,
-          "fast-driving": 4,
           "groovy-danceable": 5,
+          "fast-driving": 4,
           "electronic-synth": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -79072,13 +79218,13 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "bright-upbeat": 4,
-          "fast-driving": 4,
           "youth-rebellious": 5,
-          "anthemic-live": 5
+          "anthemic-live": 5,
+          "bright-upbeat": 4,
+          "fast-driving": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -79492,13 +79638,15 @@
           "alternative-rock"
         ],
         "moodScores": {
-          "groovy-danceable": 4,
-          "massive-heavy": 4,
           "riff-solo-driven": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "youth-rebellious": 4,
+          "groovy-danceable": 3,
+          "massive-heavy": 3,
+          "aggressive-heavy": 3
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -79893,14 +80041,14 @@
           "arena-rock"
         ],
         "moodScores": {
+          "anthemic-live": 5,
           "bright-upbeat": 4,
           "romantic-emotional": 4,
           "hopeful-uplifting": 4,
-          "riff-solo-driven": 4,
-          "anthemic-live": 5
+          "riff-solo-driven": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "기존 편집 데이터와 MusicBrainz 장르·태그를 교차한 1차 초안. Studio 운영자 검토 필요."
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "albums": [
         {
@@ -80868,11 +81016,12 @@
           "traditional-heavy-metal"
         ],
         "moodScores": {
-          "aggressive-heavy": 3,
-          "fast-driving": 4,
-          "epic-cinematic": 2,
           "riff-solo-driven": 5,
           "anthemic-live": 5,
+          "fast-driving": 4,
+          "aggressive-heavy": 3,
+          "long-form-immersive": 3,
+          "epic-cinematic": 2,
           "youth-rebellious": 2
         },
         "reviewStatus": "reviewed",
@@ -81389,8 +81538,8 @@
           "melancholic-lonely": 4,
           "hopeful-uplifting": 4,
           "warm-comforting": 4,
-          "bright-upbeat": 2,
-          "acoustic-organic": 2
+          "acoustic-organic": 3,
+          "bright-upbeat": 2
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
@@ -81740,15 +81889,14 @@
         ],
         "moodScores": {
           "aggressive-heavy": 5,
-          "fast-driving": 4,
           "epic-cinematic": 5,
           "riff-solo-driven": 5,
+          "fast-driving": 4,
           "technical-complex": 4,
-          "experimental-weird": 2,
-          "anthemic-live": 3
+          "anthemic-live": 4
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
@@ -82100,9 +82248,9 @@
         ],
         "moodScores": {
           "romantic-emotional": 5,
+          "anthemic-live": 5,
           "hopeful-uplifting": 4,
           "melancholic-lonely": 4,
-          "anthemic-live": 5,
           "bright-upbeat": 2
         },
         "reviewStatus": "reviewed",
@@ -82486,15 +82634,15 @@
           "funk-rock"
         ],
         "moodScores": {
-          "romantic-emotional": 5,
-          "hopeful-uplifting": 4,
-          "anthemic-live": 5,
-          "bright-upbeat": 5,
-          "electronic-synth": 2,
-          "groovy-danceable": 4
+          "groovy-danceable": 5,
+          "romantic-emotional": 4,
+          "bright-upbeat": 4,
+          "anthemic-live": 3,
+          "electronic-synth": 3,
+          "hopeful-uplifting": 2
         },
-        "reviewStatus": "draft",
-        "reviewNote": "외부 조사 JSON에서 가져온 분류 초안 · 운영자 검수 필요"
+        "reviewStatus": "reviewed",
+        "reviewNote": "느낌 점수를 기준표(TAXONOMY_V2_WORKFLOW 8절)로 검수 (2026-12-30)."
       },
       "reviewStatus": "published",
       "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
@@ -82814,7 +82962,10 @@
         "moodScores": {
           "anthemic-live": 4,
           "romantic-emotional": 3,
-          "hopeful-uplifting": 3
+          "hopeful-uplifting": 3,
+          "bright-upbeat": 3,
+          "riff-solo-driven": 3,
+          "warm-comforting": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -83194,7 +83345,8 @@
           "warm-comforting": 4,
           "romantic-emotional": 4,
           "hopeful-uplifting": 3,
-          "acoustic-organic": 3
+          "acoustic-organic": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -83637,7 +83789,8 @@
         "moodScores": {
           "riff-solo-driven": 5,
           "cosmic-psychedelic": 4,
-          "experimental-weird": 3
+          "experimental-weird": 3,
+          "noisy-wall": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -83882,7 +84035,9 @@
         "moodScores": {
           "riff-solo-driven": 5,
           "technical-complex": 4,
-          "fast-driving": 3
+          "cosmic-psychedelic": 4,
+          "fast-driving": 3,
+          "experimental-weird": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -84158,9 +84313,10 @@
           "aor"
         ],
         "moodScores": {
-          "warm-comforting": 3,
           "riff-solo-driven": 4,
-          "slow-calm": 2
+          "warm-comforting": 3,
+          "slow-calm": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -84464,7 +84620,9 @@
         "moodScores": {
           "riff-solo-driven": 4,
           "groovy-danceable": 3,
-          "warm-comforting": 2
+          "youth-rebellious": 3,
+          "warm-comforting": 2,
+          "bright-upbeat": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -85698,8 +85856,10 @@
         ],
         "moodScores": {
           "cosmic-psychedelic": 5,
+          "groovy-danceable": 4,
           "dreamy-ethereal": 3,
-          "electronic-synth": 3
+          "electronic-synth": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -86391,9 +86551,9 @@
         ],
         "moodScores": {
           "aggressive-heavy": 4,
+          "youth-rebellious": 4,
           "dark-gloomy": 3,
-          "fast-driving": 3,
-          "youth-rebellious": 4
+          "fast-driving": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -87065,9 +87225,11 @@
           "indie-rock"
         ],
         "moodScores": {
+          "anthemic-live": 4,
           "bright-upbeat": 3,
           "cold-urban": 3,
-          "groovy-danceable": 3
+          "groovy-danceable": 3,
+          "youth-rebellious": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -87388,8 +87550,9 @@
         "moodScores": {
           "riff-solo-driven": 4,
           "massive-heavy": 4,
+          "anthemic-live": 4,
           "fast-driving": 3,
-          "anthemic-live": 4
+          "groovy-danceable": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -87708,7 +87871,9 @@
         "moodScores": {
           "electronic-synth": 5,
           "dark-gloomy": 3,
-          "cold-urban": 3
+          "cold-urban": 3,
+          "groovy-danceable": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -88165,7 +88330,8 @@
         "moodScores": {
           "dark-gloomy": 4,
           "cold-urban": 3,
-          "experimental-weird": 2
+          "experimental-weird": 3,
+          "youth-rebellious": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -88510,7 +88676,7 @@
         "moodScores": {
           "dark-gloomy": 5,
           "experimental-weird": 3,
-          "cold-urban": 2
+          "cold-urban": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -88788,7 +88954,9 @@
         "moodScores": {
           "dark-gloomy": 3,
           "epic-cinematic": 3,
-          "cold-urban": 3
+          "cold-urban": 3,
+          "melancholic-lonely": 3,
+          "dreamy-ethereal": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -89221,10 +89389,12 @@
           "space-rock"
         ],
         "moodScores": {
+          "riff-solo-driven": 4,
           "melancholic-lonely": 3,
           "noisy-wall": 3,
           "epic-cinematic": 3,
-          "riff-solo-driven": 4
+          "dreamy-ethereal": 3,
+          "anthemic-live": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -89661,7 +89831,9 @@
         "moodScores": {
           "melancholic-lonely": 3,
           "riff-solo-driven": 3,
-          "aggressive-heavy": 3
+          "aggressive-heavy": 3,
+          "anthemic-live": 3,
+          "dark-gloomy": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -89971,8 +90143,10 @@
         ],
         "moodScores": {
           "experimental-weird": 3,
-          "melancholic-lonely": 2,
-          "noisy-wall": 2
+          "melancholic-lonely": 3,
+          "noisy-wall": 3,
+          "youth-rebellious": 3,
+          "bright-upbeat": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -90251,8 +90425,10 @@
         ],
         "moodScores": {
           "dreamy-ethereal": 5,
-          "cosmic-psychedelic": 2,
-          "slow-calm": 2
+          "cosmic-psychedelic": 3,
+          "slow-calm": 3,
+          "romantic-emotional": 3,
+          "experimental-weird": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -91296,9 +91472,10 @@
           "gothic-metal"
         ],
         "moodScores": {
-          "epic-cinematic": 4,
-          "dark-gloomy": 2,
-          "anthemic-live": 3
+          "epic-cinematic": 5,
+          "anthemic-live": 4,
+          "dark-gloomy": 3,
+          "romantic-emotional": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -91621,10 +91798,11 @@
         ],
         "moodScores": {
           "technical-complex": 5,
-          "dark-gloomy": 3,
           "long-form-immersive": 4,
+          "dark-gloomy": 3,
           "aggressive-heavy": 3,
-          "massive-heavy": 3
+          "massive-heavy": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -91997,8 +92175,8 @@
           "black-metal"
         ],
         "moodScores": {
-          "epic-cinematic": 4,
           "dark-gloomy": 5,
+          "epic-cinematic": 4,
           "aggressive-heavy": 4
         },
         "reviewStatus": "reviewed",
@@ -92349,6 +92527,8 @@
         "moodScores": {
           "technical-complex": 4,
           "massive-heavy": 4,
+          "aggressive-heavy": 4,
+          "riff-solo-driven": 4,
           "epic-cinematic": 3
         },
         "reviewStatus": "reviewed",
@@ -92685,7 +92865,9 @@
         "moodScores": {
           "massive-heavy": 5,
           "aggressive-heavy": 4,
-          "technical-complex": 3
+          "technical-complex": 3,
+          "epic-cinematic": 3,
+          "riff-solo-driven": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -92976,8 +93158,10 @@
         ],
         "moodScores": {
           "aggressive-heavy": 4,
+          "anthemic-live": 4,
           "massive-heavy": 3,
-          "riff-solo-driven": 3
+          "riff-solo-driven": 3,
+          "groovy-danceable": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -93309,7 +93493,8 @@
           "warm-comforting": 3,
           "riff-solo-driven": 3,
           "anthemic-live": 3,
-          "acoustic-organic": 2
+          "acoustic-organic": 3,
+          "hopeful-uplifting": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -93679,7 +93864,7 @@
           "bright-upbeat": 3,
           "groovy-danceable": 3,
           "cold-urban": 3,
-          "electronic-synth": 2
+          "electronic-synth": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -94372,7 +94557,8 @@
           "groovy-danceable": 3,
           "fast-driving": 3,
           "cold-urban": 3,
-          "youth-rebellious": 3
+          "youth-rebellious": 3,
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -94667,7 +94853,7 @@
           "groovy-danceable": 3,
           "youth-rebellious": 3,
           "experimental-weird": 3,
-          "noisy-wall": 2
+          "noisy-wall": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -94957,9 +95143,10 @@
         ],
         "moodScores": {
           "bright-upbeat": 4,
-          "groovy-danceable": 3,
+          "groovy-danceable": 4,
+          "electronic-synth": 4,
           "hopeful-uplifting": 3,
-          "electronic-synth": 2
+          "dreamy-ethereal": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -95587,9 +95774,11 @@
         ],
         "moodScores": {
           "riff-solo-driven": 4,
+          "anthemic-live": 4,
           "aggressive-heavy": 3,
           "melancholic-lonely": 3,
-          "massive-heavy": 3
+          "massive-heavy": 3,
+          "romantic-emotional": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -95836,8 +96025,10 @@
         "moodScores": {
           "long-form-immersive": 4,
           "epic-cinematic": 4,
+          "hopeful-uplifting": 4,
           "melancholic-lonely": 3,
-          "dreamy-ethereal": 3
+          "dreamy-ethereal": 3,
+          "noisy-wall": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -96556,10 +96747,10 @@
           "speed-metal"
         ],
         "moodScores": {
+          "riff-solo-driven": 5,
           "aggressive-heavy": 4,
           "fast-driving": 4,
-          "technical-complex": 4,
-          "riff-solo-driven": 5
+          "technical-complex": 4
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -97401,8 +97592,8 @@
           "speed-metal"
         ],
         "moodScores": {
-          "dark-gloomy": 4,
           "riff-solo-driven": 5,
+          "dark-gloomy": 4,
           "epic-cinematic": 3,
           "technical-complex": 3
         },
@@ -97723,10 +97914,10 @@
           "alternative-metal"
         ],
         "moodScores": {
+          "riff-solo-driven": 4,
           "aggressive-heavy": 3,
           "fast-driving": 3,
-          "riff-solo-driven": 4,
-          "melancholic-lonely": 2
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -98130,6 +98321,7 @@
         "moodScores": {
           "epic-cinematic": 4,
           "anthemic-live": 4,
+          "riff-solo-driven": 4,
           "aggressive-heavy": 3,
           "massive-heavy": 3
         },
@@ -99864,11 +100056,12 @@
           "alternative-metal"
         ],
         "moodScores": {
+          "riff-solo-driven": 5,
           "aggressive-heavy": 4,
           "youth-rebellious": 4,
+          "fast-driving": 4,
           "anthemic-live": 3,
-          "melancholic-lonely": 3,
-          "riff-solo-driven": 5
+          "melancholic-lonely": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -100223,7 +100416,8 @@
           "riff-solo-driven": 5,
           "anthemic-live": 4,
           "aggressive-heavy": 3,
-          "fast-driving": 3
+          "fast-driving": 3,
+          "epic-cinematic": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -100495,7 +100689,8 @@
         "moodScores": {
           "riff-solo-driven": 5,
           "anthemic-live": 3,
-          "fast-driving": 3
+          "fast-driving": 3,
+          "groovy-danceable": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -100762,7 +100957,9 @@
           "noisy-wall": 3,
           "dreamy-ethereal": 3,
           "youth-rebellious": 3,
-          "melancholic-lonely": 3
+          "melancholic-lonely": 3,
+          "aggressive-heavy": 3,
+          "romantic-emotional": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -101051,7 +101248,8 @@
         "moodScores": {
           "bright-upbeat": 3,
           "groovy-danceable": 3,
-          "youth-rebellious": 3
+          "youth-rebellious": 3,
+          "anthemic-live": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -101849,7 +102047,9 @@
         "moodScores": {
           "cold-urban": 4,
           "dark-gloomy": 3,
-          "melancholic-lonely": 3
+          "melancholic-lonely": 3,
+          "youth-rebellious": 3,
+          "fast-driving": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -102131,9 +102331,9 @@
         "moodScores": {
           "epic-cinematic": 4,
           "romantic-emotional": 4,
+          "massive-heavy": 4,
           "dreamy-ethereal": 3,
-          "aggressive-heavy": 3,
-          "massive-heavy": 4
+          "aggressive-heavy": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -102662,11 +102862,11 @@
           "alternative-metal"
         ],
         "moodScores": {
+          "electronic-synth": 4,
           "aggressive-heavy": 3,
           "romantic-emotional": 3,
           "cold-urban": 3,
-          "dark-gloomy": 3,
-          "electronic-synth": 4
+          "dark-gloomy": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "외부 신원 교차 검증, 대표곡 공식 영상, 이미지 권리, 관계 검수 완료 (초안, 공개 전 최종 확인 대기)."
@@ -103119,13 +103319,15 @@
           "name": "Peter Olsson",
           "role": "베이스, 백보컬",
           "activeYears": "1979–1981",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Marcel Jacob",
           "role": "베이스, 백보컬",
           "activeYears": "1981",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Kee Marcello",
@@ -103273,7 +103475,8 @@
           "anthemic-live": 5,
           "riff-solo-driven": 4,
           "hopeful-uplifting": 4,
-          "romantic-emotional": 3
+          "romantic-emotional": 3,
+          "epic-cinematic": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -103502,31 +103705,36 @@
           "name": "Robert \"Bobby\" Contreras",
           "role": "드럼",
           "activeYears": "1981–1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Colleen Lloy",
           "role": "기타, 리드 보컬",
           "activeYears": "1981–1983",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Brook Bright",
           "role": "기타, 보컬",
           "activeYears": "1981–1983",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Joey Murrieta",
           "role": "기타",
           "activeYears": "1983",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Curtis Chapman",
           "role": "기타",
           "activeYears": "1983–1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Tommy Skeoch",
@@ -103544,37 +103752,43 @@
           "name": "Stefano Pasta",
           "role": "드럼, 퍼커션",
           "activeYears": "1990",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Scott Johnson",
           "role": "기타, 백보컬",
           "activeYears": "2006",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Tommy Armstrong-Leavitt",
           "role": "기타, 백보컬",
           "activeYears": "2013",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Phil Collen",
           "role": "기타, 백보컬",
           "activeYears": "2016",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Ray Luzier",
           "role": "드럼, 퍼커션",
           "activeYears": "2016",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Sammy Boller",
           "role": "기타, 백보컬",
           "activeYears": "2024",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -103715,8 +103929,8 @@
         ],
         "moodScores": {
           "riff-solo-driven": 5,
-          "acoustic-organic": 3,
           "anthemic-live": 4,
+          "acoustic-organic": 3,
           "romantic-emotional": 3
         },
         "reviewStatus": "reviewed",
@@ -107651,7 +107865,8 @@
           "name": "Ulf Kühne",
           "role": "보컬",
           "activeYears": "1982–1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Oliver \"Olly\" Kaiser",
@@ -107669,31 +107884,36 @@
           "name": "André Grieder",
           "role": "리드 보컬",
           "activeYears": "1989–1990",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Thomas Rosenmerkel",
           "role": "보컬",
           "activeYears": "1993–1999",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Michael \"Ano\" Piranio",
           "role": "리드 기타",
           "activeYears": "1993–1999",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Christian Engler",
           "role": "베이스",
           "activeYears": "1993–1999",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Sven Vormann",
           "role": "드럼",
           "activeYears": "1999–2001",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Marc Reign",
@@ -108163,13 +108383,15 @@
           "name": "Sammy Diosdado",
           "role": "베이스, 백보컬",
           "activeYears": "2008–2009",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Chris Kontos",
           "role": "드럼",
           "activeYears": "1991",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -108533,31 +108755,36 @@
           "name": "Mike Andrade",
           "role": "드럼",
           "activeYears": "1981–1983",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jack Schwartz",
           "role": "드럼",
           "activeYears": "1983–1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Bob Gourley",
           "role": "드럼",
           "activeYears": "1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Lee Rauch",
           "role": "드럼",
           "activeYears": "1984",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jim Drabos",
           "role": "리드 보컬",
           "activeYears": "1987",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Brett Eriksen",
@@ -108569,13 +108796,15 @@
           "name": "Cris McCarthy",
           "role": "리듬 기타",
           "activeYears": "1991–1992",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Danyael Williams",
           "role": "베이스",
           "activeYears": "2002–2005",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -109298,13 +109527,15 @@
           "name": "Dave DiPietro",
           "role": "리드 기타",
           "activeYears": "1992–1995",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Scott Metaxas",
           "role": "베이스, 백보컬",
           "activeYears": "1992–1995",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Erik Burke",
@@ -109316,37 +109547,43 @@
           "name": "Mike Bogush",
           "role": "리드 기타",
           "activeYears": "1984–1985",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Eric Paone",
           "role": "베이스",
           "activeYears": "1998",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Dave \"The Beast\" Spitz",
           "role": "베이스",
           "activeYears": "1994–1995",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Nick Barker",
           "role": "드럼",
           "activeYears": "2017–2018",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Andrew (Drew) Verstraete",
           "role": "드럼",
           "activeYears": "2019–2022",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Karl Cochran",
           "role": "리드 기타",
           "activeYears": "2003",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -109795,7 +110032,8 @@
           "noisy-wall": 5,
           "youth-rebellious": 5,
           "aggressive-heavy": 4,
-          "riff-solo-driven": 3
+          "riff-solo-driven": 3,
+          "fast-driving": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -110020,19 +110258,22 @@
           "name": "Donna Dresch",
           "role": "베이스",
           "activeYears": "1988, 1991",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Sean Hollister",
           "role": "드럼",
           "activeYears": "1991",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Dan Peters",
           "role": "드럼",
           "activeYears": "1991",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -110174,7 +110415,8 @@
           "melancholic-lonely": 4,
           "riff-solo-driven": 4,
           "cosmic-psychedelic": 3,
-          "dark-gloomy": 3
+          "dark-gloomy": 3,
+          "acoustic-organic": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -110352,7 +110594,8 @@
           "name": "Regan Hagar",
           "role": "드럼",
           "activeYears": "1987–1988",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Greg Gilmore",
@@ -110500,7 +110743,9 @@
           "riff-solo-driven": 4,
           "anthemic-live": 4,
           "romantic-emotional": 4,
-          "youth-rebellious": 3
+          "youth-rebellious": 3,
+          "bright-upbeat": 3,
+          "groovy-danceable": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -110758,7 +111003,8 @@
           "romantic-emotional": 5,
           "melancholic-lonely": 4,
           "riff-solo-driven": 4,
-          "anthemic-live": 4
+          "anthemic-live": 4,
+          "hopeful-uplifting": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -110905,25 +111151,29 @@
           "name": "Tom Flynn",
           "role": "베이스",
           "activeYears": "1990",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Dave Sahijdak",
           "role": "베이스",
           "activeYears": "1993",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Billy Anderson",
           "role": "베이스",
           "activeYears": "1993",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "David Scott Stone",
           "role": "기타",
           "activeYears": "2000–2001",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -112288,7 +112538,8 @@
           "name": "Tim Alexander",
           "role": "드럼",
           "activeYears": "1999",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Paz Lenchantin",
@@ -112324,7 +112575,8 @@
           "name": "Gunnar Olsen",
           "role": "드럼",
           "activeYears": "2024",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -112792,7 +113044,9 @@
           "aggressive-heavy": 5,
           "massive-heavy": 4,
           "technical-complex": 4,
-          "riff-solo-driven": 3
+          "riff-solo-driven": 3,
+          "dark-gloomy": 3,
+          "groovy-danceable": 3
         },
         "reviewStatus": "reviewed",
         "reviewNote": "대표작의 소리 특징을 기준으로 한 편집적 분류·분위기 점수. 운영자 최종 검토 대기."
@@ -112937,7 +113191,8 @@
           "name": "Emerson Swinford",
           "role": "리드 기타",
           "activeYears": "1994",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Tripp Eisen",
@@ -112955,43 +113210,50 @@
           "name": "Diego Ibarra",
           "role": "리드 기타",
           "activeYears": "2012–2013",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Sean Davidson",
           "role": "드럼",
           "activeYears": "2012–2013",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Brent Ashley",
           "role": "베이스, 백보컬",
           "activeYears": "2012",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Andy the Kid",
           "role": "베이스, 백보컬",
           "activeYears": "2012–2013",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Marty O'Brien",
           "role": "베이스",
           "activeYears": "2001",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Will Hunt",
           "role": "드럼",
           "activeYears": "2009–2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Bevan Davies",
           "role": "드럼",
           "activeYears": "2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -113630,7 +113892,8 @@
           "name": "Gabe Portillo",
           "role": "베이스, 백보컬",
           "activeYears": "1992–1993",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jason Truby",
@@ -113648,13 +113911,15 @@
           "name": "Alex Lopez",
           "role": "드럼",
           "activeYears": "2022–2024",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Tim Pacheco",
           "role": "백보컬, 퍼커션, 트럼펫, 키보드",
           "activeYears": "2006, 2021",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Luis Castillo",
@@ -113666,19 +113931,22 @@
           "name": "Sameer Bhattacharya",
           "role": "키보드, 백보컬",
           "activeYears": "2016–2018",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jon \"Jonny Beats\" Young",
           "role": "드럼",
           "activeYears": "2018–2022",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Ryan Flores",
           "role": "베이스",
           "activeYears": "2022",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -114393,13 +114661,15 @@
           "name": "Daniel Gomez",
           "role": "기타",
           "activeYears": "1998, guest 2021",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jorge Rosado",
           "role": "보컬",
           "activeYears": "1998–1999, guest 2021",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Marc Rizzo",
@@ -114411,13 +114681,15 @@
           "name": "Scott Roberts",
           "role": "기타",
           "activeYears": "1998",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Derek Sykes",
           "role": "기타",
           "activeYears": "1999",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jardel Martins Paisante",
@@ -114465,13 +114737,15 @@
           "name": "Xander Raymond Charles",
           "role": "리듬 기타",
           "activeYears": "2026",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Tommy Vext",
           "role": "보컬",
           "activeYears": "2024",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -114624,8 +114898,8 @@
           "alternative-metal"
         ],
         "moodScores": {
-          "aggressive-heavy": 4,
           "groovy-danceable": 5,
+          "aggressive-heavy": 4,
           "massive-heavy": 4,
           "romantic-emotional": 3
         },
@@ -115196,7 +115470,8 @@
           "name": "Tim Lucas",
           "role": "베이스",
           "activeYears": "2004–2006",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Matt Johnson",
@@ -115226,37 +115501,43 @@
           "name": "Casey Lagos",
           "role": "베이스",
           "activeYears": "2011",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Bobby Daniels",
           "role": "베이스",
           "activeYears": "2011",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Morgan Sinclair",
           "role": "리듬 기타",
           "activeYears": "2013–2014",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Sean Delander",
           "role": "리드 기타",
           "activeYears": "2016",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Troy Wright",
           "role": "드럼, 퍼커션",
           "activeYears": "2023",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Andrew McEnaney",
           "role": "드럼",
           "activeYears": "2024–2025",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -115626,13 +115907,15 @@
           "name": "Hank Shermann",
           "role": "기타, 백보컬",
           "activeYears": "2012",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jon Dette",
           "role": "드럼",
           "activeYears": "2022",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Anders Kjølholm",
@@ -115644,7 +115927,8 @@
           "name": "Teddy Vang",
           "role": "기타",
           "activeYears": "2001–2002",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Franz \"Hellboss\" Gottschalk",
@@ -116011,37 +116295,43 @@
           "name": "Maksym Fatullaiev",
           "role": "보컬",
           "activeYears": "2008–2009",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Vyacheslav Okhrimenko",
           "role": "드럼",
           "activeYears": "2008–2011",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Rostyslav Lobachov",
           "role": "리드 기타",
           "activeYears": "2008–2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Oleksandr Koziychuk",
           "role": "드럼",
           "activeYears": "2011–2013",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Oleksiy Svynar",
           "role": "베이스",
           "activeYears": "2008–2011",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Yevhen Mantulin",
           "role": "드럼",
           "activeYears": "2013–2014",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Dmitriy Oksen",
@@ -116053,7 +116343,8 @@
           "name": "Dmitriy Kim",
           "role": "드럼",
           "activeYears": "2014–2016",
-          "status": "former"
+          "status": "former",
+          "minor": true
         }
       ],
       "tracks": [
@@ -116352,37 +116643,43 @@
           "name": "Mike Flannery",
           "role": "베이스",
           "activeYears": "2009",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "John Hawkins",
           "role": "리드 보컬",
           "activeYears": "2009–2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Ray Meoni",
           "role": "리드 보컬",
           "activeYears": "2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Aaron Brown",
           "role": "리드 기타",
           "activeYears": "2009–2010",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Jeff Moskovciak",
           "role": "리듬 기타",
           "activeYears": "2009–2011",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Scott Cooper",
           "role": "드럼",
           "activeYears": "2009–2012",
-          "status": "former"
+          "status": "former",
+          "minor": true
         },
         {
           "name": "Gary Herrera",

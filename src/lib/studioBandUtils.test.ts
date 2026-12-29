@@ -24,4 +24,10 @@ describe('Studio 한 줄 입력 (P4)', () => {
     expect(members[1].deceased).toBeUndefined()
     expect(parseMembers(membersToText(members))).toEqual(members)
   })
+
+  it('멤버: 여섯째 칸의 숨김은 과거 멤버에만 적용하고 왕복해도 유지된다', () => {
+    const members = parseMembers('A | 드럼 | former | 1984 | | 숨김\nB | 베이스 | current | 1981–현재 | | 숨김\nC | 기타 | former')
+    expect(members.map((member) => member.minor)).toEqual([true, undefined, undefined])
+    expect(parseMembers(membersToText(members))).toEqual(members)
+  })
 })

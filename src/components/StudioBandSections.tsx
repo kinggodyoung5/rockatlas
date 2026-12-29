@@ -48,7 +48,7 @@ export function StudioMembersAndTracks({ draft, selectedId, tracksRevision, chan
     <section className="studio-form-section">
       <div className="studio-section-heading"><span>03</span><div><h3>멤버와 대표곡</h3><p>표 형식 대신 한 줄씩 입력하면 자동으로 구조화합니다.</p></div></div>
       <div className="studio-dual-fields">
-        <label>멤버 <small>이름 | 역할 | current/former/touring | 활동연도 | 사망 연도(선택)</small><textarea key={`${selectedId}-members`} defaultValue={membersToText(draft.members)} onBlur={(event) => change({ members: parseMembers(event.target.value) })} rows={8} /></label>
+        <label>멤버 <small>이름 | 역할 | current/former/touring | 활동연도 | 사망 연도(선택) | 숨김(선택, 과거 멤버를 더보기 안에 넣기)</small><textarea key={`${selectedId}-members`} defaultValue={membersToText(draft.members)} onBlur={(event) => change({ members: parseMembers(event.target.value) })} rows={8} /></label>
         <label>대표곡 <small>제목 | YouTube ID 또는 URL | 연도 | 앨범 | 한 줄 감상 안내</small><textarea key={`${selectedId}-tracks-${tracksRevision}`} defaultValue={tracksToText(draft.tracks)} onBlur={(event) => change({ tracks: parseTracks(event.target.value, draft.tracks, draft.name) })} rows={8} placeholder="Paranoid | dQw4w9WgXcQ | 1970 | Paranoid | 압축적인 리프와 속도감에 주목" /></label>
       </div>
       {draft.tracks.length > 0 && <YoutubeTrackFinder bandName={draft.name} tracks={draft.tracks} onSelect={onSelectYoutube} channelId={officialChannelId(draft)} />}

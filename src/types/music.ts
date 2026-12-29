@@ -64,6 +64,8 @@ export interface Member {
   status: 'current' | 'former' | 'touring'
   /** 사망 연도. 화면에는 "· 2016년 별세"로 표시한다(plan P4-4). */
   deceased?: number
+  /** 잠깐 거쳐갔거나 잘 알려지지 않은 과거 멤버. 화면에서는 "더보기" 안에 넣는다. */
+  minor?: boolean
 }
 
 /** 음반 (plan P4-1). 목록과 연도는 MusicBrainz release-group에서 가져오고, `essential`·`note`는 사람이 단다. */

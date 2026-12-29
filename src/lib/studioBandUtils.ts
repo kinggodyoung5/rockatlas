@@ -56,7 +56,7 @@ export function createDraftBand(): Band {
   }
 }
 
-export const membersToText = (members: Member[]) => members.map((member) => [member.name, member.role, member.status, member.activeYears ?? '', member.deceased ?? ''].join(' | ').replace(/( \| )+$/, '')).join('\n')
+export const membersToText = (members: Member[]) => members.map((member) => [member.name, member.role, member.status, member.activeYears ?? '', member.deceased ?? '', member.minor ? '숨김' : ''].join(' | ').replace(/( \| )+$/, '')).join('\n')
 
 /** 음반 한 줄: 제목 | 연도 | 종류(studio/ep/live/compilation) | 추천(*) | 한 줄 해설. 기존 출처는 제목+연도가 같으면 유지한다. */
 export const albumsToText = (albums: Album[] = []) => albums.map((album) => [album.title, album.year, album.type, album.essential ? '*' : '', album.note ?? ''].join(' | ').replace(/( \| )+$/, '')).join('\n')
@@ -106,12 +106,13 @@ const youtubeTrackUrl = (bandName: string, trackTitle: string, youtubeId: string
   : `https://www.youtube.com/results?search_query=${encodeURIComponent(`${bandName} ${trackTitle}`)}`
 
 export function parseMembers(value: string): Member[] {
-  return value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([name]) => Boolean(name)).map(([name, role, status, activeYears, deceased]) => ({
+  return value.split(/\r?\n/).map((line) => line.split('|').map((item) => item.trim())).filter(([name]) => Boolean(name)).map(([name, role, status, activeYears, deceased, minor]) => ({
     name,
     role: role || '역할 미정',
     status: status === 'former' || status === 'touring' ? status : 'current',
     activeYears: activeYears || undefined,
     ...(/^\d{4}$/.test(deceased ?? '') ? { deceased: Number(deceased) } : {}),
+    ...(status === 'former' && minor === '숨김' ? { minor: true } : {}),
   }))
 }
 
