@@ -442,19 +442,19 @@
           "name": "Randy Blythe",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "1995–현재"
         },
         {
           "name": "John Campbell",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Mark Morton",
           "role": "기타",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "1994, 1997–현재"
         },
         {
           "name": "Art Cruz",
@@ -466,7 +466,7 @@
           "name": "Chris Adler",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1999–2019"
+          "activeYears": "1994–2019"
         }
       ],
       "tracks": [
@@ -907,27 +907,16 @@
           "activeYears": "1991–현재"
         },
         {
-          "name": "Reece Scruggs",
-          "role": "기타",
-          "status": "current",
-          "activeYears": "2024–현재"
-        },
-        {
           "name": "Jared MacEachern",
           "role": "베이스, 백보컬",
-          "status": "current"
+          "status": "current",
+          "activeYears": "2013–현재"
         },
         {
-          "name": "Wacław Kiełtyka",
-          "role": "기타",
-          "status": "current"
-        },
-        {
-          "name": "Tony Costanza",
+          "name": "Matt Alston",
           "role": "드럼",
-          "status": "former",
-          "activeYears": "1991–1994",
-          "minor": true
+          "status": "current",
+          "activeYears": "2019–현재"
         },
         {
           "name": "Logan Mader",
@@ -964,6 +953,25 @@
           "role": "기타",
           "status": "former",
           "activeYears": "2002–2018"
+        },
+        {
+          "name": "Wacław Kiełtyka",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2019–2023"
+        },
+        {
+          "name": "Reece Scruggs",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2024–2026"
+        },
+        {
+          "name": "Tony Costanza",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1991–1994",
+          "minor": true
         }
       ],
       "tracks": [
@@ -1428,11 +1436,10 @@
           "activeYears": "2022–현재"
         },
         {
-          "name": "Carl Canedy",
-          "role": "드럼",
-          "status": "former",
-          "activeYears": "1980–1981",
-          "minor": true
+          "name": "Michael Angelo Batio",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2022–현재"
         },
         {
           "name": "Ross the Boss",
@@ -1469,6 +1476,13 @@
           "role": "기타",
           "status": "former",
           "activeYears": "1994–2018"
+        },
+        {
+          "name": "Carl Canedy",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1980–1981",
+          "minor": true
         },
         {
           "name": "E. V. Martel",
@@ -2300,12 +2314,6 @@
           "activeYears": "2001–현재"
         },
         {
-          "name": "Quinn Allman",
-          "role": "기타",
-          "status": "current",
-          "activeYears": "2001–현재"
-        },
-        {
           "name": "Jeph Howard",
           "role": "베이스",
           "status": "current",
@@ -2320,7 +2328,14 @@
         {
           "name": "Joey Bradford",
           "role": "기타",
-          "status": "current"
+          "status": "current",
+          "activeYears": "2018–현재"
+        },
+        {
+          "name": "Quinn Allman",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2000–2015"
         },
         {
           "name": "Branden Steineckert",
@@ -3622,6 +3637,30 @@
           "activeYears": "1976–현재"
         },
         {
+          "name": "Mark Tornillo",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2009–현재"
+        },
+        {
+          "name": "Christopher Williams",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2015–현재"
+        },
+        {
+          "name": "Martin Motnik",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2019–현재"
+        },
+        {
+          "name": "Philip Shouse",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "2019–현재"
+        },
+        {
           "name": "Udo Dirkschneider",
           "role": "리드 보컬",
           "status": "former",
@@ -3631,7 +3670,43 @@
           "name": "Peter Baltes",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1976–1987, 1992–1997"
+          "activeYears": "1976–1989, 1992–1997, 2005, 2009–2018"
+        },
+        {
+          "name": "Jörg Fischer",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1978–1982, 1984–1988"
+        },
+        {
+          "name": "Stefan Kaufmann",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1980–1994"
+        },
+        {
+          "name": "Herman Frank",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1982–1984"
+        },
+        {
+          "name": "David Reece",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1988–1989"
+        },
+        {
+          "name": "Stefan Schwarzmann",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1994–1995, 2005, 2009–2014"
+        },
+        {
+          "name": "Uwe Lulis",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "2015–2025"
         },
         {
           "name": "Dieter Rubach",
@@ -3662,29 +3737,11 @@
           "minor": true
         },
         {
-          "name": "Jörg Fischer",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "1978–1982, 1984–1988"
-        },
-        {
-          "name": "Stefan Kaufmann",
-          "role": "드럼",
-          "status": "former",
-          "activeYears": "1980–1994"
-        },
-        {
           "name": "Jan Koemmet",
           "role": "기타",
           "status": "former",
           "activeYears": "1982–1982",
           "minor": true
-        },
-        {
-          "name": "Herman Frank",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "1982–1984"
         },
         {
           "name": "Michael White",
@@ -3699,12 +3756,6 @@
           "status": "former",
           "activeYears": "1987–1988",
           "minor": true
-        },
-        {
-          "name": "David Reece",
-          "role": "보컬",
-          "status": "former",
-          "activeYears": "1988–1989"
         },
         {
           "name": "Ken Mary",
@@ -4256,12 +4307,6 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "–2003",
-          "minor": true
-        },
-        {
-          "name": "Michael Diamond",
-          "role": "베이스",
-          "status": "former",
           "minor": true
         }
       ],
@@ -5266,18 +5311,40 @@
           "activeYears": "1978–1990, 1994, 1997, 2002–2022"
         },
         {
-          "name": "Peter Solley",
-          "role": "키보드",
-          "status": "former",
-          "activeYears": "1978",
-          "minor": true
+          "name": "Tommy Aldridge",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1987–1990, 2003–2007, 2013–2022"
         },
         {
-          "name": "Dave Dowle",
-          "role": "드럼",
-          "status": "former",
-          "activeYears": "1978–1979",
-          "minor": true
+          "name": "Reb Beach",
+          "role": "기타, 백보컬",
+          "status": "current",
+          "activeYears": "2003–2022"
+        },
+        {
+          "name": "Joel Hoekstra",
+          "role": "기타, 백보컬",
+          "status": "current",
+          "activeYears": "2014–2022"
+        },
+        {
+          "name": "Michele Luppi",
+          "role": "키보드, 백보컬",
+          "status": "current",
+          "activeYears": "2015–2022"
+        },
+        {
+          "name": "Dino Jelusick",
+          "role": "키보드, 기타, 백보컬",
+          "status": "current",
+          "activeYears": "2021–2022"
+        },
+        {
+          "name": "Tanya O'Callaghan",
+          "role": "베이스, 백보컬",
+          "status": "current",
+          "activeYears": "2021–2022"
         },
         {
           "name": "Bernie Marsden",
@@ -5340,12 +5407,6 @@
           "activeYears": "1987–1988"
         },
         {
-          "name": "Tommy Aldridge",
-          "role": "드럼",
-          "status": "current",
-          "activeYears": "1987–1990, 2003–2007, 2013–2022"
-        },
-        {
           "name": "Rudy Sarzo",
           "role": "베이스",
           "status": "former",
@@ -5364,6 +5425,44 @@
           "activeYears": "1989–1991"
         },
         {
+          "name": "Doug Aldrich",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2003–2014"
+        },
+        {
+          "name": "Timothy Drury",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "2003–2010"
+        },
+        {
+          "name": "Uriah Duffy",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2005–2010"
+        },
+        {
+          "name": "Michael Devin",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2010–2021"
+        },
+        {
+          "name": "Peter Solley",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1978",
+          "minor": true
+        },
+        {
+          "name": "Dave Dowle",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1978–1979",
+          "minor": true
+        },
+        {
           "name": "Warren DeMartini",
           "role": "기타",
           "status": "former",
@@ -5378,34 +5477,18 @@
           "minor": true
         },
         {
-          "name": "Reb Beach",
-          "role": "기타, 백보컬",
-          "status": "current",
-          "activeYears": "2003–2022"
+          "name": "Chris Frazier",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2007–2010",
+          "minor": true
         },
         {
-          "name": "Joel Hoekstra",
-          "role": "기타, 백보컬",
-          "status": "current",
-          "activeYears": "2014–2022"
-        },
-        {
-          "name": "Michele Luppi",
-          "role": "키보드, 백보컬",
-          "status": "current",
-          "activeYears": "2015–2022"
-        },
-        {
-          "name": "Dino Jelusick",
-          "role": "키보드, 기타, 백보컬",
-          "status": "current",
-          "activeYears": "2021–2022"
-        },
-        {
-          "name": "Tanya O'Callaghan",
-          "role": "베이스, 백보컬",
-          "status": "current",
-          "activeYears": "2021–2022"
+          "name": "Brian Tichy",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2010–2013",
+          "minor": true
         }
       ],
       "tracks": [
@@ -6378,47 +6461,23 @@
           "activeYears": "1986–현재"
         },
         {
-          "name": "Mani",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "1996–2011"
-        },
-        {
           "name": "Darrin Mooney",
           "role": "드럼",
           "status": "current",
           "activeYears": "1997–현재"
         },
         {
-          "name": "Kevin Shields",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "1998–2006"
-        },
-        {
-          "name": "Simone Marie Butler",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "2012–2026"
-        },
-        {
           "name": "Jim Beattie",
           "role": "기타",
           "status": "former",
-          "activeYears": "1982–1989"
+          "activeYears": "1982–1987"
         },
         {
           "name": "Robert Young",
           "role": "기타, 베이스",
           "status": "former",
-          "activeYears": "1984–2006"
-        },
-        {
-          "name": "Gavin Skinner",
-          "role": "드럼",
-          "status": "former",
-          "activeYears": "1987–1988",
-          "minor": true
+          "activeYears": "1982–2006",
+          "deceased": 2014
         },
         {
           "name": "Martin Duffy",
@@ -6433,10 +6492,50 @@
           "activeYears": "1990–1996"
         },
         {
+          "name": "Mani",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1996–2011"
+        },
+        {
+          "name": "Kevin Shields",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1998–2006"
+        },
+        {
+          "name": "Simone Marie Butler",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2012–2026"
+        },
+        {
           "name": "Paul Harte",
           "role": "기타",
           "status": "former",
+          "minor": true,
+          "activeYears": "1986"
+        },
+        {
+          "name": "Gavin Skinner",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1987–1988",
           "minor": true
+        },
+        {
+          "name": "Henry Olsen",
+          "role": "베이스",
+          "status": "former",
+          "minor": true,
+          "activeYears": "1988–1995"
+        },
+        {
+          "name": "Paul Mulreany",
+          "role": "드럼",
+          "status": "former",
+          "minor": true,
+          "activeYears": "1996–1997"
         },
         {
           "name": "Jim Hunt",
@@ -6445,20 +6544,8 @@
           "minor": true
         },
         {
-          "name": "Duncan McKay",
+          "name": "Duncan Mackay",
           "role": "트럼펫",
-          "status": "former",
-          "minor": true
-        },
-        {
-          "name": "Paul Mulreany",
-          "role": "드럼",
-          "status": "former",
-          "minor": true
-        },
-        {
-          "name": "Henry Olsen",
-          "role": "베이스",
           "status": "former",
           "minor": true
         },
@@ -6914,22 +7001,22 @@
           "activeYears": "1983–1999, 2007–현재"
         },
         {
-          "name": "John Moore",
-          "role": "기타, 드럼",
-          "status": "current",
-          "activeYears": "1986–현재"
-        },
-        {
-          "name": "Philip King",
-          "role": "베이스",
-          "status": "current",
-          "activeYears": "2007–현재"
-        },
-        {
           "name": "Scott Von Ryper",
           "role": "기타",
           "status": "current",
           "activeYears": "2015–현재"
+        },
+        {
+          "name": "Justin Welch",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2021–현재"
+        },
+        {
+          "name": "Mark Crozer",
+          "role": "베이스, 기타",
+          "status": "current",
+          "activeYears": "2007–2008, 2012–현재"
         },
         {
           "name": "Bobby Gillespie",
@@ -6942,6 +7029,36 @@
           "role": "베이스",
           "status": "former",
           "activeYears": "1984–1991"
+        },
+        {
+          "name": "John Moore",
+          "role": "기타, 드럼",
+          "status": "former",
+          "activeYears": "1985–1987, 2012"
+        },
+        {
+          "name": "Ben Lurie",
+          "role": "기타, 베이스",
+          "status": "former",
+          "activeYears": "1989–1998"
+        },
+        {
+          "name": "Steve Monti",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1990–1995"
+        },
+        {
+          "name": "Philip King",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1998, 2007–2015"
+        },
+        {
+          "name": "Brian Young",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2012–2021"
         },
         {
           "name": "Martin Hewes",
@@ -6958,28 +7075,19 @@
           "minor": true
         },
         {
-          "name": "Ben Lurie",
-          "role": "기타, 베이스",
-          "status": "former",
-          "activeYears": "1989–1998"
-        },
-        {
-          "name": "Steve Monti",
+          "name": "Richard Thomas",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1992–1998"
+          "minor": true,
+          "activeYears": "1988–1990"
         },
         {
           "name": "Nick Sanderson",
           "role": "드럼",
           "status": "former",
-          "minor": true
-        },
-        {
-          "name": "Richard Thomas",
-          "role": "드럼",
-          "status": "former",
-          "minor": true
+          "minor": true,
+          "activeYears": "1993–1998",
+          "deceased": 2008
         }
       ],
       "tracks": [
@@ -7351,31 +7459,31 @@
           "name": "Matt Berninger",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Aaron Dessner",
           "role": "기타, 키보드",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Bryan Devendorf",
           "role": "드럼",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Scott Devendorf",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Bryce Dessner",
           "role": "기타",
           "status": "current",
-          "activeYears": "2001–"
+          "activeYears": "2001–현재"
         }
       ],
       "tracks": [
@@ -8251,24 +8359,25 @@
           "name": "Carl Barât",
           "role": "보컬, 기타",
           "status": "current",
-          "activeYears": "1997–"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Peter Doherty",
           "role": "보컬, 기타",
           "status": "current",
-          "activeYears": "1997–"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Gary Powell",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2001–"
+          "activeYears": "2001–현재"
         },
         {
           "name": "John Hassall",
           "role": "베이스",
-          "status": "current"
+          "status": "current",
+          "activeYears": "1999–2000, 2001–2004, 2010, 2014–현재"
         }
       ],
       "tracks": [
@@ -8967,25 +9076,25 @@
           "name": "Doug Robb",
           "role": "보컬",
           "status": "current",
-          "activeYears": "1994–"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Dan Estrin",
           "role": "기타",
           "status": "current",
-          "activeYears": "1994–"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Chris Hesse",
           "role": "드럼",
           "status": "current",
-          "activeYears": "1994–"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Jesse Charland",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2009–"
+          "activeYears": "2009–현재"
         },
         {
           "name": "Markku Lappalainen",
@@ -9299,10 +9408,10 @@
     {
       "id": "steppenwolf",
       "name": "Steppenwolf",
-      "formed": 1961,
+      "formed": 1967,
       "origin": "로스앤젤레스, 미국",
       "countryCode": "US",
-      "activeYears": "1961–",
+      "activeYears": "1967–1972, 1974–1976, 1980–2018",
       "eraTags": [
         {
           "era": "1960s",
@@ -9343,13 +9452,8 @@
         {
           "name": "John Kay",
           "role": "보컬, 기타, 하모니카",
-          "status": "current"
-        },
-        {
-          "name": "Michael Wilk",
-          "role": "키보드, 베이스",
-          "status": "current",
-          "activeYears": "1982–"
+          "status": "former",
+          "activeYears": "1967–1972, 1974–1976, 1980–2018"
         },
         {
           "name": "Michael Monarch",
@@ -9388,11 +9492,53 @@
           "activeYears": "1969–1972"
         },
         {
+          "name": "George Biondo",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1970–1972, 1974–1976"
+        },
+        {
+          "name": "Michael Wilk",
+          "role": "키보드, 베이스",
+          "status": "former",
+          "activeYears": "1982–2018"
+        },
+        {
+          "name": "Gary Link",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1982–1985, 2009–2018"
+        },
+        {
+          "name": "Ron Hurst",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1984–2018"
+        },
+        {
+          "name": "Danny Johnson",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1996–2018"
+        },
+        {
+          "name": "Mars Bonfire",
+          "role": "기타",
+          "status": "former"
+        },
+        {
           "name": "Kent Henry",
           "role": "기타",
           "status": "former",
           "activeYears": "1971–1972",
           "minor": true
+        },
+        {
+          "name": "Bobby Cochran",
+          "role": "기타",
+          "status": "former",
+          "minor": true,
+          "activeYears": "1974–1976"
         },
         {
           "name": "Tony Flynn",
@@ -9423,6 +9569,13 @@
           "minor": true
         },
         {
+          "name": "Rocket Ritchotte",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1985–1989, 1990–1993",
+          "minor": true
+        },
+        {
           "name": "Tim Berry",
           "role": "드럼",
           "status": "former",
@@ -9430,23 +9583,7 @@
           "minor": true
         },
         {
-          "name": "George Biondo",
-          "role": "베이스",
-          "status": "former"
-        },
-        {
-          "name": "Mars Bonfire",
-          "role": "기타",
-          "status": "former"
-        },
-        {
           "name": "Danny Wilde",
-          "role": "기타",
-          "status": "former",
-          "minor": true
-        },
-        {
-          "name": "Bobby Cochran",
           "role": "기타",
           "status": "former",
           "minor": true
@@ -9828,7 +9965,7 @@
       "formed": 1999,
       "origin": "케미, 핀란드",
       "countryCode": "FI",
-      "activeYears": "1999–",
+      "activeYears": "1999–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -9871,43 +10008,43 @@
           "name": "Tony Kakko",
           "role": "보컬, 건반",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Tommy Portimo",
           "role": "드럼",
           "status": "current",
-          "activeYears": "1999–"
+          "activeYears": "1995–현재"
         },
         {
           "name": "Henrik Klingenberg",
           "role": "키보드",
           "status": "current",
-          "activeYears": "2002–"
+          "activeYears": "2002–현재"
         },
         {
           "name": "Elias Viljanen",
           "role": "기타",
           "status": "current",
-          "activeYears": "2007–"
+          "activeYears": "2007–현재"
         },
         {
           "name": "Pasi Kauppinen",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2013–"
+          "activeYears": "2013–현재"
+        },
+        {
+          "name": "Jani Liimatainen",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1995–2007"
         },
         {
           "name": "Janne Kivilahti",
           "role": "베이스",
           "status": "former",
           "activeYears": "1999–2000"
-        },
-        {
-          "name": "Jani Liimatainen",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "1999–2007"
         },
         {
           "name": "Mikko Härkin",
@@ -10347,7 +10484,7 @@
       "formed": 1985,
       "origin": "보스턴, 미국",
       "countryCode": "US",
-      "activeYears": "1985–",
+      "activeYears": "1985–현재",
       "eraTags": [
         {
           "era": "1980s",
@@ -10388,25 +10525,25 @@
           "name": "Gary Cherone",
           "role": "보컬",
           "status": "current",
-          "activeYears": "1986–"
+          "activeYears": "1986–현재"
         },
         {
           "name": "Nuno Bettencourt",
           "role": "기타",
           "status": "current",
-          "activeYears": "1986–"
+          "activeYears": "1986–현재"
         },
         {
           "name": "Pat Badger",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1986–"
+          "activeYears": "1986–현재"
         },
         {
           "name": "Kevin Figueiredo",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2007–"
+          "activeYears": "2007–현재"
         },
         {
           "name": "Paul Geary",
@@ -10736,7 +10873,7 @@
       "formed": 1995,
       "origin": "리틀록, 미국",
       "countryCode": "US",
-      "activeYears": "1995–",
+      "activeYears": "1995–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -10778,31 +10915,31 @@
           "name": "Amy Lee",
           "role": "보컬, 피아노",
           "status": "current",
-          "activeYears": "1995–"
+          "activeYears": "1995–현재"
         },
         {
           "name": "Tim McCord",
           "role": "베이스, 기타",
           "status": "current",
-          "activeYears": "2006–"
+          "activeYears": "2006–현재"
         },
         {
           "name": "Will Hunt",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2007–"
+          "activeYears": "2007–현재"
         },
         {
           "name": "Troy McLawhorn",
           "role": "기타",
           "status": "current",
-          "activeYears": "2007–"
+          "activeYears": "2007–현재"
         },
         {
           "name": "Emma Anzai",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2022–"
+          "activeYears": "2022–현재"
         },
         {
           "name": "Ben Moody",
@@ -11166,7 +11303,7 @@
       "formed": 1994,
       "origin": "잭슨빌, 미국",
       "countryCode": "US",
-      "activeYears": "1994–",
+      "activeYears": "1994–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -11208,31 +11345,32 @@
           "name": "Fred Durst",
           "role": "보컬",
           "status": "current",
-          "activeYears": "1994–2006, 2009–"
+          "activeYears": "1994–2006, 2009–현재"
         },
         {
           "name": "Wes Borland",
           "role": "기타",
           "status": "current",
-          "activeYears": "1995–1996, 1996–2001, 2004–2006, 2009–"
-        },
-        {
-          "name": "Sam Rivers",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "1994–2006, 2009–2015"
+          "activeYears": "1995–1996, 1996–2001, 2004–2006, 2009–현재"
         },
         {
           "name": "John Otto",
           "role": "드럼",
           "status": "current",
-          "activeYears": "1994–2004, 2005–2006, 2009–"
+          "activeYears": "1994–2004, 2005–2006, 2009–현재"
         },
         {
           "name": "DJ Lethal",
           "role": "턴테이블, 샘플링",
+          "status": "current",
+          "activeYears": "1996–2006, 2009–2012, 2018–현재"
+        },
+        {
+          "name": "Sam Rivers",
+          "role": "베이스",
           "status": "former",
-          "activeYears": "1996–2006, 2009–2012"
+          "activeYears": "1994–2006, 2009–2015, 2018–2025",
+          "deceased": 2025
         }
       ],
       "tracks": [
@@ -11600,7 +11738,7 @@
       "formed": 2004,
       "origin": "볼티모어, 미국",
       "countryCode": "US",
-      "activeYears": "2004–",
+      "activeYears": "2004–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -11642,13 +11780,19 @@
           "name": "Victoria Legrand",
           "role": "보컬, 키보드",
           "status": "current",
-          "activeYears": "2004–"
+          "activeYears": "2004–현재"
         },
         {
           "name": "Alex Scally",
           "role": "기타, 키보드",
           "status": "current",
-          "activeYears": "2004–"
+          "activeYears": "2004–현재"
+        },
+        {
+          "name": "James Barone",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2022–현재"
         }
       ],
       "tracks": [
@@ -11983,7 +12127,7 @@
       "formed": 1964,
       "origin": "피닉스, 미국",
       "countryCode": "US",
-      "activeYears": "1964–",
+      "activeYears": "1964–현재",
       "eraTags": [
         {
           "era": "1960s",
@@ -12024,11 +12168,17 @@
           "name": "Alice Cooper",
           "role": "보컬",
           "status": "current",
-          "activeYears": "1964–"
+          "activeYears": "1964–현재"
         },
         {
           "name": "Glen Buxton",
           "role": "기타",
+          "status": "former",
+          "activeYears": "1964–1974"
+        },
+        {
+          "name": "Dennis Dunaway",
+          "role": "베이스",
           "status": "former",
           "activeYears": "1964–1974"
         },
@@ -12039,10 +12189,10 @@
           "activeYears": "1966–1974"
         },
         {
-          "name": "Dennis Dunaway",
-          "role": "베이스",
+          "name": "Neal Smith",
+          "role": "드럼",
           "status": "former",
-          "activeYears": "1964–1974"
+          "activeYears": "1968–1975"
         }
       ],
       "tracks": [
@@ -12417,7 +12567,7 @@
       "formed": 1984,
       "origin": "벨루오리존치, 브라질",
       "countryCode": "BR",
-      "activeYears": "1984–현재",
+      "activeYears": "1984–2026",
       "eraTags": [
         {
           "era": "1980s",
@@ -12467,28 +12617,40 @@
           "activeYears": "1984–2006"
         },
         {
-          "name": "Andreas Kisser",
-          "role": "리드 기타, 백보컬",
-          "status": "current",
-          "activeYears": "1987–현재"
-        },
-        {
           "name": "Paulo Jr.",
           "role": "베이스",
-          "status": "current",
-          "activeYears": "1984–현재"
+          "status": "former",
+          "activeYears": "1984–2026"
+        },
+        {
+          "name": "Andreas Kisser",
+          "role": "리드 기타, 백보컬",
+          "status": "former",
+          "activeYears": "1987–2026"
         },
         {
           "name": "Derrick Green",
           "role": "리드 보컬, 퍼커션",
-          "status": "current",
-          "activeYears": "1997–현재"
+          "status": "former",
+          "activeYears": "1997–2026"
+        },
+        {
+          "name": "Jean Dolabella",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2006–2011"
         },
         {
           "name": "Eloy Casagrande",
           "role": "드럼, 퍼커션",
           "status": "former",
           "activeYears": "2011–2024"
+        },
+        {
+          "name": "Greyson Nekrutman",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2024–2026"
         }
       ],
       "tracks": [
@@ -16023,16 +16185,34 @@
           "activeYears": "2012–현재"
         },
         {
-          "name": "Netta Skog",
-          "role": "아코디언",
+          "name": "Tuomas \"Tude\" Lehtonen",
+          "role": "드럼",
           "status": "former",
-          "activeYears": "2007–2011"
+          "activeYears": "1997–2012"
         },
         {
           "name": "Tude Lehtonen",
           "role": "드럼, 퍼커션",
           "status": "former",
           "activeYears": "1999–2012"
+        },
+        {
+          "name": "Georg Laakso",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2000–2006"
+        },
+        {
+          "name": "Hannes \"Hanu\" Horma",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2005–2011"
+        },
+        {
+          "name": "Netta Skog",
+          "role": "아코디언",
+          "status": "former",
+          "activeYears": "2007–2011"
         }
       ],
       "tracks": [
@@ -16826,25 +17006,26 @@
           "name": "Hope Sandoval",
           "role": "리드 보컬, 타악기, 하모니카",
           "status": "former",
-          "activeYears": "1989–1997, 2012–2014"
+          "activeYears": "1988–1997, 2011–2020"
         },
         {
           "name": "David Roback",
           "role": "기타, 키보드",
           "status": "former",
-          "activeYears": "1989–1997, 2012–2014"
+          "activeYears": "1988–1997, 2011–2020"
         },
         {
           "name": "Keith Mitchell",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1989–1997, 2012–2014"
+          "activeYears": "1988–1997, 2011–2017"
         },
         {
           "name": "Suki Ewers",
           "role": "키보드",
           "status": "former",
-          "activeYears": "1992–1997"
+          "activeYears": "1988–1997, 2011–2020",
+          "deceased": 2026
         }
       ],
       "tracks": [
@@ -17168,10 +17349,28 @@
           "activeYears": "2000–현재"
         },
         {
+          "name": "Brandon Curtis",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2010–현재"
+        },
+        {
+          "name": "Brad Truax",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2011–현재"
+        },
+        {
           "name": "Carlos Dengler",
           "role": "베이스, 키보드",
           "status": "former",
           "activeYears": "1997–2010"
+        },
+        {
+          "name": "Greg Drudy",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1997–2000"
         }
       ],
       "tracks": [
@@ -18424,16 +18623,49 @@
           "activeYears": "1976–1982"
         },
         {
+          "name": "Brian Robertson",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1982–1983"
+        },
+        {
           "name": "Phil Campbell",
           "role": "기타, 백보컬",
           "status": "former",
           "activeYears": "1984–2015"
         },
         {
+          "name": "Michael \"Würzel\" Burston",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1984–1995",
+          "deceased": 2011
+        },
+        {
+          "name": "Pete Gill",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1984–1987"
+        },
+        {
           "name": "Mikkey Dee",
           "role": "드럼",
           "status": "former",
           "activeYears": "1992–2015"
+        },
+        {
+          "name": "Larry Wallis",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1975–1976",
+          "minor": true
+        },
+        {
+          "name": "Lucas Fox",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1975",
+          "minor": true
         }
       ],
       "tracks": [
@@ -19623,6 +19855,12 @@
           "role": "드럼",
           "status": "current",
           "activeYears": "2023–현재"
+        },
+        {
+          "name": "Jonah Nimoy",
+          "role": "리듬 기타, 키보드",
+          "status": "current",
+          "activeYears": "2019–현재"
         },
         {
           "name": "Greg K.",
@@ -22695,16 +22933,16 @@
           "activeYears": "1999–현재"
         },
         {
-          "name": "Alissa White-Gluz",
-          "role": "리드 보컬",
-          "status": "current",
-          "activeYears": "2014–현재"
-        },
-        {
           "name": "Joey Concepcion",
           "role": "기타",
           "status": "current",
           "activeYears": "2023–현재"
+        },
+        {
+          "name": "Lauren Hart",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2026–현재"
         },
         {
           "name": "Johan Liiva",
@@ -22735,6 +22973,12 @@
           "role": "기타",
           "status": "former",
           "activeYears": "2005–2007"
+        },
+        {
+          "name": "Alissa White-Gluz",
+          "role": "리드 보컬",
+          "status": "former",
+          "activeYears": "2014–2025"
         },
         {
           "name": "Jeff Loomis",
@@ -23241,12 +23485,6 @@
           "activeYears": "2013–현재"
         },
         {
-          "name": "Floor Jansen",
-          "role": "리드 보컬",
-          "status": "current",
-          "activeYears": "2013–현재"
-        },
-        {
           "name": "Kai Hahto",
           "role": "드럼",
           "status": "current",
@@ -23287,6 +23525,12 @@
           "role": "리드 보컬",
           "status": "former",
           "activeYears": "2007–2012"
+        },
+        {
+          "name": "Floor Jansen",
+          "role": "리드 보컬",
+          "status": "former",
+          "activeYears": "2013–2026"
         }
       ],
       "tracks": [
@@ -24271,6 +24515,12 @@
           "role": "드럼, 퍼커션",
           "status": "current",
           "activeYears": "2012–현재"
+        },
+        {
+          "name": "David Bryant",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "1997–2003, 2010–현재"
         },
         {
           "name": "Bruce Cawdron",
@@ -25452,26 +25702,26 @@
         {
           "name": "Geddy Lee",
           "role": "리드 보컬, 베이스, 신디사이저",
-          "status": "former",
-          "activeYears": "1968–2018"
+          "status": "current",
+          "activeYears": "1968–2015, 2025–현재"
         },
         {
           "name": "Alex Lifeson",
           "role": "기타, 백보컬",
-          "status": "former",
-          "activeYears": "1968–2018"
-        },
-        {
-          "name": "Neil Peart",
-          "role": "드럼, 퍼커션",
-          "status": "former",
-          "activeYears": "1974–2018"
+          "status": "current",
+          "activeYears": "1968–2015, 2025–현재"
         },
         {
           "name": "John Rutsey",
           "role": "드럼",
           "status": "former",
           "activeYears": "1968–1974"
+        },
+        {
+          "name": "Neil Peart",
+          "role": "드럼, 퍼커션",
+          "status": "former",
+          "activeYears": "1974–2018"
         }
       ],
       "tracks": [
@@ -26188,12 +26438,6 @@
           "role": "드럼, 퍼커션",
           "status": "current",
           "activeYears": "2013–현재"
-        },
-        {
-          "name": "Nick Olivieri",
-          "role": "베이스, 보컬",
-          "status": "former",
-          "activeYears": "1998–2004"
         },
         {
           "name": "Alfredo Hernández",
@@ -27236,16 +27480,22 @@
           "activeYears": "2007–현재"
         },
         {
-          "name": "Deen Castronovo",
-          "role": "드럼, 퍼커션, 보컬",
-          "status": "current",
-          "activeYears": "1998–2015, 2021–현재"
-        },
-        {
           "name": "Todd Jensen",
           "role": "베이스",
           "status": "current",
           "activeYears": "2021–현재"
+        },
+        {
+          "name": "Jason Derlatka",
+          "role": "키보드, 보컬",
+          "status": "current",
+          "activeYears": "2019–현재"
+        },
+        {
+          "name": "Brian Tichy",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2026–현재"
         },
         {
           "name": "Gregg Rolie",
@@ -27289,6 +27539,13 @@
           "role": "베이스",
           "status": "former",
           "activeYears": "1985–1987, 2020–2021"
+        },
+        {
+          "name": "Deen Castronovo",
+          "role": "드럼, 퍼커션, 보컬",
+          "status": "former",
+          "activeYears": "1998–2015, 2021–2026",
+          "deceased": 2026
         },
         {
           "name": "Steve Augeri",
@@ -27827,6 +28084,18 @@
           "role": "베이스, 보컬",
           "status": "current",
           "activeYears": "1977–1980, 1994–현재"
+        },
+        {
+          "name": "Vince Gill",
+          "role": "기타, 보컬",
+          "status": "current",
+          "activeYears": "2017–현재"
+        },
+        {
+          "name": "Deacon Frey",
+          "role": "보컬, 기타",
+          "status": "current",
+          "activeYears": "2017–2022, 2023–현재"
         },
         {
           "name": "Glenn Frey",
@@ -29814,7 +30083,7 @@
           "name": "Gail Ann Dorsey",
           "role": "베이스·백보컬",
           "status": "former",
-          "activeYears": "1995–2016"
+          "activeYears": "1995–2004"
         }
       ],
       "tracks": [
@@ -30607,6 +30876,13 @@
           "activeYears": "1964–1971, 1990, 1992–1993"
         },
         {
+          "name": "Angus MacLise",
+          "role": "퍼커션",
+          "status": "former",
+          "activeYears": "1964–1965",
+          "deceased": 1979
+        },
+        {
           "name": "Maureen Tucker",
           "role": "드럼·퍼커션",
           "status": "former",
@@ -30617,6 +30893,21 @@
           "role": "리드 보컬·베이스·키보드",
           "status": "former",
           "activeYears": "1968–1973"
+        },
+        {
+          "name": "Walter Powers",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1970–1972",
+          "deceased": 2026,
+          "minor": true
+        },
+        {
+          "name": "Willie Alexander",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1971–1972",
+          "minor": true
         }
       ],
       "tracks": [
@@ -31495,13 +31786,13 @@
           "name": "Alex Van Halen",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1972–2020"
+          "activeYears": "1972–1999, 2003–2015"
         },
         {
           "name": "David Lee Roth",
           "role": "리드 보컬",
           "status": "former",
-          "activeYears": "1974–1985, 1996, 2006–2020"
+          "activeYears": "1974–1985, 1996, 2006–2015"
         },
         {
           "name": "Michael Anthony",
@@ -31525,7 +31816,7 @@
           "name": "Wolfgang Van Halen",
           "role": "베이스·백보컬",
           "status": "former",
-          "activeYears": "2006–2020"
+          "activeYears": "2006–2015"
         },
         {
           "name": "Mark Stone",
@@ -32033,13 +32324,13 @@
           "name": "Paul Gilbert",
           "role": "리드 기타·백보컬",
           "status": "former",
-          "activeYears": "1985–1989, 1999–2002"
+          "activeYears": "1984–1988, 1997–2009"
         },
         {
           "name": "Jeff Martin",
           "role": "리드 보컬",
           "status": "former",
-          "activeYears": "1985–1989, 1999–2002"
+          "activeYears": "1984–1989, 1997–2009"
         },
         {
           "name": "John Alderete",
@@ -32051,7 +32342,7 @@
           "name": "Scott Travis",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1986–1989, 1999–2002"
+          "activeYears": "1986–1989, 1997–2009"
         },
         {
           "name": "Bruce Bouillet",
@@ -32365,22 +32656,23 @@
           "activeYears": "1983–1996, 2011–2017"
         },
         {
-          "name": "Reni",
-          "role": "드럼·백보컬",
+          "name": "Pete Garner",
+          "role": "베이스",
           "status": "former",
-          "activeYears": "1984–1995, 2011–2017"
+          "activeYears": "1983–1987",
+          "deceased": 2023
+        },
+        {
+          "name": "Andy Couzens",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "1983–1986"
         },
         {
           "name": "Alan \"Reni\" Wren",
           "role": "드럼",
           "status": "former",
           "activeYears": "1984–1995, 2011–2017"
-        },
-        {
-          "name": "Mani",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "1987–1996, 2011–2017"
         },
         {
           "name": "Gary \"Mani\" Mounfield",
@@ -32713,12 +33005,6 @@
           "activeYears": "2010–현재"
         },
         {
-          "name": "Dom R. Crey",
-          "role": "기타",
-          "status": "current",
-          "activeYears": "2014–현재"
-        },
-        {
           "name": "Skadi Rosehurst",
           "role": "베이스",
           "status": "current",
@@ -32737,10 +33023,28 @@
           "activeYears": "2001–2010"
         },
         {
+          "name": "Andreas Völkl",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2001–2014"
+        },
+        {
+          "name": "Sandra Van Eldik",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2001–2014"
+        },
+        {
           "name": "Robert Dahn",
           "role": "리드 보컬",
           "status": "former",
           "activeYears": "2010–2022"
+        },
+        {
+          "name": "Dom R. Crey",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2014–2025"
         }
       ],
       "tracks": [
@@ -33107,10 +33411,16 @@
           "activeYears": "2002–현재"
         },
         {
-          "name": "Tommy DeCarlo",
-          "role": "리드 보컬·키보드",
+          "name": "Curly Smith",
+          "role": "드럼, 하모니카",
           "status": "current",
-          "activeYears": "2007–현재"
+          "activeYears": "1994–1997, 2012–현재"
+        },
+        {
+          "name": "Beth Cohen",
+          "role": "키보드, 보컬, 기타",
+          "status": "current",
+          "activeYears": "2015–현재"
         },
         {
           "name": "Brad Delp",
@@ -33134,7 +33444,7 @@
           "name": "Fran Sheehan",
           "role": "베이스·백보컬",
           "status": "former",
-          "activeYears": "1975–1980"
+          "activeYears": "1975–1983"
         },
         {
           "name": "Jim Masdea",
@@ -33143,10 +33453,36 @@
           "activeYears": "1975, 1983–1988"
         },
         {
+          "name": "David Sikes",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1987–1999"
+        },
+        {
+          "name": "Doug Huffman",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1987–1994",
+          "deceased": 2026
+        },
+        {
           "name": "Fran Cosmo",
           "role": "보컬, 기타",
           "status": "former",
           "activeYears": "1993–2006"
+        },
+        {
+          "name": "Tommy DeCarlo",
+          "role": "리드 보컬·키보드",
+          "status": "former",
+          "activeYears": "2008–2026",
+          "deceased": 2026
+        },
+        {
+          "name": "Michael Sweet",
+          "role": "보컬, 기타",
+          "status": "former",
+          "activeYears": "2008–2011"
         }
       ],
       "tracks": [
@@ -34416,6 +34752,24 @@
           "role": "기타",
           "status": "current",
           "activeYears": "2017–현재"
+        },
+        {
+          "name": "Jessica Greenfield",
+          "role": "키보드, 백보컬",
+          "status": "current",
+          "activeYears": "2017–현재"
+        },
+        {
+          "name": "Jeremy Stacey",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2010–2016"
+        },
+        {
+          "name": "Tim Smith",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2010–2016"
         }
       ],
       "tracks": [
@@ -36870,6 +37224,12 @@
           "role": "베이스·백보컬",
           "status": "current",
           "activeYears": "2018–현재"
+        },
+        {
+          "name": "Brennan Benko",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2021–현재"
         }
       ],
       "tracks": [
@@ -37780,10 +38140,22 @@
           "activeYears": "2016–현재"
         },
         {
+          "name": "Meg Mills",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
           "name": "Brady Ebert",
           "role": "기타",
           "status": "former",
           "activeYears": "2010–2022"
+        },
+        {
+          "name": "Sean \"Coo\" Cullen",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "2010–2016"
         }
       ],
       "tracks": [
@@ -39474,13 +39846,13 @@
           "name": "Matthew Followill",
           "role": "기타",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "2002–현재"
         },
         {
           "name": "Jared Followill",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "2002–현재"
         },
         {
           "name": "Nathan Followill",
@@ -41978,6 +42350,12 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1994–1997"
+        },
+        {
+          "name": "Andy Khachaturian",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1994–1997"
         }
       ],
       "tracks": [
@@ -42356,19 +42734,13 @@
           "name": "Jonne Järvelä",
           "role": "리드 보컬·기타",
           "status": "current",
-          "activeYears": "2003–현재"
+          "activeYears": "1993–현재"
         },
         {
           "name": "Kalle Savijärvi",
           "role": "기타·백보컬",
           "status": "current",
           "activeYears": "2003–현재"
-        },
-        {
-          "name": "Jarkko Aaltonen",
-          "role": "베이스·백보컬",
-          "status": "current",
-          "activeYears": "2005–현재"
         },
         {
           "name": "Sami Perttula",
@@ -42405,6 +42777,12 @@
           "role": "아코디언",
           "status": "former",
           "activeYears": "2004–2013"
+        },
+        {
+          "name": "Jarkko Aaltonen",
+          "role": "베이스·백보컬",
+          "status": "former",
+          "activeYears": "2005–2026"
         },
         {
           "name": "Tuomas Rounakari",
@@ -45687,7 +46065,7 @@
           "activeYears": "2016–현재"
         },
         {
-          "name": "Mikael Dempsey",
+          "name": "Mikey Pascuzzi",
           "role": "드럼",
           "status": "current",
           "activeYears": "2016–현재"
@@ -48395,10 +48773,11 @@
           "activeYears": "1992–1993"
         },
         {
-          "name": "Mickey Welsh",
+          "name": "Mikey Welsh",
           "role": "베이스·백보컬",
           "status": "former",
-          "activeYears": "1998–2001"
+          "activeYears": "1998–2001",
+          "deceased": 2011
         }
       ],
       "tracks": [
@@ -50109,20 +50488,20 @@
         {
           "name": "Brittany Howard",
           "role": "리드 보컬·기타",
-          "status": "former",
-          "activeYears": "2009–2018"
+          "status": "current",
+          "activeYears": "2009–2018, 2024–현재"
         },
         {
           "name": "Heath Fogg",
           "role": "기타·백보컬",
-          "status": "former",
-          "activeYears": "2009–2018"
+          "status": "current",
+          "activeYears": "2009–2018, 2024–현재"
         },
         {
           "name": "Zac Cockrell",
           "role": "베이스",
-          "status": "former",
-          "activeYears": "2009–2018"
+          "status": "current",
+          "activeYears": "2009–2018, 2024–현재"
         },
         {
           "name": "Steve Johnson",
@@ -50484,10 +50863,10 @@
           "activeYears": "2003–2012, 2021–현재"
         },
         {
-          "name": "John Castle",
+          "name": "Mike Hindert",
           "role": "베이스·백보컬",
           "status": "current",
-          "activeYears": "2003–2012, 2021–현재"
+          "activeYears": "2003–2011, 2021–현재"
         },
         {
           "name": "Anthony Burulcich",
@@ -50496,10 +50875,10 @@
           "activeYears": "2003–2012, 2021–현재"
         },
         {
-          "name": "Seth Dooher",
-          "role": "키보드·신디사이저",
+          "name": "John Conway",
+          "role": "키보드",
           "status": "current",
-          "activeYears": "2021–현재"
+          "activeYears": "2003–2011, 2021–현재"
         }
       ],
       "tracks": [
@@ -51608,10 +51987,52 @@
           "activeYears": "2007–현재"
         },
         {
+          "name": "Cyrus Bayandor",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2018–현재"
+        },
+        {
+          "name": "Aku Orraca-Tetteh",
+          "role": "키보드, 퍼커션",
+          "status": "current",
+          "activeYears": "2018–현재"
+        },
+        {
+          "name": "Cian Hanley",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
+          "name": "Harry Fausing Smith",
+          "role": "기타, 바이올린",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
           "name": "Robert Ackroyd",
           "role": "기타",
-          "status": "current",
-          "activeYears": "2007–현재"
+          "status": "former",
+          "activeYears": "2007–2024"
+        },
+        {
+          "name": "Christopher Lloyd Hayden",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2007–2018"
+        },
+        {
+          "name": "Mark Saunders",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2009–2018"
+        },
+        {
+          "name": "Rusty Bradshaw",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "2011–2018"
         }
       ],
       "tracks": [
@@ -53780,18 +54201,6 @@
           "activeYears": "1993–현재"
         },
         {
-          "name": "Taylor Locke",
-          "role": "기타·백보컬",
-          "status": "current",
-          "activeYears": "2021–현재"
-        },
-        {
-          "name": "Hector Ablanedo",
-          "role": "베이스",
-          "status": "current",
-          "activeYears": "2021–현재"
-        },
-        {
           "name": "Jerry Becker",
           "role": "키보드·기타",
           "status": "current",
@@ -53802,6 +54211,18 @@
           "role": "드럼",
           "status": "current",
           "activeYears": "2019–현재"
+        },
+        {
+          "name": "Hector Maldonado",
+          "role": "베이스, 백보컬",
+          "status": "current",
+          "activeYears": "2009–현재"
+        },
+        {
+          "name": "Butch Walker",
+          "role": "기타, 백보컬",
+          "status": "current",
+          "activeYears": "2025–현재"
         },
         {
           "name": "Rob Hotchkiss",
@@ -53832,6 +54253,18 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "2014–2019"
+        },
+        {
+          "name": "Luis Maldonado",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2016–2021"
+        },
+        {
+          "name": "Taylor Locke",
+          "role": "기타·백보컬",
+          "status": "former",
+          "activeYears": "2021–2025"
         },
         {
           "name": "Johnny Colt",
@@ -55062,12 +55495,6 @@
           "activeYears": "1999–현재"
         },
         {
-          "name": "Sid Wilson",
-          "role": "DJ",
-          "status": "current",
-          "activeYears": "1998–현재"
-        },
-        {
           "name": "Alessandro Venturella",
           "role": "베이스",
           "status": "current",
@@ -55114,6 +55541,12 @@
           "role": "샘플링·키보드",
           "status": "former",
           "activeYears": "1996–2023"
+        },
+        {
+          "name": "Sid Wilson",
+          "role": "DJ",
+          "status": "former",
+          "activeYears": "1998–2026"
         },
         {
           "name": "Chris Fehn",
@@ -55636,8 +56069,8 @@
         {
           "name": "Reginald \"Fieldy\" Arvizu",
           "role": "베이스",
-          "status": "current",
-          "activeYears": "1993–현재"
+          "status": "former",
+          "activeYears": "1993–2021"
         },
         {
           "name": "David Silveria",
@@ -56275,32 +56708,38 @@
         {
           "name": "Steven Tyler",
           "role": "리드 보컬",
-          "status": "former",
-          "activeYears": "1970–2024"
+          "status": "current",
+          "activeYears": "1970–현재"
         },
         {
           "name": "Joe Perry",
           "role": "기타·백보컬",
-          "status": "former",
-          "activeYears": "1970–1979, 1984–2024"
+          "status": "current",
+          "activeYears": "1970–1979, 1984–현재"
         },
         {
           "name": "Tom Hamilton",
           "role": "베이스",
-          "status": "former",
-          "activeYears": "1970–2024"
+          "status": "current",
+          "activeYears": "1970–현재"
         },
         {
           "name": "Joey Kramer",
           "role": "드럼",
-          "status": "former",
-          "activeYears": "1970–2024"
+          "status": "current",
+          "activeYears": "1970–현재"
         },
         {
           "name": "Brad Whitford",
           "role": "기타",
+          "status": "current",
+          "activeYears": "1971–1981, 1984–현재"
+        },
+        {
+          "name": "Jimmy Crespo",
+          "role": "기타",
           "status": "former",
-          "activeYears": "1971–1981, 1984–2024"
+          "activeYears": "1979–1984"
         }
       ],
       "tracks": [
@@ -59623,10 +60062,10 @@
       },
       "members": [
         {
-          "name": "Fabio Lione",
-          "role": "리드 보컬",
-          "status": "former",
-          "activeYears": "1995–2006"
+          "name": "Alex Staropoli",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "1993–2006"
         },
         {
           "name": "Luca Turilli",
@@ -59635,22 +60074,34 @@
           "activeYears": "1993–2006"
         },
         {
-          "name": "Alex Staropoli",
-          "role": "키보드",
-          "status": "current",
-          "activeYears": "1993–2006"
+          "name": "Daniele Carbonera",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1993–1999"
         },
         {
-          "name": "Patrice Guers",
+          "name": "Fabio Lione",
+          "role": "리드 보컬",
+          "status": "former",
+          "activeYears": "1995–2006"
+        },
+        {
+          "name": "Alessandro Lotta",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2002–2006"
+          "activeYears": "1998–2002"
         },
         {
           "name": "Alex Holzwarth",
           "role": "드럼",
           "status": "former",
           "activeYears": "2000–2006"
+        },
+        {
+          "name": "Patrice Guers",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2002–2006"
         }
       ],
       "tracks": [
@@ -61038,13 +61489,13 @@
           "name": "Ricky Wilson",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "2000–현재"
+          "activeYears": "1996–현재"
         },
         {
           "name": "Andrew 'Whitey' White",
           "role": "기타·백보컬",
           "status": "current",
-          "activeYears": "2000–현재"
+          "activeYears": "1996–현재"
         },
         {
           "name": "Simon Rix",
@@ -61068,7 +61519,7 @@
           "name": "Nick Hodgson",
           "role": "드럼·보컬",
           "status": "former",
-          "activeYears": "2000–2012"
+          "activeYears": "1996–2012, 2025"
         }
       ],
       "tracks": [
@@ -62622,6 +63073,18 @@
           "activeYears": "2020–현재"
         },
         {
+          "name": "Alissa White-Gluz",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2026–현재"
+        },
+        {
+          "name": "Billy Wilkins",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2023–현재"
+        },
+        {
           "name": "ZP Theart",
           "role": "리드 보컬",
           "status": "former",
@@ -63397,19 +63860,25 @@
           "name": "Daniel Damico",
           "role": "기타·백보컬",
           "status": "current",
-          "activeYears": "2020–현재"
+          "activeYears": "2004–2005, 2016, 2023–현재"
         },
         {
-          "name": "Daniel Thompson",
-          "role": "드럼",
+          "name": "Dom Liberati",
+          "role": "베이스",
           "status": "current",
-          "activeYears": "2020–현재"
+          "activeYears": "2023–현재"
         },
         {
           "name": "Aaron Kamin",
           "role": "기타",
           "status": "former",
           "activeYears": "1996–2005"
+        },
+        {
+          "name": "Sean Woolstenhulme",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "1996–2002"
         },
         {
           "name": "Billy Mohler",
@@ -63422,6 +63891,12 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "2001–2002"
+        },
+        {
+          "name": "Daniel Thomson",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2016–2022"
         }
       ],
       "tracks": [
@@ -66413,12 +66888,6 @@
           "activeYears": "2006–현재"
         },
         {
-          "name": "James Adam Shelley",
-          "role": "리드 기타, 밴조, 백킹 보컬",
-          "status": "current",
-          "activeYears": "2006–현재"
-        },
-        {
           "name": "Dave Rublin",
           "role": "베이스, 키보드, 백킹 보컬",
           "status": "current",
@@ -66429,6 +66898,12 @@
           "role": "드럼, 퍼커션, 백킹 보컬",
           "status": "current",
           "activeYears": "2006–현재"
+        },
+        {
+          "name": "James Adam Shelley",
+          "role": "리드 기타, 밴조, 백킹 보컬",
+          "status": "former",
+          "activeYears": "2006–2021"
         }
       ],
       "tracks": [
@@ -67862,6 +68337,18 @@
           "activeYears": "1999–현재"
         },
         {
+          "name": "Rami Jaffee",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2005–현재"
+        },
+        {
+          "name": "Ilan Rubin",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
           "name": "William Goldsmith",
           "role": "드럼",
           "status": "former",
@@ -68465,13 +68952,6 @@
           "minor": true
         },
         {
-          "name": "Marc Costanzo",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "1996–1997",
-          "minor": true
-        },
-        {
           "name": "Richard Roy",
           "role": "베이스",
           "status": "former",
@@ -68889,6 +69369,12 @@
           "role": "드럼, 퍼커션",
           "status": "current",
           "activeYears": "2010–현재"
+        },
+        {
+          "name": "Justin Sargent",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2026–현재"
         },
         {
           "name": "Sebastian Bach",
@@ -71635,12 +72121,6 @@
           "activeYears": "2006–현재"
         },
         {
-          "name": "Josh Steely",
-          "role": "리드 기타, 백킹 보컬",
-          "status": "current",
-          "activeYears": "2006–현재"
-        },
-        {
           "name": "Brian Craddock",
           "role": "리듬 기타, 백킹 보컬",
           "status": "current",
@@ -71659,11 +72139,16 @@
           "activeYears": "2022–현재"
         },
         {
-          "name": "Jeremy Brady",
-          "role": "리듬 기타",
+          "name": "Anthony Ghazel",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
+          "name": "Josh Steely",
+          "role": "리드 기타, 백킹 보컬",
           "status": "former",
-          "activeYears": "2006–2007",
-          "minor": true
+          "activeYears": "2006–2024"
         },
         {
           "name": "Joey Barnes",
@@ -71688,6 +72173,13 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "2014–2023"
+        },
+        {
+          "name": "Jeremy Brady",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "2006–2007",
+          "minor": true
         }
       ],
       "tracks": [
@@ -76028,16 +76520,47 @@
           "activeYears": "1980–현재"
         },
         {
+          "name": "Phil Rudd",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1974–1983, 1994–현재"
+        },
+        {
+          "name": "Cliff Williams",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1977–2016, 2018–현재"
+        },
+        {
+          "name": "Stevie Young",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "2014–현재"
+        },
+        {
           "name": "Malcolm Young",
           "role": "리듬 기타",
           "status": "former",
           "activeYears": "1973–2014"
         },
         {
-          "name": "Phil Rudd",
+          "name": "Bon Scott",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1974–1980",
+          "deceased": 1980
+        },
+        {
+          "name": "Simon Wright",
           "role": "드럼",
-          "status": "current",
-          "activeYears": "1974–1983, 1994–현재"
+          "status": "former",
+          "activeYears": "1983–1989"
+        },
+        {
+          "name": "Chris Slade",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1989–1994, 2015–2016"
         }
       ],
       "tracks": [
@@ -76667,10 +77190,116 @@
           "activeYears": "1985–1997, 2016–현재"
         },
         {
+          "name": "Dizzy Reed",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "1990–현재"
+        },
+        {
+          "name": "Richard Fortus",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2002–현재"
+        },
+        {
+          "name": "Melissa Reese",
+          "role": "키보드, 백보컬",
+          "status": "current",
+          "activeYears": "2016–현재"
+        },
+        {
+          "name": "Isaac Carpenter",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
           "name": "Izzy Stradlin",
           "role": "기타",
           "status": "former",
           "activeYears": "1985–1991"
+        },
+        {
+          "name": "Steven Adler",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1985–1990"
+        },
+        {
+          "name": "Matt Sorum",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1990–1997"
+        },
+        {
+          "name": "Gilby Clarke",
+          "role": "리듬 기타",
+          "status": "former",
+          "activeYears": "1991–1994"
+        },
+        {
+          "name": "Robin Finck",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1997–1999, 2000–2008"
+        },
+        {
+          "name": "Tommy Stinson",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1998–2014"
+        },
+        {
+          "name": "Buckethead",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2000–2004"
+        },
+        {
+          "name": "Ron \"Bumblefoot\" Thal",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2006–2014"
+        },
+        {
+          "name": "Frank Ferrer",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2006–2025"
+        },
+        {
+          "name": "DJ Ashba",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2009–2015"
+        },
+        {
+          "name": "Paul \"Huge\" Tobias",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1994–2002",
+          "minor": true
+        },
+        {
+          "name": "Josh Freese",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1997–2000",
+          "minor": true
+        },
+        {
+          "name": "Chris Pitman",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1998–2016",
+          "minor": true
+        },
+        {
+          "name": "Brain",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2000–2006",
+          "minor": true
         }
       ],
       "tracks": [
@@ -78051,6 +78680,12 @@
           "status": "former",
           "activeYears": "2013–2016, 2017–2019",
           "deceased": 2020
+        },
+        {
+          "name": "Jeremy Stacey",
+          "role": "드럼, 키보드",
+          "status": "former",
+          "activeYears": "2016–2021"
         }
       ],
       "tracks": [
@@ -78670,6 +79305,30 @@
           "activeYears": "1970–현재"
         },
         {
+          "name": "Geoff Downes",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "1980–1981, 2011–현재"
+        },
+        {
+          "name": "Billy Sherwood",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1997–2000, 2015–현재"
+        },
+        {
+          "name": "Jon Davison",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2012–현재"
+        },
+        {
+          "name": "Jay Schellen",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2023–현재"
+        },
+        {
           "name": "Jon Anderson",
           "role": "보컬",
           "status": "former",
@@ -78682,10 +79341,74 @@
           "activeYears": "1968–1981, 1983–2015"
         },
         {
+          "name": "Bill Bruford",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1968–1972, 1990–1992"
+        },
+        {
+          "name": "Peter Banks",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1968–1970"
+        },
+        {
+          "name": "Tony Kaye",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1968–1971, 1983–1995"
+        },
+        {
           "name": "Rick Wakeman",
           "role": "키보드",
           "status": "former",
           "activeYears": "1971–1974, 1976–1980, 1990–2004"
+        },
+        {
+          "name": "Alan White",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1972–1981, 1983–2022",
+          "deceased": 2022
+        },
+        {
+          "name": "Patrick Moraz",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1974–1976"
+        },
+        {
+          "name": "Trevor Horn",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1980–1981"
+        },
+        {
+          "name": "Trevor Rabin",
+          "role": "기타, 보컬",
+          "status": "former",
+          "activeYears": "1983–1995"
+        },
+        {
+          "name": "Igor Khoroshev",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1997–2000",
+          "minor": true
+        },
+        {
+          "name": "Benoît David",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2009–2012",
+          "minor": true
+        },
+        {
+          "name": "Oliver Wakeman",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "2009–2011",
+          "minor": true
         }
       ],
       "tracks": [
@@ -79880,6 +80603,24 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1974–1978"
+        },
+        {
+          "name": "Marky Ramone",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1978–1983, 1987–1996"
+        },
+        {
+          "name": "Richie Ramone",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1983–1987"
+        },
+        {
+          "name": "C. J. Ramone",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1989–1996"
         }
       ],
       "tracks": [
@@ -81682,6 +82423,12 @@
           "role": "드럼",
           "status": "current",
           "activeYears": "1985–현재"
+        },
+        {
+          "name": "Ed O'Brien",
+          "role": "기타, 백보컬",
+          "status": "current",
+          "activeYears": "1985–현재"
         }
       ],
       "tracks": [
@@ -82398,6 +83145,12 @@
           "role": "드럼",
           "status": "current",
           "activeYears": "1986–1993, 2004–현재"
+        },
+        {
+          "name": "Emma Richardson",
+          "role": "베이스, 보컬",
+          "status": "current",
+          "activeYears": "2024–현재"
         },
         {
           "name": "Kim Deal",
@@ -84864,6 +85617,12 @@
           "activeYears": "1987–현재"
         },
         {
+          "name": "Mike Inez",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1993–2002, 2005–현재"
+        },
+        {
           "name": "Layne Staley",
           "role": "보컬",
           "status": "former",
@@ -85376,6 +86135,71 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1968–1980, 1997–2006, 2011–2012"
+        },
+        {
+          "name": "Ronnie James Dio",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1979–1982, 1991–1992, 2006–2010",
+          "deceased": 2010
+        },
+        {
+          "name": "Vinny Appice",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1980–1982, 1991–1992, 1998, 2006–2010"
+        },
+        {
+          "name": "Geoff Nicholls",
+          "role": "키보드, 기타",
+          "status": "former",
+          "activeYears": "1980–2004",
+          "deceased": 2017
+        },
+        {
+          "name": "Ian Gillan",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1983–1984"
+        },
+        {
+          "name": "Glenn Hughes",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1985–1986"
+        },
+        {
+          "name": "Tony Martin",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1987–1991, 1992–1997"
+        },
+        {
+          "name": "Cozy Powell",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1988–1991, 1994–1995",
+          "deceased": 1998
+        },
+        {
+          "name": "Neil Murray",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1988–1990, 1994–1997"
+        },
+        {
+          "name": "Eric Singer",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1985–1987",
+          "minor": true
+        },
+        {
+          "name": "Bobby Rondinelli",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1993–1994, 1995–1997",
+          "minor": true
         }
       ],
       "tracks": [
@@ -88869,6 +89693,18 @@
           "activeYears": "1981–2019, 2024–현재"
         },
         {
+          "name": "Paul Bostaph",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1992–1996, 1997–2001, 2013–2019, 2024–현재"
+        },
+        {
+          "name": "Gary Holt",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2011–2019, 2024–현재"
+        },
+        {
           "name": "Jeff Hanneman",
           "role": "기타",
           "status": "former",
@@ -88879,6 +89715,13 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1981–1986, 1987–1992, 2001–2013"
+        },
+        {
+          "name": "Jon Dette",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1996–1997, 2013",
+          "minor": true
         }
       ],
       "tracks": [
@@ -89591,10 +90434,46 @@
           "activeYears": "1983–2001"
         },
         {
+          "name": "Rick Rozz",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1983–1985, 1987–1989"
+        },
+        {
           "name": "Steve Di Giorgio",
           "role": "베이스",
           "status": "former",
           "activeYears": "1986, 1991, 1993, 1995"
+        },
+        {
+          "name": "Terry Butler",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1987–1990"
+        },
+        {
+          "name": "Bill Andrews",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1987–1991"
+        },
+        {
+          "name": "James Murphy",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1989–1990"
+        },
+        {
+          "name": "Paul Masvidal",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1990, 1991–1992"
+        },
+        {
+          "name": "Sean Reinert",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1991–1992"
         },
         {
           "name": "Gene Hoglan",
@@ -89620,6 +90499,13 @@
           "status": "former",
           "activeYears": "1998–2001",
           "deceased": 2015
+        },
+        {
+          "name": "Andy LaRocque",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1993",
+          "minor": true
         }
       ],
       "tracks": [
@@ -90072,7 +90958,7 @@
       "formed": 1993,
       "origin": "에스포, 핀란드",
       "countryCode": "FI",
-      "activeYears": "1993–2019",
+      "activeYears": "1993–2019, 2026–현재",
       "tags": [
         "칠드런 오브 보돔",
         "멜로딕 데스",
@@ -90100,28 +90986,40 @@
       "style": "기타와 키보드가 결투하듯 빠른 솔로를 주고받는 순간이 백미다. 보컬은 날카롭게 짖듯 외치지만, 반짝이는 키보드 덕분에 전체 소리는 어둡기보다 짜릿하고 경쾌하다.",
       "members": [
         {
-          "name": "Alexi Laiho",
-          "role": "보컬·기타",
-          "status": "former",
-          "activeYears": "1993–2019"
-        },
-        {
           "name": "Jaska Raatikainen",
           "role": "드럼",
-          "status": "former",
-          "activeYears": "1993–2019"
+          "status": "current",
+          "activeYears": "1993–2019, 2026–현재"
         },
         {
           "name": "Henkka Seppälä",
           "role": "베이스",
-          "status": "former",
-          "activeYears": "1996–2019"
+          "status": "current",
+          "activeYears": "1996–2019, 2026–현재"
         },
         {
           "name": "Janne Wirman",
           "role": "키보드",
+          "status": "current",
+          "activeYears": "1997–2019, 2026–현재"
+        },
+        {
+          "name": "Alexander Kuoppala",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "1996–2003, 2026–현재"
+        },
+        {
+          "name": "Samy Elbanna",
+          "role": "리드 기타, 보컬",
+          "status": "touring",
+          "activeYears": "2026–현재"
+        },
+        {
+          "name": "Alexi Laiho",
+          "role": "보컬·기타",
           "status": "former",
-          "activeYears": "1997–2019"
+          "activeYears": "1993–2019"
         },
         {
           "name": "Roope Latvala",
@@ -90671,6 +91569,12 @@
           "role": "드럼",
           "status": "current",
           "activeYears": "1995–현재"
+        },
+        {
+          "name": "Reeves Gabrels",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2012–현재"
         },
         {
           "name": "Michael Dempsey",
@@ -91542,6 +92446,24 @@
           "role": "키보드, 프로그래밍",
           "status": "former",
           "activeYears": "1994–2001"
+        },
+        {
+          "name": "Jerome Dillon",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1999–2005"
+        },
+        {
+          "name": "Alessandro Cortini",
+          "role": "베이스, 키보드",
+          "status": "former",
+          "activeYears": "2005–2008, 2013–2025"
+        },
+        {
+          "name": "Ilan Rubin",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2008–2009, 2013–2025"
         }
       ],
       "tracks": [
@@ -92180,6 +93102,18 @@
         {
           "name": "Flake Lorenz",
           "role": "키보드",
+          "status": "current",
+          "activeYears": "1994–현재"
+        },
+        {
+          "name": "Christoph Schneider",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1994–현재"
+        },
+        {
+          "name": "Oliver Riedel",
+          "role": "베이스",
           "status": "current",
           "activeYears": "1994–현재"
         }
@@ -93127,6 +94061,36 @@
           "activeYears": "1999–현재"
         },
         {
+          "name": "Mark Matejka",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2006–현재"
+        },
+        {
+          "name": "Peter Keys",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2009–현재"
+        },
+        {
+          "name": "Damon Johnson",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2023–현재"
+        },
+        {
+          "name": "Robbie Harrington",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2025–현재"
+        },
+        {
+          "name": "Carol Chase",
+          "role": "백보컬",
+          "status": "current",
+          "activeYears": "1996–현재"
+        },
+        {
           "name": "Ronnie Van Zant",
           "role": "보컬",
           "status": "former",
@@ -93137,6 +94101,82 @@
           "role": "기타",
           "status": "former",
           "activeYears": "1964–1977, 1987–2023"
+        },
+        {
+          "name": "Allen Collins",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1964–1977, 1979"
+        },
+        {
+          "name": "Larry Junstrom",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1964–1971"
+        },
+        {
+          "name": "Bob Burns",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1964–1974"
+        },
+        {
+          "name": "Leon Wilkeson",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1972, 1973–1977, 1987–2001"
+        },
+        {
+          "name": "Billy Powell",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1972–1977, 1979, 1987–2009"
+        },
+        {
+          "name": "Ed King",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1972–1975, 1987–1996"
+        },
+        {
+          "name": "Artimus Pyle",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1975–1977, 1979, 1987–1991"
+        },
+        {
+          "name": "Steve Gaines",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1976–1977"
+        },
+        {
+          "name": "Hughie Thomasson",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1996–2005",
+          "deceased": 2007
+        },
+        {
+          "name": "Ean Evans",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2001–2009",
+          "deceased": 2009
+        },
+        {
+          "name": "Randall Hall",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1987–1993",
+          "minor": true
+        },
+        {
+          "name": "Keith Christopher",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2017–2025",
+          "minor": true
         }
       ],
       "tracks": [
@@ -95728,7 +96768,7 @@
           "name": "Dougie Payne",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1991–현재"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Neil Primrose",
@@ -99489,12 +100529,6 @@
           "activeYears": "1974–현재"
         },
         {
-          "name": "Ian Hill",
-          "role": "베이스 기타·백보컬",
-          "status": "current",
-          "activeYears": "1969–현재"
-        },
-        {
           "name": "Scott Travis",
           "role": "드럼·퍼커션",
           "status": "current",
@@ -99507,10 +100541,22 @@
           "activeYears": "2011–현재"
         },
         {
+          "name": "Dave Rimmer",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2026–현재"
+        },
+        {
           "name": "Al Atkins",
           "role": "보컬",
           "status": "former",
           "activeYears": "1969–1973"
+        },
+        {
+          "name": "Ian Hill",
+          "role": "베이스 기타·백보컬",
+          "status": "former",
+          "activeYears": "1970–2026"
         },
         {
           "name": "K. K. Downing",
@@ -101199,7 +102245,7 @@
           "name": "Joey Dandeneau",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "2009–현재"
         },
         {
           "name": "Tim Hart",
@@ -101644,6 +102690,18 @@
           "role": "베이스",
           "status": "current",
           "activeYears": "1994–현재"
+        },
+        {
+          "name": "John Shanks",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "2024–현재"
+        },
+        {
+          "name": "Everett Bradley",
+          "role": "퍼커션",
+          "status": "current",
+          "activeYears": "2024–현재"
         },
         {
           "name": "Alec John Such",
@@ -104540,16 +105598,16 @@
           "activeYears": "2001–현재"
         },
         {
-          "name": "Benjamin Sargent",
+          "name": "Benjamin Sargeant",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2023–현재"
+          "activeYears": "2024–현재"
         },
         {
-          "name": "Ben Parsons",
-          "role": "키보드",
+          "name": "Ben Weaver",
+          "role": "리드 기타",
           "status": "current",
-          "activeYears": "2023–현재"
+          "activeYears": "2024–현재"
         },
         {
           "name": "Mark Sheehan",
@@ -104976,13 +106034,13 @@
           "name": "Adam Levine",
           "role": "리드 보컬, 리듬 기타",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Jesse Carmichael",
           "role": "키보드, 리듬 기타, 백킹 보컬",
           "status": "current",
-          "activeYears": "2001–2012, 2014–현재"
+          "activeYears": "1994–2012, 2014–현재"
         },
         {
           "name": "James Valentine",
@@ -105012,13 +106070,13 @@
           "name": "Mickey Madden",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2001–2020"
+          "activeYears": "1994–2020"
         },
         {
           "name": "Ryan Dusick",
           "role": "드럼, 퍼커션, 백킹 보컬",
           "status": "former",
-          "activeYears": "2001–2006"
+          "activeYears": "1994–2006"
         }
       ],
       "tracks": [
@@ -105430,10 +106488,40 @@
           "activeYears": "1976–현재"
         },
         {
-          "name": "Kelly Hansen",
-          "role": "보컬",
+          "name": "Luis Maldonado",
+          "role": "보컬, 기타",
           "status": "current",
-          "activeYears": "2005–현재"
+          "activeYears": "2021–현재"
+        },
+        {
+          "name": "Jeff Pilson",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2004–현재"
+        },
+        {
+          "name": "Michael Bluestein",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2008–현재"
+        },
+        {
+          "name": "Bruce Watson",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2011–현재"
+        },
+        {
+          "name": "Chris Frazier",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2012–현재"
+        },
+        {
+          "name": "John Roth",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2025–현재"
         },
         {
           "name": "Lou Gramm",
@@ -105472,6 +106560,30 @@
           "role": "베이스",
           "status": "former",
           "activeYears": "1979–1991"
+        },
+        {
+          "name": "Jeff Jacobs",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1991–2007"
+        },
+        {
+          "name": "Thom Gimbel",
+          "role": "기타, 색소폰",
+          "status": "former",
+          "activeYears": "1992–1993, 1995–2021"
+        },
+        {
+          "name": "Bruce Turgon",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1992–2003"
+        },
+        {
+          "name": "Kelly Hansen",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2005–2025"
         },
         {
           "name": "Johnny Edwards",
@@ -108188,7 +109300,7 @@
           "name": "Scott Gorham",
           "role": "기타",
           "status": "former",
-          "activeYears": "1974–1983, 1996–2012"
+          "activeYears": "1974–1983, 1996–2019"
         },
         {
           "name": "Brian Robertson",
@@ -108221,6 +109333,38 @@
           "status": "former",
           "activeYears": "1982–1983",
           "deceased": 2024
+        },
+        {
+          "name": "Marco Mendoza",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1996–2003, 2005–2007, 2010–2013"
+        },
+        {
+          "name": "Ricky Warwick",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2010–2019"
+        },
+        {
+          "name": "Damon Johnson",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2011–2019"
+        },
+        {
+          "name": "Tommy Aldridge",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1998–2003, 2007–2009",
+          "minor": true
+        },
+        {
+          "name": "Scott Travis",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2016–2019",
+          "minor": true
         }
       ],
       "tracks": [
@@ -109268,19 +110412,19 @@
         {
           "name": "Dominic Simper",
           "role": "기타·건반 (투어)",
-          "status": "current",
+          "status": "touring",
           "activeYears": "2010–현재"
         },
         {
           "name": "Jay Watson",
           "role": "건반·드럼 (투어)",
-          "status": "current",
+          "status": "touring",
           "activeYears": "2008–현재"
         },
         {
           "name": "Julien Barbagallo",
           "role": "드럼 (투어)",
-          "status": "current",
+          "status": "touring",
           "activeYears": "2013–현재"
         }
       ],
@@ -109636,6 +110780,24 @@
           "role": "베이스",
           "status": "current",
           "activeYears": "1980–1982, 1984–현재"
+        },
+        {
+          "name": "Brian Baker",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "1994–현재"
+        },
+        {
+          "name": "Mike Dimkich",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2013–현재"
+        },
+        {
+          "name": "Jamie Miller",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2016–현재"
         },
         {
           "name": "Pete Finestone",
@@ -110185,8 +111347,20 @@
         {
           "name": "Glenn Danzig",
           "role": "보컬",
-          "status": "former",
-          "activeYears": "1977–1983"
+          "status": "current",
+          "activeYears": "1977–1983, 2016–현재"
+        },
+        {
+          "name": "Dave Lombardo",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2016–현재"
+        },
+        {
+          "name": "Acey Slade",
+          "role": "리듬 기타",
+          "status": "current",
+          "activeYears": "2016–현재"
         },
         {
           "name": "Franché Coma",
@@ -111079,10 +112253,28 @@
           "activeYears": "1986–현재"
         },
         {
+          "name": "Mark Webber",
+          "role": "기타, 키보드",
+          "status": "current",
+          "activeYears": "1995–2002, 2011–2013, 2022–현재"
+        },
+        {
           "name": "Russell Senior",
           "role": "기타, 바이올린",
           "status": "former",
           "activeYears": "1983–1997, 2011"
+        },
+        {
+          "name": "Magnus Doyle",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1983–1986"
+        },
+        {
+          "name": "Peter Mansell",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1983–1986"
         },
         {
           "name": "Steve Mackey",
@@ -113659,13 +114851,13 @@
           "name": "Will Sergeant",
           "role": "기타",
           "status": "current",
-          "activeYears": "1978–1988, 1996–현재"
+          "activeYears": "1978–1993, 1996–현재"
         },
         {
           "name": "Les Pattinson",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1978–1988"
+          "activeYears": "1978–1993, 1996–1998"
         },
         {
           "name": "Pete de Freitas",
@@ -114778,6 +115970,12 @@
           "activeYears": "1989–현재"
         },
         {
+          "name": "Jeff Gutt",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2017–현재"
+        },
+        {
           "name": "Scott Weiland",
           "role": "보컬",
           "status": "former",
@@ -115255,14 +116453,32 @@
         {
           "name": "Stephen Malkmus",
           "role": "보컬·기타",
-          "status": "former",
+          "status": "current",
           "activeYears": "1989–1999, 2009–2010, 2022–현재"
         },
         {
           "name": "Scott Kannberg",
           "role": "기타",
-          "status": "former",
+          "status": "current",
           "activeYears": "1989–1999, 2009–2010, 2022–현재"
+        },
+        {
+          "name": "Mark Ibold",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1991–1999, 2010, 2022–현재"
+        },
+        {
+          "name": "Steve West",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1993–1999, 2010, 2022–현재"
+        },
+        {
+          "name": "Bob Nastanovich",
+          "role": "퍼커션, 키보드, 보컬",
+          "status": "current",
+          "activeYears": "1991–1999, 2010, 2022–현재"
         },
         {
           "name": "Gary Young",
@@ -115270,18 +116486,6 @@
           "status": "former",
           "activeYears": "1989–1993, 2010",
           "deceased": 2023
-        },
-        {
-          "name": "Mark Ibold",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "1991–1999"
-        },
-        {
-          "name": "Steve West",
-          "role": "드럼",
-          "status": "former",
-          "activeYears": "1993–1999"
         }
       ],
       "tracks": [
@@ -116113,10 +117317,28 @@
           "activeYears": "2005–현재"
         },
         {
+          "name": "Johan van Stratum",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2021–현재"
+        },
+        {
           "name": "Thomas \"Thomen\" Stauch",
           "role": "드럼",
           "status": "former",
           "activeYears": "1984–1986, 1987–2005"
+        },
+        {
+          "name": "Oliver Holzwarth",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1997–2011"
+        },
+        {
+          "name": "Barend Courbois",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2011–2021"
         }
       ],
       "tracks": [
@@ -117033,20 +118255,38 @@
         {
           "name": "Robert Westerholt",
           "role": "기타",
-          "status": "former",
-          "activeYears": "1996–2022"
+          "status": "current",
+          "activeYears": "1996–현재"
+        },
+        {
+          "name": "Stefan Helleblad",
+          "role": "기타",
+          "status": "current",
+          "activeYears": "2011–현재"
+        },
+        {
+          "name": "Jeroen van Veen",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1996–현재"
+        },
+        {
+          "name": "Mike Coolen",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2011–현재"
+        },
+        {
+          "name": "Vikram Shankar",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2025–현재"
         },
         {
           "name": "Michiel Papenhove",
           "role": "기타",
           "status": "former",
           "activeYears": "1996–2001"
-        },
-        {
-          "name": "Stefan Helleblad",
-          "role": "기타",
-          "status": "former",
-          "activeYears": "2001–2016"
         },
         {
           "name": "Martijn Spierenburg",
@@ -117958,8 +119198,26 @@
         {
           "name": "Daray",
           "role": "드럼",
-          "status": "current",
-          "activeYears": "2013–현재"
+          "status": "touring",
+          "activeYears": "2008–현재"
+        },
+        {
+          "name": "Gerlioz",
+          "role": "키보드",
+          "status": "touring",
+          "activeYears": "2010–현재"
+        },
+        {
+          "name": "Victor Brandt",
+          "role": "베이스",
+          "status": "touring",
+          "activeYears": "2018–현재"
+        },
+        {
+          "name": "Damage",
+          "role": "리드 기타",
+          "status": "touring",
+          "activeYears": "2025–현재"
         },
         {
           "name": "Tjodalv",
@@ -118419,6 +119677,18 @@
           "role": "드럼·보컬",
           "status": "current",
           "activeYears": "2000–현재"
+        },
+        {
+          "name": "João Nogueira",
+          "role": "키보드",
+          "status": "current",
+          "activeYears": "2021–현재"
+        },
+        {
+          "name": "Nick Johnston",
+          "role": "리드 기타",
+          "status": "current",
+          "activeYears": "2025–현재"
         },
         {
           "name": "Brent Hinds",
@@ -119673,7 +120943,7 @@
           "name": "Ron Blair",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1976–1982, 1991–2017"
+          "activeYears": "1976–1982, 2002–2017"
         },
         {
           "name": "Stan Lynch",
@@ -120506,16 +121776,28 @@
           "activeYears": "1978–1986, 2001–현재"
         },
         {
+          "name": "Klaus Flouride",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "1978–1986, 2001–2010, 2011–현재"
+        },
+        {
+          "name": "Ron \"Skip\" Greer",
+          "role": "보컬",
+          "status": "current",
+          "activeYears": "2008–현재"
+        },
+        {
+          "name": "Steve Wilson",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2023–현재"
+        },
+        {
           "name": "Jello Biafra",
           "role": "보컬",
           "status": "former",
           "activeYears": "1978–1986"
-        },
-        {
-          "name": "Klaus Flouride",
-          "role": "베이스",
-          "status": "former",
-          "activeYears": "1978–1986, 2001–"
         },
         {
           "name": "Ted",
@@ -120528,6 +121810,18 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1981–1986, 2001–2022"
+        },
+        {
+          "name": "Brandon Cruz",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2001–2003"
+        },
+        {
+          "name": "Jeff Penalty",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2003–2008"
         }
       ],
       "tracks": [
@@ -120940,6 +122234,18 @@
           "role": "기타",
           "status": "current",
           "activeYears": "1999–현재"
+        },
+        {
+          "name": "Louise Bartle",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2015–현재"
+        },
+        {
+          "name": "Harry Deacon",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2023–현재"
         },
         {
           "name": "Gordon Moakes",
@@ -121778,16 +123084,22 @@
           "activeYears": "2009–현재"
         },
         {
+          "name": "Isom Innis",
+          "role": "키보드, 드럼",
+          "status": "current",
+          "activeYears": "2010–현재"
+        },
+        {
           "name": "Mark Pontius",
           "role": "드럼",
-          "status": "current",
-          "activeYears": "2009–현재"
+          "status": "former",
+          "activeYears": "2009–2021"
         },
         {
           "name": "Cubbie Fink",
           "role": "베이스",
-          "status": "current",
-          "activeYears": "2009–현재"
+          "status": "former",
+          "activeYears": "2009–2015"
         }
       ],
       "tracks": [
@@ -122103,7 +123415,7 @@
           "name": "Billy Gould",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1983–1998, 2009–현재"
+          "activeYears": "1979–1998, 2009–2021, 2026–현재"
         },
         {
           "name": "Mike Bordin",
@@ -122118,22 +123430,29 @@
           "activeYears": "1983–1998, 2009–현재"
         },
         {
-          "name": "Jon Hudson",
+          "name": "Trey Spruance",
           "role": "기타",
           "status": "current",
-          "activeYears": "1996–1998, 2009–현재"
-        },
-        {
-          "name": "Chuck Mosley",
-          "role": "보컬",
-          "status": "former",
-          "activeYears": "1979–1988"
+          "activeYears": "1993–1995, 2026–현재"
         },
         {
           "name": "Jim Martin",
           "role": "기타",
           "status": "former",
           "activeYears": "1983–1993"
+        },
+        {
+          "name": "Chuck Mosley",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1984–1988",
+          "deceased": 2017
+        },
+        {
+          "name": "Jon Hudson",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1996–1998, 2009–2021"
         },
         {
           "name": "Dean Menta",
@@ -123324,7 +124643,31 @@
           "name": "Craig Goldy",
           "role": "기타",
           "status": "former",
-          "activeYears": "1987–1990, 1992–1999, 2005–2010"
+          "activeYears": "1987–1989, 1999–2001, 2004–2005, 2006–2010"
+        },
+        {
+          "name": "Simon Wright",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1989–1991, 1998–2010"
+        },
+        {
+          "name": "Scott Warren",
+          "role": "키보드",
+          "status": "former",
+          "activeYears": "1993–2010"
+        },
+        {
+          "name": "Tracy G",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1993–1999"
+        },
+        {
+          "name": "Rudy Sarzo",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2004–2010"
         }
       ],
       "tracks": [
@@ -123716,19 +125059,70 @@
           "name": "Steve DiGiorgio",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1998–2004, 2014–현재"
+          "activeYears": "1998–2005, 2014–현재"
         },
         {
-          "name": "Gene Hoglan",
+          "name": "Chris Dovas",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2005–2011, 2016–현재"
+          "activeYears": "2023–현재"
         },
         {
           "name": "Greg Christian",
           "role": "베이스",
           "status": "former",
           "activeYears": "1983–1996"
+        },
+        {
+          "name": "Louie Clemente",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1983–1985, 1986–1992, 2005–2006"
+        },
+        {
+          "name": "Steve \"Zetro\" Souza",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "1983–1986"
+        },
+        {
+          "name": "Paul Bostaph",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1992–1993, 2004–2005, 2007–2011"
+        },
+        {
+          "name": "James Murphy",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1994–1996, 1998–1999"
+        },
+        {
+          "name": "Gene Hoglan",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1996–1997, 2011–2022"
+        },
+        {
+          "name": "Glen Alvelais",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1992–1994, 1997–1998",
+          "minor": true
+        },
+        {
+          "name": "Steve Smyth",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1999–2004",
+          "minor": true
+        },
+        {
+          "name": "Jon Allen",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2000–2004",
+          "minor": true
         }
       ],
       "tracks": [
@@ -124791,22 +126185,41 @@
           "activeYears": "1981–1985, 1992–1999, 2019–현재"
         },
         {
-          "name": "Michael Denner",
+          "name": "Bjarne T. Holm",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "1994–1999, 2008, 2019–현재"
+        },
+        {
+          "name": "Mike Wead",
           "role": "기타",
-          "status": "former",
-          "activeYears": "1981–1985, 1992–1999"
+          "status": "current",
+          "activeYears": "1996–1999, 2019–현재"
+        },
+        {
+          "name": "Becky Baldwin",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2024–현재"
         },
         {
           "name": "Timi Hansen",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1981–1985, 1992–1999"
+          "activeYears": "1981–1985, 1992–1993, 2008, 2011",
+          "deceased": 2019
         },
         {
           "name": "Kim Ruzz",
           "role": "드럼",
           "status": "former",
           "activeYears": "1981–1985"
+        },
+        {
+          "name": "Michael Denner",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1982–1985, 1992–1996, 2008, 2011"
         },
         {
           "name": "Sharlee D'Angelo",
@@ -125300,6 +126713,12 @@
           "activeYears": "2023–현재"
         },
         {
+          "name": "Jon Rice",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2026–현재"
+        },
+        {
           "name": "Jesper Strömblad",
           "role": "기타",
           "status": "former",
@@ -125346,6 +126765,12 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "1998–2015"
+        },
+        {
+          "name": "Tanner Wayne",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2018–2025"
         },
         {
           "name": "Joe Rickard",
@@ -127071,7 +128496,7 @@
           "name": "Dick Lövgren",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1998–현재"
+          "activeYears": "2004–현재"
         },
         {
           "name": "Tomas Haake",
@@ -127549,10 +128974,10 @@
           "activeYears": "2003–현재"
         },
         {
-          "name": "Alex Bent",
+          "name": "Alex Rüdinger",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2018–현재"
+          "activeYears": "2025–현재"
         },
         {
           "name": "Travis Smith",
@@ -127565,6 +128990,12 @@
           "role": "드럼",
           "status": "former",
           "activeYears": "2010–2014"
+        },
+        {
+          "name": "Alex Bent",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2017–2025"
         },
         {
           "name": "Brent Young",
@@ -128088,7 +129519,7 @@
           "name": "Michael \"Moose\" Thomas",
           "role": "드럼",
           "status": "former",
-          "activeYears": "2003–2015"
+          "activeYears": "1998–2016"
         },
         {
           "name": "Jason James",
@@ -129509,6 +130940,24 @@
           "role": "기타",
           "status": "current",
           "activeYears": "2019–현재"
+        },
+        {
+          "name": "Henry Holmes",
+          "role": "드럼",
+          "status": "current",
+          "activeYears": "2020–2023, 2024–현재"
+        },
+        {
+          "name": "Josh Mobaraki",
+          "role": "키보드, 기타",
+          "status": "current",
+          "activeYears": "2020–2023, 2024–현재"
+        },
+        {
+          "name": "Ellis Durand",
+          "role": "베이스",
+          "status": "current",
+          "activeYears": "2021–2023, 2024–현재"
         }
       ],
       "tracks": [
@@ -130144,7 +131593,7 @@
           "name": "Lee Kiernan",
           "role": "기타",
           "status": "current",
-          "activeYears": "2009–현재"
+          "activeYears": "2015–현재"
         },
         {
           "name": "Adam Devonshire",
@@ -130872,14 +132321,14 @@
         {
           "name": "III",
           "role": "기타 (익명)",
-          "status": "current",
-          "activeYears": "2016–현재"
+          "status": "touring",
+          "activeYears": "2017–현재"
         },
         {
           "name": "IV",
           "role": "베이스 (익명)",
-          "status": "current",
-          "activeYears": "2016–현재"
+          "status": "touring",
+          "activeYears": "2021–현재"
         }
       ],
       "tracks": [
@@ -131904,6 +133353,30 @@
           "role": "드럼, 퍼커션",
           "activeYears": "1982–1992, 1996–2014",
           "status": "former"
+        },
+        {
+          "name": "Robbie Crane",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1996–2012"
+        },
+        {
+          "name": "John Corabi",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2000–2008"
+        },
+        {
+          "name": "Jizzy Pearl",
+          "role": "보컬",
+          "status": "former",
+          "activeYears": "2000–2006"
+        },
+        {
+          "name": "Carlos Cavazo",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "2008–2014, 2016–2018"
         }
       ],
       "tracks": [
@@ -133369,18 +134842,6 @@
           "status": "former"
         },
         {
-          "name": "Jake E. Lee",
-          "role": "기타",
-          "activeYears": "1982–1987",
-          "status": "former"
-        },
-        {
-          "name": "Zakk Wylde",
-          "role": "기타",
-          "activeYears": "1987–1992, 1995, 1998–2009, 2017–2025",
-          "status": "former"
-        },
-        {
           "name": "Rudy Sarzo",
           "role": "베이스",
           "activeYears": "1981–1982",
@@ -133393,10 +134854,58 @@
           "status": "former"
         },
         {
+          "name": "Jake E. Lee",
+          "role": "기타",
+          "activeYears": "1982–1987",
+          "status": "former"
+        },
+        {
+          "name": "Zakk Wylde",
+          "role": "기타",
+          "activeYears": "1987–1992, 1995, 1998–2009, 2017–2025",
+          "status": "former"
+        },
+        {
+          "name": "Mike Inez",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1989–1992, 1996, 1998, 2025"
+        },
+        {
+          "name": "Joe Holmes",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1995–2001"
+        },
+        {
+          "name": "Mike Bordin",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1996–2010"
+        },
+        {
+          "name": "Rob \"Blasko\" Nicholson",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "2003–2020"
+        },
+        {
+          "name": "Adam Wakeman",
+          "role": "키보드, 기타",
+          "status": "former",
+          "activeYears": "2004–2025"
+        },
+        {
           "name": "Gus G",
           "role": "기타",
           "activeYears": "2009–2017",
           "status": "former"
+        },
+        {
+          "name": "Tommy Clufetos",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2010–2025"
         }
       ],
       "tracks": [
@@ -134647,6 +136156,31 @@
           "role": "베이스",
           "activeYears": "1988–1990, 1998, 2000–2014",
           "status": "former"
+        },
+        {
+          "name": "Chris Estes",
+          "role": "베이스",
+          "status": "former",
+          "activeYears": "1994–1999"
+        },
+        {
+          "name": "Herb Simonsen",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1994–1998"
+        },
+        {
+          "name": "John Luke Hebert",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1997–2000"
+        },
+        {
+          "name": "Darrin Anthony",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1994–1997",
+          "minor": true
         }
       ],
       "tracks": [
@@ -135107,7 +136641,7 @@
         {
           "name": "Scott Rockenfield",
           "role": "드럼 (2017년부터 활동 중단)",
-          "activeYears": "1980–2020",
+          "activeYears": "1982–2017",
           "status": "former"
         },
         {
@@ -135560,10 +137094,40 @@
       },
       "members": [
         {
+          "name": "Jeffrey \"Mantas\" Dunn",
+          "role": "기타",
+          "activeYears": "1978–1986, 1989–2002",
+          "status": "former"
+        },
+        {
+          "name": "Anthony \"Abaddon\" Bray",
+          "role": "드럼",
+          "activeYears": "1979–1999",
+          "status": "former"
+        },
+        {
           "name": "Conrad \"Cronos\" Lant",
           "role": "베이스, 리드 보컬",
           "activeYears": "1979–1988, 1995–2026",
           "status": "former"
+        },
+        {
+          "name": "Mike \"Mykvs\" Hickey",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1986–1988, 2004–2007"
+        },
+        {
+          "name": "Tony \"Demolition Man\" Dolan",
+          "role": "베이스, 보컬",
+          "status": "former",
+          "activeYears": "1989–1995"
+        },
+        {
+          "name": "Anthony \"Antton\" Lant",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1999–2009"
         },
         {
           "name": "Stuart \"Rage\" Dixon",
@@ -135575,18 +137139,6 @@
           "name": "Danny \"Dante\" Needham",
           "role": "드럼, 백보컬",
           "activeYears": "2009–2026",
-          "status": "former"
-        },
-        {
-          "name": "Jeffrey \"Mantas\" Dunn",
-          "role": "기타",
-          "activeYears": "1979–1986, 1989–1992, 1995–2002",
-          "status": "former"
-        },
-        {
-          "name": "Anthony \"Abaddon\" Bray",
-          "role": "드럼",
-          "activeYears": "1978–1992, 1995–1999",
           "status": "former"
         }
       ],
@@ -136908,16 +138460,53 @@
           "status": "current"
         },
         {
+          "name": "Rat Skates",
+          "role": "드럼",
+          "activeYears": "1980–1987",
+          "status": "former"
+        },
+        {
           "name": "Bobby Gustafson",
           "role": "기타",
           "activeYears": "1982–1990",
           "status": "former"
         },
         {
-          "name": "Rat Skates",
+          "name": "Sid Falck",
           "role": "드럼",
-          "activeYears": "1980–1987",
-          "status": "former"
+          "status": "former",
+          "activeYears": "1987–1992"
+        },
+        {
+          "name": "Rob Cannavino",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1990–1995"
+        },
+        {
+          "name": "Merritt Gant",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1991–1995"
+        },
+        {
+          "name": "Tim Mallare",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "1992–2005"
+        },
+        {
+          "name": "Sebastian Marino",
+          "role": "기타",
+          "status": "former",
+          "activeYears": "1995–1999",
+          "deceased": 2023
+        },
+        {
+          "name": "Ron Lipnicki",
+          "role": "드럼",
+          "status": "former",
+          "activeYears": "2005–2017"
         },
         {
           "name": "Jason Bittner",
@@ -146087,12 +147676,6 @@
           "status": "current"
         },
         {
-          "name": "Ryan McCombs",
-          "role": "리드 보컬",
-          "activeYears": "2005–2011, 2023–현재",
-          "status": "current"
-        },
-        {
           "name": "Dave Williams",
           "role": "리드 보컬",
           "activeYears": "1999–2002",
@@ -146102,6 +147685,12 @@
           "name": "Jason \"Gong\" Jones",
           "role": "리드 보컬",
           "activeYears": "2003–2005",
+          "status": "former"
+        },
+        {
+          "name": "Ryan McCombs",
+          "role": "리드 보컬",
+          "activeYears": "2005–2011, 2023–2026",
           "status": "former"
         },
         {
@@ -146521,7 +148110,7 @@
         {
           "name": "Daniel Couto",
           "role": "퍼커션",
-          "activeYears": "2003–2013, 2019–현재, guest 2017",
+          "activeYears": "2003–2013, 2019–현재",
           "status": "current"
         },
         {

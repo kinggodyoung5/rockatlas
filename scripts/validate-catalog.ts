@@ -1,4 +1,5 @@
 import { bands, catalogFile } from '../src/data/bands.ts'
+import { samePerson } from './lib/wikiMembers.ts'
 import { taxonomyGenres, taxonomySubgenres } from '../src/data/taxonomy.ts'
 import { tracksMissingFromAlbums } from '../src/lib/bandTimeline.ts'
 
@@ -100,6 +101,14 @@ for (const band of bands) {
   }
   for (const item of band.trivia ?? []) if (!item.text?.trim() || !item.source?.url?.startsWith('https://')) errors.push(`${band.id}: 트리비아는 출처 URL이 필요함`)
   for (const member of band.members) if (member.deceased !== undefined && !validYear(member.deceased)) errors.push(`${band.id}: ${member.name} 사망 연도 형식 오류`)
+  // 같은 사람이 철자·별명만 다르게 두 번 들어가거나, 현재/과거 표시가 활동 연도와 어긋난 경우를 막는다.
+  for (const [index, member] of band.members.entries()) {
+    for (const other of band.members.slice(index + 1)) if (samePerson(member.name, other.name)) errors.push(`${band.id}: 멤버 중복 의심 ${member.name} / ${other.name}`)
+    const ongoing = /현재\s*$/.test(member.activeYears ?? '')
+    if (member.status === 'former' && ongoing) errors.push(`${band.id}: ${member.name} 과거 멤버인데 활동 연도가 "현재"`)
+    if (member.status === 'current' && member.activeYears && !ongoing && /현재\s*$/.test(band.activeYears)) errors.push(`${band.id}: ${member.name} 현재 멤버인데 활동 연도가 끝나 있음`)
+    if (!/\d{4}/.test(member.activeYears ?? '')) warnings.push(`${band.id}: ${member.name} 활동 연도 없음`)
+  }
   for (const track of tracksMissingFromAlbums(band)) warnings.push(`${band.id}/${track.id}: 대표곡 앨범 "${track.album}"이 음반 목록에 없음 (오타·편집 음반 확인)`)
 
   const trackIds = new Set<string>()

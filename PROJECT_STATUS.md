@@ -1635,3 +1635,23 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 운영자 승인으로 `main`에 배포.
 
 **다음** 후보: Twin XL 결성 연도 확인(2017/2018), 공식 표시 없는 대표곡 402곡, 구 장르 체계 제거, 은하 지도(보류).
+
+## 70. 2026-12-31 멤버 전수 대조와 재발 방지 검사
+
+- **계기**: 운영자가 AC/DC에서 크리스 슬레이드·스티비 영 누락을 발견. 클리프 윌리엄스·본 스콧도 빠져 있었다.
+- **놓친 원인**: 66번 검수 스크립트가 과거 멤버 칸만 읽고 현재 멤버 칸은 읽지 않았다. 과거 멤버가 "별도 목록 참고"인 팀은 읽지 못했는데도 "누락 없음"으로 넘어갔다. 성이 같으면 같은 사람으로 봐서 Ramones 등도 가려졌다. `validate:data`는 멤버가 한 명만 있어도 통과했다.
+- **고침**: 308팀의 위키백과 최신 원문과 별도 멤버 목록 문서를 다시 받아 대조했다.
+  - 집계: 현재·투어 추가 107 과거 추가 162 상태 변경 58 연도만 94 밴드 121 멤버 외 변경 0.
+  - 실제 멤버가 아닌 이름을 바로잡음: Peach Pit(Mikael Dempsey → Mikey Pascuzzi), The Bravery(John Castle → Mike Hindert, Seth Dooher 삭제), Train(Hector Ablanedo → Hector Maldonado), The Script(Ben Parsons → Ben Weaver) 등.
+  - 같은 사람 중복 정리: The Stone Roses(Reni, Mani), Queens of the Stone Age(Nick Oliveri).
+  - Steppenwolf 결성·활동 연도, Sepultura(2026 종료), Children of Bodom(2026 재결합) 활동 연도 수정.
+- **새 검사**: `npm run audit:members`(`--band=`, `--cache=`, `--past`). 현재 멤버 누락, 상태 불일치, 문서에 없는 이름을 찾고, 읽지 못한 팀은 "확인 못 함"으로 실패 처리한다. 확인을 마친 예외는 이유와 함께 `scripts/data/member-audit-exceptions.json`에 적는다.
+- `validate:data`에 멤버 중복, 현재/과거와 활동 연도의 모순 검사를 추가했다.
+
+**남은 것**: 과거 멤버 중 짧게 거친 사람은 119팀에 남아 있다(`--past`로 목록 확인, 일부러 다 넣지 않음). 활동 연도 1~2년 차이 약 180명은 자료마다 셈이 달라 두었다. 소개 글이 최근 멤버 변동과 맞는지는 아직 대조하지 않았다.
+
+**검증**: audit:members 고칠 것 0·확인 못 함 0, normalize·audit 2종·validate 3종(오류 0), tsc, 테스트 142/142, 빌드 통과.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 운영자 승인 대기.
+
+**다음**: 배포 승인. 이후 후보: 소개 글·연표의 최근 멤버 변동 대조, 공식 표시 없는 대표곡 402곡, Twin XL 결성 연도 확인.
