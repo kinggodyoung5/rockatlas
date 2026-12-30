@@ -1628,10 +1628,10 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 - **알고 계셨나요**: 183팀 추가(122 → 305팀). 근거를 찾지 못한 Generation Axe, Nothing But Thieves, Behemoth는 비워 둠.
 - **연표**: 133팀에 360건 추가(174 → 307팀). Twin XL만 비어 있음(카탈로그 결성 2018년, 위키백과 2017년으로 달라 확인 필요).
 - 내용은 모두 위키백과 밴드 문서에서 확인하고 출처를 붙였다. 연표의 연도와 작품 제목은 문서에 있는지 자동으로 한 번 더 대조했다.
-- **근거가 약한 관계(삭제 여부는 운영자 판단)**: Yes–Steely Dan, Tool–Rammstein, Tool–Nine Inch Nails, Sonic Youth–The Cure, Black Sabbath–Judas Priest(같은 도시·MTV 순위). 직접 교류가 아니라 같은 시대·장르로 묶인 연결이다.
+- **근거가 약한 관계 4쌍 삭제(운영자 승인)**: Yes–Steely Dan, Tool–Rammstein, Tool–Nine Inch Nails, Sonic Youth–The Cure. 직접 교류 기록 없이 같은 시대·장르로만 묶였던 연결이다. Black Sabbath–Judas Priest는 같은 버밍엄 출신이라 남겼다.
 
 **검증**: normalize·audit 2종·validate 3종(오류 0), tsc, 테스트 139/139, 빌드 통과.
 
-**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 운영자 승인 대기.
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 운영자 승인으로 `main`에 배포.
 
-**다음**: 배포 승인. 이후 후보: 공식 표시 없는 대표곡 402곡, 구 장르 체계 제거, 은하 지도(보류).
+**다음** 후보: Twin XL 결성 연도 확인(2017/2018), 공식 표시 없는 대표곡 402곡, 구 장르 체계 제거, 은하 지도(보류).

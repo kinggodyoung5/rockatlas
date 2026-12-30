@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T00:32:20.394Z",
+  "updatedAt": "2026-12-30T00:59:48.147Z",
   "bands": [
     {
       "id": "wintersun",
@@ -78836,22 +78836,6 @@
           "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
-          "targetBandId": "steely-dan",
-          "kind": "shared-scene",
-          "strength": 1,
-          "note": "두 밴드는 1970년대에 재즈와 록이 만나던 흐름을 함께 겪었다. 스틸리 댄은 재즈 록을 했고, 예스의 드러머 빌 브루퍼드도 재즈 퓨전으로 활동을 넓혔다.",
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Jazz fusion — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jazz_fusion",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Steely Dan의 재즈 록과 Yes 멤버 Bill Bruford의 퓨전 활동을 1970년대 록·재즈 교차 흐름 안에서 함께 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "dream-theater",
           "kind": "sounds-like",
           "strength": 3,
@@ -83143,22 +83127,6 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-07-17",
             "note": "Sonic Youth가 Nirvana의 음악과 DGC 계약 결정에 큰 영향을 주었고 Krist Novoselic이 이를 직접 회고한 기록을 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
-          "targetBandId": "the-cure",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1980년대에 각각 미국과 영국에서 실험적인 기타 음악을 이끌었다.",
-          "strength": 1,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Rock music — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Rock_music",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Sonic Youth와 The Cure를 각각 미국과 영국의 1980년대 얼터너티브 운동을 대표한 실험적 기타 밴드로 함께 설명"
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
@@ -88526,22 +88494,6 @@
           "reviewedAt": "2026-07-17"
         },
         {
-          "targetBandId": "nine-inch-nails",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1990년대에 얼터너티브 메탈을 넓힌 팀으로 함께 꼽힌다.",
-          "strength": 2,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Alternative metal — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Alternative_metal",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Tool과 Nine Inch Nails를 1990년대 얼터너티브 메탈 확장의 핵심 밴드로 함께 설명"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "porcupine-tree",
           "kind": "sounds-like",
           "note": "복잡한 박자와 무거운 기타, 긴 곡으로 프로그레시브 록과 메탈을 잇는 점이 닮아 현대 프로그레시브 록의 대표로 나란히 꼽힌다.",
@@ -88553,22 +88505,6 @@
             "publisher": "Editorial",
             "accessedAt": "2026-07-17",
             "note": "Tool의 Lateralus와 Porcupine Tree의 Fear of a Blank Planet을 현대 프로그의 핵심 음반으로 함께 평가한 근거를 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
-          "targetBandId": "rammstein",
-          "kind": "shared-scene",
-          "strength": 1,
-          "note": "두 밴드는 1990년대에 메탈의 폭을 넓혔다. 툴은 얼터너티브 메탈, 람슈타인은 인더스트리얼 메탈을 이끌었다.",
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Heavy metal genres — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Heavy_metal_genres",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Tool의 얼터너티브 메탈과 Rammstein의 산업 메탈을 1990년대 이후 헤비 음악의 동시대 확장 경로로 교차 확인"
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
@@ -90914,22 +90850,6 @@
           "reviewedAt": "2026-07-17"
         },
         {
-          "targetBandId": "sonic-youth",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1980년대에 각각 미국과 영국에서 실험적인 기타 음악을 이끌었다.",
-          "strength": 1,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Rock music — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Rock_music",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Sonic Youth와 The Cure를 각각 미국과 영국의 1980년대 얼터너티브 운동을 대표한 실험적 기타 밴드로 함께 설명"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "the-smiths",
           "kind": "shared-scene",
           "strength": 3,
@@ -91747,22 +91667,6 @@
           "reviewedAt": "2026-11-22T03:31:19.445Z"
         },
         {
-          "targetBandId": "tool",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1990년대에 얼터너티브 메탈을 넓힌 팀으로 함께 꼽힌다.",
-          "strength": 2,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Alternative metal — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Alternative_metal",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Tool과 Nine Inch Nails를 1990년대 얼터너티브 메탈 확장의 핵심 밴드로 함께 설명"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "david-bowie",
           "kind": "influenced-by",
           "strength": 3,
@@ -92387,22 +92291,6 @@
           "reviewedAt": "2026-11-22T03:31:19.445Z"
         },
         {
-          "targetBandId": "tool",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1990년대에 메탈의 폭을 넓혔다. 툴은 얼터너티브 메탈, 람슈타인은 인더스트리얼 메탈을 이끌었다.",
-          "strength": 1,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Heavy metal genres — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Heavy_metal_genres",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Tool의 얼터너티브 메탈과 Rammstein의 산업 메탈을 1990년대 이후 헤비 음악의 동시대 확장 경로로 교차 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
           "targetBandId": "king-gizzard-the-lizard-wizard",
           "kind": "influenced",
           "strength": 1,
@@ -92866,22 +92754,6 @@
             "publisher": "Editorial",
             "accessedAt": "2026-07-17",
             "note": "Donald Fagen이 Beatles의 Ticket to Ride를 듣고 록 음악에 관심을 갖게 된 직접 회고를 확인"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
-        },
-        {
-          "targetBandId": "yes",
-          "kind": "shared-scene",
-          "note": "두 밴드는 1970년대에 재즈와 록이 만나던 흐름을 함께 겪었다. 스틸리 댄은 재즈 록을 했고, 예스의 드러머 빌 브루퍼드도 재즈 퓨전으로 활동을 넓혔다.",
-          "strength": 1,
-          "reviewStatus": "reviewed",
-          "source": {
-            "label": "Jazz fusion — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jazz_fusion",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "Steely Dan의 재즈 록과 Yes 멤버 Bill Bruford의 퓨전 활동을 1970년대 록·재즈 교차 흐름 안에서 함께 확인"
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
