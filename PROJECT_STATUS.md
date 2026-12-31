@@ -1757,3 +1757,20 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 75~77번을 `main`에 배포 완료(`3669d59`, Actions 성공, 라이브 Suede 데이터에서 새 관계 확인).
 
 **다음**: 운영자 선택 대기. 추천은 영향 0팀 10곳·이름뿐인 38곳을 위키백과 밖 자료로 보강.
+
+## 78. 2026-12-31 영향 관계 자료 보강과 옛 장르 잔재 정리
+
+- **자료 보강**: 영향 관계가 없거나 이름뿐이던 48팀을 위키백과 멤버·음반 문서와 인터뷰·음악 매체에서 조사. 관계 84쌍 추가(설명 49, 이름만 35), 이름뿐이던 23쌍에 설명 추가. 영향 0팀 10 → 4, 이름뿐 38 → 10.
+  - **근거를 못 찾은 4팀**: Steppenwolf, Generation Axe, Mamas Gun, American Authors.
+  - **여전히 이름뿐인 10팀**: Godspeed You! Black Emperor, Turnstile, Bastille, Kent, Theory of a Deadman, Dire Straits, IDLES, Nuclear Assault, Screaming Trees, Lorna Shore.
+  - 원문을 직접 열어 확인한 것만 넣었다. 매체의 비교, 접속이 막혀 요약만 본 기사, 독자 질문에 나온 말은 뺐다.
+- **옛 장르 체계**: 데이터·타입·화면에서 지우는 일은 53번에서 이미 끝나 있었다. 이후 "다음 후보"에 잘못 계속 적혀 있었으므로 목록에서 뺀다. 이번에 남은 잔재를 정리했다.
+  - Studio 이력 복구가 검사 없이 `catalog.json`을 덮어쓰던 문제를 막았다. 남아 있는 이력 17개는 모두 옛 형식이라 복구하면 화면이 깨진다. 이제 옛 형식은 거절하고, 새 형식도 검사를 거친 뒤 복구한다. 이력 파일 자체는 건드리지 않았다.
+  - 두 곳에 있던 옛 장르 변환표를 `src/lib/legacyGenres.ts` 하나로 합쳤다. 옛 값을 붙여 넣는 JSON·CSV는 계속 받는다.
+  - 쓰지 않는 이관 스크립트 2개와 `docs/taxonomy-v2-dry-run.json` 삭제(Git 기록에 있음), 옛 `GEMINI_BAND_TEMPLATE.md`는 `docs/archive/`로 이동.
+
+**검증**: normalize, audit 4종, validate 3종, tsc, 테스트 152/152, 빌드 통과. 로컬 서버에서 옛 이력 복구가 400으로 거절되고 두 파일이 그대로인 것을 확인.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 승인 대기.
+
+**다음**: 승인 시 배포. 정해진 작업은 없다.

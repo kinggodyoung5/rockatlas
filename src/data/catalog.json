@@ -2980,11 +2980,11 @@
         {
           "targetBandId": "jimmy-eat-world",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "더 유즈드의 초기 기타리스트 퀸 올먼은 지미 이트 월드에게 영향을 받았다.",
           "source": {
-            "label": "The Used — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Used",
+            "label": "Quinn Allman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Quinn_Allman",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -3000,6 +3000,21 @@
           "source": {
             "label": "The Used — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Used",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "weezer",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Quinn Allman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Quinn_Allman",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -5978,6 +5993,66 @@
           "linkType": "moved",
           "strength": 2,
           "note": "로니 제임스 디오는 1979년 레인보우를 떠나 블랙 사바스의 보컬이 되었다. 드러머 코지 파월도 레인보우를 거쳐 1988년 블랙 사바스에 들어갔다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "레인보우의 대곡 'Stargazer'는 리치 블랙모어와 로니 제임스 디오가 레드 제플린의 'Nobody's Fault but Mine'을 미리 들은 뒤 만든 곡이다.",
+          "source": {
+            "label": "Guitar Player 인터뷰·기사",
+            "url": "https://www.guitarplayer.com/music/ritchie-blackmore-on-the-making-of-rainbow-s-epic-stargazer",
+            "publisher": "Guitar Player",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "iron-maiden",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "아이언 메이든의 브루스 디킨슨은 자신에게 큰 영향을 준 음반으로 레인보우의 'Rising'을 꼽았다. 이 음반으로 로니 제임스 디오의 목소리를 처음 알았다고 한다.",
+          "source": {
+            "label": "Rising — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rising_(Rainbow_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "메탈리카는 2014년 로니 제임스 디오 추모 음반에서 레인보우의 노래 네 곡을 이어 연주했다. 라스 울리히는 디오의 음악에서 영감과 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Rising — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rising_(Rainbow_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "opeth",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "오페스의 기타리스트 프레드리크 오케손은 리치 블랙모어를 자신의 영웅으로 꼽고, 로니 제임스 디오와 함께한 레인보우 시절을 가장 좋아한다고 말했다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://loudersound.com/features/rock-icons-ritchie-blackmore-by-opeths-fredrik-aakesson",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -15265,6 +15340,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "p-o-d",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -15763,11 +15853,26 @@
         {
           "targetBandId": "the-velvet-underground",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "벡의 'Beautiful Way'는 벨벳 언더그라운드의 'Countess from Hong Kong'을 들은 뒤 만든 곡이다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Beck",
+            "label": "Midnite Vultures — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Midnite_Vultures",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "벡의 'Debra'는 데이비드 보위의 'Win'과 프린스의 'Adore'에서 영감을 받은 곡이다.",
+          "source": {
+            "label": "Midnite Vultures — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Midnite_Vultures",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -16482,6 +16587,36 @@
             "label": "Steel Panther — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Steel_Panther",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "짐 애드킨스는 어린 시절 텔레비전에서 데프 레퍼드의 뮤직비디오를 보고 기타를 치기로 마음먹었다. 자신을 만든 음반 다섯 장에도 'Pyromania'를 넣었다.",
+          "source": {
+            "label": "Clash 인터뷰·기사",
+            "url": "https://www.clashmusic.com/?p=228833",
+            "publisher": "Clash",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -18226,6 +18361,66 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "turisas",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "알레스톰은 투리사스를 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다. 첫 공연도 투리사스의 앞 무대였다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "korpiklaani",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "알레스톰은 코르피클라니를 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "알레스톰은 엔시페룸을 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "children-of-bodom",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "알레스톰은 핀란드 포크 메탈에 칠드런 오브 보돔의 화려하고 과장된 소리를 더했다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -19154,6 +19349,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "alestorm",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "알레스톰은 투리사스를 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다. 첫 공연도 투리사스의 앞 무대였다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -19569,6 +19779,36 @@
             "label": "The Last Dinner Party — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Last_Dinner_Party",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "yeah-yeah-yeahs",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "예 예 예스는 세 번째 음반 'It's Blitz!'를 만들 때 뉴 오더를 참고했다.",
+          "source": {
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -21572,6 +21812,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kings-of-convenience",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "엘렌 오예는 어린 시절 스미스와 닉 드레이크의 노래를 들으며 자랐다.",
+          "source": {
+            "label": "Erlend Øye — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Erlend_%C3%98ye",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "에즈라 코에닉과 로스탐 바트망글리지는 스미스의 맑고 밝은 기타 소리에서 큰 영감을 받았다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -22312,6 +22582,21 @@
           "linkType": "moved",
           "strength": 2,
           "note": "드러머 피트 길은 1981년까지 색슨에 있었고, 1984년 모터헤드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "korpiklaani",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -23321,31 +23606,31 @@
           "targetBandId": "ramones",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "덱스터 홀랜드는 어린 시절 라몬스 같은 펑크 밴드를 보며 누구나 음악을 할 수 있다는 생각에 끌렸다고 말했다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "dead-kennedys",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "덱스터 홀랜드는 어린 시절 자신에게 영감을 준 펑크 밴드로 라몬스와 함께 데드 케네디스를 꼽았다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "misfits",
@@ -23380,12 +23665,12 @@
         {
           "targetBandId": "the-clash",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "기타리스트 누들스는 클래시를 들으며 지미 헨드릭스처럼 잘 치지 못해도 기타를 연주할 수 있다는 것을 알았다고 말했다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -23535,6 +23820,36 @@
           "source": {
             "label": "AC/DC — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/AC%2FDC",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "aerosmith",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Dexter Holland — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dexter_Holland",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Dexter Holland — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dexter_Holland",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -25814,6 +26129,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "더 브레이버리의 기타리스트 마이클 자카린은 킹크스와 더 잼 같은 영국 밴드를 들으며 자랐다.",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -26397,6 +26727,36 @@
           "source": {
             "label": "Ramones — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Ramones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "드러머 더그 클리퍼드는 1964년 텔레비전에서 비틀스를 보고 네 명이 모인 자신들도 할 수 있겠다고 생각했다.",
+          "source": {
+            "label": "Doug Clifford — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Doug_Clifford",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "너바나의 두 멤버가 처음 함께 연주한 밴드는 크리던스 클리어워터 리바이벌의 노래를 연주하던 팀이었다.",
+          "source": {
+            "label": "John Fogerty — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/John_Fogerty",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -31317,6 +31677,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "폴 길버트는 러시의 열렬한 팬으로 자랐고, 그 영향이 작곡에도 자주 드러난다.",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dark-angel",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "드러머 진 호글란은 러시의 음반에 맞춰 연주하며 드럼을 익혔고, 닐 퍼트에게 영향을 받았다.",
+          "source": {
+            "label": "Gene Hoglan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gene_Hoglan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -33161,6 +33551,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -33721,12 +34126,12 @@
         {
           "targetBandId": "jonas-brothers",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "조나스 브라더스는 이글스를 들으며 자랐다. 2023년 'The Album'을 만들 때도 이글스에게서 영감을 받았다.",
           "source": {
-            "label": "Yahoo",
-            "url": "https://news.yahoo.com/kevin-joe-jonas-recall-nick-154644411.html",
-            "publisher": "Yahoo",
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -34704,6 +35109,36 @@
           "source": {
             "label": "Melvins — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dark-angel",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "드러머 진 호글란은 키스의 음반에 맞춰 연주하며 드럼을 익혔다.",
+          "source": {
+            "label": "Gene Hoglan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gene_Hoglan",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -36859,6 +37294,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "beck",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "벡의 'Debra'는 데이비드 보위의 'Win'과 프린스의 'Adore'에서 영감을 받은 곡이다.",
+          "source": {
+            "label": "Midnite Vultures — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Midnite_Vultures",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-calling",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -37636,8 +38101,8 @@
         {
           "targetBandId": "kings-of-leon",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "킹스 오브 리언의 베이시스트 재러드 폴로윌은 벨벳 언더그라운드에게 더 큰 영향을 받았다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
@@ -37741,11 +38206,11 @@
         {
           "targetBandId": "beck",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "벡의 'Beautiful Way'는 벨벳 언더그라운드의 'Countess from Hong Kong'을 들은 뒤 만든 곡이다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Beck",
+            "label": "Midnite Vultures — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Midnite_Vultures",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -37791,6 +38256,21 @@
           "source": {
             "label": "Jane's Addiction — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "yeah-yeah-yeahs",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "예 예 예스의 음반 제목 'Cool It Down'은 벨벳 언더그라운드의 같은 제목 노래에서 가져왔다.",
+          "source": {
+            "label": "Cool It Down — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cool_It_Down_(Yeah_Yeah_Yeahs_album)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -39091,6 +39571,21 @@
           "linkType": "moved",
           "strength": 2,
           "note": "익스트림의 보컬 게리 셰론은 1996년부터 1999년까지 밴 헤일런의 보컬로 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dimmu-borgir",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "디무 보거의 기타리스트 실레노스는 에디 밴 헤일런에게 영감을 받아 기타를 시작했다.",
+          "source": {
+            "label": "Silenoz — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silenoz",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -43579,6 +44074,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jonas-brothers",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "지미 이트 월드의 'Believe in What You Want'는 폴리스의 영향이 드러나는 곡이다.",
+          "source": {
+            "label": "Clarity — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Clarity_(Jimmy_Eat_World_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -44749,6 +45274,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mogwai",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Stuart Braithwaite — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stuart_Braithwaite",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -45064,6 +45604,21 @@
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "보컬 캐머런 워커는 가장 오래된 음악 기억으로 어머니가 틀어 준 비틀스의 초기 음반을 꼽았다. 이때부터 귀에 잘 붙는 노래를 좋아하게 되었다.",
+          "source": {
+            "label": "Interview Magazine 인터뷰·기사",
+            "url": "https://interviewmagazine.com/music/twin-xl-cameron-walker-add-to-queue",
+            "publisher": "Interview Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -45343,12 +45898,57 @@
         {
           "targetBandId": "eagles",
           "kind": "influenced-by",
+          "strength": 2,
+          "note": "조나스 브라더스는 이글스를 들으며 자랐다. 2023년 'The Album'을 만들 때도 이글스에게서 영감을 받았다.",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "조 조나스는 어린 시절 가족과 차를 타고 다니며 비틀스를 들었다고 말했다.",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "oasis",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "조 조나스는 'The Album'에 실린 'Walls'를 오아시스와 가스펠이 만난 곡이라고 설명했다.",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-police",
+          "kind": "influenced-by",
           "strength": 1,
           "note": "",
           "source": {
-            "label": "Yahoo",
-            "url": "https://news.yahoo.com/kevin-joe-jonas-recall-nick-154644411.html",
-            "publisher": "Yahoo",
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -45658,7 +46258,53 @@
           "reviewedAt": "2026-07-28T13:50:15.612Z"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "targetBandId": "pink-floyd",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "엘렌 오예와 에이리크 뵈에는 핑크 플로이드를 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Red Bull Music Academy 인터뷰·기사",
+            "url": "https://daily.redbullmusicacademy.com/2014/09/erlend-oye-interview/",
+            "publisher": "Red Bull Music Academy",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "두 멤버가 고등학생 때 함께한 밴드 스코그의 이름은 더 큐어의 노래 'A Forest'에서 따왔다. 스코그는 노르웨이 말로 숲이라는 뜻이다.",
+          "source": {
+            "label": "Erlend Øye — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Erlend_%C3%98ye",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-smiths",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "엘렌 오예는 어린 시절 스미스와 닉 드레이크의 노래를 들으며 자랐다.",
+          "source": {
+            "label": "Erlend Øye — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Erlend_%C3%98ye",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
       "sources": [
         {
           "label": "Kings of Convenience — Wikipedia",
@@ -48087,70 +48733,69 @@
         {
           "targetBandId": "wet-leg",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 킹스 오브 리언을 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Wet Leg — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-23",
-            "note": "영향 목록 서술 확인"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-23",
+          "reviewedAt": "2026-12-31",
           "mirroredFrom": "wet-leg"
         },
         {
           "targetBandId": "the-rolling-stones",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "데뷔를 준비하던 킹스 오브 리언은 작곡가 앤절로 페트라글리아를 만나 롤링 스톤스의 음악을 알게 되었다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-clash",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "데뷔를 준비하던 킹스 오브 리언에게 작곡가 앤절로 페트라글리아가 클래시의 음악을 소개했다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "pixies",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "킹스 오브 리언의 베이시스트 재러드 폴로윌은 픽시스에게 더 큰 영향을 받았다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "thin-lizzy",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "데뷔를 준비하던 킹스 오브 리언에게 작곡가 앤절로 페트라글리아가 신 리지의 음악을 소개했다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
@@ -48164,8 +48809,8 @@
         {
           "targetBandId": "the-velvet-underground",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "킹스 오브 리언의 베이시스트 재러드 폴로윌은 벨벳 언더그라운드에게 더 큰 영향을 받았다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
@@ -48646,6 +49291,96 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "미스터 빅의 드러머 팻 토피는 레드 제플린에게 아주 큰 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Pat Torpey — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pat_Torpey",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "폴 길버트는 비틀스의 열렬한 팬으로 자랐고, 그 영향이 작곡에도 자주 드러난다.",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rush",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "폴 길버트는 러시의 열렬한 팬으로 자랐고, 그 영향이 작곡에도 자주 드러난다.",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kiss",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "judas-priest",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ramones",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -48988,7 +49723,7 @@
           "title": "Sewn",
           "year": 2006,
           "album": "Twelve Stops and Home",
-          "guide": "서정적인 멜로디 라인과 댄 질레스피 셀스의 호소력 있는 보컬 퍼포먼스가 인상적이다.",
+          "guide": "서정적인 멜로디 라인과 댄 길레스피 셀스의 호소력 있는 보컬 퍼포먼스가 인상적이다.",
           "youtubeId": "x1peC9_QOiE",
           "source": {
             "label": "The Feeling — Sewn",
@@ -49093,12 +49828,12 @@
         {
           "targetBandId": "queen",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "댄 길레스피 셀스는 가장 큰 영향으로 늘 퀸을 꼽았다. 음반마다 다음에 무엇이 나올지 알 수 없는 점을 좋아했다고 한다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dan_Gillespie_Sells",
-            "publisher": "Wikipedia",
+            "label": "WriteWyattUK 인터뷰·기사",
+            "url": "https://writewyattuk.com/2016/03/03/ever-get-the-feeling-eponymous-tales-with-dan-gillespie-sells/",
+            "publisher": "WriteWyattUK",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -50374,6 +51109,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 판테라와 메가데스의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -51164,6 +51914,21 @@
           "source": {
             "label": "Turnstile — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Turnstile_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마이 케미컬 로맨스는 지미 이트 월드의 'Bleed American'을 좋아해, 이 음반을 만든 프로듀서와 새 음반의 시험 녹음을 했다.",
+          "source": {
+            "label": "Bleed American — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bleed_American",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -52289,6 +53054,66 @@
           "linkType": "shared",
           "strength": 2,
           "note": "투리사스의 바이올리니스트 올리 벤스케는 2022년부터 코르피클라니에서도 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "motorhead",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "alestorm",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "알레스톰은 코르피클라니를 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -58515,6 +59340,141 @@
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "the-smiths",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "에즈라 코에닉과 로스탐 바트망글리지는 스미스의 맑고 밝은 기타 소리에서 큰 영감을 받았다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "radiohead",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "로스탐 바트망글리지가 처음으로 푹 빠진 음악 가운데 하나가 라디오헤드였다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "coldplay",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "로스탐 바트망글리지가 처음으로 푹 빠진 음악 가운데 하나가 콜드플레이였다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-rolling-stones",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "talking-heads",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "blink-182",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "에즈라 코에닉은 더 큐어처럼 밝은 곡에 어두운 가사를 얹는 음악을 어린 시절부터 좋아했다고 말했다.",
+          "source": {
+            "label": "NPR 인터뷰·기사",
+            "url": "https://www.npr.org/2019/05/03/719162038/vampire-weekend-is-looking-for-the-cool-within-the-uncool",
+            "publisher": "NPR",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -59159,6 +60119,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-used",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Quinn Allman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Quinn_Allman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -59495,7 +60470,7 @@
         "팝펑크"
       ],
       "summary": "흔들리는 청춘에게 괜찮다고 말해 준 애리조나 밴드. 음반사에서 방출된 뒤 직접 돈을 모아 녹음한 노래들로 재기했고, 'The Middle'은 자신감을 잃은 사람을 위한 응원가로 오래 사랑받았다.",
-      "style": "맑게 울리는 기타와 곧게 뻗는 드럼이 군더더기 없이 달린다. 짐 앳킨스의 꾸밈없는 목소리에 여러 겹의 화음이 붙고, 느린 곡은 작은 종소리와 함께 섬세하게 부풀어 오른다.",
+      "style": "맑게 울리는 기타와 곧게 뻗는 드럼이 군더더기 없이 달린다. 짐 애드킨스의 꾸밈없는 목소리에 여러 겹의 화음이 붙고, 느린 곡은 작은 종소리와 함께 섬세하게 부풀어 오른다.",
       "image": {
         "wikipediaTitle": "Jimmy Eat World",
         "fileName": "File:2018 RiP - Jimmy Eat World - by 2eight - 8SC8102.jpg",
@@ -59648,11 +60623,86 @@
         {
           "targetBandId": "the-used",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "더 유즈드의 초기 기타리스트 퀸 올먼은 지미 이트 월드에게 영향을 받았다.",
           "source": {
-            "label": "The Used — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Used",
+            "label": "Quinn Allman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Quinn_Allman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "def-leppard",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "짐 애드킨스는 어린 시절 텔레비전에서 데프 레퍼드의 뮤직비디오를 보고 기타를 치기로 마음먹었다. 자신을 만든 음반 다섯 장에도 'Pyromania'를 넣었다.",
+          "source": {
+            "label": "Clash 인터뷰·기사",
+            "url": "https://www.clashmusic.com/?p=228833",
+            "publisher": "Clash",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mo-tley-cru-e",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "짐 애드킨스는 기타를 배우던 시절 머틀리 크루의 노래를 익혔다.",
+          "source": {
+            "label": "Jim Adkins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jim_Adkins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-police",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "지미 이트 월드의 'Believe in What You Want'는 폴리스의 영향이 드러나는 곡이다.",
+          "source": {
+            "label": "Clarity — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Clarity_(Jimmy_Eat_World_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "paramore",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "파라모어의 기타리스트 조시 패로는 지미 이트 월드의 음반 'Clarity'에게서 영향을 받았다.",
+          "source": {
+            "label": "Clarity — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Clarity_(Jimmy_Eat_World_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "my-chemical-romance",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마이 케미컬 로맨스는 지미 이트 월드의 'Bleed American'을 좋아해, 이 음반을 만든 프로듀서와 새 음반의 시험 녹음을 했다.",
+          "source": {
+            "label": "Bleed American — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bleed_American",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -60567,6 +61617,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "파라모어의 기타리스트 조시 패로는 지미 이트 월드의 음반 'Clarity'에게서 영향을 받았다.",
+          "source": {
+            "label": "Clarity — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Clarity_(Jimmy_Eat_World_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -61317,6 +62382,66 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-kinks",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "더 브레이버리의 기타리스트 마이클 자카린은 킹크스와 더 잼 같은 영국 밴드를 들으며 자랐다.",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "new-order",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "depeche-mode",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -61715,17 +62840,16 @@
           "targetBandId": "wet-leg",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 스트록스를 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Wet Leg — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-23",
-            "note": "영향 목록 서술 확인"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-23",
+          "reviewedAt": "2026-12-31",
           "mirroredFrom": "wet-leg"
         },
         {
@@ -61931,6 +63055,21 @@
           "source": {
             "label": "Pixies — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "idles",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Joe Talbot — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joe_Talbot_(singer)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -62257,7 +63396,23 @@
           "reviewedAt": "2026-07-28T13:40:57.298Z"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "댄 윌슨은 음악을 시작한 십 대 시절 비틀스와 캐럴 킹 같은 아름다운 팝을 주로 들었다고 말했다.",
+          "source": {
+            "label": "MPR News 인터뷰·기사",
+            "url": "https://www.mprnews.org/episode/2023/10/31/semisonics-dan-wilson-on-the-undemanding-hopefulness-behind-little-bit-of-sun",
+            "publisher": "MPR News",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
       "sources": [
         {
           "label": "Semisonic — Wikidata",
@@ -63326,12 +64481,12 @@
         {
           "targetBandId": "the-beatles",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "AJR 형제는 부모님이 들려준 비틀스와 비치 보이스의 옛 음반에서 영감을 받아 직접 음악을 시작했다.",
           "source": {
-            "label": "Substream",
-            "url": "https://substreammagazine.com/2018/11/ajr-click-deluxe-edition-interview/",
-            "publisher": "Substream",
+            "label": "GoPride 인터뷰·기사",
+            "url": "https://chicago.gopride.com/news/article.cfm/articleid/I1213600",
+            "publisher": "GoPride",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -64271,6 +65426,36 @@
             "label": "Nine Inch Nails — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "yeah-yeah-yeahs",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "예 예 예스는 세 번째 음반 'It's Blitz!'를 만들 때 토킹 헤즈를 참고했다.",
+          "source": {
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -68911,6 +70096,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-offspring",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Dexter Holland — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dexter_Holland",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -70277,6 +71477,21 @@
           "source": {
             "label": "Queen — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jimmy-eat-world",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "짐 애드킨스는 기타를 배우던 시절 머틀리 크루의 노래를 익혔다.",
+          "source": {
+            "label": "Jim Adkins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jim_Adkins",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -71918,16 +73133,16 @@
           "targetBandId": "the-script",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "대니 오도너휴는 어린 시절 U2의 첫 음반 'Boy'를 듣고 멈출 수 없었으며, 형제들과 음반 표지를 따라 해 보기도 했다고 말했다.",
           "source": {
-            "label": "The Script — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Script",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://www.hotpress.com/music/the-scripts-danny-odonoghue-on-u2s-influence-22832081",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "p-o-d",
@@ -72157,12 +73372,12 @@
         {
           "targetBandId": "the-calling",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "알렉스 밴드는 자신에게 가장 큰 영향을 준 밴드로 U2와 콜드플레이를 꼽았다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Alex_Band",
-            "publisher": "Wikipedia",
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -73838,6 +75053,21 @@
             "label": "A Music Blog, Yea?",
             "url": "https://amusicblogyea.com/2013/08/28/gimme-your-answers-an-interview-w-james-walsh/",
             "publisher": "A Music Blog, Yea?",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-fratellis",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "존 프라텔리는 프라텔리스에 들어가기 전 블러와 오아시스의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Jon Fratelli — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -77052,12 +78282,12 @@
         {
           "targetBandId": "u2",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "알렉스 밴드는 자신에게 가장 큰 영향을 준 밴드로 U2와 콜드플레이를 꼽았다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Alex_Band",
-            "publisher": "Wikipedia",
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -77088,6 +78318,66 @@
             "label": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Alex_Band",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pink-floyd",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -77403,6 +78693,51 @@
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-23",
           "mirroredFrom": "kasabian"
+        },
+        {
+          "targetBandId": "pink-floyd",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "존 프라텔리는 핑크 플로이드가 자신의 첫사랑이라며, 밴드의 음악에서는 티가 나지 않아도 영향을 받았다고 말했다.",
+          "source": {
+            "label": "The Mic 인터뷰·기사",
+            "url": "https://www.themicmagazine.uk/post/interview-with-jon-fratelli-17-10-2013",
+            "publisher": "The Mic",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "oasis",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "존 프라텔리는 프라텔리스에 들어가기 전 오아시스와 블러의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Jon Fratelli — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "blur",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "존 프라텔리는 프라텔리스에 들어가기 전 블러와 오아시스의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Jon Fratelli — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -79548,6 +80883,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -80113,6 +81463,21 @@
             "label": "SPIN",
             "url": "https://www.spin.com/?p=378461",
             "publisher": "SPIN",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -85323,6 +86688,81 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "megadeth",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 메가데스와 판테라의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pantera",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 판테라와 메가데스의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "iron-maiden",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "acdc",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "alestorm",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "알레스톰은 엔시페룸을 비롯한 핀란드 포크 메탈에서 영감을 받아 지금의 음악을 만들었다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -89846,12 +91286,12 @@
         {
           "targetBandId": "ajr",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "AJR 형제는 부모님이 들려준 비틀스와 비치 보이스의 옛 음반에서 영감을 받아 직접 음악을 시작했다.",
           "source": {
-            "label": "Substream",
-            "url": "https://substreammagazine.com/2018/11/ajr-click-deluxe-edition-interview/",
-            "publisher": "Substream",
+            "label": "GoPride 인터뷰·기사",
+            "url": "https://chicago.gopride.com/news/article.cfm/articleid/I1213600",
+            "publisher": "GoPride",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -89942,6 +91382,126 @@
             "label": "Genesis — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Genesis_(band)",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "creedence-clearwater-revival",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "드러머 더그 클리퍼드는 1964년 텔레비전에서 비틀스를 보고 네 명이 모인 자신들도 할 수 있겠다고 생각했다.",
+          "source": {
+            "label": "Doug Clifford — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Doug_Clifford",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jonas-brothers",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "조 조나스는 어린 시절 가족과 차를 타고 다니며 비틀스를 들었다고 말했다.",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "semisonic",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "댄 윌슨은 음악을 시작한 십 대 시절 비틀스와 캐럴 킹 같은 아름다운 팝을 주로 들었다고 말했다.",
+          "source": {
+            "label": "MPR News 인터뷰·기사",
+            "url": "https://www.mprnews.org/episode/2023/10/31/semisonics-dan-wilson-on-the-undemanding-hopefulness-behind-little-bit-of-sun",
+            "publisher": "MPR News",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "믹 존스는 비틀스의 조지 해리슨을 좋아하며 자신의 기타 연주를 만들었다. 1960년대 초 파리에서는 비틀스와 같은 무대에 서기도 했다.",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://guitarworld.com/magazine/dear-guitar-hero-mick-jones-talks-foreigner-producing-van-halens-5150-and-hanging-out-beatles",
+            "publisher": "Guitar World",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "폴 길버트는 비틀스의 열렬한 팬으로 자랐고, 그 영향이 작곡에도 자주 드러난다.",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-calling",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "twin-xl",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "보컬 캐머런 워커는 가장 오래된 음악 기억으로 어머니가 틀어 준 비틀스의 초기 음반을 꼽았다. 이때부터 귀에 잘 붙는 노래를 좋아하게 되었다.",
+          "source": {
+            "label": "Interview Magazine 인터뷰·기사",
+            "url": "https://interviewmagazine.com/music/twin-xl-cameron-walker-add-to-queue",
+            "publisher": "Interview Magazine",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -90654,16 +92214,16 @@
           "targetBandId": "kings-of-leon",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "데뷔를 준비하던 킹스 오브 리언은 작곡가 앤절로 페트라글리아를 만나 롤링 스톤스의 음악을 알게 되었다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "aerosmith",
@@ -90989,6 +92549,36 @@
             "label": "King Crimson — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/King_Crimson",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "믹 존스는 롤링 스톤스의 키스 리처즈를 좋아하며, 리듬과 솔로를 오가는 자신의 연주 방식을 만들었다.",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://guitarworld.com/magazine/dear-guitar-hero-mick-jones-talks-foreigner-producing-van-halens-5150-and-hanging-out-beatles",
+            "publisher": "Guitar World",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -93389,6 +94979,96 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rainbow",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "레인보우의 대곡 'Stargazer'는 리치 블랙모어와 로니 제임스 디오가 레드 제플린의 'Nobody's Fault but Mine'을 미리 들은 뒤 만든 곡이다.",
+          "source": {
+            "label": "Guitar Player 인터뷰·기사",
+            "url": "https://www.guitarplayer.com/music/ritchie-blackmore-on-the-making-of-rainbow-s-epic-stargazer",
+            "publisher": "Guitar Player",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dio",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "로니 제임스 디오는 레드 제플린과 딥 퍼플에게 영향을 받아 음악을 더 하고 싶어졌다고 말했다.",
+          "source": {
+            "label": "Ronnie James Dio — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "미스터 빅의 드러머 팻 토피는 레드 제플린에게 아주 큰 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Pat Torpey — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pat_Torpey",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-calling",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -94271,6 +95951,21 @@
           "linkType": "moved",
           "strength": 2,
           "note": "드러머 사이먼 라이트는 1989년 AC/DC를 떠나 디오에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -95447,6 +97142,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -96356,6 +98066,51 @@
             "label": "Beach House — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Beach_House",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kings-of-convenience",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "엘렌 오예와 에이리크 뵈에는 핑크 플로이드를 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Red Bull Music Academy 인터뷰·기사",
+            "url": "https://daily.redbullmusicacademy.com/2014/09/erlend-oye-interview/",
+            "publisher": "Red Bull Music Academy",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-fratellis",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "존 프라텔리는 핑크 플로이드가 자신의 첫사랑이라며, 밴드의 음악에서는 티가 나지 않아도 영향을 받았다고 말했다.",
+          "source": {
+            "label": "The Mic 인터뷰·기사",
+            "url": "https://www.themicmagazine.uk/post/interview-with-jon-fratelli-17-10-2013",
+            "publisher": "The Mic",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-calling",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Exclusive Magazine 인터뷰·기사",
+            "url": "https://annecarlini.com/ex_interviews.php?id=1131",
+            "publisher": "Exclusive Magazine",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -99255,16 +101010,16 @@
           "targetBandId": "the-offspring",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "덱스터 홀랜드는 어린 시절 라몬스 같은 펑크 밴드를 보며 누구나 음악을 할 수 있다는 생각에 끌렸다고 말했다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "u2",
@@ -99755,6 +101510,21 @@
           "linkType": "moved",
           "strength": 2,
           "note": "라몬스의 드러머 마키 라몬은 2001년부터 2005년까지 미스피츠에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -100339,16 +102109,16 @@
           "targetBandId": "kings-of-leon",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "데뷔를 준비하던 킹스 오브 리언에게 작곡가 앤절로 페트라글리아가 클래시의 음악을 소개했다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "arctic-monkeys",
@@ -100443,12 +102213,12 @@
         {
           "targetBandId": "the-offspring",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "기타리스트 누들스는 클래시를 들으며 지미 헨드릭스처럼 잘 치지 못해도 기타를 연주할 수 있다는 것을 알았다고 말했다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -102353,6 +104123,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "로스탐 바트망글리지가 처음으로 푹 빠진 음악 가운데 하나가 라디오헤드였다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -102867,16 +104652,16 @@
           "targetBandId": "kings-of-leon",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "킹스 오브 리언의 베이시스트 재러드 폴로윌은 픽시스에게 더 큰 영향을 받았다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-cars",
@@ -103693,16 +105478,16 @@
           "targetBandId": "yeah-yeah-yeahs",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "캐런 오는 중학교를 마칠 무렵 친구가 소닉 유스와 페이브먼트의 공연을 보러 다니면서 록을 듣기 시작했다.",
           "source": {
-            "label": "Yeah Yeah Yeahs — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Yeah_Yeah_Yeahs",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "my-chemical-romance",
@@ -105055,6 +106840,21 @@
           "source": {
             "label": "Queen — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "creedence-clearwater-revival",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "너바나의 두 멤버가 처음 함께 연주한 밴드는 크리던스 클리어워터 리바이벌의 노래를 연주하던 팀이었다.",
+          "source": {
+            "label": "John Fogerty — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/John_Fogerty",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -108618,6 +110418,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "korpiklaani",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mogwai",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Stuart Braithwaite — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stuart_Braithwaite",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -110156,6 +111986,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rainbow",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "아이언 메이든의 브루스 디킨슨은 자신에게 큰 영향을 준 음반으로 레인보우의 'Rising'을 꼽았다. 이 음반으로 로니 제임스 디오의 목소리를 처음 알았다고 한다.",
+          "source": {
+            "label": "Rising — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rising_(Rainbow_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -111247,16 +113107,16 @@
           "targetBandId": "p-o-d",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "P.O.D.는 메탈리카와 슬레이어의 노래를 연주하던 스래시 밴드 에스카토스에서 출발했다.",
           "source": {
-            "label": "P.O.D. — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/P.O.D.",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "drowning-pool",
@@ -111968,6 +113828,36 @@
             "label": "Deftones — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Deftones",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rainbow",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "메탈리카는 2014년 로니 제임스 디오 추모 음반에서 레인보우의 노래 네 곡을 이어 연주했다. 라스 울리히는 디오의 음악에서 영감과 영향을 받았다고 말했다.",
+          "source": {
+            "label": "Rising — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rising_(Rainbow_album)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "korpiklaani",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Metal Message 인터뷰·기사",
+            "url": "https://metalmessage.de/Interview_KORPIKLAANI_2005_en.php",
+            "publisher": "Metal Message",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -113981,6 +115871,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "p-o-d",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "P.O.D.는 슬레이어와 메탈리카의 노래를 연주하던 스래시 밴드 에스카토스에서 출발했다.",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -115488,6 +117393,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "alestorm",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "알레스톰은 핀란드 포크 메탈에 칠드런 오브 보돔의 화려하고 과장된 소리를 더했다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/how-alestorm-quietly-became-one-of-the-biggest-metal-bands-in-the-uk",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -116073,18 +117993,17 @@
         {
           "targetBandId": "mogwai",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "모과이는 두 번째 음반 'Come On Die Young'을 만들 때 더 큐어의 'Seventeen Seconds'처럼 비어 있는 소리를 바랐다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Stuart Braithwaite on The Cure — The List",
-            "url": "https://list.co.uk/news/stuart-braithwaite-you-need-strong-ankles-to-go-see-the-cure-3259",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "Braithwaite가 Mogwai 음악에서 The Cure의 영향을 쉽게 들을 수 있다고 직접 설명"
+            "label": "Come On Die Young — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Come_On_Die_Young",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-cranberries",
@@ -116550,6 +118469,51 @@
             "label": "The Bravery — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Bravery",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kings-of-convenience",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "두 멤버가 고등학생 때 함께한 밴드 스코그의 이름은 더 큐어의 노래 'A Forest'에서 따왔다. 스코그는 노르웨이 말로 숲이라는 뜻이다.",
+          "source": {
+            "label": "Erlend Øye — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Erlend_%C3%98ye",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "에즈라 코에닉은 더 큐어처럼 밝은 곡에 어두운 가사를 얹는 음악을 어린 시절부터 좋아했다고 말했다.",
+          "source": {
+            "label": "NPR 인터뷰·기사",
+            "url": "https://www.npr.org/2019/05/03/719162038/vampire-weekend-is-looking-for-the-cool-within-the-uncool",
+            "publisher": "NPR",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -119569,18 +121533,17 @@
         {
           "targetBandId": "the-cure",
           "kind": "influenced-by",
-          "note": "",
-          "strength": 1,
+          "note": "모과이는 두 번째 음반 'Come On Die Young'을 만들 때 더 큐어의 'Seventeen Seconds'처럼 비어 있는 소리를 바랐다.",
+          "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Stuart Braithwaite on The Cure — The List",
-            "url": "https://list.co.uk/news/stuart-braithwaite-you-need-strong-ankles-to-go-see-the-cure-3259",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "Braithwaite가 Mogwai 음악에서 The Cure의 영향을 쉽게 들을 수 있다고 직접 설명"
+            "label": "Come On Die Young — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Come_On_Die_Young",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "sonic-youth",
@@ -119693,6 +121656,36 @@
           "source": {
             "label": "Trivium — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "joy-division",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Stuart Braithwaite — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stuart_Braithwaite",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Stuart Braithwaite — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stuart_Braithwaite",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -121407,6 +123400,21 @@
             "label": "Exodus — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Exodus_(band)",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 메가데스와 판테라의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Rolling Stone India 인터뷰·기사",
+            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
+            "publisher": "Rolling Stone India",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -123414,6 +125422,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jonas-brothers",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "조 조나스는 'The Album'에 실린 'Walls'를 오아시스와 가스펠이 만난 곡이라고 설명했다.",
+          "source": {
+            "label": "GRAMMY.com 인터뷰·기사",
+            "url": "https://www.grammy.com/news/jonas-brothers-the-album-new-songs-wings-waffle-house-wives-daughters-influences-inspirations-dad-rock/",
+            "publisher": "GRAMMY.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-fratellis",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "존 프라텔리는 프라텔리스에 들어가기 전 오아시스와 블러의 노래를 연주하는 밴드에서 활동했다.",
+          "source": {
+            "label": "Jon Fratelli — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -124376,12 +126414,12 @@
         {
           "targetBandId": "the-feeling",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "댄 길레스피 셀스는 가장 큰 영향으로 늘 퀸을 꼽았다. 음반마다 다음에 무엇이 나올지 알 수 없는 점을 좋아했다고 한다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dan_Gillespie_Sells",
-            "publisher": "Wikipedia",
+            "label": "WriteWyattUK 인터뷰·기사",
+            "url": "https://writewyattuk.com/2016/03/03/ever-get-the-feeling-eponymous-tales-with-dan-gillespie-sells/",
+            "publisher": "WriteWyattUK",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -124576,6 +126614,21 @@
           "source": {
             "label": "Queen — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-offspring",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Dexter Holland — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dexter_Holland",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -126186,16 +128239,16 @@
           "targetBandId": "kodaline",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "드러머 비니 메이는 멤버들 모두 콜드플레이를 들으며 자랐고, 그런 노래를 연주하고 싶어 했다고 말했다.",
           "source": {
-            "label": "Kodaline — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Kodaline",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Songfacts 인터뷰·기사",
+            "url": "https://www.songfacts.com/blog/interviews/vinny-may-of-kodaline",
+            "publisher": "Songfacts",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "r-e-m",
@@ -126281,6 +128334,21 @@
             "label": "Music Connection",
             "url": "https://www.musicconnection.com/?p=74504",
             "publisher": "Music Connection",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "vampire-weekend",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "로스탐 바트망글리지가 처음으로 푹 빠진 음악 가운데 하나가 콜드플레이였다.",
+          "source": {
+            "label": "NME 인터뷰·기사",
+            "url": "https://www.nme.com/blogs/nme-blogs/the-roots-of-vampire-weekend",
+            "publisher": "NME",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -127408,6 +129476,36 @@
           "source": {
             "label": "Queen — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mr-big",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Paul Gilbert — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paul_Gilbert",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dimmu-borgir",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "디무 보거의 기타리스트 실레노스는 주다스 프리스트에게 영감을 받아 기타를 시작했다.",
+          "source": {
+            "label": "Silenoz — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silenoz",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -129779,6 +131877,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -131819,11 +133932,11 @@
         {
           "targetBandId": "dio",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "로니 제임스 디오는 딥 퍼플과 레드 제플린에게 영향을 받아 음악을 더 하고 싶어졌다고 말했다.",
           "source": {
-            "label": "Deep Purple — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Deep_Purple",
+            "label": "Ronnie James Dio — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -132618,16 +134731,16 @@
           "targetBandId": "coldplay",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "드러머 비니 메이는 멤버들 모두 콜드플레이를 들으며 자랐고, 그런 노래를 연주하고 싶어 했다고 말했다.",
           "source": {
-            "label": "Kodaline — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Kodaline",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Songfacts 인터뷰·기사",
+            "url": "https://www.songfacts.com/blog/interviews/vinny-may-of-kodaline",
+            "publisher": "Songfacts",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "radiohead",
@@ -132713,6 +134826,21 @@
             "label": "Kodaline — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kodaline",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Songfacts 인터뷰·기사",
+            "url": "https://www.songfacts.com/blog/interviews/vinny-may-of-kodaline",
+            "publisher": "Songfacts",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -133811,16 +135939,16 @@
           "targetBandId": "u2",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "대니 오도너휴는 어린 시절 U2의 첫 음반 'Boy'를 듣고 멈출 수 없었으며, 형제들과 음반 표지를 따라 해 보기도 했다고 말했다.",
           "source": {
-            "label": "The Script — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Script",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://www.hotpress.com/music/the-scripts-danny-odonoghue-on-u2s-influence-22832081",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-police",
@@ -134863,6 +136991,126 @@
           "linkType": "moved",
           "strength": 2,
           "note": "킹 크림슨의 창단 멤버 이언 맥도널드는 1976년 포리너의 창단에도 참여했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "믹 존스는 비틀스의 조지 해리슨을 좋아하며 자신의 기타 연주를 만들었다. 1960년대 초 파리에서는 비틀스와 같은 무대에 서기도 했다.",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://guitarworld.com/magazine/dear-guitar-hero-mick-jones-talks-foreigner-producing-van-halens-5150-and-hanging-out-beatles",
+            "publisher": "Guitar World",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-rolling-stones",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "믹 존스는 롤링 스톤스의 키스 리처즈를 좋아하며, 리듬과 솔로를 오가는 자신의 연주 방식을 만들었다.",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://guitarworld.com/magazine/dear-guitar-hero-mick-jones-talks-foreigner-producing-van-halens-5150-and-hanging-out-beatles",
+            "publisher": "Guitar World",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bon-jovi",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "journey",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "def-leppard",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "guns-n-roses",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Rock & Roll Hall of Fame 인터뷰·기사",
+            "url": "https://rockhall.com/inductees/foreigner/",
+            "publisher": "Rock & Roll Hall of Fame",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -137588,10 +139836,10 @@
         {
           "targetBandId": "wet-leg",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 블랙 키스를 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "source": {
-            "label": "Hot Press",
+            "label": "Hot Press 인터뷰·기사",
             "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
             "publisher": "Hot Press",
             "accessedAt": "2026-12-31"
@@ -138165,8 +140413,8 @@
         {
           "targetBandId": "kings-of-leon",
           "kind": "influenced",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "데뷔를 준비하던 킹스 오브 리언에게 작곡가 앤절로 페트라글리아가 신 리지의 음악을 소개했다.",
           "source": {
             "label": "Kings of Leon — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Kings_of_Leon",
@@ -138317,6 +140565,36 @@
           "linkType": "moved",
           "strength": 2,
           "note": "2011년부터 2019년까지 씬 리지의 기타리스트로 활동한 데이먼 존슨은 2023년 레너드 스키너드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "tesla",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "테슬라의 기타리스트 프랭크 해넌은 신 리지에게 영향을 받아, 빠르기를 뽐내기보다 노래를 살리는 블루스 느낌의 연주를 한다.",
+          "source": {
+            "label": "Frank Hannon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Frank_Hannon",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kodaline",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Songfacts 인터뷰·기사",
+            "url": "https://www.songfacts.com/blog/interviews/vinny-may-of-kodaline",
+            "publisher": "Songfacts",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -142927,6 +145205,21 @@
             "label": "American Songwriter",
             "url": "https://americansongwriter.com/keanes-tim-rice-oxley-revisits-hopes-and-fears-20-years-later-and-looks-ahead-were-in-a-really-good-place",
             "publisher": "American Songwriter",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Irish Times 인터뷰·기사",
+            "url": "https://www.irishtimes.com/culture/brave-little-indie-uns-1.422389",
+            "publisher": "The Irish Times",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -149781,6 +152074,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rainbow",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "오페스의 기타리스트 프레드리크 오케손은 리치 블랙모어를 자신의 영웅으로 꼽고, 로니 제임스 디오와 함께한 레인보우 시절을 가장 좋아한다고 말했다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://loudersound.com/features/rock-icons-ritchie-blackmore-by-opeths-fredrik-aakesson",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -150358,6 +152666,36 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/features/how-lorna-shore-broke-the-deathcore-barrier-and-hit-the-big-leagues",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "judas-priest",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "디무 보거의 기타리스트 실레노스는 주다스 프리스트에게 영감을 받아 기타를 시작했다.",
+          "source": {
+            "label": "Silenoz — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silenoz",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "van-halen",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "디무 보거의 기타리스트 실레노스는 에디 밴 헤일런에게 영감을 받아 기타를 시작했다.",
+          "source": {
+            "label": "Silenoz — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silenoz",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -153401,16 +155739,16 @@
           "targetBandId": "the-offspring",
           "kind": "influenced",
           "strength": 2,
-          "note": "",
+          "note": "덱스터 홀랜드는 어린 시절 자신에게 영감을 준 펑크 밴드로 라몬스와 함께 데드 케네디스를 꼽았다.",
           "source": {
-            "label": "The Offspring — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Offspring",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/the-offspring-ignition-smash-americana-ixnay-on-the-hombre-conspiracy-of-one-dexter-noodles-interview-2001",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "bad-religion",
@@ -154286,7 +156624,7 @@
           "title": "Maps",
           "year": 2003,
           "album": "Fever to Tell",
-          "guide": "절제된 기타 아르페지오 위에 카렌 오의 절절한 보컬이 얹힌, 밴드의 가장 감성적인 대표곡이다.",
+          "guide": "절제된 기타 아르페지오 위에 캐런 오의 절절한 보컬이 얹힌, 밴드의 가장 감성적인 대표곡이다.",
           "youtubeId": "oIIxlgcuQRU",
           "source": {
             "label": "Yeah Yeah Yeahs — Maps",
@@ -154389,16 +156727,16 @@
           "targetBandId": "sonic-youth",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "캐런 오는 중학교를 마칠 무렵 친구가 소닉 유스와 페이브먼트의 공연을 보러 다니면서 록을 듣기 시작했다.",
           "source": {
-            "label": "Yeah Yeah Yeahs — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Yeah_Yeah_Yeahs",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "ramones",
@@ -154439,6 +156777,51 @@
             "label": "Far Out",
             "url": "https://faroutmagazine.co.uk/three-indie-bands-wolf-alice-ellie-rowsell-loved/",
             "publisher": "Far Out",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "talking-heads",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "예 예 예스는 세 번째 음반 'It's Blitz!'를 만들 때 토킹 헤즈를 참고했다.",
+          "source": {
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "new-order",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "예 예 예스는 세 번째 음반 'It's Blitz!'를 만들 때 뉴 오더를 참고했다.",
+          "source": {
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/qa-karen-o-39548/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-velvet-underground",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "예 예 예스의 음반 제목 'Cool It Down'은 벨벳 언더그라운드의 같은 제목 노래에서 가져왔다.",
+          "source": {
+            "label": "Cool It Down — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cool_It_Down_(Yeah_Yeah_Yeahs_album)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -156601,11 +158984,11 @@
         {
           "targetBandId": "deep-purple",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "로니 제임스 디오는 딥 퍼플과 레드 제플린에게 영향을 받아 음악을 더 하고 싶어졌다고 말했다.",
           "source": {
-            "label": "Deep Purple — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Deep_Purple",
+            "label": "Ronnie James Dio — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -156680,6 +159063,21 @@
           "linkType": "moved",
           "strength": 2,
           "note": "드러머 사이먼 라이트는 1989년 AC/DC를 떠나 디오에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "로니 제임스 디오는 레드 제플린과 딥 퍼플에게 영향을 받아 음악을 더 하고 싶어졌다고 말했다.",
+          "source": {
+            "label": "Ronnie James Dio — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -160935,6 +163333,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "venom",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "네르갈은 교회에 반항하는 마음을 일깨운 밴드 가운데 하나로 베놈을 꼽았다.",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/behemoths-in-absentia-dei-special-heavy-metal-vs-the-church",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -165055,17 +167468,16 @@
           "targetBandId": "the-strokes",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 스트록스를 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Wet Leg — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-23",
-            "note": "영향 목록 서술 확인"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-23"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-white-stripes",
@@ -165086,26 +167498,25 @@
         {
           "targetBandId": "kings-of-leon",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 킹스 오브 리언을 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Wet Leg — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Wet_Leg",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-23",
-            "note": "영향 목록 서술 확인"
+            "label": "Hot Press 인터뷰·기사",
+            "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
+            "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-23"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "the-black-keys",
           "kind": "influenced-by",
-          "strength": 1,
-          "note": "",
+          "strength": 2,
+          "note": "웨트 레그는 조용한 포크를 만들던 시절에도 블랙 키스를 들었고, 그 음악이 지금 곡을 쓰는 바탕이 되었다고 말했다.",
           "source": {
-            "label": "Hot Press",
+            "label": "Hot Press 인터뷰·기사",
             "url": "https://hotpress.com/music/wet-leg-the-stars-aligned-and-people-connected-with-us-probably-because-of-this-endless-year-22891565",
             "publisher": "Hot Press",
             "accessedAt": "2026-12-31"
@@ -165852,6 +168263,21 @@
             "label": "NME",
             "url": "https://www.nme.com/features/idles-brutalism-five-year-anniversary-joe-talbot-interview-mark-bowen-3356833",
             "publisher": "NME",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-strokes",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Joe Talbot — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joe_Talbot_(singer)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -168838,6 +171264,21 @@
           "source": {
             "label": "Tesla — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Tesla_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "테슬라의 기타리스트 프랭크 해넌은 신 리지에게 영향을 받아, 빠르기를 뽐내기보다 노래를 살리는 블루스 느낌의 연주를 한다.",
+          "source": {
+            "label": "Frank Hannon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Frank_Hannon",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -172616,6 +175057,21 @@
             "label": "Melvins — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Melvins",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "behemoth",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "네르갈은 교회에 반항하는 마음을 일깨운 밴드 가운데 하나로 베놈을 꼽았다.",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/behemoths-in-absentia-dei-special-heavy-metal-vs-the-church",
+            "publisher": "Blabbermouth",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -177401,6 +179857,36 @@
           "source": {
             "label": "Soundgarden — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kiss",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "드러머 진 호글란은 키스의 음반에 맞춰 연주하며 드럼을 익혔다.",
+          "source": {
+            "label": "Gene Hoglan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gene_Hoglan",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rush",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "드러머 진 호글란은 러시의 음반에 맞춰 연주하며 드럼을 익혔고, 닐 퍼트에게 영향을 받았다.",
+          "source": {
+            "label": "Gene Hoglan — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gene_Hoglan",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -185063,16 +187549,16 @@
           "targetBandId": "metallica",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "",
+          "note": "P.O.D.는 메탈리카와 슬레이어의 노래를 연주하던 스래시 밴드 에스카토스에서 출발했다.",
           "source": {
-            "label": "P.O.D. — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/P.O.D.",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
+          "reviewedAt": "2026-12-31"
         },
         {
           "targetBandId": "jane-s-addiction",
@@ -185128,6 +187614,36 @@
             "label": "Ill Niño — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Ill_Ni%C3%B1o",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slayer",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "P.O.D.는 슬레이어와 메탈리카의 노래를 연주하던 스래시 밴드 에스카토스에서 출발했다.",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "sepultura",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Blabbermouth 인터뷰·기사",
+            "url": "https://blabbermouth.net/news/marcos-curiel-says-a-lot-of-people-are-still-very-hesitant-to-embrace-p-o-d-s-blend-of-rap-and-heavy-music",
+            "publisher": "Blabbermouth",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",

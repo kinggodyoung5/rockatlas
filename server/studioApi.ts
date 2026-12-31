@@ -2,6 +2,7 @@ import { spawn } from 'node:child_process'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { loadEnv, type Plugin } from 'vite'
+import { hasLegacyFormat } from '../src/lib/legacyGenres'
 
 // Loaded from .env.local (gitignored — see *.local in .gitignore), never bundled into client code.
 const youtubeApiKey = loadEnv(process.env.NODE_ENV ?? 'development', process.cwd(), '').YOUTUBE_API_KEY
@@ -944,6 +945,11 @@ export function studioApi(): Plugin {
           const history = await readHistory()
           const entry = history.find((item) => item.id === payload.id)
           if (!entry) throw new Error('복구할 이력을 찾지 못했습니다.')
+          // 검사 없이 덮어쓰지 않는다. 장르 체계를 바꾸기 전(2026-12-22 이전)의 기록은 지금 화면이 읽지 못한다.
+          const restoredBands = (entry.catalog as { bands?: unknown }).bands as CatalogBandPayload[] | undefined
+          if (!Array.isArray(restoredBands)) throw new Error('이력에 밴드 목록이 없습니다.')
+          if (hasLegacyFormat(restoredBands)) throw new Error('장르 체계를 바꾸기 전의 기록이라 복구할 수 없습니다. 이때 내용이 필요하면 해당 밴드만 따로 옮겨야 합니다.')
+          await validateCatalogBands(restoredBands)
           await archiveCatalog('이력 복구 직전 자동 백업')
           const restored: JsonObject = { ...entry.catalog, updatedAt: new Date().toISOString() }
           await writeFile(catalogPath, `${JSON.stringify(restored, null, 2)}\n`, 'utf8')

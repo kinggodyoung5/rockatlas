@@ -1,5 +1,6 @@
 import { AlertTriangle, FileDown, FileUp, History, RotateCcw, Save, ShieldCheck, Trash2 } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { taxonomyByLegacyGenre } from '../lib/legacyGenres'
 import { taxonomyGenres, taxonomySubgenres } from '../data/taxonomy'
 import { resolveSubgenreId } from '../lib/bandIntake'
 import { studioFetchJson } from '../lib/studioApiClient'
@@ -56,17 +57,12 @@ function parseCsv(text: string) {
 const slugify = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const list = (value: string) => value.split(/[;|]/).map((item) => item.trim()).filter(Boolean)
 const eraFromYear = (year: number) => `${Math.min(2020, Math.max(1960, Math.floor(year / 10) * 10))}s` as EraId
-/** CSV의 primaryGenre는 새 장르 id를 받는다. 예전 8장르 값도 받아 새 장르로 바꾼다 (plan P6-4). */
-const taxonomyByLegacy: Record<string, GenreTaxonomyId> = {
-  'classic-rock': 'classic-roots-rock', 'hard-rock': 'hard-glam-rock', 'progressive-art': 'progressive-art-psychedelic', 'punk-rock': 'punk-emo',
-  'alternative-indie': 'alternative-grunge', 'britpop-indie': 'indie-britpop-garage', 'heavy-metal': 'traditional-power-thrash-metal', 'extreme-metal': 'extreme-metal',
-}
-
+/** CSV의 primaryGenre는 지금의 장르 id를 받는다. 옛 장르 값이 오면 바꿔 받는다. */
 function csvBand(row: Record<string, string>, index: number): Band {
   const year = Number(row.formed) || new Date().getFullYear()
   const name = row.name || `새 밴드 ${index + 1}`
   const requestedGenre = (row.primaryGenre ?? '').trim()
-  const taxonomyPrimary = taxonomyGenres.find((genre) => genre.id === requestedGenre)?.id ?? taxonomyByLegacy[requestedGenre] ?? 'classic-roots-rock'
+  const taxonomyPrimary = taxonomyGenres.find((genre) => genre.id === requestedGenre)?.id ?? taxonomyByLegacyGenre[requestedGenre] ?? 'classic-roots-rock'
   const taxonomySubgenreIds = [...new Set(list(row.subgenres).map(resolveSubgenreId).filter((id): id is string => Boolean(id) && taxonomySubgenres.some((item) => item.id === id)))] as SubgenreId[]
   return {
     id: slugify(row.id || name) || `csv-band-${Date.now()}-${index}`,
