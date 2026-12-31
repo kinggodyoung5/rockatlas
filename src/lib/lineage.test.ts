@@ -15,7 +15,12 @@ describe('계보 (plan P7-1)', () => {
     expect(branches).toEqual(expect.arrayContaining(['trivium', 'avenged-sevenfold']))
     const megadeth = lineage.members.find((item) => item.band.id === 'megadeth')
     expect(megadeth?.relation.people).toContain('Dave Mustaine')
-    expect([...roots, ...branches]).not.toContain('slayer') // 같은 장면은 계보에 넣지 않는다
+    // 같은 장면·닮은 소리로만 이어진 밴드는 계보에 넣지 않는다
+    const relations = detail('metallica').relations
+    const lineageIds = new Set(relations.filter((relation) => ['influenced-by', 'influenced', 'member-link'].includes(relation.kind)).map((relation) => relation.targetBandId))
+    const otherOnly = relations.map((relation) => relation.targetBandId).filter((id) => !lineageIds.has(id))
+    expect(otherOnly.length).toBeGreaterThan(0)
+    for (const id of otherOnly) expect([...roots, ...branches]).not.toContain(id)
   })
 
   it('강한 관계가 먼저 온다', () => {
