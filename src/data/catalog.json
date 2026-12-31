@@ -392,10 +392,10 @@
     {
       "id": "lamb-of-god",
       "name": "Lamb of God",
-      "formed": 1999,
+      "formed": 1994,
       "origin": "리치먼드, 미국",
       "countryCode": "US",
-      "activeYears": "1999–현재",
+      "activeYears": "1994–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -822,6 +822,17 @@
       ],
       "milestones": [
         {
+          "year": 1999,
+          "type": "event",
+          "text": "밴드 이름을 '번 더 프리스트'에서 '램 오브 갓'으로 바꿨다.",
+          "source": {
+            "label": "Lamb of God — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Lamb_of_God_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
+        {
           "year": 2005,
           "type": "award",
           "text": "'Laid to Rest'로 최우수 뮤직비디오상을 받았다.",
@@ -934,7 +945,7 @@
           "name": "Chris Kontos",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1994–1995"
+          "activeYears": "1992–1995"
         },
         {
           "name": "Dave McClain",
@@ -2265,10 +2276,10 @@
     {
       "id": "the-used",
       "name": "The Used",
-      "formed": 2001,
+      "formed": 2000,
       "origin": "오렘, 미국",
       "countryCode": "US",
-      "activeYears": "2001–현재",
+      "activeYears": "2000–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -2311,13 +2322,13 @@
           "name": "Bert McCracken",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "2000–현재"
         },
         {
           "name": "Jeph Howard",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "2000–현재"
         },
         {
           "name": "Dan Whitesides",
@@ -2341,7 +2352,7 @@
           "name": "Branden Steineckert",
           "role": "드럼",
           "status": "former",
-          "activeYears": "2001–2006"
+          "activeYears": "2000–2006"
         },
         {
           "name": "Justin Shekoski",
@@ -3589,10 +3600,10 @@
     {
       "id": "accept",
       "name": "Accept",
-      "formed": 1971,
+      "formed": 1976,
       "origin": "졸링겐, 독일",
       "countryCode": "DE",
-      "activeYears": "1971–현재",
+      "activeYears": "1976–1989, 1992–1997, 2005, 2009–현재",
       "eraTags": [
         {
           "era": "1970s",
@@ -4197,8 +4208,8 @@
       "milestones": [
         {
           "year": 1976,
-          "type": "lineup",
-          "text": "새 보컬 우도 디르크슈나이더가 합류했다.",
+          "type": "formed",
+          "text": "우도 디르크슈나이더가 이끌던 팀이 볼프 호프만 등을 맞아 첫 정식 라인업을 갖췄다.",
           "source": {
             "label": "Accept — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Accept_(band)",
@@ -4233,10 +4244,10 @@
     {
       "id": "steel-panther",
       "name": "Steel Panther",
-      "formed": 2000,
+      "formed": 1997,
       "origin": "로스앤젤레스, 미국",
       "countryCode": "US",
-      "activeYears": "2000–현재",
+      "activeYears": "1997–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -4276,19 +4287,19 @@
           "name": "Michael Starr",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "2008–현재"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Satchel",
           "role": "기타, 백보컬",
           "status": "current",
-          "activeYears": "2008–현재"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Stix Zadinia",
           "role": "드럼, 피아노, 백보컬",
           "status": "current",
-          "activeYears": "2008–현재"
+          "activeYears": "2003–현재"
         },
         {
           "name": "Joe Lester",
@@ -4300,13 +4311,13 @@
           "name": "Lexxi Foxx",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2008–2021"
+          "activeYears": "1997–2021"
         },
         {
           "name": "Ray Luzier",
           "role": "드럼",
           "status": "former",
-          "activeYears": "–2003",
+          "activeYears": "1997–2003",
           "minor": true
         }
       ],
@@ -9984,10 +9995,10 @@
     {
       "id": "sonata-arctica",
       "name": "Sonata Arctica",
-      "formed": 1999,
+      "formed": 1995,
       "origin": "케미, 핀란드",
       "countryCode": "FI",
-      "activeYears": "1999–현재",
+      "activeYears": "1995–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -10030,7 +10041,7 @@
           "name": "Tony Kakko",
           "role": "보컬, 건반",
           "status": "current",
-          "activeYears": "1999–현재"
+          "activeYears": "1996–현재"
         },
         {
           "name": "Tommy Portimo",
@@ -10066,7 +10077,7 @@
           "name": "Janne Kivilahti",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1999–2000"
+          "activeYears": "1998–2000"
         },
         {
           "name": "Mikko Härkin",
@@ -10078,7 +10089,7 @@
           "name": "Marko Paasikoski",
           "role": "베이스",
           "status": "former",
-          "activeYears": "2000–2013"
+          "activeYears": "1995–1996, 2000–2013"
         }
       ],
       "tracks": [
@@ -10892,10 +10903,10 @@
     {
       "id": "evanescence",
       "name": "Evanescence",
-      "formed": 1995,
+      "formed": 1994,
       "origin": "리틀록, 미국",
       "countryCode": "US",
-      "activeYears": "1995–현재",
+      "activeYears": "1994–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -10937,7 +10948,7 @@
           "name": "Amy Lee",
           "role": "보컬, 피아노",
           "status": "current",
-          "activeYears": "1995–현재"
+          "activeYears": "1994–현재"
         },
         {
           "name": "Tim McCord",
@@ -10967,7 +10978,7 @@
           "name": "Ben Moody",
           "role": "기타",
           "status": "former",
-          "activeYears": "1995–2003"
+          "activeYears": "1994–2003"
         },
         {
           "name": "David Hodges",
@@ -13630,10 +13641,10 @@
     {
       "id": "def-leppard",
       "name": "Def Leppard",
-      "formed": 1977,
+      "formed": 1976,
       "origin": "셰필드, 영국",
       "countryCode": "GB",
-      "activeYears": "1977–현재",
+      "activeYears": "1976–현재",
       "eraTags": [
         {
           "era": "1970s",
@@ -13681,7 +13692,7 @@
           "name": "Rick Savage",
           "role": "베이스, 백보컬",
           "status": "current",
-          "activeYears": "1977–현재"
+          "activeYears": "1976–현재"
         },
         {
           "name": "Rick Allen",
@@ -14509,10 +14520,10 @@
     {
       "id": "machine-gun-kelly",
       "name": "Machine Gun Kelly",
-      "formed": 2011,
+      "formed": 2006,
       "origin": "클리블랜드, 미국",
       "countryCode": "US",
-      "activeYears": "2011–현재",
+      "activeYears": "2006–현재",
       "eraTags": [
         {
           "era": "2010s",
@@ -14553,7 +14564,7 @@
           "name": "mgk",
           "role": "리드 보컬, 기타",
           "status": "current",
-          "activeYears": "2011–현재"
+          "activeYears": "2006–현재"
         }
       ],
       "tracks": [
@@ -16996,10 +17007,10 @@
     {
       "id": "mazzy-star",
       "name": "Mazzy Star",
-      "formed": 1989,
+      "formed": 1988,
       "origin": "샌타모니카, 미국",
       "countryCode": "US",
-      "activeYears": "1989–1997, 2012–2014",
+      "activeYears": "1988–1997, 2012–2014",
       "eraTags": [
         {
           "era": "1980s",
@@ -21461,10 +21472,10 @@
     {
       "id": "the-kinks",
       "name": "The Kinks",
-      "formed": 1964,
+      "formed": 1962,
       "origin": "런던, 영국",
       "countryCode": "GB",
-      "activeYears": "1964–1997",
+      "activeYears": "1962–1997",
       "eraTags": [
         {
           "era": "1960s",
@@ -21503,13 +21514,13 @@
           "name": "Ray Davies",
           "role": "리드 보컬, 리듬 기타, 키보드",
           "status": "former",
-          "activeYears": "1964–1997"
+          "activeYears": "1962–1997"
         },
         {
           "name": "Dave Davies",
           "role": "리드 기타, 보컬",
           "status": "former",
-          "activeYears": "1964–1997"
+          "activeYears": "1962–1997"
         },
         {
           "name": "Mick Avory",
@@ -21521,7 +21532,7 @@
           "name": "Pete Quaife",
           "role": "베이스, 백보컬",
           "status": "former",
-          "activeYears": "1964–1969"
+          "activeYears": "1962–1969"
         },
         {
           "name": "John Dalton",
@@ -22134,10 +22145,10 @@
     {
       "id": "creedence-clearwater-revival",
       "name": "Creedence Clearwater Revival",
-      "formed": 1967,
+      "formed": 1968,
       "origin": "엘세리토, 미국",
       "countryCode": "US",
-      "activeYears": "1967–1972",
+      "activeYears": "1968–1972",
       "eraTags": [
         {
           "era": "1960s",
@@ -22177,25 +22188,25 @@
           "name": "John Fogerty",
           "role": "리드 보컬, 리드 기타",
           "status": "former",
-          "activeYears": "1967–1972"
+          "activeYears": "1968–1972"
         },
         {
           "name": "Tom Fogerty",
           "role": "리듬 기타, 백보컬",
           "status": "former",
-          "activeYears": "1967–1971"
+          "activeYears": "1968–1971"
         },
         {
           "name": "Stu Cook",
           "role": "베이스, 백보컬",
           "status": "former",
-          "activeYears": "1967–1972"
+          "activeYears": "1968–1972"
         },
         {
           "name": "Doug Clifford",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1967–1972"
+          "activeYears": "1968–1972"
         }
       ],
       "tracks": [
@@ -22909,10 +22920,10 @@
     {
       "id": "arch-enemy",
       "name": "Arch Enemy",
-      "formed": 1996,
+      "formed": 1995,
       "origin": "할름스타드, 스웨덴",
       "countryCode": "SE",
-      "activeYears": "1996–현재",
+      "activeYears": "1995–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -22951,7 +22962,7 @@
           "name": "Michael Amott",
           "role": "리드 기타, 백보컬",
           "status": "current",
-          "activeYears": "1996–현재"
+          "activeYears": "1995–현재"
         },
         {
           "name": "Daniel Erlandsson",
@@ -22981,7 +22992,7 @@
           "name": "Johan Liiva",
           "role": "리드 보컬",
           "status": "former",
-          "activeYears": "1996–2000"
+          "activeYears": "1995–2000"
         },
         {
           "name": "Christopher Amott",
@@ -32669,10 +32680,10 @@
     {
       "id": "the-stone-roses",
       "name": "The Stone Roses",
-      "formed": 1984,
+      "formed": 1983,
       "origin": "맨체스터, 영국",
       "countryCode": "GB",
-      "activeYears": "1984–2017",
+      "activeYears": "1983–2017",
       "eraTags": [
         {
           "era": "1980s",
@@ -34485,25 +34496,25 @@
           "name": "Slash",
           "role": "리드 기타",
           "status": "current",
-          "activeYears": "2012–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Myles Kennedy",
           "role": "리드 보컬·기타",
           "status": "current",
-          "activeYears": "2012–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Todd Kerns",
           "role": "베이스·백보컬",
           "status": "current",
-          "activeYears": "2012–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Brent Fitz",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2012–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Frank Sidoris",
@@ -34760,10 +34771,10 @@
     {
       "id": "noel-gallagher-s-high-flying-birds",
       "name": "Noel Gallagher's High Flying Birds",
-      "formed": 2011,
+      "formed": 2010,
       "origin": "맨체스터, 영국",
       "countryCode": "GB",
-      "activeYears": "2011–현재",
+      "activeYears": "2010–현재",
       "eraTags": [
         {
           "era": "2010s",
@@ -34805,19 +34816,19 @@
           "name": "Noel Gallagher",
           "role": "리드 보컬·기타",
           "status": "current",
-          "activeYears": "2011–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Mike Rowe",
           "role": "키보드",
           "status": "current",
-          "activeYears": "2011–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Russell Pritchard",
           "role": "베이스·백보컬",
           "status": "current",
-          "activeYears": "2011–현재"
+          "activeYears": "2010–현재"
         },
         {
           "name": "Chris Sharrock",
@@ -36765,10 +36776,10 @@
     {
       "id": "joy-division",
       "name": "Joy Division",
-      "formed": 1978,
+      "formed": 1976,
       "origin": "샐퍼드, 영국",
       "countryCode": "GB",
-      "activeYears": "1978–1980",
+      "activeYears": "1976–1980",
       "eraTags": [
         {
           "era": "1970s",
@@ -37218,6 +37229,17 @@
       ],
       "milestones": [
         {
+          "year": 1978,
+          "type": "event",
+          "text": "밴드 이름을 '바르샤바'에서 '조이 디비전'으로 바꿨다.",
+          "source": {
+            "label": "Joy Division — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joy_Division",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
+        {
           "year": 1980,
           "type": "hiatus",
           "text": "미국 투어를 앞두고 이언 커티스가 세상을 떠났다. 남은 멤버들은 뉴 오더로 다시 출발했다.",
@@ -37244,10 +37266,10 @@
     {
       "id": "twin-xl",
       "name": "Twin XL",
-      "formed": 2018,
+      "formed": 2017,
       "origin": "로스앤젤레스, 미국",
       "countryCode": "US",
-      "activeYears": "2018–현재",
+      "activeYears": "2017–현재",
       "eraTags": [
         {
           "era": "2010s",
@@ -37289,19 +37311,19 @@
           "name": "Cameron Walker-Wright",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "2018–현재"
+          "activeYears": "2017–현재"
         },
         {
           "name": "John Gomez",
           "role": "기타·백보컬",
           "status": "current",
-          "activeYears": "2018–현재"
+          "activeYears": "2017–현재"
         },
         {
           "name": "Stephen Gomez",
           "role": "베이스·백보컬",
           "status": "current",
-          "activeYears": "2018–현재"
+          "activeYears": "2017–현재"
         },
         {
           "name": "Brennan Benko",
@@ -39021,7 +39043,7 @@
           "name": "Chi Cheng",
           "role": "베이스·백보컬",
           "status": "former",
-          "activeYears": "1988–2008"
+          "activeYears": "1990–2008"
         },
         {
           "name": "Sergio Vega",
@@ -40765,10 +40787,10 @@
     {
       "id": "the-feeling",
       "name": "The Feeling",
-      "formed": 2006,
+      "formed": 1995,
       "origin": "런던, 영국",
       "countryCode": "GB",
-      "activeYears": "2006–현재",
+      "activeYears": "1995–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -40809,31 +40831,28 @@
           "name": "Dan Gillespie Sells",
           "role": "리드 보컬·기타",
           "status": "current",
-          "activeYears": "2006–현재"
+          "activeYears": "1995–현재"
         },
         {
           "name": "Richard Jones",
           "role": "베이스·백보컬",
           "status": "current",
-          "activeYears": "2006–현재"
+          "activeYears": "1995–현재"
         },
         {
           "name": "Kevin Jeremiah",
           "role": "기타·백보컬",
-          "status": "current",
-          "activeYears": "2006–현재"
+          "status": "current"
         },
         {
           "name": "Ciaran Jeremiah",
           "role": "키보드·백보컬",
-          "status": "current",
-          "activeYears": "2006–현재"
+          "status": "current"
         },
         {
           "name": "Paul Stewart",
           "role": "드럼",
-          "status": "current",
-          "activeYears": "2006–현재"
+          "status": "current"
         }
       ],
       "tracks": [
@@ -49799,10 +49818,10 @@
     {
       "id": "the-subways",
       "name": "The Subways",
-      "formed": 2003,
+      "formed": 2002,
       "origin": "웰린가든시티, 영국",
       "countryCode": "GB",
-      "activeYears": "2003–현재",
+      "activeYears": "2002–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -51771,10 +51790,10 @@
     {
       "id": "semisonic",
       "name": "Semisonic",
-      "formed": 1995,
+      "formed": 1993,
       "origin": "미니애폴리스, 미국",
       "countryCode": "US",
-      "activeYears": "1995–현재",
+      "activeYears": "1993–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -51815,19 +51834,19 @@
           "name": "Dan Wilson",
           "role": "리드 보컬·기타·키보드",
           "status": "current",
-          "activeYears": "1995–현재"
+          "activeYears": "1993–현재"
         },
         {
           "name": "John Munson",
           "role": "베이스·키보드·백보컬",
           "status": "current",
-          "activeYears": "1995–현재"
+          "activeYears": "1993–현재"
         },
         {
           "name": "Jacob Slichter",
           "role": "드럼·키보드·백보컬",
           "status": "current",
-          "activeYears": "1995–현재"
+          "activeYears": "1993–현재"
         }
       ],
       "tracks": [
@@ -52013,6 +52032,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 1995,
+          "type": "event",
+          "text": "밴드 이름을 '플레저'에서 '세미소닉'으로 바꿨다.",
+          "source": {
+            "label": "Semisonic — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Semisonic",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2020,
           "type": "reunion",
@@ -52746,10 +52776,10 @@
     {
       "id": "ajr",
       "name": "AJR",
-      "formed": 2006,
+      "formed": 2005,
       "origin": "뉴욕, 미국",
       "countryCode": "US",
-      "activeYears": "2006–현재",
+      "activeYears": "2005–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -53487,10 +53517,10 @@
     {
       "id": "talking-heads",
       "name": "Talking Heads",
-      "formed": 1974,
+      "formed": 1975,
       "origin": "뉴욕, 미국",
       "countryCode": "US",
-      "activeYears": "1974–1991",
+      "activeYears": "1975–1991",
       "eraTags": [
         {
           "era": "1970s",
@@ -53907,10 +53937,10 @@
     {
       "id": "the-verve",
       "name": "The Verve",
-      "formed": 1989,
+      "formed": 1990,
       "origin": "위건, 영국",
       "countryCode": "GB",
-      "activeYears": "1989–2009",
+      "activeYears": "1990–2009",
       "eraTags": [
         {
           "era": "1980s",
@@ -53952,25 +53982,25 @@
           "name": "Richard Ashcroft",
           "role": "리드 보컬·기타",
           "status": "former",
-          "activeYears": "1989–1999, 2007–2009"
+          "activeYears": "1990–1999, 2007–2009"
         },
         {
           "name": "Nick McCabe",
           "role": "기타",
           "status": "former",
-          "activeYears": "1989–1995, 1997–1999, 2007–2009"
+          "activeYears": "1990–1995, 1997–1999, 2007–2009"
         },
         {
           "name": "Simon Jones",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1989–1999, 2007–2009"
+          "activeYears": "1990–1999, 2007–2009"
         },
         {
           "name": "Peter Salisbury",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1989–1999, 2007–2009"
+          "activeYears": "1990–1999, 2007–2009"
         },
         {
           "name": "Simon Tong",
@@ -54264,10 +54294,10 @@
     {
       "id": "train",
       "name": "Train",
-      "formed": 1994,
+      "formed": 1993,
       "origin": "샌프란시스코, 미국",
       "countryCode": "US",
-      "activeYears": "1994–현재",
+      "activeYears": "1993–현재",
       "eraTags": [
         {
           "era": "1990s",
@@ -61586,10 +61616,10 @@
     {
       "id": "kaiser-chiefs",
       "name": "Kaiser Chiefs",
-      "formed": 2000,
+      "formed": 1996,
       "origin": "리즈, 영국",
       "countryCode": "GB",
-      "activeYears": "2000–현재",
+      "activeYears": "1996–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -61963,6 +61993,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 2003,
+          "type": "event",
+          "text": "밴드 이름을 '파르바'에서 '카이저 치프스'로 바꿨다.",
+          "source": {
+            "label": "Kaiser Chiefs — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kaiser_Chiefs",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2005,
           "type": "event",
@@ -67924,7 +67965,7 @@
           "name": "Dan Lilker",
           "role": "베이스",
           "status": "former",
-          "activeYears": "1980–1984"
+          "activeYears": "1981–1984"
         },
         {
           "name": "Neil Turbin",
@@ -72646,10 +72687,10 @@
     {
       "id": "red-hot-chili-peppers",
       "name": "Red Hot Chili Peppers",
-      "formed": 1983,
+      "formed": 1982,
       "origin": "로스앤젤레스, 미국",
       "countryCode": "US",
-      "activeYears": "1983–현재",
+      "activeYears": "1982–현재",
       "eraTags": [
         {
           "era": "1980s",
@@ -72707,13 +72748,13 @@
           "name": "Anthony Kiedis",
           "role": "리드 보컬",
           "status": "current",
-          "activeYears": "1983–현재"
+          "activeYears": "1982–현재"
         },
         {
           "name": "Flea",
           "role": "베이스, 트럼펫, 백킹 보컬",
           "status": "current",
-          "activeYears": "1983–현재"
+          "activeYears": "1982–현재"
         },
         {
           "name": "Chad Smith",
@@ -72731,13 +72772,13 @@
           "name": "Hillel Slovak",
           "role": "기타, 백킹 보컬",
           "status": "former",
-          "activeYears": "1983, 1985–1988"
+          "activeYears": "1982–1983, 1985–1988"
         },
         {
           "name": "Jack Irons",
           "role": "드럼",
           "status": "former",
-          "activeYears": "1983, 1986–1988"
+          "activeYears": "1982–1983, 1986–1988"
         },
         {
           "name": "Cliff Martinez",
@@ -73251,6 +73292,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 1983,
+          "type": "event",
+          "text": "밴드 이름을 '레드 핫 칠리 페퍼스'로 바꿨다.",
+          "source": {
+            "label": "Red Hot Chili Peppers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 1988,
           "type": "event",
@@ -90574,10 +90626,10 @@
     {
       "id": "death",
       "name": "Death",
-      "formed": 1984,
+      "formed": 1983,
       "origin": "올랜도, 미국",
       "countryCode": "US",
-      "activeYears": "1984–2001",
+      "activeYears": "1983–2001",
       "tags": [
         "데스",
         "데스 메탈",
@@ -91105,6 +91157,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 1984,
+          "type": "event",
+          "text": "밴드 이름을 '맨터스'에서 '데스'로 바꿨다.",
+          "source": {
+            "label": "Death — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Death_(metal_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2001,
           "type": "hiatus",
@@ -91687,10 +91750,10 @@
     {
       "id": "the-cure",
       "name": "The Cure",
-      "formed": 1978,
+      "formed": 1976,
       "origin": "크롤리, 영국",
       "countryCode": "GB",
-      "activeYears": "1978–현재",
+      "activeYears": "1976–현재",
       "tags": [
         "더 큐어",
         "고딕",
@@ -91738,7 +91801,7 @@
           "name": "Robert Smith",
           "role": "보컬·기타",
           "status": "current",
-          "activeYears": "1978–현재"
+          "activeYears": "1976–현재"
         },
         {
           "name": "Simon Gallup",
@@ -95370,7 +95433,7 @@
           "name": "Debbie Googe",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1987–현재"
+          "activeYears": "1985–현재"
         },
         {
           "name": "David Conway",
@@ -99237,7 +99300,7 @@
           "name": "Drew Brown",
           "role": "리듬 기타·백보컬",
           "status": "current",
-          "activeYears": "2002–현재"
+          "activeYears": "2004–현재"
         },
         {
           "name": "Brent Kutzle",
@@ -100148,13 +100211,13 @@
           "name": "Chris Martin",
           "role": "보컬·피아노",
           "status": "current",
-          "activeYears": "1996–현재"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Jonny Buckland",
           "role": "리드 기타",
           "status": "current",
-          "activeYears": "1996–현재"
+          "activeYears": "1997–현재"
         },
         {
           "name": "Guy Berryman",
@@ -100172,7 +100235,7 @@
           "name": "Phil Harvey",
           "role": "매니지먼트·크리에이티브 디렉터(비공식 5번째 멤버)",
           "status": "current",
-          "activeYears": "1996–현재"
+          "activeYears": "1998–2002, 2006–현재"
         }
       ],
       "tracks": [
@@ -101876,13 +101939,13 @@
           "name": "Billie Joe Armstrong",
           "role": "보컬·기타",
           "status": "current",
-          "activeYears": "1986–현재"
+          "activeYears": "1987–현재"
         },
         {
           "name": "Mike Dirnt",
           "role": "베이스",
           "status": "current",
-          "activeYears": "1986–현재"
+          "activeYears": "1987–현재"
         },
         {
           "name": "Tré Cool",
@@ -102426,19 +102489,19 @@
           "name": "Tyler Connolly",
           "role": "보컬·기타",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Dave Brenner",
           "role": "기타",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Dean Back",
           "role": "베이스",
           "status": "current",
-          "activeYears": "2001–현재"
+          "activeYears": "1999–현재"
         },
         {
           "name": "Joey Dandeneau",
@@ -106183,10 +106246,10 @@
     {
       "id": "maroon-5",
       "name": "Maroon 5",
-      "formed": 2001,
+      "formed": 1994,
       "origin": "로스앤젤레스, 미국",
       "countryCode": "US",
-      "activeYears": "2001–현재",
+      "activeYears": "1994–현재",
       "eraTags": [
         {
           "era": "2000s",
@@ -106615,6 +106678,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 2001,
+          "type": "lineup",
+          "text": "기타리스트 제임스 밸런타인이 합류하고 밴드 이름을 '마룬 파이브'로 바꿨다.",
+          "source": {
+            "label": "Maroon 5 — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Maroon_5",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2007,
           "type": "event",
@@ -112864,10 +112938,10 @@
     {
       "id": "royal-blood",
       "name": "Royal Blood",
-      "formed": 2013,
+      "formed": 2011,
       "origin": "브라이턴, 영국",
       "countryCode": "GB",
-      "activeYears": "2013–현재",
+      "activeYears": "2011–현재",
       "eraTags": [
         {
           "era": "2010s",
@@ -112904,7 +112978,7 @@
           "name": "Mike Kerr",
           "role": "보컬·베이스",
           "status": "current",
-          "activeYears": "2013–현재"
+          "activeYears": "2011–현재"
         },
         {
           "name": "Ben Thatcher",
@@ -117099,7 +117173,7 @@
           "name": "Elizabeth Fraser",
           "role": "보컬",
           "status": "former",
-          "activeYears": "1979–1997"
+          "activeYears": "1981–1997"
         },
         {
           "name": "Robin Guthrie",
@@ -117540,7 +117614,7 @@
           "name": "Marcus Siepen",
           "role": "기타",
           "status": "current",
-          "activeYears": "1985–현재"
+          "activeYears": "1987–현재"
         },
         {
           "name": "Frederik Ehmke",
@@ -120710,7 +120784,7 @@
     {
       "id": "disturbed",
       "name": "Disturbed",
-      "formed": 1996,
+      "formed": 1994,
       "origin": "시카고, 미국",
       "countryCode": "US",
       "activeYears": "1994–현재",
@@ -121088,6 +121162,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 1996,
+          "type": "lineup",
+          "text": "보컬 데이비드 드레이먼이 합류하고 밴드 이름을 '디스터브드'로 바꿨다.",
+          "source": {
+            "label": "Disturbed — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Disturbed_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2011,
           "type": "hiatus",
@@ -122417,7 +122502,7 @@
     {
       "id": "bloc-party",
       "name": "Bloc Party",
-      "formed": 2003,
+      "formed": 1999,
       "origin": "런던, 영국",
       "countryCode": "GB",
       "activeYears": "1999–현재",
@@ -122856,6 +122941,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 2003,
+          "type": "event",
+          "text": "여러 이름을 거친 끝에 '블록 파티'로 정했다.",
+          "source": {
+            "label": "Bloc Party — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bloc_Party",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 2005,
           "type": "event",
@@ -123597,7 +123693,7 @@
     {
       "id": "faith-no-more",
       "name": "Faith No More",
-      "formed": 1983,
+      "formed": 1979,
       "origin": "샌프란시스코, 미국",
       "countryCode": "US",
       "activeYears": "1979–1998, 2009–현재",
@@ -124106,6 +124202,17 @@
         }
       ],
       "milestones": [
+        {
+          "year": 1983,
+          "type": "event",
+          "text": "밴드 이름을 '페이스 노 모어'로 정했다.",
+          "source": {
+            "label": "Faith No More — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Faith_No_More",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          }
+        },
         {
           "year": 1988,
           "type": "lineup",
@@ -131859,7 +131966,7 @@
           "name": "Jon Beavis",
           "role": "드럼",
           "status": "current",
-          "activeYears": "2009–현재"
+          "activeYears": "2011–현재"
         }
       ],
       "tracks": [
@@ -132176,7 +132283,7 @@
     {
       "id": "fontaines-dc",
       "name": "Fontaines D.C.",
-      "formed": 2017,
+      "formed": 2014,
       "origin": "더블린, 아일랜드",
       "countryCode": "IE",
       "activeYears": "2014–현재",
@@ -132222,7 +132329,7 @@
           "name": "Carlos O'Connell",
           "role": "기타",
           "status": "current",
-          "activeYears": "2014–현재"
+          "activeYears": "2016–현재"
         },
         {
           "name": "Conor Curley",
@@ -132852,7 +132959,7 @@
     {
       "id": "spiritbox",
       "name": "Spiritbox",
-      "formed": 2017,
+      "formed": 2016,
       "origin": "빅토리아, 캐나다",
       "countryCode": "CA",
       "activeYears": "2016–현재",

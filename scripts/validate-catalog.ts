@@ -100,6 +100,7 @@ for (const band of bands) {
     if (!['formed', 'lineup', 'hiatus', 'reunion', 'event', 'award'].includes(milestone.type)) errors.push(`${band.id}: 연표 종류 오류 (${milestone.type})`)
   }
   for (const item of band.trivia ?? []) if (!item.text?.trim() || !item.source?.url?.startsWith('https://')) errors.push(`${band.id}: 트리비아는 출처 URL이 필요함`)
+  if (Number(band.activeYears.match(/\d{4}/)?.[0]) !== band.formed) errors.push(`${band.id}: 결성 연도(${band.formed})와 활동 연도(${band.activeYears})의 시작이 다름`)
   for (const member of band.members) if (member.deceased !== undefined && !validYear(member.deceased)) errors.push(`${band.id}: ${member.name} 사망 연도 형식 오류`)
   // 같은 사람이 철자·별명만 다르게 두 번 들어가거나, 현재/과거 표시가 활동 연도와 어긋난 경우를 막는다.
   for (const [index, member] of band.members.entries()) {

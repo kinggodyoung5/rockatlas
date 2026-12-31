@@ -112,3 +112,15 @@ export function readStillActive(raw: string): boolean | null {
   if (!value || !/\d{4}/.test(value)) return null
   return /present/i.test(value)
 }
+
+/** 문서가 말하는 결성 연도 후보: 정보상자 활동 연도의 첫 해와, 첫머리에서 "formed in …"처럼 적힌 해 */
+export function readFormedYears(raw: string): number[] {
+  const body = raw.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/gi, '').replace(/<ref[\s\S]*?<\/ref>/gi, '')
+  const years: number[] = []
+  const box = field(body, 'years_?active')?.match(/\b(?:19|20)\d{2}\b/)
+  if (box) years.push(Number(box[0]))
+  const lead = body.split(/\n==/)[0].split(/\n(?=''')/).slice(1).join('\n')
+  const text = lead.match(/\b(?:formed|founded|incepted)\b[^.\n]{0,90}?\b((?:19|20)\d{2})\b/i)
+  if (text) years.push(Number(text[1]))
+  return [...new Set(years)]
+}

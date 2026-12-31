@@ -5,14 +5,14 @@
  *   npm run audit:members -- --band=acdc  한 팀만
  *   npm run audit:members -- --cache=폴더  받은 원문을 폴더에 두고 다시 쓴다
  *
- * 찾는 것: 활동 중/종료 차이, 현재 멤버 누락, 현재/과거 상태 불일치, 과거 멤버 누락(참고), 문서에 이름이 없는 멤버.
+ * 찾는 것: 결성 연도 차이, 활동 중/종료 차이, 현재 멤버 누락, 현재/과거 상태 불일치, 과거 멤버 누락(참고), 문서에 이름이 없는 멤버.
  * 읽지 못한 팀은 "이상 없음"으로 넘기지 않고 "확인 못 함"으로 따로 알린다.
  * 확인을 마친 차이는 scripts/data/member-audit-exceptions.json 에 이유와 함께 적는다.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { bands } from '../src/data/bands.ts'
-import { compareMembers, readStillActive, readWikiMembers } from './lib/wikiMembers.ts'
+import { compareMembers, readFormedYears, readStillActive, readWikiMembers } from './lib/wikiMembers.ts'
 
 const args = process.argv.slice(2)
 const option = (name: string) => args.find((arg) => arg.startsWith(`--${name}=`))?.slice(name.length + 3)
@@ -77,6 +77,9 @@ for (const band of selected) {
   if (!wiki.current && !wiki.past) add('*', '정보상자에서 멤버를 읽지 못함 — 직접 확인 필요', unread)
   else checked += 1
   if (wiki.pastElsewhere) add('past', '과거 멤버가 별도 목록 문서에 있음 — 직접 확인 필요', unread)
+  const formed = readFormedYears(text)
+  if (!formed.length) add('formed', '결성 연도를 읽지 못함 — 직접 확인 필요', unread)
+  else if (!formed.includes(band.formed)) add('formed', `결성 연도: 위키백과 ${formed.join('·')}, 우리는 ${band.formed}`, problems)
   const active = readStillActive(text)
   const ours = /현재\s*$/.test(band.activeYears)
   if (active === null) add('activeYears', '활동 연도를 읽지 못함 — 직접 확인 필요', unread)

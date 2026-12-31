@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareMembers, readWikiMembers, samePerson } from '../../scripts/lib/wikiMembers'
+import { compareMembers, readFormedYears, readWikiMembers, samePerson } from '../../scripts/lib/wikiMembers'
 
 const acdc = `{{Infobox musical artist
 | name = AC/DC
@@ -35,5 +35,11 @@ describe('위키백과 멤버 대조', () => {
     expect(samePerson('Marky Ramone', 'Joey Ramone')).toBe(false)
     expect(samePerson('Dave Lombardo', 'David Lombardo')).toBe(true)
     expect(samePerson('Brian "Head" Welch', 'Brian Welch')).toBe(true)
+  })
+})
+
+describe('readFormedYears', () => {
+  it('정보상자와 첫머리의 결성 연도를 모두 읽는다', () => {
+    expect(readFormedYears("{{Infobox musical artist\n| years_active = 2000–present\n| label = x\n}}\n'''The Subways''' are a band. Formed in 2002, they play.\n== History ==\nformed in 1990")).toEqual([2000, 2002])
   })
 })
