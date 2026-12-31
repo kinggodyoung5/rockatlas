@@ -90,7 +90,7 @@ export interface Milestone {
   source?: SourceRef
 }
 
-/** "알고 계셨나요" (plan P4-7). 출처가 있어야 화면에 나온다. */
+/** "그거 아세요?" (plan P4-7). 출처가 있어야 화면에 나온다. */
 export interface Trivia {
   text: string
   source: SourceRef

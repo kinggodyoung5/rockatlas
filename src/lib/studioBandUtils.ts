@@ -89,7 +89,7 @@ export function parseMilestones(value: string, current: Milestone[] = []): Miles
   }).sort((a, b) => a.year - b.year)
 }
 
-/** 알고 계셨나요 한 줄: 내용 | 출처 이름 | 출처 주소. 출처를 비우면 밴드의 영문 위키백과 문서를 쓴다. */
+/** 그거 아세요? 한 줄: 내용 | 출처 이름 | 출처 주소. 출처를 비우면 밴드의 영문 위키백과 문서를 쓴다. */
 export const triviaToText = (trivia: Trivia[] = []) => trivia.map((item) => [item.text, item.source.label, item.source.url].join(' | ')).join('\n')
 
 export function parseTrivia(value: string, current: Trivia[] = [], bandSources: SourceRef[] = []): Trivia[] {

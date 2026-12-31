@@ -36,7 +36,7 @@ describe('Studio 한 줄 입력 (P4)', () => {
     expect(parseMilestones('1981 | formed | 로스앤젤레스에서 결성', [{ year: 1981, type: 'formed', text: '결성', source }])[0].source).toEqual(source)
   })
 
-  it('알고 계셨나요: 출처를 비우면 위키백과로 채우고, 왕복해도 그대로다', () => {
+  it('그거 아세요?: 출처를 비우면 위키백과로 채우고, 왕복해도 그대로다', () => {
     const wiki = { label: 'X — Wikipedia', url: 'https://en.wikipedia.org/wiki/X', publisher: 'Wikipedia' as const, accessedAt: '2026-12-30' }
     const parsed = parseTrivia('이름은 악기에서 왔다.\n인터뷰에서 밝혔다. | 인터뷰 | https://example.com/a\n', [], [wiki])
     expect(parsed).toEqual([

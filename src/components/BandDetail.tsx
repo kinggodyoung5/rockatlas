@@ -315,7 +315,7 @@ export function BandDetail({
 
         {trivia.length > 0 && <section className="trivia-section detail-grid-wide">
           <span className="section-no">04 / TRIVIA</span>
-          <h2>알고 계셨나요</h2>
+          <h2>그거 아세요?</h2>
           <ul>{trivia.map((item) => <li key={item.text}><p>{item.text}</p></li>)}</ul>
         </section>}
       </div>

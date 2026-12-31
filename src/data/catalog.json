@@ -90981,6 +90981,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "dream-theater",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "데스는 후기 음반의 복잡하고 정교한 방향에 영감을 준 밴드로 드림 시어터를 꼽았다.",
+          "source": {
+            "label": "Death — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Death_(metal_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -103759,6 +103774,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "trivium",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "트리비움은 영향을 받은 밴드로 드림 시어터를 꼽는다.",
+          "source": {
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "avenged-sevenfold",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "어벤지드 세븐폴드가 꼽은 영향 가운데 드림 시어터가 있다.",
+          "source": {
+            "label": "Avenged Sevenfold — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Avenged_Sevenfold",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "death",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "데스는 후기 음반의 복잡하고 정교한 방향에 영감을 준 밴드로 드림 시어터를 꼽았다.",
+          "source": {
+            "label": "Death — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Death_(metal_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -105608,6 +105668,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "dream-theater",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "어벤지드 세븐폴드가 꼽은 영향 가운데 드림 시어터가 있다.",
+          "source": {
+            "label": "Avenged Sevenfold — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Avenged_Sevenfold",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -129541,6 +129616,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "dream-theater",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "트리비움은 영향을 받은 밴드로 드림 시어터를 꼽는다.",
+          "source": {
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
