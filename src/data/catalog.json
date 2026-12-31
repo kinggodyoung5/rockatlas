@@ -165,7 +165,7 @@
             "Oliver Fokin"
           ],
           "strength": 2,
-          "note": "Wintersun 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "윈터선은 엔시페룸의 창단 초기 멤버로 노래와 기타를 맡던 야리 멘페가 이끄는 밴드다. 멘페는 2004년 엔시페룸을 떠났다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -179,7 +179,7 @@
             "Jukka Koskinen"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "윈터선의 드러머 카이 하토와 베이시스트 유카 코스키넨은 나이트위시에서도 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -739,6 +739,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "melvins",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -1188,16 +1203,6 @@
           }
         },
         {
-          "targetBandId": "ill-nino",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "기타리스트 Ahrue Luster는 Machine Head 활동 후 Ill Niño에 합류해 2003년부터 2019년까지 연주했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "ill-nino",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "metallica",
           "kind": "influenced-by",
           "strength": 2,
@@ -1478,6 +1483,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ill-nino",
+          "kind": "member-link",
+          "people": [
+            "Ahrue Luster"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 아루 러스터는 2002년까지 머신 헤드에 있었고, 이듬해 일 니뇨에 합류해 2019년까지 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -2894,7 +2912,7 @@
             "Branden Steineckert"
           ],
           "strength": 2,
-          "note": "The Used 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "더 유즈드의 드러머 브랜든 스타이네커트는 2006년 랜시드로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -3953,6 +3971,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "더 쿡스는 데이비드 보위의 노래 'Kooks'에서 밴드 이름을 가져왔다. 보위는 멤버들이 함께 좋아한 음악가이기도 하다.",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-strokes",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "더 쿡스가 밴드로 처음 함께 연주한 곡은 스트록스의 'Reptilia'였다.",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -4436,7 +4484,7 @@
             "Ken Mary"
           ],
           "strength": 2,
-          "note": "Accept 출신 멤버가 이후 활동한 밴드다.",
+          "note": "드러머 켄 메리는 1989년 억셉트와 잠깐 함께했고, 2017년부터 플롯섬 앤드 젯섬에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5218,7 +5266,7 @@
             "Ray Luzier"
           ],
           "strength": 2,
-          "note": "Steel Panther 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "스틸 팬서의 초기 드러머 레이 루지어는 2007년부터 콘에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5277,6 +5325,21 @@
             "label": "Blabbermouth",
             "url": "https://blabbermouth.net/news/steel-panthers-satchel-on-eddie-van-halen-he-was-a-technician-but-he-was-also-such-a-great-performer-as-well",
             "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "def-leppard",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스틸 팬서는 2011년 12월 데프 레퍼드의 영국 아레나 투어에 특별 손님으로 초대되었다.",
+          "source": {
+            "label": "Steel Panther — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Steel_Panther",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -5741,7 +5804,7 @@
             "Don Airey"
           ],
           "strength": 2,
-          "note": "Rainbow 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "딥 퍼플의 기타리스트 리치 블랙모어가 1975년 밴드를 떠나 레인보우를 만들었다. 로저 글로버와 돈 에어리도 두 밴드에서 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5754,7 +5817,7 @@
             "Bob Daisley"
           ],
           "strength": 2,
-          "note": "Rainbow 출신 멤버가 이후 활동한 밴드다.",
+          "note": "레인보우의 베이시스트 밥 데이즐리는 1979년 밴드를 떠난 뒤 오지 오스본의 첫 솔로 밴드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5762,12 +5825,12 @@
         {
           "targetBandId": "stratovarius",
           "kind": "member-link",
-          "linkType": "moved",
+          "linkType": "shared",
           "people": [
             "Jens Johansson"
           ],
           "strength": 2,
-          "note": "Rainbow 출신 멤버가 이후 활동한 밴드다.",
+          "note": "스트라토바리우스의 키보디스트 옌스 요한손은 2015년부터 2019년까지 다시 모인 레인보우의 공연에도 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5780,7 +5843,7 @@
             "Cozy Powell"
           ],
           "strength": 2,
-          "note": "Rainbow 출신 멤버가 이후 활동한 밴드다.",
+          "note": "레인보우의 드러머 코지 파월은 1982년 화이트스네이크에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -5901,6 +5964,20 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "member-link",
+          "people": [
+            "Ronnie James Dio",
+            "Cozy Powell"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "로니 제임스 디오는 1979년 레인보우를 떠나 블랙 사바스의 보컬이 되었다. 드러머 코지 파월도 레인보우를 거쳐 1988년 블랙 사바스에 들어갔다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -6487,7 +6564,7 @@
             "Ian Paice"
           ],
           "strength": 2,
-          "note": "Whitesnake 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "딥 퍼플의 보컬 데이비드 커버데일이 밴드를 떠난 뒤 만든 밴드가 화이트스네이크다. 존 로드와 이언 페이스도 한때 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -6501,7 +6578,7 @@
             "Rudy Sarzo"
           ],
           "strength": 2,
-          "note": "Whitesnake 출신 멤버가 이후 활동한 밴드다.",
+          "note": "오지 오스본의 초기 밴드에서 연주한 토미 올드리지와 루디 사조는 1987년 나란히 화이트스네이크에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -6514,7 +6591,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Whitesnake 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "1987~1988년 화이트스네이크에서 연주한 기타리스트 비비언 캠벨은 1992년 데프 레퍼드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -6527,7 +6604,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Whitesnake 출신 멤버가 이후 활동한 밴드다.",
+          "note": "디오의 창단 기타리스트 비비언 캠벨은 1987년 화이트스네이크로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -6553,7 +6630,7 @@
             "Cozy Powell"
           ],
           "strength": 2,
-          "note": "Whitesnake 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "레인보우의 드러머 코지 파월은 1982년 화이트스네이크에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -6629,6 +6706,59 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "member-link",
+          "people": [
+            "Cozy Powell",
+            "Neil Murray"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 코지 파월과 베이시스트 닐 머리는 화이트스네이크를 거쳐 1988년 블랙 사바스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "member-link",
+          "people": [
+            "John Sykes"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 존 사이크스는 씬 리지의 마지막 시기에 연주한 뒤 1984년 화이트스네이크로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "journey",
+          "kind": "member-link",
+          "people": [
+            "Aynsley Dunbar"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "저니의 초기 드러머 에인슬리 던바는 1987년 화이트스네이크의 드럼을 맡았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "member-link",
+          "people": [
+            "Chris Frazier"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 크리스 프레이저는 화이트스네이크를 거쳐 2012년 포리너에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -7575,7 +7705,7 @@
             "Bobby Gillespie"
           ],
           "strength": 2,
-          "note": "Primal Scream 출신 멤버가 이후 활동한 밴드다.",
+          "note": "프라이멀 스크림의 보비 길레스피는 1984~1985년 지저스 앤드 메리 체인의 드러머로도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -7588,7 +7718,7 @@
             "Kevin Shields"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "마이 블러디 밸런타인의 케빈 실즈는 1998년부터 2006년까지 프라이멀 스크림에서 기타를 쳤다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -7616,6 +7746,21 @@
           "source": {
             "label": "The Stone Roses — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-velvet-underground",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "프라이멀 스크림은 자기 곡을 쓰기 전, 벨벳 언더그라운드와 버즈의 노래를 연주하며 출발했다.",
+          "source": {
+            "label": "Primal Scream — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Primal_Scream",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -8114,7 +8259,7 @@
             "Bobby Gillespie"
           ],
           "strength": 2,
-          "note": "The Jesus and Mary Chain 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "프라이멀 스크림의 보비 길레스피는 1984~1985년 지저스 앤드 메리 체인의 드러머로도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -9221,6 +9366,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "spiritbox",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Spiritbox — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Spiritbox",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -9652,6 +9812,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "the-doors",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-velvet-underground",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -11828,7 +12033,7 @@
             "Mike Mangini"
           ],
           "strength": 2,
-          "note": "Extreme 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "1990년대 중반 익스트림에서 드럼을 친 마이크 맨지니는 2010년 드림 시어터에 합류해 2023년까지 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -11876,6 +12081,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "van-halen",
+          "kind": "member-link",
+          "people": [
+            "Gary Cherone"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "익스트림의 보컬 게리 셰론은 1996년부터 1999년까지 밴 헤일런의 보컬로 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -12265,7 +12483,7 @@
             "Will Hunt"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "에바네센스의 드러머 윌 헌트는 2009~2010년 스태틱엑스에서도 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -13283,6 +13501,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "pink-floyd",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "비치 하우스가 'Bloom'의 노래를 연주한 영상 작품은 핑크 플로이드의 공연 영화 'Live at Pompeii'에서 영감을 받았다.",
+          "source": {
+            "label": "Beach House — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Beach_House",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -14308,7 +14541,7 @@
             "Eloy Casagrande"
           ],
           "strength": 2,
-          "note": "Sepultura 출신 멤버가 이후 활동한 밴드다.",
+          "note": "세풀투라의 드러머 엘로이 카사그란지는 2024년 슬립낫으로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -16042,7 +16275,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Def Leppard 출신 멤버가 이후 활동한 밴드다.",
+          "note": "디오의 창단 기타리스트 비비언 캠벨은 1992년부터 데프 레퍼드에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -16055,7 +16288,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Def Leppard 출신 멤버가 이후 활동한 밴드다.",
+          "note": "1987~1988년 화이트스네이크에서 연주한 기타리스트 비비언 캠벨은 1992년 데프 레퍼드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -16234,6 +16467,21 @@
             "label": "Blabbermouth",
             "url": "https://blabbermouth.net/news/def-leppard-wanted-to-be-like-queen",
             "publisher": "Blabbermouth",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "steel-panther",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스틸 팬서는 2011년 12월 데프 레퍼드의 영국 아레나 투어에 특별 손님으로 초대되었다.",
+          "source": {
+            "label": "Steel Panther — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Steel_Panther",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -18880,6 +19128,32 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "korpiklaani",
+          "kind": "member-link",
+          "people": [
+            "Olli Vänskä"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "투리사스의 바이올리니스트 올리 벤스케는 2022년부터 코르피클라니에서도 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ensiferum",
+          "kind": "member-link",
+          "people": [
+            "Netta Skog"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "아코디언 연주자 네타 스코그는 2011년까지 투리사스에 있었고, 2015년부터 2018년까지 엔시페룸에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -20657,6 +20931,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -21268,6 +21557,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "suede",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 스미스의 노래를 날마다 몇 시간씩 연주했고, 기타리스트를 구하는 광고에도 스미스를 적었다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -21653,7 +21957,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "Motörhead 출신 멤버가 이후 활동한 밴드다.",
+          "note": "킹 다이아몬드의 첫 드러머 미키 디는 1992년 모터헤드에 합류해 마지막까지 함께했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -21666,7 +21970,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "Motörhead 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "모터헤드가 활동을 마친 뒤 드러머 미키 디는 2016년 스콜피언스에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -21982,6 +22286,32 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "member-link",
+          "people": [
+            "Brian Robertson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "씬 리지의 기타리스트였던 브라이언 로버트슨은 1982년 모터헤드에 들어가 이듬해까지 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "saxon",
+          "kind": "member-link",
+          "people": [
+            "Pete Gill"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 피트 길은 1981년까지 색슨에 있었고, 1984년 모터헤드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -23718,7 +24048,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "Scorpions 출신 멤버가 이후 활동한 밴드다.",
+          "note": "킹 다이아몬드의 첫 드러머 미키 디는 모터헤드를 거쳐 2016년부터 스콜피언스에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -23731,7 +24061,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "Scorpions 출신 멤버가 이후 활동한 밴드다.",
+          "note": "모터헤드가 활동을 마친 뒤 드러머 미키 디는 2016년 스콜피언스에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -24867,6 +25197,21 @@
             "label": "Encyclopedia.com",
             "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/mazzy-star",
             "publisher": "Encyclopedia.com",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-libertines",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -27043,6 +27388,58 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "in-flames",
+          "kind": "member-link",
+          "people": [
+            "Daniel Erlandsson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 다니엘 에를란손은 인 플레임스의 초기 드러머였고, 1996년부터 아치 에너미에서 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mercyful-fate",
+          "kind": "member-link",
+          "people": [
+            "Sharlee D'Angelo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 샬리 단젤로는 머시풀 페이트를 거쳐 1999년 아치 에너미에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "opeth",
+          "kind": "member-link",
+          "people": [
+            "Fredrik Åkesson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 프레드리크 오케손은 2005년부터 아치 에너미에서 연주하다가 2007년 오페스로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dragon-force",
+          "kind": "member-link",
+          "people": [
+            "Alissa White-Gluz"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "2014년부터 2025년까지 아치 에너미의 보컬이던 알리사 화이트글루즈는 2026년 드래곤포스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -27544,7 +27941,7 @@
             "Jukka Koskinen"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "윈터선의 드러머 카이 하토와 베이시스트 유카 코스키넨은 나이트위시에서도 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -31502,16 +31899,6 @@
           }
         },
         {
-          "targetBandId": "screaming-trees",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Screaming Trees의 보컬 Mark Lanegan은 이후 Queens of the Stone Age의 여러 음반과 공연에 참여했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "screaming-trees",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "a-perfect-circle",
           "kind": "member-link",
           "linkType": "moved",
@@ -31519,7 +31906,7 @@
             "Troy Van Leeuwen"
           ],
           "strength": 2,
-          "note": "Queens of the Stone Age 출신 멤버가 이후 활동한 밴드다.",
+          "note": "어 퍼펙트 서클의 초기 기타리스트 트로이 밴 리우언은 2002년 퀸스 오브 더 스톤 에이지로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -31642,6 +32029,46 @@
             "publisher": "Far Out",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "screaming-trees",
+          "kind": "member-link",
+          "people": [
+            "Josh Homme",
+            "Mark Lanegan"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "조시 옴은 1996년부터 1998년까지 스크리밍 트리스와 함께 연주했다. 스크리밍 트리스의 보컬 마크 래너건은 뒤에 퀸스 오브 더 스톤 에이지에서 노래했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "member-link",
+          "people": [
+            "Dave Grohl"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "푸 파이터스의 데이브 그롤은 2001~2002년 퀸스 오브 더 스톤 에이지에서 드럼을 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "member-link",
+          "people": [
+            "Dave Grohl"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "너바나의 드러머였던 데이브 그롤은 2001~2002년 퀸스 오브 더 스톤 에이지에서 다시 드럼을 잡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -32718,6 +33145,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "whitesnake",
+          "kind": "member-link",
+          "people": [
+            "Aynsley Dunbar"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "저니의 초기 드러머 에인슬리 던바는 1987년 화이트스네이크의 드럼을 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -34242,6 +34682,34 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "member-link",
+          "people": [
+            "Eric Singer"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 에릭 싱어는 1980년대 중반 블랙 사바스와 연주했고, 1991년 키스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "melvins",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "멜빈스는 1978년 키스 멤버들이 낸 솔로 음반의 표지와 방식을 본떠, 멤버 이름을 붙인 음반 세 장을 냈다.",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -34810,16 +35278,6 @@
           "reviewedAt": "2026-11-22T03:31:19.445Z"
         },
         {
-          "targetBandId": "noel-gallagher-s-high-flying-birds",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "2009년 Oasis 해체 후 리암 갤러거는 Beady Eye를, 노엘 갤러거는 High Flying Birds를 만들었다. Gem Archer는 이후 두 밴드에서 모두 연주했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "noel-gallagher-s-high-flying-birds",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "ride",
           "kind": "member-link",
           "linkType": "shared",
@@ -34827,7 +35285,7 @@
             "Andy Bell"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "라이드의 앤디 벨은 오아시스를 거쳐 비디 아이에서 연주했고, 2014년 다시 모인 라이드로 돌아왔다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -34864,6 +35322,20 @@
             "publisher": "Guitar World",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "noel-gallagher-s-high-flying-birds",
+          "kind": "member-link",
+          "people": [
+            "Gem Archer",
+            "Chris Sharrock"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "오아시스가 해체한 뒤 리엄 갤러거와 비디 아이를 만든 젬 아처와 크리스 섀럭은, 뒤에 노엘 갤러거의 하이 플라잉 버즈에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -35359,6 +35831,21 @@
             "label": "Under the Radar",
             "url": "https://undertheradarmag.com/interviews/the_national_interview_with_matt_berninger/",
             "publisher": "Under the Radar",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "블랙 프랜시스는 첫 음반을 녹음하기 전 R.E.M.의 'Murmur'를 많이 들었고, 이 음반이 자신의 작곡에 큰 영향을 주었다고 말했다.",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -36327,6 +36814,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-kooks",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "더 쿡스는 데이비드 보위의 노래 'Kooks'에서 밴드 이름을 가져왔다. 보위는 멤버들이 함께 좋아한 음악가이기도 하다.",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "suede",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 데이비드 보위의 노래를 날마다 몇 시간씩 연주했다. 데뷔 뒤에도 보위와 자주 비교되었다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "수지 앤드 더 밴시스의 초기 멤버들은 데이비드 보위의 화려한 아트 록을 함께 좋아했다.",
+          "source": {
+            "label": "Siouxsie and the Banshees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -37214,6 +37746,51 @@
           "source": {
             "label": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Beck",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "primal-scream",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "프라이멀 스크림은 자기 곡을 쓰기 전, 벨벳 언더그라운드와 버즈의 노래를 연주하며 출발했다.",
+          "source": {
+            "label": "Primal Scream — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Primal_Scream",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-libertines",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jane-s-addiction",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "페리 패럴과 에릭 에이버리는 벨벳 언더그라운드와 조이 디비전을 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Jane's Addiction — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -38504,6 +39081,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "extreme",
+          "kind": "member-link",
+          "people": [
+            "Gary Cherone"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "익스트림의 보컬 게리 셰론은 1996년부터 1999년까지 밴 헤일런의 보컬로 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -39350,6 +39940,36 @@
           "source": {
             "label": "The Stone Roses — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-clash",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "이언 브라운과 존 스콰이어가 스톤 로지스 이전인 1980년에 만든 밴드 더 패트롤은 클래시에게서 영감을 받은 팀이었다.",
+          "source": {
+            "label": "The Stone Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pulp",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "펄프는 1995년 글래스턴베리에서 출연하지 못한 스톤 로지스를 대신해 무대에 올랐다.",
+          "source": {
+            "label": "Pulp — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pulp_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -40541,15 +41161,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "red-hot-chili-peppers",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "드러머 채드 스미스가 Red Hot Chili Peppers 활동과 병행해 Chickenfoot에서 연주했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "deep-purple",
           "kind": "member-link",
           "strength": 2,
@@ -40594,6 +41205,19 @@
             "publisher": "MusicRadar",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "red-hot-chili-peppers",
+          "kind": "member-link",
+          "people": [
+            "Chad Smith"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "레드 핫 칠리 페퍼스의 드러머 채드 스미스는 치킨풋에서도 함께 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -41592,12 +42216,30 @@
         },
         {
           "targetBandId": "beady-eye",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "2009년 Oasis 해체 후 리암 갤러거는 Beady Eye를, 노엘 갤러거는 High Flying Birds를 만들었다. Gem Archer는 이후 두 밴드에서 모두 연주했다.",
+          "kind": "member-link",
+          "people": [
+            "Gem Archer",
+            "Chris Sharrock"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "오아시스가 해체한 뒤 리엄 갤러거와 비디 아이를 만든 젬 아처와 크리스 섀럭은, 뒤에 노엘 갤러거의 하이 플라잉 버즈에 합류했다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "member-link",
+          "people": [
+            "Jeremy Stacey"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 제러미 스테이시는 노엘 갤러거의 하이 플라잉 버즈를 거쳐 2016년 킹 크림슨에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -42451,6 +43093,21 @@
           "kind": "influenced-by",
           "strength": 1,
           "note": "",
+          "source": {
+            "label": "Yungblud — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yungblud",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ozzy-osbourne",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "영블러드는 2025년 7월 오지 오스본의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
           "source": {
             "label": "Yungblud — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Yungblud",
@@ -44077,6 +44734,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jane-s-addiction",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "페리 패럴과 에릭 에이버리는 조이 디비전과 벨벳 언더그라운드를 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Jane's Addiction — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -45341,6 +46013,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "my-chemical-romance",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "턴스타일은 2022년 8월 마이 케미컬 로맨스의 북미 재결합 투어에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "Turnstile — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Turnstile_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -45679,7 +46366,7 @@
             "Andy Bell"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "라이드의 앤디 벨은 오아시스를 거쳐 비디 아이에서 연주했고, 2014년 다시 모인 라이드로 돌아왔다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -46608,6 +47295,36 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/news/korn-scared-me-as-a-kid-fontaines-dc-romance",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "기타리스트 스티븐 카펜터는 메탈리카 같은 스래시 메탈 밴드의 노래를 따라 치며 기타를 익혔다.",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "anthrax",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "기타리스트 스티븐 카펜터는 앤스랙스 같은 스래시 메탈 밴드의 노래를 따라 치며 기타를 익혔다.",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -48830,7 +49547,7 @@
             "Charlie Benante"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "앤스랙스의 드러머 찰리 베난테는 2022년부터 판테라의 공연에서 비니 폴의 자리를 맡고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -48856,7 +49573,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "오지 오스본의 기타리스트 잭 와일드는 2022년부터 판테라의 공연에서 다임백 대럴의 자리를 맡고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -49642,6 +50359,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lynyrd-skynyrd",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pantera — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pantera",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -50402,6 +51134,36 @@
           "source": {
             "label": "Trivium — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "weezer",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마이키 웨이는 형 제러드와 함께 위저의 음악을 따라 하며 연주를 익혔다고 말했다.",
+          "source": {
+            "label": "My Chemical Romance — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "turnstile",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "턴스타일은 2022년 8월 마이 케미컬 로맨스의 북미 재결합 투어에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "Turnstile — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Turnstile_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -51517,6 +52279,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "turisas",
+          "kind": "member-link",
+          "people": [
+            "Olli Vänskä"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "투리사스의 바이올리니스트 올리 벤스케는 2022년부터 코르피클라니에서도 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -52100,6 +52875,21 @@
             "label": "This Feeling",
             "url": "https://thisfeeling.co.uk/starsailors-james-walsh-do-you-remember-the-first-time/",
             "publisher": "This Feeling",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제임스 딘 브래드필드는 수지 앤드 더 밴시스에서 연주한 존 맥기오크를 자신의 기타 영웅으로 꼽고, 듣는 사람을 불안하게 만드는 연주를 그에게서 배웠다고 말했다.",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -53667,12 +54457,12 @@
         {
           "targetBandId": "rainbow",
           "kind": "member-link",
-          "linkType": "moved",
+          "linkType": "shared",
           "people": [
             "Jens Johansson"
           ],
           "strength": 2,
-          "note": "Stratovarius 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "스트라토바리우스의 키보디스트 옌스 요한손은 2015년부터 2019년까지 다시 모인 레인보우의 공연에도 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -53766,6 +54556,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "saxon",
+          "kind": "member-link",
+          "people": [
+            "Jörg Michael"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "스트라토바리우스의 드러머 외르크 미하엘은 2004~2005년 색슨에서도 드럼을 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -58341,6 +59144,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "my-chemical-romance",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마이키 웨이는 형 제러드와 함께 위저의 음악을 따라 하며 연주를 익혔다고 말했다.",
+          "source": {
+            "label": "My Chemical Romance — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -60469,6 +61287,36 @@
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-23"
+        },
+        {
+          "targetBandId": "green-day",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "더 브레이버리는 2009년 그린 데이의 '21st Century Breakdown' 북미 투어에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "샘 엔디콧의 떨리는 목소리와 어두운 신스 록이 더 큐어를 떠올리게 한다.",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -61054,6 +61902,36 @@
             "label": "Atwood Magazine",
             "url": "https://atwoodmagazine.com/ntul-neon-trees-interview-2019-used-to-like/",
             "publisher": "Atwood Magazine",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-kooks",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "더 쿡스가 밴드로 처음 함께 연주한 곡은 스트록스의 'Reptilia'였다.",
+          "source": {
+            "label": "The Kooks — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Kooks",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -63383,6 +64261,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "나인 인치 네일스의 로고는 토킹 헤즈의 음반 'Remain in Light' 표지 글자에서 영감을 받아 만들었다.",
+          "source": {
+            "label": "Nine Inch Nails — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -64771,6 +65664,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "oasis",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "케이지 디 엘리펀트는 2025년 오아시스 재결합 투어의 북미 공연에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -65631,7 +66539,7 @@
             "Eloy Casagrande"
           ],
           "strength": 2,
-          "note": "Slipknot 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "세풀투라의 드러머 엘로이 카사그란지는 2024년 슬립낫으로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -66699,7 +67607,7 @@
             "Ray Luzier"
           ],
           "strength": 2,
-          "note": "Korn 출신 멤버가 이후 활동한 밴드다.",
+          "note": "스틸 팬서의 초기 드러머 레이 루지어는 2007년부터 콘에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -67983,6 +68891,21 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/features/slash-on-world-on-fire",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Nirvana — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nirvana_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -69332,6 +70255,34 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ratt",
+          "kind": "member-link",
+          "people": [
+            "John Corabi"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "1992년부터 1996년까지 머틀리 크루의 보컬이던 존 코라비는 2000년 랫에 기타리스트로 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -69776,6 +70727,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 데이비드 보위의 노래를 날마다 몇 시간씩 연주했다. 데뷔 뒤에도 보위와 자주 비교되었다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-smiths",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 스미스의 노래를 날마다 몇 시간씩 연주했고, 기타리스트를 구하는 광고에도 스미스를 적었다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 더 큐어의 노래를 날마다 몇 시간씩 연주했다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -71166,6 +72162,21 @@
           "source": {
             "label": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Alex_Band",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -73252,6 +74263,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "green-day",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "카이저 칩스는 2009년 여름 그린 데이 투어의 앞 무대를 맡았고, 2013년 런던 에미레이츠 스타디움 공연에도 함께했다.",
+          "source": {
+            "label": "Kaiser Chiefs — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kaiser_Chiefs",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -74298,6 +75324,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -75127,7 +76168,7 @@
             "ZP Theart"
           ],
           "strength": 2,
-          "note": "DragonForce 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "드래곤포스의 첫 보컬 ZP 서트는 2016년부터 2022년까지 스키드 로의 보컬로 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -75143,6 +76184,32 @@
             "publisher": "Songfacts",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "arch-enemy",
+          "kind": "member-link",
+          "people": [
+            "Alissa White-Gluz"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "2014년부터 2025년까지 아치 에너미의 보컬이던 알리사 화이트글루즈는 2026년 드래곤포스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kreator",
+          "kind": "member-link",
+          "people": [
+            "Frédéric Leclercq"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 프레데리크 르클레르크는 2019년 드래곤포스를 떠나 크리에이터에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -76813,6 +77880,21 @@
           "source": {
             "label": "Trivium — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "red-hot-chili-peppers",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "뮤즈는 1999년 레드 핫 칠리 페퍼스의 투어에서 앞 무대를 맡은 뒤, 공연에서 더 거침없이 움직이게 되었다고 말했다.",
+          "source": {
+            "label": "Muse — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Muse_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -79824,16 +80906,6 @@
           "reviewedAt": "2026-11-22T03:31:19.445Z"
         },
         {
-          "targetBandId": "temple-of-the-dog",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Soundgarden의 Chris Cornell과 Matt Cameron이 Temple of the Dog의 보컬·드럼으로 참여했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "temple-of-the-dog",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "evanescence",
           "kind": "influenced",
           "strength": 2,
@@ -80187,6 +81259,63 @@
             "label": "Songfacts",
             "url": "https://www.songfacts.com/facts/daughtry",
             "publisher": "Songfacts",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "temple-of-the-dog",
+          "kind": "member-link",
+          "people": [
+            "Chris Cornell",
+            "Matt Cameron"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "사운드가든의 크리스 코넬과 맷 캐머런은 템플 오브 더 독에서 보컬과 드럼을 맡았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pearl-jam",
+          "kind": "member-link",
+          "people": [
+            "Matt Cameron"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "사운드가든의 드러머 맷 캐머런은 1998년 펄 잼에 합류해 2025년까지 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "exodus",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dark-angel",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -80639,7 +81768,7 @@
             "Charlie Benante"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "앤스랙스의 드러머 찰리 베난테는 2022년부터 판테라의 공연에서 비니 폴의 자리를 맡고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -81132,6 +82261,34 @@
           "source": {
             "label": "Drowning Pool — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Drowning_Pool",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "volbeat",
+          "kind": "member-link",
+          "people": [
+            "Rob Caggiano"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 롭 카지아노는 2013년 앤스랙스를 떠나 볼비트에 합류했고, 2023년까지 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "deftones",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "기타리스트 스티븐 카펜터는 앤스랙스 같은 스래시 메탈 밴드의 노래를 따라 치며 기타를 익혔다.",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -81781,6 +82938,73 @@
             "label": "The Brag",
             "url": "https://thebrag.com/nothing-thieves/",
             "publisher": "The Brag",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queens-of-the-stone-age",
+          "kind": "member-link",
+          "people": [
+            "Dave Grohl"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "푸 파이터스의 데이브 그롤은 2001~2002년 퀸스 오브 더 스톤 에이지에서 드럼을 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "member-link",
+          "people": [
+            "Ilan Rubin"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "나인 인치 네일스의 드러머 일런 루빈은 2025년 푸 파이터스로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "a-perfect-circle",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "어 퍼펙트 서클의 첫 드러머 조시 프리즈는 2023년부터 2025년까지 푸 파이터스에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "guns-n-roses",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 조시 프리즈는 1990년대 후반 건스 앤 로지스에 몸담았고, 2023년부터 2025년까지 푸 파이터스에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -82917,7 +84141,7 @@
             "ZP Theart"
           ],
           "strength": 2,
-          "note": "Skid Row 출신 멤버가 이후 활동한 밴드다.",
+          "note": "드래곤포스의 첫 보컬 ZP 서트는 2016년부터 2022년까지 스키드 로의 보컬로 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -84067,7 +85291,7 @@
             "Oliver Fokin"
           ],
           "strength": 2,
-          "note": "Ensiferum 출신 멤버가 이후 활동한 밴드다.",
+          "note": "윈터선은 엔시페룸의 창단 초기 멤버로 노래와 기타를 맡던 야리 멘페가 이끄는 밴드다. 멘페는 2004년 엔시페룸을 떠났다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -84086,6 +85310,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "turisas",
+          "kind": "member-link",
+          "people": [
+            "Netta Skog"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "아코디언 연주자 네타 스코그는 2011년까지 투리사스에 있었고, 2015년부터 2018년까지 엔시페룸에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -86404,7 +87641,7 @@
             "Marty O'Brien"
           ],
           "strength": 2,
-          "note": "Daughtry 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "2001년 잠깐 스태틱엑스에서 베이스를 친 마티 오브라이언은 2022년 도트리에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -86867,15 +88104,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "chickenfoot",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "드러머 채드 스미스가 Red Hot Chili Peppers 활동과 병행해 Chickenfoot에서 연주했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "ma-neskin",
           "kind": "influenced",
           "strength": 2,
@@ -86896,22 +88124,6 @@
           "strength": 3,
           "note": "90년대 힙합, 펑크, 록 요소를 결합하여 메인스트림을 이끈 얼터너티브 록 동료 밴드다.",
           "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
-          "targetBandId": "jane-s-addiction",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Dave Navarro는 Jane's Addiction 이후 Red Hot Chili Peppers에 합류해 One Hot Minute(1995)에 참여했고, Flea는 1997년 Jane's Addiction 재결합 투어에서 연주했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "jane-s-addiction",
-          "source": {
-            "label": "Jane's Addiction — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
@@ -87284,6 +88496,61 @@
             "label": "Music Connection",
             "url": "https://www.musicconnection.com/?p=74504",
             "publisher": "Music Connection",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "chickenfoot",
+          "kind": "member-link",
+          "people": [
+            "Chad Smith"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "레드 핫 칠리 페퍼스의 드러머 채드 스미스는 치킨풋에서도 함께 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jane-s-addiction",
+          "kind": "member-link",
+          "people": [
+            "Flea",
+            "Dave Navarro"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "제인스 애딕션의 기타리스트 데이브 나바로는 1993년 레드 핫 칠리 페퍼스에 합류했다. 플리는 1997년 제인스 애딕션의 재결합 공연에서 베이스를 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pearl-jam",
+          "kind": "member-link",
+          "people": [
+            "Jack Irons"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "레드 핫 칠리 페퍼스의 창단 드러머 잭 아이언스는 1994년부터 1998년까지 펄 잼에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "muse",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "뮤즈는 1999년 레드 핫 칠리 페퍼스의 투어에서 앞 무대를 맡은 뒤, 공연에서 더 거침없이 움직이게 되었다고 말했다.",
+          "source": {
+            "label": "Muse — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Muse_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -88635,6 +89902,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "커트 코베인은 비틀스의 'Meet the Beatles!'를 오후 내내 되풀이해 들은 뒤 'About a Girl'을 쓴 것으로 전해진다.",
+          "source": {
+            "label": "About a Girl — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/About_a_Girl_(Nirvana_song)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-who",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Beatles — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Beatles",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "genesis",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Genesis — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Genesis_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -89662,6 +90974,21 @@
             "label": "zZounds",
             "url": "https://www.zzounds.com/lp/slash-interview",
             "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "킹 크림슨은 첫 음반을 내기 전인 1969년 7월, 롤링 스톤스의 하이드 파크 무료 공연에 출연해 이름을 알렸다.",
+          "source": {
+            "label": "King Crimson — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/King_Crimson",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -90713,6 +92040,21 @@
             "label": "zZounds",
             "url": "https://www.zzounds.com/lp/slash-interview",
             "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Beatles — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Beatles",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -92919,6 +94261,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dio",
+          "kind": "member-link",
+          "people": [
+            "Simon Wright"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 사이먼 라이트는 1989년 AC/DC를 떠나 디오에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -94053,6 +95408,45 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 조시 프리즈는 1990년대 후반 건스 앤 로지스에 몸담았고, 2023년부터 2025년까지 푸 파이터스에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "a-perfect-circle",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "1990년대 후반 건스 앤 로지스에 몸담은 드러머 조시 프리즈는 1999년 어 퍼펙트 서클에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "member-link",
+          "people": [
+            "Robin Finck"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 로빈 핑크는 나인 인치 네일스와 건스 앤 로지스를 오가며 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -94952,6 +96346,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "beach-house",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "비치 하우스가 'Bloom'의 노래를 연주한 영상 작품은 핑크 플로이드의 공연 영화 'Live at Pompeii'에서 영감을 받았다.",
+          "source": {
+            "label": "Beach House — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Beach_House",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -95771,6 +97180,73 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "noel-gallagher-s-high-flying-birds",
+          "kind": "member-link",
+          "people": [
+            "Jeremy Stacey"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 제러미 스테이시는 노엘 갤러거의 하이 플라잉 버즈를 거쳐 2016년 킹 크림슨에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "member-link",
+          "people": [
+            "Ian McDonald"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "킹 크림슨의 창단 멤버 이언 맥도널드는 1976년 포리너의 창단에도 참여했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "yes",
+          "kind": "member-link",
+          "people": [
+            "Bill Bruford"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 빌 브루퍼드는 1972년 예스를 떠나 킹 크림슨에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "porcupine-tree",
+          "kind": "member-link",
+          "people": [
+            "Gavin Harrison"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "포큐파인 트리의 드러머 개빈 해리슨은 2007년부터 킹 크림슨에서도 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-rolling-stones",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "킹 크림슨은 첫 음반을 내기 전인 1969년 7월, 롤링 스톤스의 하이드 파크 무료 공연에 출연해 이름을 알렸다.",
+          "source": {
+            "label": "King Crimson — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/King_Crimson",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -96538,6 +98014,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "member-link",
+          "people": [
+            "Bill Bruford"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 빌 브루퍼드는 1972년 예스를 떠나 킹 크림슨에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -97226,6 +98715,34 @@
           "source": {
             "label": "Mudvayne — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "member-link",
+          "people": [
+            "Gavin Harrison"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "포큐파인 트리의 드러머 개빈 해리슨은 2007년부터 킹 크림슨에서도 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Porcupine Tree — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Porcupine_Tree",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -98228,6 +99745,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "misfits",
+          "kind": "member-link",
+          "people": [
+            "Marky Ramone"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "라몬스의 드러머 마키 라몬은 2001년부터 2005년까지 미스피츠에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -99149,6 +100679,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-stone-roses",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "이언 브라운과 존 스콰이어가 스톤 로지스 이전인 1980년에 만든 밴드 더 패트롤은 클래시에게서 영감을 받은 팀이었다.",
+          "source": {
+            "label": "The Stone Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -99946,6 +101491,19 @@
             "publisher": "The Quietus",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "member-link",
+          "people": [
+            "Sid Vicious"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "시드 비셔스는 1976년 수지 앤드 더 밴시스의 첫 공연에서 드럼을 쳤고, 이듬해 섹스 피스톨스의 베이시스트가 되었다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -101484,6 +103042,94 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "a-perfect-circle",
+          "kind": "member-link",
+          "people": [
+            "Paz Lenchantin"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "어 퍼펙트 서클의 초기 베이시스트 파스 렌찬틴은 2016년 픽시스의 정식 멤버가 되어 2024년까지 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "r-e-m",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "블랙 프랜시스는 첫 음반을 녹음하기 전 R.E.M.의 'Murmur'를 많이 들었고, 이 음반이 자신의 작곡에 큰 영향을 주었다고 말했다.",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "arcade-fire",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-strokes",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "u2",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pavement",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -102186,6 +103832,34 @@
           "source": {
             "label": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Beck",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pavement",
+          "kind": "member-link",
+          "people": [
+            "Mark Ibold"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "페이브먼트의 베이시스트 마크 아이볼드는 2006년 소닉 유스에 합류해 2011년까지 함께했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mudhoney",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "머드허니를 좋아한 소닉 유스는 이들을 미국 서부와 영국 투어에 데려갔다.",
+          "source": {
+            "label": "Mudhoney — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudhoney",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -103314,6 +104988,79 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queens-of-the-stone-age",
+          "kind": "member-link",
+          "people": [
+            "Dave Grohl"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "너바나의 드러머였던 데이브 그롤은 2001~2002년 퀸스 오브 더 스톤 에이지에서 다시 드럼을 잡았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-libertines",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "aerosmith",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Nirvana — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nirvana_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "커트 코베인은 비틀스의 'Meet the Beatles!'를 오후 내내 되풀이해 들은 뒤 'About a Girl'을 쓴 것으로 전해진다.",
+          "source": {
+            "label": "About a Girl — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/About_a_Girl_(Nirvana_song)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -103795,7 +105542,7 @@
             "Jeff Ament"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "템플 오브 더 독의 스톤 고사드, 제프 어먼트, 마이크 매크레디는 같은 시기에 펄 잼을 만들었다. 에디 베더도 'Hunger Strike'에서 함께 노래했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -104096,6 +105843,32 @@
             "publisher": "All Access",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "member-link",
+          "people": [
+            "Matt Cameron"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "사운드가든의 드러머 맷 캐머런은 1998년 펄 잼에 합류해 2025년까지 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "red-hot-chili-peppers",
+          "kind": "member-link",
+          "people": [
+            "Jack Irons"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "레드 핫 칠리 페퍼스의 창단 드러머 잭 아이언스는 1994년부터 1998년까지 펄 잼에서 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -105331,6 +107104,19 @@
             "publisher": "Louder",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ozzy-osbourne",
+          "kind": "member-link",
+          "people": [
+            "Mike Inez"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "오지 오스본의 베이시스트였던 마이크 아이네즈는 1993년 앨리스 인 체인스에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -106757,6 +108543,76 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/features/scorpions-50-years-and-counting",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "rainbow",
+          "kind": "member-link",
+          "people": [
+            "Ronnie James Dio",
+            "Cozy Powell"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "로니 제임스 디오는 1979년 레인보우를 떠나 블랙 사바스의 보컬이 되었다. 드러머 코지 파월도 레인보우를 거쳐 1988년 블랙 사바스에 들어갔다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "whitesnake",
+          "kind": "member-link",
+          "people": [
+            "Cozy Powell",
+            "Neil Murray"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 코지 파월과 베이시스트 닐 머리는 화이트스네이크를 거쳐 1988년 블랙 사바스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kiss",
+          "kind": "member-link",
+          "people": [
+            "Eric Singer"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 에릭 싱어는 1980년대 중반 블랙 사바스와 연주했고, 1991년 키스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "deep-purple",
+          "kind": "member-link",
+          "people": [
+            "Ian Gillan",
+            "Glenn Hughes"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "딥 퍼플의 보컬 이언 길런은 1983~1984년 블랙 사바스에서 노래했다. 딥 퍼플 출신 글렌 휴스도 1985~1986년 블랙 사바스의 보컬을 맡았다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queensryche",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "퀸스라이크는 블랙 사바스의 노래 'The Mob Rules'에서 따온 '더 몹'이라는 이름으로 출발했다.",
+          "source": {
+            "label": "Queensrÿche — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queensr%C3%BFche",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -108285,6 +110141,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mastodon",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마스토돈의 네 멤버는 아이언 메이든과 멜빈스를 함께 좋아한다는 것을 알고 밴드를 시작했다.",
+          "source": {
+            "label": "Mastodon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mastodon_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -109025,22 +110896,6 @@
           "note": "Metallica의 Kirk Hammett가 Death Angel의 초기 데모 Kill as One 제작을 도왔으며, 두 팀은 베이 에어리어 스래시 신의 인연을 공유한다.",
           "reviewStatus": "reviewed",
           "mirroredFrom": "death-angel",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
-          "targetBandId": "flotsam-and-jetsam",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "초기 베이시스트 Jason Newsted가 Doomsday for the Deceiver(1986) 발표 후 Metallica에 합류했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "flotsam-and-jetsam",
-          "source": {
-            "label": "Flotsam and Jetsam — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Flotsam_and_Jetsam_(band)",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
@@ -110077,6 +111932,47 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "exodus",
+          "kind": "member-link",
+          "people": [
+            "Kirk Hammett"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "엑소더스의 창단 기타리스트 커크 해밋은 1983년 메탈리카에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "flotsam-and-jetsam",
+          "kind": "member-link",
+          "people": [
+            "Jason Newsted"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "플롯섬 앤드 젯섬의 베이시스트 제이슨 뉴스테드는 첫 음반 'Doomsday for the Deceiver'(1986)를 낸 뒤 메탈리카에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "deftones",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "기타리스트 스티븐 카펜터는 메탈리카 같은 스래시 메탈 밴드의 노래를 따라 치며 기타를 익혔다.",
+          "source": {
+            "label": "Deftones — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deftones",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -110584,16 +112480,6 @@
           "reviewedAt": "2026-10-15T09:28:01.806Z"
         },
         {
-          "targetBandId": "a-perfect-circle",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Maynard James Keenan은 Tool과 A Perfect Circle의 보컬을 병행한다. 두 팀은 별도 밴드로 활동한다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "a-perfect-circle",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "mudvayne",
           "kind": "influenced",
           "strength": 2,
@@ -110906,6 +112792,19 @@
             "publisher": "Loudwire",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "a-perfect-circle",
+          "kind": "member-link",
+          "people": [
+            "Maynard James Keenan"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "메이너드 제임스 키넌은 툴과 어 퍼펙트 서클의 보컬을 함께 맡고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -112042,6 +113941,46 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "testament",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 폴 보스타프는 슬레이어와 테스타먼트를 오가며 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "exodus",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph",
+            "Gary Holt"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "엑소더스의 기타리스트 게리 홀트는 2011년부터 슬레이어에서도 연주했다. 드러머 폴 보스타프도 두 밴드를 거쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "misfits",
+          "kind": "member-link",
+          "people": [
+            "Dave Lombardo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "슬레이어의 창단 드러머 데이브 롬바르도는 2016년부터 미스피츠와 함께 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -112607,22 +114546,6 @@
           }
         },
         {
-          "targetBandId": "dark-angel",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "드러머 Gene Hoglan은 Dark Angel 활동 후 Death에 합류해 Individual Thought Patterns(1993)와 Symbolic(1995)에 참여했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "dark-angel",
-          "source": {
-            "label": "Dark Angel — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Dark_Angel_(band)",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          },
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "testament",
           "kind": "member-link",
           "linkType": "moved",
@@ -112631,7 +114554,7 @@
             "Steve Di Giorgio"
           ],
           "strength": 2,
-          "note": "Death 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "데스에서 함께 연주한 드러머 진 호글런과 베이시스트 스티브 디 조르조는 뒤에 테스타먼트에서도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -112977,6 +114900,32 @@
             "publisher": "Blabbermouth",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dark-angel",
+          "kind": "member-link",
+          "people": [
+            "Gene Hoglan"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "다크 엔젤의 드러머 진 호글런은 1993년 데스에 합류해 'Individual Thought Patterns'와 'Symbolic'에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-diamond",
+          "kind": "member-link",
+          "people": [
+            "Andy LaRocque"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "킹 다이아몬드의 기타리스트 앤디 라로크는 데스의 'Individual Thought Patterns'(1993)에서 기타를 쳤다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -114563,6 +116512,49 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "siouxsie-and-the-banshees",
+          "kind": "member-link",
+          "people": [
+            "Robert Smith"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "더 큐어의 로버트 스미스는 1982년부터 1984년까지 수지 앤드 더 밴시스의 기타리스트로도 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "suede",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "스웨이드의 초기 멤버들은 밴드를 꾸릴 무렵 더 큐어의 노래를 날마다 몇 시간씩 연주했다.",
+          "source": {
+            "label": "Suede — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "sounds-like",
+          "strength": 2,
+          "note": "샘 엔디콧의 떨리는 목소리와 어두운 신스 록이 더 큐어를 떠올리게 한다.",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -115374,6 +117366,90 @@
           "source": {
             "label": "Spiritbox — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Spiritbox",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "member-link",
+          "people": [
+            "Ilan Rubin"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "나인 인치 네일스의 드러머 일런 루빈은 2025년 푸 파이터스로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "guns-n-roses",
+          "kind": "member-link",
+          "people": [
+            "Robin Finck"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 로빈 핑크는 나인 인치 네일스와 건스 앤 로지스를 오가며 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "a-perfect-circle",
+          "kind": "member-link",
+          "people": [
+            "Danny Lohner"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "나인 인치 네일스에서 연주한 대니 로너는 2003년부터 2004년까지 어 퍼펙트 서클에도 참여했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "porcupine-tree",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Porcupine Tree — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Porcupine_Tree",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "talking-heads",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "나인 인치 네일스의 로고는 토킹 헤즈의 음반 'Remain in Light' 표지 글자에서 영감을 받아 만들었다.",
+          "source": {
+            "label": "Nine Inch Nails — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -116979,6 +119055,34 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "thin-lizzy",
+          "kind": "member-link",
+          "people": [
+            "Damon Johnson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "2011년부터 2019년까지 씬 리지의 기타리스트로 활동한 데이먼 존슨은 2023년 레너드 스키너드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pantera",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pantera — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pantera",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -118100,7 +120204,7 @@
             "Kevin Shields"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "마이 블러디 밸런타인의 케빈 실즈는 1998년부터 2006년까지 프라이멀 스크림에서 기타를 쳤다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -118794,7 +120898,7 @@
             "Chris Broderick"
           ],
           "strength": 2,
-          "note": "Megadeth 출신 멤버가 이후 활동한 밴드다.",
+          "note": "메가데스의 기타리스트였던 크리스 브로더릭은 2019년부터 인 플레임스에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -121295,6 +123399,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "cage-the-elephant",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "케이지 디 엘리펀트는 2025년 오아시스 재결합 투어의 북미 공연에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -122308,6 +124427,156 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/features/jon-bon-jovi-forever-interview",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mo-tley-cru-e",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-killers",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "judas-priest",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dream-theater",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "trivium",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "melvins",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "jane-s-addiction",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -125130,6 +127399,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -126340,6 +128624,36 @@
             "label": "LPM",
             "url": "https://lpm.org/music/2022-06-09/simple-plans-pierre-bouvier-if-green-day-puts-out-a-record-i-want-it-to-sound-like-green-day",
             "publisher": "LPM",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kaiser-chiefs",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "카이저 칩스는 2009년 여름 그린 데이 투어의 앞 무대를 맡았고, 2013년 런던 에미레이츠 스타디움 공연에도 함께했다.",
+          "source": {
+            "label": "Kaiser Chiefs — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kaiser_Chiefs",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-bravery",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "더 브레이버리는 2009년 그린 데이의 '21st Century Breakdown' 북미 투어에서 앞 무대를 맡았다.",
+          "source": {
+            "label": "The Bravery — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Bravery",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -128017,7 +130331,7 @@
             "Mike Mangini"
           ],
           "strength": 2,
-          "note": "Dream Theater 출신 멤버가 이후 활동한 밴드다.",
+          "note": "1990년대 중반 익스트림에서 드럼을 친 마이크 맨지니는 2010년 드림 시어터에 합류해 2023년까지 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -128331,6 +130645,21 @@
             "label": "InRock",
             "url": "https://inrock.ru/interviews/epica_interview_en_2021",
             "publisher": "InRock",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -128912,7 +131241,7 @@
             "Don Airey"
           ],
           "strength": 2,
-          "note": "Deep Purple 출신 멤버가 이후 활동한 밴드다.",
+          "note": "딥 퍼플의 기타리스트 리치 블랙모어가 1975년 밴드를 떠나 레인보우를 만들었다. 로저 글로버와 돈 에어리도 두 밴드에서 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -128927,7 +131256,7 @@
             "Ian Paice"
           ],
           "strength": 2,
-          "note": "Deep Purple 출신 멤버가 이후 활동한 밴드다.",
+          "note": "딥 퍼플의 보컬 데이비드 커버데일이 밴드를 떠난 뒤 만든 밴드가 화이트스네이크다. 존 로드와 이언 페이스도 한때 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -129648,6 +131977,20 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "member-link",
+          "people": [
+            "Ian Gillan",
+            "Glenn Hughes"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "딥 퍼플의 보컬 이언 길런은 1983~1984년 블랙 사바스에서 노래했다. 딥 퍼플 출신 글렌 휴스도 1985~1986년 블랙 사바스의 보컬을 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -131052,6 +133395,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bad-religion",
+          "kind": "member-link",
+          "people": [
+            "Brooks Wackerman"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 브룩스 왜커먼은 2015년 배드 릴리전을 떠나 어벤지드 세븐폴드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -132484,6 +134840,32 @@
           ],
           "linkType": "moved",
           "mirroredFrom": "train"
+        },
+        {
+          "targetBandId": "whitesnake",
+          "kind": "member-link",
+          "people": [
+            "Chris Frazier"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 크리스 프레이저는 화이트스네이크를 거쳐 2012년 포리너에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "king-crimson",
+          "kind": "member-link",
+          "people": [
+            "Ian McDonald"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "킹 크림슨의 창단 멤버 이언 맥도널드는 1976년 포리너의 창단에도 참여했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -133122,6 +135504,19 @@
             "publisher": "Guitar World",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "tom-petty-and-the-heartbreakers",
+          "kind": "member-link",
+          "people": [
+            "Mike Campbell"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "톰 페티 앤드 더 하트브레이커스의 기타리스트 마이크 캠벨은 톰 페티가 세상을 떠난 뒤 2018년 플리트우드 맥에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -135886,6 +138281,45 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "whitesnake",
+          "kind": "member-link",
+          "people": [
+            "John Sykes"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 존 사이크스는 씬 리지의 마지막 시기에 연주한 뒤 1984년 화이트스네이크로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "motorhead",
+          "kind": "member-link",
+          "people": [
+            "Brian Robertson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "씬 리지의 기타리스트였던 브라이언 로버트슨은 1982년 모터헤드에 들어가 이듬해까지 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lynyrd-skynyrd",
+          "kind": "member-link",
+          "people": [
+            "Damon Johnson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "2011년부터 2019년까지 씬 리지의 기타리스트로 활동한 데이먼 존슨은 2023년 레너드 스키너드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -136515,6 +138949,21 @@
           "source": {
             "label": "Mudvayne — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Genesis — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Genesis_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -137584,6 +140033,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "avenged-sevenfold",
+          "kind": "member-link",
+          "people": [
+            "Brooks Wackerman"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 브룩스 왜커먼은 2015년 배드 릴리전을 떠나 어벤지드 세븐폴드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -138306,6 +140768,32 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ramones",
+          "kind": "member-link",
+          "people": [
+            "Marky Ramone"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "라몬스의 드러머 마키 라몬은 2001년부터 2005년까지 미스피츠에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slayer",
+          "kind": "member-link",
+          "people": [
+            "Dave Lombardo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "슬레이어의 창단 드러머 데이브 롬바르도는 2016년부터 미스피츠와 함께 연주하고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -138685,7 +141173,7 @@
             "Branden Steineckert"
           ],
           "strength": 2,
-          "note": "Rancid 출신 멤버가 이후 활동한 밴드다.",
+          "note": "더 유즈드의 드러머 브랜든 스타이네커트는 2006년 랜시드로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -139215,6 +141703,21 @@
             "label": "Hot Press",
             "url": "https://www.hotpress.com/music/pulps-jarvis-cocker-it-is-incalculable-how-much-influence-the-beatles-had-in-encouraging-ordinary-people-to-be-creative-23089074",
             "publisher": "Hot Press",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-stone-roses",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "펄프는 1995년 글래스턴베리에서 출연하지 못한 스톤 로지스를 대신해 무대에 올랐다.",
+          "source": {
+            "label": "Pulp — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pulp_(band)",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -141333,6 +143836,62 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "sex-pistols",
+          "kind": "member-link",
+          "people": [
+            "Sid Vicious"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "시드 비셔스는 1976년 수지 앤드 더 밴시스의 첫 공연에서 드럼을 쳤고, 이듬해 섹스 피스톨스의 베이시스트가 되었다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cure",
+          "kind": "member-link",
+          "people": [
+            "Robert Smith"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "더 큐어의 로버트 스미스는 1982년부터 1984년까지 수지 앤드 더 밴시스의 기타리스트로도 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "manic-street-preachers",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제임스 딘 브래드필드는 수지 앤드 더 밴시스에서 연주한 존 맥기오크를 자신의 기타 영웅으로 꼽고, 듣는 사람을 불안하게 만드는 연주를 그에게서 배웠다고 말했다.",
+          "source": {
+            "label": "Manic Street Preachers — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manic_Street_Preachers",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "david-bowie",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "수지 앤드 더 밴시스의 초기 멤버들은 데이비드 보위의 화려한 아트 록을 함께 좋아했다.",
+          "source": {
+            "label": "Siouxsie and the Banshees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -142896,7 +145455,7 @@
             "James Iha"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "스매싱 펌킨스의 창단 기타리스트 제임스 이하는 2003년 어 퍼펙트 서클에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -144669,6 +147228,34 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "sonic-youth",
+          "kind": "member-link",
+          "people": [
+            "Mark Ibold"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "페이브먼트의 베이시스트 마크 아이볼드는 2006년 소닉 유스에 합류해 2011년까지 함께했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Pixies — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pixies_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -145443,7 +148030,7 @@
         {
           "id": "the-bard-s-song-in-the-forest",
           "title": "The Bard's Song (In the Forest)",
-          "year": 1990,
+          "year": 1992,
           "album": "Somewhere Far Beyond",
           "guide": "어쿠스틱 기타 반주만으로 이루어진 발라드로, 팬들 사이에서 밴드 최고의 곡으로 꼽힌다.",
           "youtubeId": "n63UbX5kzAc",
@@ -147168,6 +149755,32 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "arch-enemy",
+          "kind": "member-link",
+          "people": [
+            "Fredrik Åkesson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 프레드리크 오케손은 2005년부터 아치 에너미에서 연주하다가 2007년 오페스로 옮겼다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "amon-amarth",
+          "kind": "member-link",
+          "people": [
+            "Martin Lopez"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 마르틴 로페스는 아몬 아마스의 초기 드러머였고, 1997년부터 2006년까지 오페스에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -148232,6 +150845,36 @@
           "source": {
             "label": "Trivium — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "iron-maiden",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마스토돈의 네 멤버는 아이언 메이든과 멜빈스를 함께 좋아한다는 것을 알고 밴드를 시작했다.",
+          "source": {
+            "label": "Mastodon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mastodon_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "melvins",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "마스토돈의 네 멤버는 멜빈스와 아이언 메이든을 함께 좋아한다는 것을 알고 밴드를 시작했다.",
+          "source": {
+            "label": "Mastodon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mastodon_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -149770,6 +152413,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:00:55.774Z"
+        },
+        {
+          "targetBandId": "fleetwood-mac",
+          "kind": "member-link",
+          "people": [
+            "Mike Campbell"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "톰 페티 앤드 더 하트브레이커스의 기타리스트 마이크 캠벨은 톰 페티가 세상을 떠난 뒤 2018년 플리트우드 맥에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -152750,6 +155406,34 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ozzy-osbourne",
+          "kind": "member-link",
+          "people": [
+            "Mike Bordin"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "페이스 노 모어의 드러머 마이크 보딘은 1996년부터 2010년까지 오지 오스본의 밴드에서도 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "melvins",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -153851,7 +156535,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Dio 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "디오의 창단 기타리스트 비비언 캠벨은 1992년부터 데프 레퍼드에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -153864,7 +156548,7 @@
             "Vivian Campbell"
           ],
           "strength": 2,
-          "note": "Dio 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "디오의 창단 기타리스트 비비언 캠벨은 1987년 화이트스네이크로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -153970,6 +156654,32 @@
             "publisher": "MusicRadar",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ozzy-osbourne",
+          "kind": "member-link",
+          "people": [
+            "Rudy Sarzo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 루디 사조는 1981~1982년 오지 오스본과 연주했고, 2004년부터 디오에서 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "acdc",
+          "kind": "member-link",
+          "people": [
+            "Simon Wright"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 사이먼 라이트는 1989년 AC/DC를 떠나 디오에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -154395,7 +157105,7 @@
             "Steve Di Giorgio"
           ],
           "strength": 2,
-          "note": "Testament 출신 멤버가 이후 활동한 밴드다.",
+          "note": "데스에서 함께 연주한 드러머 진 호글런과 베이시스트 스티브 디 조르조는 뒤에 테스타먼트에서도 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -154408,7 +157118,7 @@
             "Gene Hoglan"
           ],
           "strength": 2,
-          "note": "Testament 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "다크 엔젤의 드러머 진 호글런은 테스타먼트에서도 두 차례 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -155147,6 +157857,33 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slayer",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 폴 보스타프는 슬레이어와 테스타먼트를 오가며 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "exodus",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph",
+            "Steve \"Zetro\" Souza"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "테스타먼트의 초기 보컬 스티브 '제트로' 수자는 1986년 엑소더스로 옮겼다. 드러머 폴 보스타프도 두 밴드를 거쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -155855,6 +158592,32 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dragon-force",
+          "kind": "member-link",
+          "people": [
+            "Frédéric Leclercq"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 프레데리크 르클레르크는 2019년 드래곤포스를 떠나 크리에이터에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "sodom",
+          "kind": "member-link",
+          "people": [
+            "Frank \"Blackfire\" Gosdzik"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 프랑크 '블랙파이어' 고스치크는 1989년 소돔을 떠나 크리에이터로 옮겼고, 2018년 소돔에 돌아왔다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -156678,6 +159441,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "arch-enemy",
+          "kind": "member-link",
+          "people": [
+            "Sharlee D'Angelo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 샬리 단젤로는 머시풀 페이트를 거쳐 1999년 아치 에너미에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -157117,7 +159893,7 @@
             "Chris Broderick"
           ],
           "strength": 2,
-          "note": "In Flames 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "메가데스의 기타리스트였던 크리스 브로더릭은 2019년부터 인 플레임스에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -157178,6 +159954,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "arch-enemy",
+          "kind": "member-link",
+          "people": [
+            "Daniel Erlandsson"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 다니엘 에를란손은 인 플레임스의 초기 드러머였고, 1996년부터 아치 에너미에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -157677,6 +160466,19 @@
             "publisher": "Guitar World",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "opeth",
+          "kind": "member-link",
+          "people": [
+            "Martin Lopez"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 마르틴 로페스는 아몬 아마스의 초기 드러머였고, 1997년부터 2006년까지 오페스에서 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -160006,6 +162808,21 @@
           "source": {
             "label": "Bullet for My Valentine — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Bullet_for_My_Valentine",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -164219,6 +167036,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bring-me-the-horizon",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Spiritbox — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Spiritbox",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -164945,6 +167777,19 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "mo-tley-cru-e",
+          "kind": "member-link",
+          "people": [
+            "John Corabi"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "1992년부터 1996년까지 머틀리 크루의 보컬이던 존 코라비는 2000년 랫에 기타리스트로 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -166498,7 +169343,7 @@
             "Rudy Sarzo"
           ],
           "strength": 2,
-          "note": "Ozzy Osbourne 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "오지 오스본의 초기 밴드에서 연주한 토미 올드리지와 루디 사조는 1987년 나란히 화이트스네이크에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -166524,7 +169369,7 @@
             "Gus G"
           ],
           "strength": 2,
-          "note": "Ozzy Osbourne 출신 멤버가 이후 활동한 밴드다.",
+          "note": "2009년부터 2017년까지 오지 오스본의 기타리스트로 활동한 거스 지는 2026년 킹 다이아몬드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -166537,7 +169382,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "오지 오스본의 기타리스트 잭 와일드는 2022년부터 판테라의 공연에서 다임백 대럴의 자리를 맡고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -166550,7 +169395,7 @@
             "Bob Daisley"
           ],
           "strength": 2,
-          "note": "Ozzy Osbourne 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "레인보우의 베이시스트 밥 데이즐리는 1979년 밴드를 떠난 뒤 오지 오스본의 첫 솔로 밴드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -166759,6 +169604,60 @@
             "label": "VWMusic",
             "url": "https://vwmusicrocks.com/an-interview-with-michael-gilbert-of-flotsam-and-jetsam/",
             "publisher": "VWMusic",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "dio",
+          "kind": "member-link",
+          "people": [
+            "Rudy Sarzo"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "베이시스트 루디 사조는 1981~1982년 오지 오스본과 연주했고, 2004년부터 디오에서 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "alice-in-chains",
+          "kind": "member-link",
+          "people": [
+            "Mike Inez"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "오지 오스본의 베이시스트였던 마이크 아이네즈는 1993년 앨리스 인 체인스에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "faith-no-more",
+          "kind": "member-link",
+          "people": [
+            "Mike Bordin"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "페이스 노 모어의 드러머 마이크 보딘은 1996년부터 2010년까지 오지 오스본의 밴드에서도 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "yungblud",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "영블러드는 2025년 7월 오지 오스본의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
+          "source": {
+            "label": "Yungblud — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yungblud",
+            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -167518,6 +170417,32 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "motorhead",
+          "kind": "member-link",
+          "people": [
+            "Pete Gill"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 피트 길은 1981년까지 색슨에 있었고, 1984년 모터헤드에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "stratovarius",
+          "kind": "member-link",
+          "people": [
+            "Jörg Michael"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "스트라토바리우스의 드러머 외르크 미하엘은 2004~2005년 색슨에서도 드럼을 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -168163,7 +171088,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "King Diamond 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "킹 다이아몬드의 첫 드러머 미키 디는 1992년 모터헤드에 합류해 마지막까지 함께했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -168176,7 +171101,7 @@
             "Gus G"
           ],
           "strength": 2,
-          "note": "King Diamond 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "2009년부터 2017년까지 오지 오스본의 기타리스트로 활동한 거스 지는 2026년 킹 다이아몬드에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -168189,7 +171114,7 @@
             "Mikkey Dee"
           ],
           "strength": 2,
-          "note": "King Diamond 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "킹 다이아몬드의 첫 드러머 미키 디는 모터헤드를 거쳐 2016년부터 스콜피언스에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -168235,6 +171160,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "death",
+          "kind": "member-link",
+          "people": [
+            "Andy LaRocque"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "킹 다이아몬드의 기타리스트 앤디 라로크는 데스의 'Individual Thought Patterns'(1993)에서 기타를 쳤다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -168793,6 +171731,21 @@
           "source": {
             "label": "Disturbed — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Disturbed_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "black-sabbath",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "퀸스라이크는 블랙 사바스의 노래 'The Mob Rules'에서 따온 '더 몹'이라는 이름으로 출발했다.",
+          "source": {
+            "label": "Queensrÿche — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queensr%C3%BFche",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -170747,6 +173700,62 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "member-link",
+          "people": [
+            "Kirk Hammett"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "엑소더스의 창단 기타리스트 커크 해밋은 1983년 메탈리카에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slayer",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph",
+            "Gary Holt"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "엑소더스의 기타리스트 게리 홀트는 2011년부터 슬레이어에서도 연주했다. 드러머 폴 보스타프도 두 밴드를 거쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "testament",
+          "kind": "member-link",
+          "people": [
+            "Paul Bostaph",
+            "Steve \"Zetro\" Souza"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "테스타먼트의 초기 보컬 스티브 '제트로' 수자는 1986년 엑소더스로 옮겼다. 드러머 폴 보스타프도 두 밴드를 거쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -171578,6 +174587,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "flotsam-and-jetsam",
+          "kind": "member-link",
+          "people": [
+            "Jason Bittner"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 제이슨 비트너는 2017년 플롯섬 앤드 젯섬을 떠나 오버킬에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -172470,6 +175492,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kreator",
+          "kind": "member-link",
+          "people": [
+            "Frank \"Blackfire\" Gosdzik"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 프랑크 '블랙파이어' 고스치크는 1989년 소돔을 떠나 크리에이터로 옮겼고, 2018년 소돔에 돌아왔다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -174258,21 +177293,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "death",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "드러머 Gene Hoglan은 Dark Angel 활동 후 Death에 합류해 Individual Thought Patterns(1993)와 Symbolic(1995)에 참여했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Dark Angel — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Dark_Angel_(band)",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "testament",
           "kind": "member-link",
           "linkType": "moved",
@@ -174280,7 +177300,7 @@
             "Gene Hoglan"
           ],
           "strength": 2,
-          "note": "Dark Angel 출신 멤버가 이후 활동한 밴드다.",
+          "note": "다크 엔젤의 드러머 진 호글런은 테스타먼트에서도 두 차례 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -174353,6 +177373,34 @@
           "source": {
             "label": "Judas Priest — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Judas_Priest",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "death",
+          "kind": "member-link",
+          "people": [
+            "Gene Hoglan"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "다크 엔젤의 드러머 진 호글런은 1993년 데스에 합류해 'Individual Thought Patterns'와 'Symbolic'에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -174726,21 +177774,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "metallica",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "초기 베이시스트 Jason Newsted가 Doomsday for the Deceiver(1986) 발표 후 Metallica에 합류했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Flotsam and Jetsam — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Flotsam_and_Jetsam_(band)",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "accept",
           "kind": "member-link",
           "linkType": "moved",
@@ -174748,7 +177781,7 @@
             "Ken Mary"
           ],
           "strength": 2,
-          "note": "Flotsam and Jetsam 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "드러머 켄 메리는 1989년 억셉트와 잠깐 함께했고, 2017년부터 플롯섬 앤드 젯섬에서 연주하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -174914,6 +177947,32 @@
             "publisher": "VWMusic",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "metallica",
+          "kind": "member-link",
+          "people": [
+            "Jason Newsted"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "플롯섬 앤드 젯섬의 베이시스트 제이슨 뉴스테드는 첫 음반 'Doomsday for the Deceiver'(1986)를 낸 뒤 메탈리카에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "overkill",
+          "kind": "member-link",
+          "people": [
+            "Jason Bittner"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "드러머 제이슨 비트너는 2017년 플롯섬 앤드 젯섬을 떠나 오버킬에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -175861,7 +178920,7 @@
             "Matt Lukin"
           ],
           "strength": 2,
-          "note": "Mudhoney 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "멜빈스의 초기 베이시스트 맷 루킨은 1988년 머드허니의 창단에 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -175874,7 +178933,7 @@
             "Dan Peters"
           ],
           "strength": 2,
-          "note": "Mudhoney 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "머드허니의 드러머 댄 피터스는 1991년 잠깐 스크리밍 트리스에서도 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -175902,6 +178961,21 @@
           "source": {
             "label": "Alice in Chains — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Alice_in_Chains",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "sonic-youth",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "머드허니를 좋아한 소닉 유스는 이들을 미국 서부와 영국 투어에 데려갔다.",
+          "source": {
+            "label": "Mudhoney — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudhoney",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -176293,21 +179367,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "queens-of-the-stone-age",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Screaming Trees의 보컬 Mark Lanegan은 이후 Queens of the Stone Age의 여러 음반과 공연에 참여했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Screaming Trees — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Screaming_Trees",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "mudhoney",
           "kind": "member-link",
           "linkType": "moved",
@@ -176315,7 +179374,7 @@
             "Dan Peters"
           ],
           "strength": 2,
-          "note": "Screaming Trees 출신 멤버가 이후 활동한 밴드다.",
+          "note": "머드허니의 드러머 댄 피터스는 1991년 잠깐 스크리밍 트리스에서도 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -176421,6 +179480,20 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queens-of-the-stone-age",
+          "kind": "member-link",
+          "people": [
+            "Josh Homme",
+            "Mark Lanegan"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "조시 옴은 1996년부터 1998년까지 스크리밍 트리스와 함께 연주했다. 스크리밍 트리스의 보컬 마크 래너건은 뒤에 퀸스 오브 더 스톤 에이지에서 노래했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -176776,7 +179849,7 @@
             "Jeff Ament"
           ],
           "strength": 2,
-          "note": "Mother Love Bone 출신 멤버가 이후 활동한 밴드다.",
+          "note": "마더 러브 본의 스톤 고사드와 제프 어먼트는 보컬 앤드루 우드가 세상을 떠난 뒤 그를 기리는 템플 오브 더 독에 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -177200,21 +180273,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "soundgarden",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Soundgarden의 Chris Cornell과 Matt Cameron이 Temple of the Dog의 보컬·드럼으로 참여했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Temple of the Dog — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Temple_of_the_Dog",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "pearl-jam",
           "kind": "member-link",
           "linkType": "shared",
@@ -177225,7 +180283,7 @@
             "Jeff Ament"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "템플 오브 더 독의 스톤 고사드, 제프 어먼트, 마이크 매크레디는 같은 시기에 펄 잼을 만들었다. 에디 베더도 'Hunger Strike'에서 함께 노래했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -177239,7 +180297,7 @@
             "Jeff Ament"
           ],
           "strength": 2,
-          "note": "Temple of the Dog 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "마더 러브 본의 스톤 고사드와 제프 어먼트는 보컬 앤드루 우드가 세상을 떠난 뒤 그를 기리는 템플 오브 더 독에 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -177255,6 +180313,20 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "member-link",
+          "people": [
+            "Chris Cornell",
+            "Matt Cameron"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "사운드가든의 크리스 코넬과 맷 캐머런은 템플 오브 더 독에서 보컬과 드럼을 맡았다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -177603,7 +180675,7 @@
             "Matt Lukin"
           ],
           "strength": 2,
-          "note": "Melvins 출신 멤버가 이후 활동한 밴드다.",
+          "note": "멜빈스의 초기 베이시스트 맷 루킨은 1988년 머드허니의 창단에 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -177796,6 +180868,81 @@
           "source": {
             "label": "Melvins — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mastodon",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "마스토돈의 네 멤버는 멜빈스와 아이언 메이든을 함께 좋아한다는 것을 알고 밴드를 시작했다.",
+          "source": {
+            "label": "Mastodon — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mastodon_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kiss",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "멜빈스는 1978년 키스 멤버들이 낸 솔로 음반의 표지와 방식을 본떠, 멤버 이름을 붙인 음반 세 장을 냈다.",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "faith-no-more",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lamb-of-god",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Melvins — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Melvins",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -178522,21 +181669,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "red-hot-chili-peppers",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Dave Navarro는 Jane's Addiction 이후 Red Hot Chili Peppers에 합류해 One Hot Minute(1995)에 참여했고, Flea는 1997년 Jane's Addiction 재결합 투어에서 연주했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Jane's Addiction — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "nine-inch-nails",
           "kind": "shared-scene",
           "strength": 2,
@@ -178801,6 +181933,65 @@
           "source": {
             "label": "Jane's Addiction — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "red-hot-chili-peppers",
+          "kind": "member-link",
+          "people": [
+            "Flea",
+            "Dave Navarro"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "제인스 애딕션의 기타리스트 데이브 나바로는 1993년 레드 핫 칠리 페퍼스에 합류했다. 플리는 1997년 제인스 애딕션의 재결합 공연에서 베이스를 쳤다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-velvet-underground",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "페리 패럴과 에릭 에이버리는 벨벳 언더그라운드와 조이 디비전을 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Jane's Addiction — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "joy-division",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "페리 패럴과 에릭 에이버리는 조이 디비전과 벨벳 언더그라운드를 함께 좋아하면서 가까워졌다.",
+          "source": {
+            "label": "Jane's Addiction — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jane's_Addiction",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Queen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queen_(band)",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -179713,21 +182904,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "tool",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Maynard James Keenan은 Tool과 A Perfect Circle의 보컬을 병행한다. 두 팀은 별도 밴드로 활동한다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "A Perfect Circle — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/A_Perfect_Circle",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "queens-of-the-stone-age",
           "kind": "member-link",
           "linkType": "moved",
@@ -179735,7 +182911,7 @@
             "Troy Van Leeuwen"
           ],
           "strength": 2,
-          "note": "A Perfect Circle 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "어 퍼펙트 서클의 초기 기타리스트 트로이 밴 리우언은 2002년 퀸스 오브 더 스톤 에이지로 옮겼다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -179748,7 +182924,7 @@
             "James Iha"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "스매싱 펌킨스의 창단 기타리스트 제임스 이하는 2003년 어 퍼펙트 서클에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -179839,6 +183015,71 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "어 퍼펙트 서클의 첫 드러머 조시 프리즈는 2023년부터 2025년까지 푸 파이터스에서 연주했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "guns-n-roses",
+          "kind": "member-link",
+          "people": [
+            "Josh Freese"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "1990년대 후반 건스 앤 로지스에 몸담은 드러머 조시 프리즈는 1999년 어 퍼펙트 서클에 합류했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pixies",
+          "kind": "member-link",
+          "people": [
+            "Paz Lenchantin"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "어 퍼펙트 서클의 초기 베이시스트 파스 렌찬틴은 2016년 픽시스의 정식 멤버가 되어 2024년까지 활동했다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "tool",
+          "kind": "member-link",
+          "people": [
+            "Maynard James Keenan"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "메이너드 제임스 키넌은 툴과 어 퍼펙트 서클의 보컬을 함께 맡고 있다.",
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nine-inch-nails",
+          "kind": "member-link",
+          "people": [
+            "Danny Lohner"
+          ],
+          "linkType": "shared",
+          "strength": 2,
+          "note": "나인 인치 네일스에서 연주한 대니 로너는 2003년부터 2004년까지 어 퍼펙트 서클에도 참여했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -180760,7 +184001,7 @@
             "Marty O'Brien"
           ],
           "strength": 2,
-          "note": "Static-X 출신 멤버가 이후 활동한 밴드다.",
+          "note": "2001년 잠깐 스태틱엑스에서 베이스를 친 마티 오브라이언은 2022년 도트리에 합류했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -180773,7 +184014,7 @@
             "Will Hunt"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "에바네센스의 드러머 윌 헌트는 2009~2010년 스태틱엑스에서도 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -183068,21 +186309,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "machine-head",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "기타리스트 Ahrue Luster는 Machine Head 활동 후 Ill Niño에 합류해 2003년부터 2019년까지 연주했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Ill Niño — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Ill_Ni%C3%B1o",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "coal-chamber",
           "kind": "shared-scene",
           "strength": 2,
@@ -183318,6 +186544,19 @@
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "machine-head",
+          "kind": "member-link",
+          "people": [
+            "Ahrue Luster"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 아루 러스터는 2002년까지 머신 헤드에 있었고, 이듬해 일 니뇨에 합류해 2019년까지 연주했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
@@ -184822,6 +188061,19 @@
             "publisher": "Blabbermouth",
             "accessedAt": "2026-12-31"
           },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "anthrax",
+          "kind": "member-link",
+          "people": [
+            "Rob Caggiano"
+          ],
+          "linkType": "moved",
+          "strength": 2,
+          "note": "기타리스트 롭 카지아노는 2013년 앤스랙스를 떠나 볼비트에 합류했고, 2023년까지 활동했다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"

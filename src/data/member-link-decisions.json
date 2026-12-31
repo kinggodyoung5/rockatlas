@@ -63,6 +63,55 @@
       "decision": "session",
       "note": "Warren DeMartini는 1994년 Whitesnake 투어에만 참여했다.",
       "decidedAt": "2026-11-22T03:35:41.839Z"
+    },
+    {
+      "pairKey": "oasis|yes",
+      "person": "Alan White",
+      "decision": "namesake",
+      "note": "Yes의 앨런 화이트(1949년생)와 Oasis의 앨런 화이트(1972년생)는 다른 사람이다.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "slayer|volbeat",
+      "person": "Jon Dette",
+      "decision": "session",
+      "note": "두 밴드 모두 짧은 대타 연주.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "racer-x|thin-lizzy",
+      "person": "Scott Travis",
+      "decision": "session",
+      "note": "Thin Lizzy 공연에만 참여.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "judas-priest|thin-lizzy",
+      "person": "Scott Travis",
+      "decision": "session",
+      "note": "Thin Lizzy 공연에만 참여.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "slash-feat-myles-kennedy-the-conspirators|theory-of-a-deadman",
+      "person": "Brent Fitz",
+      "decision": "session",
+      "note": "Theory of a Deadman에서는 짧은 기간 연주.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "ozzy-osbourne|thin-lizzy",
+      "person": "Tommy Aldridge",
+      "decision": "session",
+      "note": "Thin Lizzy 재결합 공연에만 참여.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "pairKey": "dimmu-borgir|nuclear-assault",
+      "person": "Nick Barker",
+      "decision": "session",
+      "note": "Nuclear Assault에서는 짧은 기간 연주.",
+      "decidedAt": "2026-12-31T00:00:00.000Z"
     }
   ]
 }

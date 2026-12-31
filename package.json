@@ -23,6 +23,7 @@
     "audit:moods": "node --experimental-strip-types scripts/audit-mood-coverage.ts",
     "audit:mood-evidence": "node --experimental-strip-types scripts/audit-mood-evidence.ts",
     "audit:facts": "node --experimental-strip-types scripts/audit-band-facts.ts",
+    "audit:quality": "node --experimental-strip-types scripts/audit-quality.ts",
     "audit:members": "node --experimental-strip-types scripts/audit-members.ts",
     "audit:image-rights": "node --experimental-strip-types scripts/apply-image-rights-audit.ts",
     "collect:relations": "node --experimental-strip-types scripts/collect-relation-candidates.ts",
