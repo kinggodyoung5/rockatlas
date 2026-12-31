@@ -7,6 +7,8 @@ import type { Band } from '../types/music'
 export interface LineageCopy {
   rootsTitle: string
   branchesTitle: string
+  otherRootsTitle: string
+  otherBranchesTitle: string
   membersTitle: string
   emptyRoots: string
   emptyBranches: string
@@ -17,6 +19,8 @@ export interface LineageCopy {
 export const defaultLineageCopy: LineageCopy = {
   rootsTitle: '영향을 준 밴드',
   branchesTitle: '영향을 받은 밴드',
+  otherRootsTitle: '그 밖에 영향을 준 밴드',
+  otherBranchesTitle: '그 밖에 영향을 받은 밴드',
   membersTitle: '같은 멤버가 거친 밴드',
   emptyRoots: '기록된 밴드가 없습니다',
   emptyBranches: '기록된 밴드가 없습니다',
@@ -33,6 +37,9 @@ interface LineageViewProps {
 
 /** 넓은 화면은 좌(영향을 준 밴드)·가운데·우(영향을 받은 밴드), 좁은 화면은 위에서 아래로 흐르는 한 줄. */
 const WIDE_MIN = 760
+/** 이름만 모은 목록에서 처음에 보여 줄 밴드 수 */
+const NAME_LIMIT = 16
+const allClosed = { roots: false, branches: false, otherRoots: false, otherBranches: false }
 const genreColor = (band: Band) => taxonomyGenreById[band.taxonomyV2.primaryGenreId]?.color ?? '#6960af'
 
 interface Line { d: string; side: 'root' | 'branch'; width: number }
@@ -40,7 +47,7 @@ interface Line { d: string; side: 'root' | 'branch'; width: number }
 export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps) {
   const boxRef = useRef<HTMLDivElement>(null)
   const [wide, setWide] = useState(true)
-  const [open, setOpen] = useState({ roots: false, branches: false })
+  const [open, setOpen] = useState(allClosed)
   const [lines, setLines] = useState<Line[]>([])
   const limit = wide ? 8 : 3
   const roots = open.roots ? lineage.roots : lineage.roots.slice(0, limit)
@@ -48,7 +55,7 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
 
   // 다른 밴드로 옮겨 가면 펼친 상태를 접는다.
   const [lastBand, setLastBand] = useState(band.id)
-  if (lastBand !== band.id) { setLastBand(band.id); setOpen({ roots: false, branches: false }) }
+  if (lastBand !== band.id) { setLastBand(band.id); setOpen(allClosed) }
 
   useLayoutEffect(() => {
     const box = boxRef.current
@@ -91,10 +98,18 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
       {item.relation.note && <span className="lineage-card-note">{item.relation.note}</span>}
     </button>
   )
-  const toggle = (key: 'roots' | 'branches', total: number) => total > limit && (
+  const toggle = (key: keyof typeof allClosed, total: number, shown: number) => total > shown && (
     <button className="lineage-more" onClick={() => setOpen((value) => ({ ...value, [key]: !value[key] }))}>
-      {open[key] ? copy.lessLabel : copy.moreLabel.replace('{n}', String(total - limit))}
+      {open[key] ? copy.lessLabel : copy.moreLabel.replace('{n}', String(total - shown))}
     </button>
+  )
+  // 이름만 언급된 밴드는 설명 없이 이름만 모아 보여 준다.
+  const others = (key: 'otherRoots' | 'otherBranches', title: string) => lineage[key].length > 0 && (
+    <div className="lineage-others">
+      <h4>{title}</h4>
+      <div>{(open[key] ? lineage[key] : lineage[key].slice(0, NAME_LIMIT)).map((item) => <button key={item.band.id} onClick={() => onSelect(item.band)}>{item.band.name}</button>)}</div>
+      {toggle(key, lineage[key].length, NAME_LIMIT)}
+    </div>
   )
 
   return (
@@ -114,9 +129,10 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
         </svg>
       )}
       <div className="lineage-col lineage-col-root">
-        <h3>{copy.rootsTitle}</h3>
-        {roots.length ? roots.map(card) : <p className="lineage-empty">{copy.emptyRoots}</p>}
-        {toggle('roots', lineage.roots.length)}
+        {(roots.length > 0 || !lineage.otherRoots.length) && <h3>{copy.rootsTitle}</h3>}
+        {roots.length ? roots.map(card) : !lineage.otherRoots.length && <p className="lineage-empty">{copy.emptyRoots}</p>}
+        {toggle('roots', lineage.roots.length, limit)}
+        {others('otherRoots', roots.length ? copy.otherRootsTitle : copy.rootsTitle)}
       </div>
       <div className="lineage-center">
         <div className="lineage-star">
@@ -125,9 +141,10 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
         </div>
       </div>
       <div className="lineage-col lineage-col-branch">
-        <h3>{copy.branchesTitle}</h3>
-        {branches.length ? branches.map(card) : <p className="lineage-empty">{copy.emptyBranches}</p>}
-        {toggle('branches', lineage.branches.length)}
+        {(branches.length > 0 || !lineage.otherBranches.length) && <h3>{copy.branchesTitle}</h3>}
+        {branches.length ? branches.map(card) : !lineage.otherBranches.length && <p className="lineage-empty">{copy.emptyBranches}</p>}
+        {toggle('branches', lineage.branches.length, limit)}
+        {others('otherBranches', branches.length ? copy.otherBranchesTitle : copy.branchesTitle)}
       </div>
       {lineage.members.length > 0 && (
         <div className="lineage-members">

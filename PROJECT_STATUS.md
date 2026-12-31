@@ -1711,3 +1711,18 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **Git·배포**: `codex/taxonomy-v2`에 커밋·푸시, 운영자 승인으로 72~74번을 `main`에 배포.
 
 **다음**: 정해진 작업 없음. 후보는 후배 0인 125팀을 위키백과 밖 자료(인터뷰·AllMusic 등)로 보강하는 것.
+
+## 75. 2026-12-31 영향 관계를 "설명 카드"와 "그 밖에" 이름 목록으로 분리
+
+- **기준(운영자 결정)**: 무엇을 어떻게 받았는지(음반·곡·연주·방향) 내용이 있으면 개별 카드. "영향으로 꼽는다" 수준의 언급은 이름만 모아 "그 밖에 영향을 준/받은 밴드"에 둔다. 관계는 하나도 지우지 않았다.
+- **데이터 규칙**: 영향 관계(`influenced-by`/`influenced`)의 `note`가 비어 있으면 이름 목록, 문장이 있으면 카드. 양쪽 밴드가 똑같이 비거나 차 있어야 하며 `validate:data`가 다르면 경고한다. Studio에서 설명을 비우거나 쓰면 자리가 바뀐다.
+- **현재 수**: 영향 1,837쌍 = 카드 477 + 이름만 1,360. 74번의 틀에 박힌 문장은 모두 없앴고, 기존 관계 가운데 378쌍도 막연한 한 줄이라 이름만 남겼다.
+- **추가 조사**: 구체적인 설명이 없던 107팀을 인터뷰·잡지 자료로 조사해 새 관계 145쌍(그중 카드 66)을 넣었다. 출처는 각 관계의 `source`에 있다. 원문에서 확인하지 못한 내용은 문장으로 쓰지 않고 이름만 남겼다.
+- **남은 빈칸**: 영향 기록이 전혀 없는 12팀 — Steppenwolf, Generation Axe, Slash feat. Myles Kennedy, Kings of Convenience, Mamas Gun, Starsailor, Vampire Weekend, The Bravery, Semisonic, The Fratellis, American Authors, Foreigner. 이름만 있는 팀은 39팀(Kings of Leon, Beck, The Offspring, Rainbow 등).
+- **화면**: 카드가 없으면 제목은 "그 밖에" 없이 "영향을 준 밴드". 이름은 16팀까지 보이고 나머지는 "더 보기". 공유용 정적 페이지와 "목록으로 보기"도 같은 방식. 제목은 Studio 디자인 패널에서 바꿀 수 있다.
+
+**검증**: normalize, audit 3종, validate 3종, tsc, 테스트 148/148, 빌드 통과. Slayer(1280px), Black Sabbath·Kings of Leon(375px) 화면 확인, 가로 넘침 없음.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 운영자 승인 대기.
+
+**다음**: 운영자 화면 확인 → 승인 시 `main` 배포.

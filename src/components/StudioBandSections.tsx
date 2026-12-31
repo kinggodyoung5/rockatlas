@@ -77,7 +77,7 @@ interface RelationsProps {
 export function StudioRelationsEditor({ draft, suggestions, relationTargetBands, onAddRelation, onUpdateRelation, onRemoveRelation }: RelationsProps) {
   return (
     <section className="studio-form-section">
-      <div className="studio-section-heading"><span>04</span><div><h3>관계 연결</h3><p>분류·태그·시대가 가까운 밴드를 후보로 추천합니다. 영향 관계는 출처 확인 뒤 승인하세요.</p></div></div>
+      <div className="studio-section-heading"><span>04</span><div><h3>관계 연결</h3><p>분류·태그·시대가 가까운 밴드를 후보로 추천합니다. 영향 관계는 출처 확인 뒤 승인하세요. 영향 관계의 설명을 비우면 카드 대신 "그 밖에 영향을 준/받은 밴드" 이름 목록에 들어갑니다.</p></div></div>
       <div className="studio-suggestions">
         <span><Sparkles size={15} /> 가까운 밴드 후보</span>
         {suggestions.map((item) => <button key={item.band.id} onClick={() => onAddRelation(item.band.id, undefined, item.score)}><strong>{item.band.name}</strong><small>{item.mutual ? '서로 가까움 · ' : ''}{item.reason} · 점수 {item.score}</small><Plus size={14} /></button>)}
@@ -88,7 +88,7 @@ export function StudioRelationsEditor({ draft, suggestions, relationTargetBands,
             <BandPicker value={relation.targetBandId} bands={relationTargetBands} onPick={(bandId) => onUpdateRelation(index, { targetBandId: bandId })} />
             <select value={relation.kind} onChange={(event) => onUpdateRelation(index, { kind: event.target.value as RelationKind })}>{Object.entries(relationLabels).map(([kind, label]) => <option key={kind} value={kind}>{label}</option>)}</select>
             <select value={relation.strength} onChange={(event) => onUpdateRelation(index, { strength: Number(event.target.value) as 1 | 2 | 3 })}><option value={1}>약함</option><option value={2}>중간</option><option value={3}>강함</option></select>
-            <input value={relation.note} onChange={(event) => onUpdateRelation(index, { note: event.target.value })} aria-label="관계 이유" />
+            <input value={relation.note} onChange={(event) => onUpdateRelation(index, { note: event.target.value })} aria-label="관계 이유" placeholder={relation.kind === 'influenced-by' || relation.kind === 'influenced' ? '비워 두면 "그 밖에 영향을 준 밴드" 이름 목록에 들어갑니다' : '관계 이유'} />
             {relation.kind === 'member-link' && <div className="studio-relation-member">
               <select value={relation.linkType ?? 'moved'} onChange={(event) => onUpdateRelation(index, { linkType: event.target.value as MemberLinkType })} aria-label="멤버 연결 종류">{Object.entries(memberLinkLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
               <input defaultValue={(relation.people ?? []).join(', ')} onBlur={(event) => onUpdateRelation(index, { people: event.target.value.split(',').map((item) => item.trim()).filter(Boolean) })} placeholder="이어 주는 사람 (쉼표로 구분)" aria-label="이어 주는 사람" />

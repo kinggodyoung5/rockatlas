@@ -11,7 +11,9 @@ const blankNotePlaceholders = new Set(['', '연결 이유를 입력하세요.', 
  *  ("두 밴드 모두 씬을 이끌었다" doesn't need a subject swap), so the mirror reuses it verbatim with a
  *  short attribution tag instead of a content-free "자동 생성" placeholder. Only falls back to the
  *  generic note when the source side never wrote a real reason. */
-function mirroredNote(sourceNote: string, sourceBandName: string): string {
+function mirroredNote(sourceNote: string, sourceBandName: string, kind: RelationKind): string {
+  // 설명을 일부러 비운 영향 관계는 "이름만 언급된 밴드"이므로 반대쪽도 비워 둔다.
+  if (!sourceNote.trim() && (kind === 'influenced-by' || kind === 'influenced')) return ''
   // The note is public text, so it must not carry an editing hint; the mirroredFrom field already marks
   // this side as auto-created for Studio.
   if (blankNotePlaceholders.has(sourceNote.trim())) return `${sourceBandName}와(과) 연결된 밴드다. (설명 보완 필요)`
@@ -49,7 +51,7 @@ export function resolvePendingRelations(bandsList: Band[], pendingList: PendingR
         kind: inverseRelationKind(pending.kind),
         ...(pending.kind === 'member-link' ? { people: pending.people, linkType: pending.linkType } : {}),
         strength: pending.strength,
-        note: mirroredNote(pending.note, pending.sourceBandName),
+        note: mirroredNote(pending.note, pending.sourceBandName, pending.kind),
         reviewStatus: 'draft',
         mirroredFrom: pending.sourceBandId,
       }
@@ -105,7 +107,7 @@ export function syncMirroredRelation(
         targetBandId: ownBandId,
         kind: nextKind,
         strength: next.strength,
-        note: mirroredNote(next.note, ownBandName),
+        note: mirroredNote(next.note, ownBandName, next.kind),
         // A member link is the same fact from both sides: copy who connects the bands and how.
         ...(next.kind === 'member-link' ? { people: next.people, linkType: next.linkType } : {}),
         reviewStatus: 'draft',

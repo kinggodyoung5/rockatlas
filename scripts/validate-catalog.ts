@@ -142,7 +142,13 @@ for (const band of bands) {
       if (!relation.people?.length) errors.push(`${band.id} → ${relation.targetBandId}: 멤버 연결에 이어 주는 사람(people)이 없음`)
       if (!relation.linkType) errors.push(`${band.id} → ${relation.targetBandId}: 멤버 연결의 종류(linkType)가 없음`)
     }
-    if (relation.note.trim().length < 15) warnings.push(`${band.id} → ${relation.targetBandId}: 관계 설명이 15자 미만 — 근거가 드러나는 한 문장으로 보완 권장`)
+    // 영향 관계는 설명을 비워 둘 수 있다: 이름만 언급된 밴드로 보고 "그 밖에 영향을 준 밴드"에 모은다.
+    const isInfluence = relation.kind === 'influenced-by' || relation.kind === 'influenced'
+    if (isInfluence) {
+      const reverse = bands.find((item) => item.id === relation.targetBandId)?.relations.find((item) => item.targetBandId === band.id && item.kind === (relation.kind === 'influenced-by' ? 'influenced' : 'influenced-by'))
+      if (reverse && !reverse.note.trim() !== !relation.note.trim()) warnings.push(`${band.id} → ${relation.targetBandId}: 영향 관계 설명이 한쪽에만 있음`)
+    }
+    if (relation.note.trim().length < 15 && !(isInfluence && !relation.note.trim())) warnings.push(`${band.id} → ${relation.targetBandId}: 관계 설명이 15자 미만 — 근거가 드러나는 한 문장으로 보완 권장`)
     if (/(습|입|합)니다\.$/.test(relation.note.trim())) errors.push(`${band.id} → ${relation.targetBandId}: 관계 설명은 "~다"체로 씀 (npm run normalize:write)`)
   }
 

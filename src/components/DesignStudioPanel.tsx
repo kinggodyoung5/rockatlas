@@ -335,7 +335,7 @@ export function DesignStudioPanel({ value, dirty, message, genres, moods, preset
               <label key={key}>{label}<input value={value.bandDetailCopy.sections?.[key] ?? ''} onChange={(event) => changeBandDetailCopy({ sections: { ...value.bandDetailCopy.sections, [key]: event.target.value } })} /></label>
             ))}
             <p className="studio-upload-note studio-grid-span">이어진 밴드 · 계보 보기 문구 — 비워 두면 괄호 안의 기본값을 씁니다. "더 보기"의 {'{n}'}은 숨은 밴드 수로 바뀝니다.</p>
-            {([['viewLineage', '계보 버튼 (계보로 보기)'], ['viewList', '목록 버튼 (목록으로 보기)'], ['rootsTitle', '왼쪽 제목 (영향을 준 밴드)'], ['branchesTitle', '오른쪽 제목 (영향을 받은 밴드)'], ['membersTitle', '아래 제목 (같은 멤버가 거친 밴드)'], ['emptyRoots', '왼쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['emptyBranches', '오른쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['moreLabel', '더 보기 ({n}팀 더 보기)'], ['lessLabel', '접기 (접기)']] as const).map(([key, label]) => (
+            {([['viewLineage', '계보 버튼 (계보로 보기)'], ['viewList', '목록 버튼 (목록으로 보기)'], ['rootsTitle', '왼쪽 제목 (영향을 준 밴드)'], ['branchesTitle', '오른쪽 제목 (영향을 받은 밴드)'], ['otherRootsTitle', '왼쪽 이름 모음 제목 (그 밖에 영향을 준 밴드)'], ['otherBranchesTitle', '오른쪽 이름 모음 제목 (그 밖에 영향을 받은 밴드)'], ['membersTitle', '아래 제목 (같은 멤버가 거친 밴드)'], ['emptyRoots', '왼쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['emptyBranches', '오른쪽이 비었을 때 (기록된 밴드가 없습니다)'], ['moreLabel', '더 보기 ({n}팀 더 보기)'], ['lessLabel', '접기 (접기)']] as const).map(([key, label]) => (
               <label key={key}>{label}<input value={value.bandDetailCopy.lineage?.[key] ?? ''} onChange={(event) => changeBandDetailCopy({ lineage: { ...value.bandDetailCopy.lineage, [key]: event.target.value } })} /></label>
             ))}
           </div></details>

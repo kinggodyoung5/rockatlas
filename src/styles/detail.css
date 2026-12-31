@@ -302,6 +302,20 @@ ol.career-timeline { list-style: none; padding: 0; }
 .lineage-col-branch .lineage-empty { text-align: right; }
 .lineage-more { align-self: flex-start; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: none; color: #cfcbe0; font-size: 12px; cursor: pointer; }
 .lineage-col-branch .lineage-more { align-self: flex-end; }
+/* 이름만 언급된 영향 관계 — 설명 카드 아래에 이름만 모아 둔다 */
+.lineage-others { margin-top: 8px; }
+.lineage-others h4 { margin: 0; color: #a9a6b3; font-size: 12px; font-weight: 700; }
+.lineage-others > div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.lineage-others > div button { padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(18, 16, 34, .8); color: #d9d6e6; font-size: 13px; cursor: pointer; transition: border-color .2s; }
+.lineage-others > div button:hover { border-color: #a9a6b3; }
+.lineage-others .lineage-more { display: block; margin-top: 8px; }
+.lineage-col-branch .lineage-others .lineage-more { margin-left: auto; }
+.lineage.is-narrow .lineage-col .lineage-others .lineage-more { margin-left: 0; }
+.lineage-col-branch .lineage-others h4 { text-align: right; }
+.lineage-col-branch .lineage-others > div { justify-content: flex-end; }
+.lineage.is-narrow .lineage-others { margin-left: 18px; }
+.lineage.is-narrow .lineage-col-branch .lineage-others h4 { text-align: left; }
+.lineage.is-narrow .lineage-col-branch .lineage-others > div { justify-content: flex-start; }
 .lineage-members { grid-column: 1 / -1; margin-top: 26px; padding-top: 16px; border-top: 1px dashed rgba(201, 196, 232, .25); }
 .lineage-members h3 { color: #c9c4e8; }
 .lineage-members > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }

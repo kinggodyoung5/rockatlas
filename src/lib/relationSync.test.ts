@@ -106,6 +106,11 @@ describe('syncMirroredRelation', () => {
     expect(result.bands.find((item) => item.id === 'beta')?.relations[0].note).toBe('ALPHA와(과) 연결된 밴드다. (설명 보완 필요)')
   })
 
+  it('영향 관계의 설명을 비우면 반대쪽도 비워 둔다 (이름만 모으는 목록)', () => {
+    const result = syncMirroredRelation([band('alpha'), band('beta')], 'alpha', 'ALPHA', undefined, { ...forward, note: '' })
+    expect(result.bands.find((item) => item.id === 'beta')?.relations[0].note).toBe('')
+  })
+
   it('멤버 연결이 있는 쌍에도 영향 관계를 따로 만들고, 지울 때 멤버 연결은 남긴다', () => {
     const link: Relation = { targetBandId: 'alpha', kind: 'member-link', strength: 2, note: '같은 멤버', people: ['A'], linkType: 'moved', reviewStatus: 'reviewed', mirroredFrom: 'alpha' }
     const added = syncMirroredRelation([band('alpha'), band('beta', [link])], 'alpha', 'ALPHA', undefined, forward)

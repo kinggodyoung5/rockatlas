@@ -68,6 +68,14 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   const tracks = (band.tracks ?? []) as Json[]
   const albums = (band.albums ?? []) as Json[]
   const relations = ((band.relations ?? []) as Json[]).filter((relation) => bandById.has(relation.targetBandId))
+  // 설명이 없는 영향 관계는 이름만 언급된 밴드다. 화면과 같이 이름만 한 줄로 모은다.
+  const isMention = (relation: Json) => (relation.kind === 'influenced-by' || relation.kind === 'influenced') && !String(relation.note ?? '').trim()
+  const describedRelations = relations.filter((relation) => !isMention(relation))
+  const relationLink = (relation: Json) => `<a href="../${encodeURIComponent(relation.targetBandId)}/">${escapeHtml(bandById.get(relation.targetBandId)?.name)}</a>`
+  const mentionLine = (kind: string, title: string) => {
+    const items = relations.filter((relation) => relation.kind === kind && isMention(relation))
+    return items.length ? `<p><small>${title}</small> ${items.map(relationLink).join(', ')}</p>` : ''
+  }
   const sources = (band.sources ?? []) as Json[]
   const sameAs = ['Wikipedia', 'Wikidata', 'MusicBrainz'].map((publisher) => sources.find((source) => source.publisher === publisher)?.url).filter(Boolean)
   const jsonLd = {
@@ -96,7 +104,7 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   ${tracks.length ? `<h2>대표곡</h2><ul>${tracks.map((track) => `<li><a href="${escapeHtml(track.source?.url ?? '#')}" rel="nofollow noopener">${escapeHtml(track.title)}</a> <small>${escapeHtml([track.album ?? (track.releaseType === 'single' ? '싱글' : undefined), track.year].filter(Boolean).join(' · '))}</small>${track.guide ? `<br />${escapeHtml(track.guide)}` : ''}</li>`).join('')}</ul>` : ''}
   ${albums.length ? `<h2>정규 음반</h2><ul>${albums.map((album) => `<li>${escapeHtml(album.year)} — ${escapeHtml(album.title)}${album.note ? ` <small>${escapeHtml(album.note)}</small>` : ''}</li>`).join('')}</ul><p><small>음반 목록과 발매 연도는 MusicBrainz 기준입니다.</small></p>` : ''}
   ${members.length ? `<h2>이 밴드의 사람들</h2><ul>${current.map(memberLine).join('')}</ul>${former.length ? `<p><small>거쳐간 멤버</small></p><ul>${former.map(memberLine).join('')}</ul>` : ''}${minorFormer.length ? `<details><summary>잠깐 함께한 멤버 ${minorFormer.length}명 더보기</summary><ul>${minorFormer.map(memberLine).join('')}</ul></details>` : ''}` : ''}
-  ${relations.length ? `<h2>이어진 밴드</h2><ul>${relations.map((relation) => `<li><a href="../${encodeURIComponent(relation.targetBandId)}/">${escapeHtml(bandById.get(relation.targetBandId)?.name)}</a> <small>${escapeHtml(relationLabels[relation.kind] ?? '')}</small> — ${escapeHtml(relation.note)}</li>`).join('')}</ul>` : ''}
+  ${relations.length ? `<h2>이어진 밴드</h2>${describedRelations.length ? `<ul>${describedRelations.map((relation) => `<li>${relationLink(relation)} <small>${escapeHtml(relationLabels[relation.kind] ?? '')}</small> — ${escapeHtml(relation.note)}</li>`).join('')}</ul>` : ''}${mentionLine('influenced-by', '그 밖에 영향을 준 밴드')}${mentionLine('influenced', '그 밖에 영향을 받은 밴드')}` : ''}
   <footer>ROCK ATLAS — 락의 세계를 여행하는 히치하이커를 위한 안내서. <a href="../../">지도 첫 화면</a></footer>
 </main>
 </body>

@@ -4,7 +4,7 @@ import type { BandDetailCopy } from '../data/siteContent'
 import { publicBandById as bandById } from '../data/publicBands'
 import type { Band, Relation } from '../types/music'
 import { memberLinkLabels, relationEvidence, relationGroups, relationLabels } from '../lib/relationLabels'
-import { buildLineage, hasLineage } from '../lib/lineage'
+import { buildLineage, hasLineage, isInfluenceMention } from '../lib/lineage'
 import { defaultLineageCopy, LineageView } from './LineageView'
 
 interface RelationMapProps {
@@ -29,11 +29,12 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
     .map((group) => ({
       ...group,
       relations: visible
-        .filter((relation) => (group.kinds as readonly string[]).includes(relation.kind))
+        .filter((relation) => (group.kinds as readonly string[]).includes(relation.kind) && !isInfluenceMention(relation))
         // Seniors before juniors, then the band's own order.
         .sort((left, right) => group.kinds.indexOf(left.kind as never) - group.kinds.indexOf(right.kind as never)),
     }))
-    .filter((group) => group.relations.length > 0)
+    .map((group) => ({ ...group, others: visible.filter((relation) => (group.kinds as readonly string[]).includes(relation.kind) && isInfluenceMention(relation)) }))
+    .filter((group) => group.relations.length + group.others.length > 0)
   const lineage = useMemo(() => buildLineage(band, bandById), [band])
   const lineageCopy = { ...defaultLineageCopy, viewLineage: '계보로 보기', viewList: '목록으로 보기', ...Object.fromEntries(Object.entries(copy.lineage ?? {}).filter(([, value]) => value?.trim())) }
   // 영향·멤버 관계가 있으면 계보가 기본, 없으면(같은 장면·닮은 소리만) 목록만 보인다.
@@ -82,13 +83,22 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
                         </span>
                         <strong>{target.name}</strong>
                         {item.kind === 'member-link' && item.people?.length ? <span className="node-people">{item.people.join(', ')}</span> : null}
-                        <p>{item.note}</p>
+                        {item.note && <p>{item.note}</p>}
                         {nextBands.length > 0 && <span className="node-next">그다음: {nextBands.map((next) => next.name).join(' · ')}</span>}
                         <span className="node-arrow">탐험하기 <ArrowRight size={14} /></span>
                       </button>
                     )
                   })}
                 </div>
+                {([['influenced-by', lineageCopy.rootsTitle, lineageCopy.otherRootsTitle], ['influenced', lineageCopy.branchesTitle, lineageCopy.otherBranchesTitle]] as const).map(([kind, onlyTitle, otherTitle]) => {
+                  const items = group.others.filter((relation) => relation.kind === kind)
+                  return items.length > 0 && (
+                    <div key={kind} className="lineage-others">
+                      <h4>{group.relations.some((relation) => relation.kind === kind) ? otherTitle : onlyTitle}</h4>
+                      <div>{items.map((relation) => <button key={relation.targetBandId} onClick={() => onSelect(bandById[relation.targetBandId])}>{bandById[relation.targetBandId].name}</button>)}</div>
+                    </div>
+                  )
+                })}
               </div>
             ))}
           </div>
