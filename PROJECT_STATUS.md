@@ -1655,3 +1655,18 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. `main` 배포는 운영자 승인 대기.
 
 **다음**: 배포 승인. 이후 후보: 소개 글·연표의 최근 멤버 변동 대조, 공식 표시 없는 대표곡 402곡, Twin XL 결성 연도 확인.
+
+## 71. 2026-12-31 소개 글·활동 상태 대조와 배포
+
+- **대조 범위**: 308팀의 소개·소리 글에서 멤버·인원·현재 상태를 말하는 문장을 모두 뽑아 멤버 자료와 비교하고, 최근 라인업이 바뀐 팀은 전문을 읽었다. 활동 연도(활동 중/종료)는 308팀 모두 위키백과와 대조했다.
+- **글 수정 9팀**: Beach House(2인조 → 정식 멤버 3명), Twin XL(3인조 표현 삭제), Children of Bodom(2026 재결합), Sepultura·Mew·Kodaline·Mr. Big(활동 종료), The Bravery(2021 재결합), Mumford & Sons(소리 글의 "네 사람").
+- **활동 연도**: Mew, Kodaline, Mr. Big, Racer X, Chickenfoot은 끝난 밴드인데 "현재"였다. The Bravery, Van Halen, Thin Lizzy도 수정.
+- **연표**: 2014~2026년 멤버 변동과 재결합 등 25건 안팎 추가.
+- **화면**: 해체한 밴드 약 50팀에서 "마지막 라인업"이 비고 "마지막 0명"으로 나오던 문제 수정. `src/lib/lineup.ts`의 `splitLineup`이 밴드가 끝난 해까지 있던 멤버를 고른다(상세와 공유용 페이지 공통).
+- **검사**: `audit:members`가 활동 중/종료 차이도 본다. 해체 발표 없이 쉬는 Paramore, Måneskin, Ghost, Pulp, Turisas, Steely Dan, Fleetwood Mac은 "현재"로 두고 예외에 이유를 적었다.
+
+**검증**: audit:members 고칠 것 0·확인 못 함 0, normalize·audit 2종·validate 3종, tsc, 테스트 144/144, 빌드 통과. 모바일 375px에서 Nirvana, Sepultura, AC/DC 확인.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시, 운영자 승인으로 70·71번을 `main`에 배포.
+
+**다음** 후보: 공식 표시 없는 대표곡 402곡, Twin XL 결성 연도(2017/2018), 결성 연도가 위키백과와 2년 이상 다른 팀 확인(Lamb of God, Sonata Arctica, Korpiklaani, Kaiser Chiefs, Joy Division 등 약 20팀).

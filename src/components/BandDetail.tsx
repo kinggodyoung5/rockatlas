@@ -1,6 +1,7 @@
 import { ArrowLeft, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, Heart, MapPin, Search, Share2, Users } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { buildBandTimeline } from '../lib/bandTimeline'
+import { splitLineup } from '../lib/lineup'
 import { eraById } from '../data/eras'
 import { taxonomyGenreById, taxonomyMoodById, taxonomySubgenreById } from '../data/taxonomy'
 import type { HitchhikingDirectionId } from '../config/hitchhiking'
@@ -156,8 +157,7 @@ export function BandDetail({
       .slice(0, 5)
       .map(([id, score]) => ({ id, score, name: taxonomyMoodById[id]?.name ?? id }))
     : []
-  const currentMembers = band.members.filter((member) => member.status !== 'former')
-  const formerMembers = band.members.filter((member) => member.status === 'former')
+  const { lineup: currentMembers, past: formerMembers } = splitLineup(band.members, band.activeYears)
   const keyFormerMembers = formerMembers.filter((member) => !member.minor)
   const minorFormerMembers = formerMembers.filter((member) => member.minor)
   const showMinorMembers = membersOpenFor === band.id
@@ -209,7 +209,7 @@ export function BandDetail({
           <div className="detail-facts detail-facts-emphasis">
             <span><MapPin size={17} />{band.origin}</span>
             <span><CalendarDays size={17} />{band.activeYears}</span>
-            {!loading && <span><Users size={17} />{formerMembers.length ? `${stillActive ? '현재' : '마지막'} ${currentMembers.length}명 · 거쳐간 멤버 ${formerMembers.length}명` : `멤버 ${currentMembers.length}명`}</span>}
+            {!loading && <span><Users size={17} />{formerMembers.length && currentMembers.length ? `${stillActive ? '현재' : '마지막'} ${currentMembers.length}명 · 거쳐간 멤버 ${formerMembers.length}명` : `멤버 ${band.members.length}명`}</span>}
           </div>
           <div className="tag-list tag-list-emphasis">{subgenreTags.length && band.taxonomyV2 && onSubgenre
             ? subgenreTags.map((tag) => <button key={tag.id} onClick={() => onSubgenre(band.taxonomyV2!.primaryGenreId, tag.id)} title={taxonomySubgenreById[tag.id]?.description ?? `${tag.name} 밴드 더 보기`}>#{tag.name}</button>)
@@ -301,10 +301,10 @@ export function BandDetail({
           <span className="section-no">{copy.crewLabel}</span>
           <h2>{copy.crewTitle}</h2>
           <div className="member-columns">
-            <div>
+            {currentMembers.length > 0 && <div>
               <h3>{stillActive ? '현재 라인업' : '마지막 라인업'}</h3>
               {currentMembers.map((member) => <p key={member.name}><strong>{member.name}</strong><span>{memberLine(member)}{member.status === 'touring' ? ' · 투어' : ''}</span></p>)}
-            </div>
+            </div>}
             {formerMembers.length > 0 && <div>
               <h3>{keyFormerMembers.length ? '과거 핵심 멤버' : '과거 멤버'}</h3>
               {(showMinorMembers ? [...keyFormerMembers, ...minorFormerMembers] : keyFormerMembers).map((member) => <p key={member.name}><strong>{member.name}</strong><span>{memberLine(member)}</span></p>)}

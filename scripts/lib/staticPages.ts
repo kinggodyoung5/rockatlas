@@ -5,6 +5,8 @@
  *   홈으로 합쳐지기 때문이다. 대신 "지도에서 보기" 버튼으로 앱 상세를 연다.
  * - 장르 페이지 `genres/<id>/`, sitemap.xml, robots.txt.
  */
+import { splitLineup } from '../../src/lib/lineup.ts'
+
 type Json = Record<string, any>
 
 export interface SiteConfig { siteUrl: string; shareImagePath: string }
@@ -60,9 +62,9 @@ export function bandPageHtml(band: Json, context: { config: SiteConfig; bandById
   const shareImage = String(image?.displayUrl ?? `${config.siteUrl}${config.shareImagePath}`)
   const pageImage = commonsThumb(image?.originalUrl, 960) ?? image?.displayUrl
   const members = (band.members ?? []) as Json[]
-  const current = members.filter((member) => member.status !== 'former')
-  const former = members.filter((member) => member.status === 'former' && !member.minor)
-  const minorFormer = members.filter((member) => member.status === 'former' && member.minor)
+  const { lineup: current, past } = splitLineup(members as Array<Json & { name: string; status: string }>, String(band.activeYears ?? ''))
+  const former = past.filter((member) => !member.minor)
+  const minorFormer = past.filter((member) => member.minor)
   const tracks = (band.tracks ?? []) as Json[]
   const albums = (band.albums ?? []) as Json[]
   const relations = ((band.relations ?? []) as Json[]).filter((relation) => bandById.has(relation.targetBandId))

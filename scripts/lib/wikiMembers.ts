@@ -104,3 +104,11 @@ export function compareMembers(members: MemberLike[], wiki: WikiMembers, article
     }).map((member) => member.name),
   }
 }
+
+/** 정보상자의 활동 연도에 "present"가 있으면 true, 끝난 연도만 있으면 false, 읽지 못하면 null */
+export function readStillActive(raw: string): boolean | null {
+  const body = raw.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/gi, '').replace(/<ref[\s\S]*?<\/ref>/gi, '')
+  const value = field(body, 'years_?active')
+  if (!value || !/\d{4}/.test(value)) return null
+  return /present/i.test(value)
+}
