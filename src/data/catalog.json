@@ -6540,7 +6540,7 @@
             "Steve Vai"
           ],
           "strength": 2,
-          "note": "Whitesnake 출신 멤버가 이후 활동한 밴드다.",
+          "note": "'Slip of the Tongue'(1989)에서 기타를 친 스티브 바이가 2016년에 만든 기타 슈퍼그룹이다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -37542,12 +37542,16 @@
       "relations": [
         {
           "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
-          "kind": "shared-scene",
+          "kind": "member-link",
           "strength": 3,
-          "note": "보컬 마일스 케네디가 두 밴드에서 프론트맨으로 병행 활동한다.",
+          "note": "보컬 마일스 케네디는 얼터 브리지에서도 노래하며 두 밴드를 함께 이끌고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
+          "reviewedAt": "2026-12-25T04:14:20.266Z",
+          "people": [
+            "Myles Kennedy"
+          ],
+          "linkType": "shared"
         },
         {
           "targetBandId": "volbeat",
@@ -40877,7 +40881,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "잭 와일드는 1980년대 후반부터 오지 오스본의 기타리스트로 이름을 알렸다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -40890,7 +40894,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "잭 와일드는 2022년 다시 무대에 선 판테라에서 세상을 떠난 다임백 대럴의 자리를 맡아 기타를 치고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -40903,7 +40907,7 @@
             "Steve Vai"
           ],
           "strength": 2,
-          "note": "Generation Axe 멤버가 합류하기 전에 활동한 밴드다.",
+          "note": "스티브 바이가 1989년 음반 'Slip of the Tongue'에서 기타를 친 밴드다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -41153,21 +41157,29 @@
       "relations": [
         {
           "targetBandId": "guns-n-roses",
-          "kind": "shared-scene",
+          "kind": "member-link",
           "strength": 3,
-          "note": "기타리스트 슬래시가 2016년 Guns N' Roses에 복귀한 뒤에도 이 밴드 활동을 병행한다.",
+          "note": "건스 앤 로지스의 기타리스트 슬래시가 이끄는 밴드다. 슬래시는 2016년 건스 앤 로지스에 돌아간 뒤에도 두 밴드를 함께 하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
+          "reviewedAt": "2026-12-25T04:14:20.266Z",
+          "people": [
+            "Slash"
+          ],
+          "linkType": "shared"
         },
         {
           "targetBandId": "alter-bridge",
-          "kind": "shared-scene",
+          "kind": "member-link",
           "strength": 3,
-          "note": "보컬 마일스 케네디가 두 밴드에서 프론트맨으로 병행 활동한다.",
+          "note": "보컬 마일스 케네디는 얼터 브리지에서도 노래하며 두 밴드를 함께 이끌고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
+          "reviewedAt": "2026-12-25T04:14:20.266Z",
+          "people": [
+            "Myles Kennedy"
+          ],
+          "linkType": "shared"
         },
         {
           "targetBandId": "dirty-honey",
@@ -41183,6 +41195,66 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-23T12:02:07.342Z"
+        },
+        {
+          "targetBandId": "aerosmith",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "슬래시는 열네 살 무렵 들은 에어로스미스의 'Rocks'가 기타를 잡고 지금의 방향으로 나아가게 한 계기였다고 말했다.",
+          "source": {
+            "label": "Louder",
+            "url": "https://www.loudersound.com/features/slash-on-world-on-fire",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "led-zeppelin",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "슬래시는 가장 큰 영향 다섯 가운데 하나로 레드 제플린을 꼽았다. 처음부터 끝까지 익힌 첫 곡도 이들의 'Tangerine'이었다.",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-who",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-rolling-stones",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -48771,7 +48843,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "2022년부터 판테라 공연에서 기타를 치는 잭 와일드가 함께한 기타 슈퍼그룹이다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
@@ -52013,6 +52085,21 @@
             "label": "The Cure — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Cure",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "starsailor",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제임스 월시는 자신에게 처음 영감을 준 노래로 매닉 스트리트 프리처스의 'A Design for Life'를 꼽았다.",
+          "source": {
+            "label": "This Feeling",
+            "url": "https://thisfeeling.co.uk/starsailors-james-walsh-do-you-remember-the-first-time/",
+            "publisher": "This Feeling",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -55267,6 +55354,81 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-25"
+        },
+        {
+          "targetBandId": "the-verve",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제임스 월시는 헤이 홀 무대에 선 버브의 리처드 애시크로프트를 보고, 작은 도시 출신도 음악으로 먹고살 수 있다는 용기를 얻었다고 말했다.",
+          "source": {
+            "label": "This Feeling",
+            "url": "https://thisfeeling.co.uk/starsailors-james-walsh-do-you-remember-the-first-time/",
+            "publisher": "This Feeling",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "oasis",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제임스 월시가 처음 푹 빠진 밴드는 오아시스였다. 한동안 리엄 갤러거의 당당한 태도를 흉내 냈지만 자신과 맞지 않았다고 한다.",
+          "source": {
+            "label": "Ink 19",
+            "url": "https://ink19.com/2006/11/magazine/interviews/hefdi2-starsailor",
+            "publisher": "Ink 19",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "blur",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제임스 월시가 처음 산 음반은 블러의 'Parklife'였고, 뒤에 인생을 바꾼 음반 세 장 가운데 하나로도 꼽았다.",
+          "source": {
+            "label": "A Music Blog, Yea?",
+            "url": "https://amusicblogyea.com/2013/08/28/gimme-your-answers-an-interview-w-james-walsh/",
+            "publisher": "A Music Blog, Yea?",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "manic-street-preachers",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제임스 월시는 자신에게 처음 영감을 준 노래로 매닉 스트리트 프리처스의 'A Design for Life'를 꼽았다.",
+          "source": {
+            "label": "This Feeling",
+            "url": "https://thisfeeling.co.uk/starsailors-james-walsh-do-you-remember-the-first-time/",
+            "publisher": "This Feeling",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-rolling-stones",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스타세일러는 2006년 롤링 스톤스 투어의 뮌헨·함부르크 공연에서 앞 무대를 맡았다. 로니 우드는 네 번째 음반 'All the Plans'의 제목 곡에서 기타를 쳤다.",
+          "source": {
+            "label": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Starsailor_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -63630,6 +63792,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "starsailor",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제임스 월시는 헤이 홀 무대에 선 버브의 리처드 애시크로프트를 보고, 작은 도시 출신도 음악으로 먹고살 수 있다는 용기를 얻었다고 말했다.",
+          "source": {
+            "label": "This Feeling",
+            "url": "https://thisfeeling.co.uk/starsailors-james-walsh-do-you-remember-the-first-time/",
+            "publisher": "This Feeling",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -67790,6 +67967,21 @@
           "source": {
             "label": "Louder",
             "url": "https://www.loudersound.com/features/jon-bon-jovi-forever-interview",
+            "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "슬래시는 열네 살 무렵 들은 에어로스미스의 'Rocks'가 기타를 잡고 지금의 방향으로 나아가게 한 계기였다고 말했다.",
+          "source": {
+            "label": "Louder",
+            "url": "https://www.loudersound.com/features/slash-on-world-on-fire",
             "publisher": "Louder",
             "accessedAt": "2026-12-31"
           },
@@ -72620,6 +72812,21 @@
             "label": "Coldplay — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Coldplay",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "starsailor",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제임스 월시가 처음 산 음반은 블러의 'Parklife'였고, 뒤에 인생을 바꾼 음반 세 장 가운데 하나로도 꼽았다.",
+          "source": {
+            "label": "A Music Blog, Yea?",
+            "url": "https://amusicblogyea.com/2013/08/28/gimme-your-answers-an-interview-w-james-walsh/",
+            "publisher": "A Music Blog, Yea?",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -89430,6 +89637,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "starsailor",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스타세일러는 2006년 롤링 스톤스 투어의 뮌헨·함부르크 공연에서 앞 무대를 맡았다. 로니 우드는 네 번째 음반 'All the Plans'의 제목 곡에서 기타를 쳤다.",
+          "source": {
+            "label": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Starsailor_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -90461,6 +90698,21 @@
             "label": "Fall Out Boy — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Fall_Out_Boy",
             "publisher": "Wikipedia",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -91775,6 +92027,21 @@
             "label": "Louder",
             "url": "https://www.loudersound.com/features/jon-bon-jovi-forever-interview",
             "publisher": "Louder",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "슬래시는 가장 큰 영향 다섯 가운데 하나로 레드 제플린을 꼽았다. 처음부터 끝까지 익힌 첫 곡도 이들의 'Tangerine'이었다.",
+          "source": {
+            "label": "zZounds",
+            "url": "https://www.zzounds.com/lp/slash-interview",
+            "publisher": "zZounds",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -93288,12 +93555,16 @@
         },
         {
           "targetBandId": "slash-feat-myles-kennedy-the-conspirators",
-          "kind": "shared-scene",
+          "kind": "member-link",
           "strength": 3,
-          "note": "기타리스트 슬래시가 2016년 Guns N' Roses에 복귀한 뒤에도 이 밴드 활동을 병행한다.",
+          "note": "건스 앤 로지스의 기타리스트 슬래시가 이끄는 밴드다. 슬래시는 2016년 건스 앤 로지스에 돌아간 뒤에도 두 밴드를 함께 하고 있다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
+          "reviewedAt": "2026-12-25T04:14:20.266Z",
+          "people": [
+            "Slash"
+          ],
+          "linkType": "shared"
         },
         {
           "targetBandId": "manic-street-preachers",
@@ -121004,6 +121275,21 @@
             "label": "Gigwise",
             "url": "https://www.gigwise.com/features/4812/The-Subways---Going-Overground",
             "publisher": "Gigwise",
+            "accessedAt": "2026-12-31"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "starsailor",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제임스 월시가 처음 푹 빠진 밴드는 오아시스였다. 한동안 리엄 갤러거의 당당한 태도를 흉내 냈지만 자신과 맞지 않았다고 한다.",
+          "source": {
+            "label": "Ink 19",
+            "url": "https://ink19.com/2006/11/magazine/interviews/hefdi2-starsailor",
+            "publisher": "Ink 19",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -166225,7 +166511,7 @@
             "Zakk Wylde"
           ],
           "strength": 2,
-          "note": "두 밴드에서 같은 멤버가 함께 활동했다.",
+          "note": "오지 오스본의 기타리스트 잭 와일드가 함께한 기타 슈퍼그룹이다.",
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
