@@ -59,6 +59,11 @@ export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; 
   const koreanName = (band: Band) => koreanNames[band.id]
   const namesOf = (band: Band) => [band.name, koreanName(band)].filter((name): name is string => Boolean(name) && name!.replace(/\s/g, '').length >= 2 && !ambiguousNames.has(name!))
 
+  const bandRecord = Object.fromEntries(byId)
+  // 밴드 이름을 찾는 식은 밴드마다 한 번만 만든다.
+  const escaped = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const patterns = new Map(bands.filter((band) => namesOf(band).length).map((other) => [other.id, new RegExp(namesOf(other).map((value) => `(?<![가-힣A-Za-z])${escaped(value)}${/[A-Za-z]$/.test(value) ? '(?![A-Za-z])' : ''}`).join('|'))]))
+
   // 1. 멤버가 겹치는 밴드
   const decided = new Set(decisions.map((item) => `${item.pairKey}|${normalizeName(item.person)}`))
   const people = new Map<string, Array<{ id: string; name: string }>>()
@@ -106,12 +111,12 @@ export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; 
     for (const item of band.milestones ?? []) if (item.year < band.formed - 10) add('timeline-year', 'block', [band.id], `${band.id}/${item.year}`, `${band.name} — ${item.year}: ${item.text}`)
     // 8. 글에서 언급한 밴드가 화면에 나오는지, 길을 열어 준 밴드가 영향으로 적혔는지
     const text = [band.summary, band.style, ...(band.trivia ?? []).map((item) => item.text), ...(band.milestones ?? []).map((item) => item.text), ...band.tracks.map((track) => track.guide ?? '')].join('\n')
-    const shown = shownBandIds(buildLineage(band, Object.fromEntries(byId)))
+    const lines = text.split(/\n|(?<=다\.)\s/)
+    const shown = shownBandIds(buildLineage(band, bandRecord))
     for (const other of bands) {
       if (other.id === band.id) continue
-      const escaped = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-      const pattern = namesOf(other).map((value) => `(?<![가-힣A-Za-z])${escaped(value)}${/[A-Za-z]$/.test(value) ? '(?![A-Za-z])' : ''}`).join('|')
-      const line = pattern && text.split(/\n|(?<=다\.)\s/).find((item) => new RegExp(pattern).test(item))?.trim()
+      const pattern = patterns.get(other.id)
+      const line = pattern && lines.find((item) => pattern.test(item))?.trim()
       if (line && !shown.has(other.id)) add('mention-unlinked', 'block', [band.id, other.id], `${band.id}>${other.id}`, `${band.name} 글에 ${other.name}: ${line}`)
       const related = band.relations.filter((relation) => relation.targetBandId === other.id)
       if (related.some((relation) => relation.kind === 'influenced-by' || relation.kind === 'influenced')) continue

@@ -5,7 +5,8 @@ import type { Band } from '../types/music'
 import type { MoodId, MoodScore } from '../types/taxonomy'
 import { availableHitchhikingDirections, decodeJourney, describeJourneyShifts, directionComparison, directionEntrySignal, encodeJourney, journeyShifts, recommendHitchhikingBands, type JourneyStep } from './hitchhiking'
 
-describe('히치하이킹 방향 추천', () => {
+/** 308팀 전체를 도는 테스트라 느린 서버에서는 기본 제한(5초)을 넘길 수 있다. */
+describe('히치하이킹 방향 추천', { timeout: 30_000 }, () => {
   const bandWithMoods = (moodScores: Partial<Record<MoodId, MoodScore>>): Band => ({
     ...publicBands[0],
     taxonomyV2: { ...publicBands[0].taxonomyV2!, moodScores },

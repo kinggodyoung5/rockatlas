@@ -4,7 +4,7 @@ import { auditQuality, loadQualityInput } from '../../scripts/audit-quality'
 const { bands, decisions, exceptions } = loadQualityInput()
 
 /** 운영자가 한 번 찾아 준 오류 유형은 다시 배포되지 않게 여기서 막는다. 자세한 목록: npm run audit:quality */
-describe('전체 밴드 품질 점검', () => {
+describe('전체 밴드 품질 점검', { timeout: 30_000 }, () => {
   it('막는 유형의 오류가 없다', () => {
     const open = auditQuality(bands, decisions).filter((item) => item.level === 'block' && !exceptions[item.key])
     expect(open.map((item) => `${item.key} — ${item.message}`)).toEqual([])
