@@ -37,7 +37,7 @@ export function RelationMap({ band, onSelect, visitedIds, copy }: RelationMapPro
     .filter((group) => group.relations.length + group.others.length > 0)
   const lineage = useMemo(() => buildLineage(band, bandById), [band])
   const lineageCopy = { ...defaultLineageCopy, viewLineage: '계보로 보기', viewList: '목록으로 보기', ...Object.fromEntries(Object.entries(copy.lineage ?? {}).filter(([, value]) => value?.trim())) }
-  // 영향·멤버 관계가 있으면 계보가 기본, 없으면(같은 장면·닮은 소리만) 목록만 보인다.
+  // 영향·멤버 관계가 있으면 계보가 기본, 없으면(함께 활동·닮은 소리만) 목록만 보인다. 두 보기 모두 기록된 관계를 전부 보여 준다.
   const [view, setView] = useState<'lineage' | 'list'>('lineage')
   const showLineage = hasLineage(lineage) && view === 'lineage'
 

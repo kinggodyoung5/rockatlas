@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { publicBandById } from '../data/publicBands'
 import { readFileSync } from 'node:fs'
-import { buildLineage, hasLineage } from './lineage'
+import { buildLineage, hasLineage, shownBandIds } from './lineage'
 import type { Band } from '../types/music'
 
 const detail = (id: string) => JSON.parse(readFileSync(`src/data/catalog.json`, 'utf8')).bands.find((band: Band) => band.id === id) as Band
@@ -15,12 +15,22 @@ describe('계보 (plan P7-1)', () => {
     expect(branches).toEqual(expect.arrayContaining(['trivium', 'avenged-sevenfold']))
     const megadeth = lineage.members.find((item) => item.band.id === 'megadeth')
     expect(megadeth?.relation.people).toContain('Dave Mustaine')
-    // 같은 장면·닮은 소리로만 이어진 밴드는 계보에 넣지 않는다
+    // 함께 활동·닮은 소리로만 이어진 밴드는 영향 칸에 섞이지 않고 아래 칸에 나온다
     const relations = detail('metallica').relations
     const lineageIds = new Set(relations.filter((relation) => ['influenced-by', 'influenced', 'member-link'].includes(relation.kind)).map((relation) => relation.targetBandId))
     const otherOnly = relations.map((relation) => relation.targetBandId).filter((id) => !lineageIds.has(id))
     expect(otherOnly.length).toBeGreaterThan(0)
     for (const id of otherOnly) expect([...roots, ...branches]).not.toContain(id)
+    expect([...lineage.scene, ...lineage.alike].map((item) => item.band.id)).toEqual(expect.arrayContaining(otherOnly))
+  })
+
+  it('기록된 관계는 종류와 상관없이 모두 계보 화면에 나온다', () => {
+    const bands = JSON.parse(readFileSync('src/data/catalog.json', 'utf8')).bands as Band[]
+    const hidden = bands.flatMap((band) => {
+      const shown = shownBandIds(buildLineage(band, publicBandById))
+      return band.relations.filter((relation) => publicBandById[relation.targetBandId] && !shown.has(relation.targetBandId)).map((relation) => `${band.id}>${relation.targetBandId}`)
+    })
+    expect(hidden).toEqual([])
   })
 
   it('강한 관계가 먼저 온다', () => {

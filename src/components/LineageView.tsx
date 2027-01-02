@@ -10,6 +10,8 @@ export interface LineageCopy {
   otherRootsTitle: string
   otherBranchesTitle: string
   membersTitle: string
+  sceneTitle: string
+  alikeTitle: string
   emptyRoots: string
   emptyBranches: string
   moreLabel: string
@@ -22,6 +24,8 @@ export const defaultLineageCopy: LineageCopy = {
   otherRootsTitle: '그 밖에 영향을 준 밴드',
   otherBranchesTitle: '그 밖에 영향을 받은 밴드',
   membersTitle: '같은 멤버가 거친 밴드',
+  sceneTitle: '함께 활동한 밴드',
+  alikeTitle: '소리가 닮은 밴드',
   emptyRoots: '기록된 밴드가 없습니다',
   emptyBranches: '기록된 밴드가 없습니다',
   moreLabel: '{n}팀 더 보기',
@@ -39,7 +43,7 @@ interface LineageViewProps {
 const WIDE_MIN = 760
 /** 이름만 모은 목록에서 처음에 보여 줄 밴드 수 */
 const NAME_LIMIT = 16
-const allClosed = { roots: false, branches: false, otherRoots: false, otherBranches: false }
+const allClosed = { roots: false, branches: false, otherRoots: false, otherBranches: false, scene: false, alike: false }
 const genreColor = (band: Band) => taxonomyGenreById[band.taxonomyV2.primaryGenreId]?.color ?? '#6960af'
 
 interface Line { d: string; side: 'root' | 'branch'; width: number }
@@ -112,6 +116,16 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
     </div>
   )
 
+  // 영향 관계가 아닌 연결은 선 없이 아래에 따로 모은다.
+  const sideLimit = wide ? 6 : 3
+  const around = (key: 'scene' | 'alike', title: string) => lineage[key].length > 0 && (
+    <div className="lineage-around">
+      <h3>{title}</h3>
+      <div>{(open[key] ? lineage[key] : lineage[key].slice(0, sideLimit)).map(card)}</div>
+      {toggle(key, lineage[key].length, sideLimit)}
+    </div>
+  )
+
   return (
     <div ref={boxRef} className={`lineage ${wide ? 'is-wide' : 'is-narrow'}`}>
       {wide && (
@@ -160,6 +174,8 @@ export function LineageView({ band, lineage, copy, onSelect }: LineageViewProps)
           </div>
         </div>
       )}
+      {around('scene', copy.sceneTitle)}
+      {around('alike', copy.alikeTitle)}
     </div>
   )
 }

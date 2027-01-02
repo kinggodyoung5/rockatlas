@@ -13,6 +13,7 @@
 import { readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import type { Band } from '../src/types/music.ts'
+import { buildLineage, shownBandIds } from '../src/lib/lineage.ts'
 
 export interface Finding { check: string; level: 'block' | 'review'; bands: string[]; key: string; message: string }
 
@@ -34,17 +35,25 @@ export const checkTitles: Record<string, string> = {
   'track-year': '대표곡 연도가 결성 전',
   'track-album': '대표곡 연도가 실린 음반 연도와 2년 이상 다름',
   'timeline-year': '연표 연도가 결성보다 10년 넘게 이름',
-  'mention-unlinked': '글에 다른 밴드가 나오는데 관계가 없음',
+  'mention-unlinked': '글에 다른 밴드가 나오는데 이어진 밴드 화면에 없음',
+  'mentor-unmarked': '발굴·계약·스승 이야기가 있는데 영향을 준 밴드에 없음',
   'no-influence': '영향 관계가 하나도 없음',
   'names-only': '영향 관계가 이름뿐이고 설명이 없음',
   'thin-page': '비어 있는 항목이 있음',
 }
 
+/** 밴드 이름이지만 글에서는 대개 다른 뜻(지명·사람·장르·제목)으로 쓰이는 말. 이 이름들은 자동으로 찾지 못한다. */
+const ambiguousNames = new Set(['키스', '유럽', '데스', '보스턴', '트래비스', '스미스', '예스', '크림', '익스트림', '진저', '고스트', '퀸', '저니', '스팅', '벡', '툴', '라이드', '트레인', '러시', '디오', '스웨이드', '디스트럭션', '후', '필링', '스크립트', 'Kiss', 'Europe', 'Death', 'Boston', 'Travis', 'Yes', 'Cream', 'Extreme', 'Ghost', 'Queen', 'Journey', 'Sting', 'Beck', 'Tool', 'Ride', 'Train', 'Rush', 'Destruction'])
+const koreanNames: Record<string, string> = Object.assign({}, ...['wikidata', 'manual'].map((name) => JSON.parse(readFileSync(`scripts/data/korean-names-${name}.json`, 'utf8'))))
+/** 다른 밴드가 길을 열어 준 이야기 — 투어·친분과 달리 "영향을 준 밴드"에 있어야 한다. */
+const mentorWords = /발굴|발탁|눈여겨|스승|멘토|음반사|계약한 첫|데뷔의 계기|이끌어 준/
+
 export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; person: string }>): Finding[] {
   const findings: Finding[] = []
   const byId = new Map(bands.map((band) => [band.id, band]))
   const add = (check: string, level: Finding['level'], ids: string[], detail: string, message: string) => findings.push({ check, level, bands: ids, key: `${check}:${detail}`, message })
-  const koreanName = (band: Band) => band.tags.find((tag) => /^[가-힣0-9 ·&]+$/.test(tag))
+  const koreanName = (band: Band) => koreanNames[band.id]
+  const namesOf = (band: Band) => [band.name, koreanName(band)].filter((name): name is string => Boolean(name) && name!.replace(/\s/g, '').length >= 2 && !ambiguousNames.has(name!))
 
   // 1. 멤버가 겹치는 밴드
   const decided = new Set(decisions.map((item) => `${item.pairKey}|${normalizeName(item.person)}`))
@@ -90,13 +99,19 @@ export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; 
     }
     // 7. 연표
     for (const item of band.milestones ?? []) if (item.year < band.formed - 10) add('timeline-year', 'block', [band.id], `${band.id}/${item.year}`, `${band.name} — ${item.year}: ${item.text}`)
-    // 8. 글에서 언급한 밴드
-    const text = [band.summary, band.style, ...(band.trivia ?? []).map((item) => item.text), ...(band.milestones ?? []).map((item) => item.text)].join('\n')
+    // 8. 글에서 언급한 밴드가 화면에 나오는지, 길을 열어 준 밴드가 영향으로 적혔는지
+    const text = [band.summary, band.style, ...(band.trivia ?? []).map((item) => item.text), ...(band.milestones ?? []).map((item) => item.text), ...band.tracks.map((track) => track.guide ?? '')].join('\n')
+    const shown = shownBandIds(buildLineage(band, Object.fromEntries(byId)))
     for (const other of bands) {
-      if (other.id === band.id || band.relations.some((relation) => relation.targetBandId === other.id)) continue
-      const name = koreanName(other)
-      const hit = [other.name, name].find((value) => value && value.replace(/\s/g, '').length >= 4 && new RegExp(`(?<![가-힣A-Za-z])${value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(text))
-      if (hit) add('mention-unlinked', 'block', [band.id, other.id], `${band.id}>${other.id}`, `${band.name} 글에 "${hit}": ${text.split(/\n|(?<=다\.)\s/).find((line) => line.includes(hit))?.trim()}`)
+      if (other.id === band.id) continue
+      const escaped = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      const pattern = namesOf(other).map((value) => `(?<![가-힣A-Za-z])${escaped(value)}${/[A-Za-z]$/.test(value) ? '(?![A-Za-z])' : ''}`).join('|')
+      const line = pattern && text.split(/\n|(?<=다\.)\s/).find((item) => new RegExp(pattern).test(item))?.trim()
+      if (line && !shown.has(other.id)) add('mention-unlinked', 'block', [band.id, other.id], `${band.id}>${other.id}`, `${band.name} 글에 ${other.name}: ${line}`)
+      const related = band.relations.filter((relation) => relation.targetBandId === other.id)
+      if (related.some((relation) => relation.kind === 'influenced-by' || relation.kind === 'influenced')) continue
+      const mentor = [line ?? '', ...related.map((relation) => relation.note)].find((item) => mentorWords.test(item))
+      if (mentor) add('mentor-unmarked', 'block', [band.id, other.id], pairKey(band.id, other.id), `${band.name} – ${other.name}: ${mentor}`)
     }
     // 9~11. 빈 항목
     const influences = band.relations.filter((relation) => relation.kind === 'influenced' || relation.kind === 'influenced-by')

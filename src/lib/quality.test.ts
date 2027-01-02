@@ -19,4 +19,15 @@ describe('전체 밴드 품질 점검', () => {
     expect(checks).toContain('member-link-missing')
     expect(checks).toContain('template-text')
   })
+
+  it('발굴한 밴드가 영향에서 빠지거나, 글에 나온 밴드가 화면에 없으면 잡아낸다', () => {
+    const keysWithout = (change: (relations: (typeof bands)[number]['relations']) => (typeof bands)[number]['relations']) => {
+      const broken = structuredClone(bands)
+      const band = broken.find((item) => item.id === 'theory-of-a-deadman')!
+      band.relations = change(band.relations)
+      return auditQuality(broken, decisions).map((item) => item.key)
+    }
+    expect(keysWithout((relations) => relations.map((item) => item.targetBandId === 'nickelback' ? { ...item, kind: 'shared-scene' as const } : item))).toContain('mentor-unmarked:nickelback|theory-of-a-deadman')
+    expect(keysWithout((relations) => relations.filter((item) => item.targetBandId !== 'nickelback'))).toContain('mention-unlinked:theory-of-a-deadman>nickelback')
+  })
 })

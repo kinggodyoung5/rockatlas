@@ -322,6 +322,11 @@ ol.career-timeline { list-style: none; padding: 0; }
 .lineage-members button { display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 14px; border: 1px dashed rgba(201, 196, 232, .55); border-radius: 999px; background: rgba(18, 16, 34, .8); color: #eee; font-size: 14px; cursor: pointer; }
 .lineage-members button strong + span::before { content: "· "; color: #9a97ad; }
 .lineage-members button small { color: #9a97ad; font-size: 12px; }
+.lineage-around { grid-column: 1 / -1; margin-top: 22px; padding-top: 16px; border-top: 1px dashed rgba(201, 196, 232, .25); }
+.lineage-around h3 { margin: 0; color: #c9c4e8; font: 800 12px/1.2 Arial, sans-serif; letter-spacing: .12em; }
+.lineage-around > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 10px; margin-top: 10px; }
+.lineage-around .lineage-card:hover { border-color: #c9c4e8; }
+.lineage-around .lineage-more { margin-top: 10px; }
 /* 좁은 화면: 영향을 준 밴드 → 이 밴드 → 영향을 받은 밴드가 위에서 아래로 */
 .lineage.is-narrow { display: flex; flex-direction: column; padding: 18px 14px; }
 .lineage.is-narrow .lineage-col-branch h3, .lineage.is-narrow .lineage-col-branch .lineage-empty { text-align: left; }
@@ -331,7 +336,7 @@ ol.career-timeline { list-style: none; padding: 0; }
 .lineage.is-narrow .lineage-col::before { content: ""; position: absolute; left: 5px; top: 22px; bottom: -14px; width: 2px; }
 .lineage.is-narrow .lineage-col-root::before { background: linear-gradient(#d9a25c33, var(--lineage-root)); }
 .lineage.is-narrow .lineage-col-branch::before { top: -14px; bottom: 30px; background: linear-gradient(var(--lineage-branch), #4fb8c933); }
-.lineage.is-narrow .lineage-card::after { content: ""; position: absolute; left: -17px; top: 25px; width: 8px; height: 8px; border-radius: 50%; }
+.lineage.is-narrow .lineage-col .lineage-card::after { content: ""; position: absolute; left: -17px; top: 25px; width: 8px; height: 8px; border-radius: 50%; }
 .lineage.is-narrow .lineage-col-root .lineage-card::after { background: var(--lineage-root); box-shadow: 0 0 8px var(--lineage-root); }
 .lineage.is-narrow .lineage-col-branch .lineage-card::after { background: var(--lineage-branch); box-shadow: 0 0 8px var(--lineage-branch); }
 .lineage.is-narrow .lineage-center { margin: 22px 0; }

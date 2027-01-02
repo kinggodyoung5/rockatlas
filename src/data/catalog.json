@@ -754,6 +754,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "gojira",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "램 오브 갓의 랜디 블라이스는 미국에서 고지라를 적극적으로 알렸고, 'Adoration for None'을 함께 쓰고 불렀다.",
+          "source": {
+            "label": "Gojira — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gojira_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -2097,6 +2112,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "anthrax",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "매노워의 로스 더 보스가 앤스랙스의 첫 싱글 'Soldiers of Metal'을 프로듀싱했다.",
+          "source": {
+            "label": "Anthrax — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Anthrax_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -9932,6 +9962,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "suede",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스웨이드 출신 기타리스트 버나드 버틀러가 리버틴스의 첫 싱글과 'Don't Look Back into the Sun'을 프로듀싱했다.",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -19814,6 +19859,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-stone-roses",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "뉴 오더의 피터 훅이 스톤 로지스의 싱글 'Elephant Stone'을 프로듀싱했다.",
+          "source": {
+            "label": "The Stone Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -32462,6 +32522,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "pearl-jam",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "퀸스 오브 더 스톤 에이지의 1998년 데뷔 음반은 펄 잼의 스톤 고사드가 운영하던 음반사에서 나왔다.",
+          "source": {
+            "label": "Queens of the Stone Age — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -35145,6 +35220,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "van-halen",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "키스의 진 시먼스는 1976년 밴 헤일런의 공연을 보고 반해 데모 음반을 만들어 주었다.",
+          "source": {
+            "label": "Van Halen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Van_Halen",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -39589,6 +39679,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "kiss",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "키스의 진 시먼스는 1976년 밴 헤일런의 공연을 보고 반해 데모 음반을 만들어 주었다.",
+          "source": {
+            "label": "Van Halen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Van_Halen",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "foreigner",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "포리너의 믹 존스가 밴 헤일런의 1986년 음반 '5150' 제작에 프로듀서로 참여했다.",
+          "source": {
+            "label": "Foreigner — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Foreigner_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -40471,6 +40591,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "new-order",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "뉴 오더의 피터 훅이 스톤 로지스의 싱글 'Elephant Stone'을 프로듀싱했다.",
+          "source": {
+            "label": "The Stone Roses — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Stone_Roses",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -41343,6 +41478,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "generation-axe",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제너레이션 액스는 2016년과 2017년 공연에서 보스턴의 'Foreplay'를 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -42030,6 +42180,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
+        },
+        {
+          "targetBandId": "deep-purple",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 딥 퍼플의 'Highway Star'와 'Burn'을 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "queen",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 퀸의 'Bohemian Rhapsody'를 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "boston",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "제너레이션 액스는 2016년과 2017년 공연에서 보스턴의 'Foreplay'를 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -43600,18 +43795,18 @@
         },
         {
           "targetBandId": "ozzy-osbourne",
-          "kind": "shared-scene",
+          "kind": "influenced-by",
           "strength": 2,
-          "note": "영블러드는 2025년 7월 오지 오스본의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
+          "note": "오지 오스본은 영블러드의 스승이자 가까운 친구였다. 영블러드는 2025년 7월 오지의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
           "source": {
             "label": "Yungblud — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Yungblud",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -64145,6 +64340,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-30"
+        },
+        {
+          "targetBandId": "one-republic",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "원리퍼블릭의 라이언 테더가 바스틸의 'Distorted Light Beam'을 함께 쓰고 프로듀싱했다.",
+          "source": {
+            "label": "Bastille — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bastille_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -66776,21 +66986,6 @@
           "reviewedAt": "2026-12-25"
         },
         {
-          "targetBandId": "the-black-keys",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "댄 아우어바흐가 네 번째 앨범 Tell Me I'm Pretty(2015)를 내슈빌 Easy Eye Sound에서 프로듀싱했다.",
-          "source": {
-            "label": "Wikipedia — Tell Me I'm Pretty",
-            "url": "https://en.wikipedia.org/wiki/Tell_Me_I%27m_Pretty",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-11-23"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
-        },
-        {
           "targetBandId": "nirvana",
           "kind": "influenced-by",
           "strength": 3,
@@ -66864,6 +67059,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-black-keys",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "블랙 키스의 댄 아우어바흐는 네 번째 음반 'Tell Me I'm Pretty'를 프로듀싱하며, 너무 고민하지 말고 첫 연주의 느낌을 살리라고 이끌었다.",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -67207,22 +67417,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "imagine-dragons",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "댄 레이놀즈가 X Ambassadors의 곡을 듣고 이들을 눈여겨봤고 \"Stranger\"를 함께 썼다. X Ambassadors는 Imagine Dragons 투어의 서포트를 여러 번 맡았다.",
-          "source": {
-            "label": "X Ambassadors — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-25",
-            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25"
-        },
-        {
           "targetBandId": "one-republic",
           "kind": "shared-scene",
           "strength": 3,
@@ -67305,6 +67499,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "imagine-dragons",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "이매진 드래곤스의 댄 레이놀즈는 라디오에서 X 앰배서더스의 'Unconsolable'을 듣고 음반사에 계약을 권했다. 뒤에 'Stranger'를 함께 쓰고 투어에도 데려갔다.",
+          "source": {
+            "label": "X Ambassadors — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -67705,16 +67914,6 @@
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-12-25"
-        },
-        {
-          "targetBandId": "mudvayne",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Mudvayne은 2001년 Slipknot이 이끈 Pledge of Allegiance 투어에 참여했다.",
-          "reviewStatus": "reviewed",
-          "mirroredFrom": "mudvayne",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
           "targetBandId": "sepultura",
@@ -68358,6 +68557,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "mudvayne",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "슬립낫의 숀 크라한은 머드베인의 데뷔 음반 'L.D. 50'의 총괄 프로듀서를 맡았다. 두 밴드는 투어도 함께 돌았다.",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -71987,6 +72201,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-libertines",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "스웨이드 출신 기타리스트 버나드 버틀러가 리버틴스의 첫 싱글과 'Don't Look Back into the Sun'을 프로듀싱했다.",
+          "source": {
+            "label": "The Libertines — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Libertines",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -80550,22 +80779,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "theory-of-a-deadman",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Theory of a Deadman은 2001년 채드 크로거의 604 Records와 계약한 첫 밴드였고, 2002~2003년 Nickelback의 오프닝으로 투어를 돌았다.",
-          "source": {
-            "label": "Theory of a Deadman — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-25",
-            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25"
-        },
-        {
           "targetBandId": "creedence-clearwater-revival",
           "kind": "influenced-by",
           "strength": 1,
@@ -80898,6 +81111,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "theory-of-a-deadman",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "니켈백의 채드 크로거는 시어리 오브 어 데드맨을 자기 음반사의 첫 밴드로 계약하고 데뷔 음반을 함께 프로듀싱했다. 2002년과 2003년에는 니켈백 투어의 앞 무대도 맡겼다.",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -82215,15 +82443,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "nirvana",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "1980년대 후반 시애틀 그런지 신을 함께 이끈 밴드다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "운영자 검수 (일괄 승인 · 근거 링크 생략)",
-          "reviewedAt": "2026-07-26T00:32:47.754Z"
-        },
-        {
           "targetBandId": "pearl-jam",
           "kind": "shared-scene",
           "strength": 3,
@@ -82686,6 +82905,36 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nirvana",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "커트 코베인은 사운드가든의 팬이었다. 사운드가든이 서브 팝에서 음반을 낸 것이 너바나가 같은 음반사와 계약하는 데 영향을 줬다고 한다.",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "screaming-trees",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "사운드가든의 크리스 코넬이 스크리밍 트리스의 1991년 음반 'Uncle Anesthesia'를 함께 프로듀싱했다.",
+          "source": {
+            "label": "Screaming Trees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Screaming_Trees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -83660,6 +83909,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "manowar",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "매노워의 로스 더 보스가 앤스랙스의 첫 싱글 'Soldiers of Metal'을 프로듀싱했다.",
+          "source": {
+            "label": "Anthrax — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Anthrax_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -84375,6 +84639,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "ghost",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "푸 파이터스의 데이브 그롤이 고스트의 커버곡 음반을 프로듀싱했고, 분장을 하고 몰래 함께 공연한 적도 있다.",
+          "source": {
+            "label": "Ghost — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghost_(Swedish_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -85615,6 +85894,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bon-jovi",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "존 본 조비와 데이브 세이보는 먼저 성공한 쪽이 서로를 돕기로 약속했다. 본 조비의 매니저가 스키드 로의 음반 계약을 얻어 주었고, 본 조비는 이들을 투어 앞 무대에 세웠다.",
+          "source": {
+            "label": "Skid Row — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Skid_Row_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -106198,15 +106492,6 @@
           "reviewedAt": "2026-11-22T03:31:19.445Z"
         },
         {
-          "targetBandId": "soundgarden",
-          "kind": "shared-scene",
-          "strength": 3,
-          "note": "1980년대 후반 시애틀 그런지 신을 함께 이끈 밴드다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25T04:14:20.266Z"
-        },
-        {
           "targetBandId": "ramones",
           "kind": "influenced-by",
           "strength": 2,
@@ -106861,6 +107146,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "커트 코베인은 사운드가든의 팬이었다. 사운드가든이 서브 팝에서 음반을 낸 것이 너바나가 같은 음반사와 계약하는 데 영향을 줬다고 한다.",
+          "source": {
+            "label": "Soundgarden — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Soundgarden",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -107672,6 +107972,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "queens-of-the-stone-age",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "퀸스 오브 더 스톤 에이지의 1998년 데뷔 음반은 펄 잼의 스톤 고사드가 운영하던 음반사에서 나왔다.",
+          "source": {
+            "label": "Queens of the Stone Age — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -124414,22 +124729,6 @@
           "reviewedAt": "2026-12-25T04:14:20.266Z"
         },
         {
-          "targetBandId": "x-ambassadors",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "댄 레이놀즈가 X Ambassadors의 곡을 듣고 이들을 눈여겨봤고 \"Stranger\"를 함께 썼다. X Ambassadors는 Imagine Dragons 투어의 서포트를 여러 번 맡았다.",
-          "source": {
-            "label": "X Ambassadors — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-25",
-            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25"
-        },
-        {
           "targetBandId": "ajr",
           "kind": "shared-scene",
           "strength": 2,
@@ -124580,6 +124879,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "x-ambassadors",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "이매진 드래곤스의 댄 레이놀즈는 라디오에서 X 앰배서더스의 'Unconsolable'을 듣고 음반사에 계약을 권했다. 뒤에 'Stranger'를 함께 쓰고 투어에도 데려갔다.",
+          "source": {
+            "label": "X Ambassadors — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -126635,6 +126949,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "generation-axe",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 퀸의 'Bohemian Rhapsody'를 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -127200,6 +127529,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bastille",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "원리퍼블릭의 라이언 테더가 바스틸의 'Distorted Light Beam'을 함께 쓰고 프로듀싱했다.",
+          "source": {
+            "label": "Bastille — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bastille_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -131185,22 +131529,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "nickelback",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Theory of a Deadman은 2001년 채드 크로거의 604 Records와 계약한 첫 밴드였고, 2002~2003년 Nickelback의 오프닝으로 투어를 돌았다.",
-          "source": {
-            "label": "Theory of a Deadman — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-25",
-            "note": "출처 없는 영향 관계 재검토(2026-12-25)"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-12-25"
-        },
-        {
           "targetBandId": "alter-bridge",
           "kind": "shared-scene",
           "strength": 2,
@@ -131276,6 +131604,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "nickelback",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "니켈백의 채드 크로거는 시어리 오브 어 데드맨을 자기 음반사의 첫 밴드로 계약하고 데뷔 음반을 함께 프로듀싱했다. 2002년과 2003년에는 니켈백 투어의 앞 무대도 맡겼다.",
+          "source": {
+            "label": "Theory of a Deadman — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Theory_of_a_Deadman",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -131892,6 +132235,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "skid-row",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "존 본 조비와 데이브 세이보는 먼저 성공한 쪽이 서로를 돕기로 약속했다. 본 조비의 매니저가 스키드 로의 음반 계약을 얻어 주었고, 본 조비는 이들을 투어 앞 무대에 세웠다.",
+          "source": {
+            "label": "Skid Row — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Skid_Row_(American_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -134107,6 +134465,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "generation-axe",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 딥 퍼플의 'Highway Star'와 'Burn'을 연주했다.",
+          "source": {
+            "label": "Generation Axe — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -137114,6 +137487,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "van-halen",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "포리너의 믹 존스가 밴 헤일런의 1986년 음반 '5150' 제작에 프로듀서로 참여했다.",
+          "source": {
+            "label": "Foreigner — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Foreigner_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -139742,21 +140130,6 @@
           "reviewedAt": "2026-09-29T11:13:17.650Z"
         },
         {
-          "targetBandId": "cage-the-elephant",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "댄 아우어바흐가 Tell Me I'm Pretty(2015)를 프로듀싱한 켄터키 출신 밴드다.",
-          "source": {
-            "label": "Wikipedia — Tell Me I'm Pretty",
-            "url": "https://en.wikipedia.org/wiki/Tell_Me_I%27m_Pretty",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-11-23"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
-        },
-        {
           "targetBandId": "tame-impala",
           "kind": "shared-scene",
           "strength": 1,
@@ -139847,6 +140220,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "cage-the-elephant",
+          "kind": "influenced",
+          "strength": 2,
+          "note": "블랙 키스의 댄 아우어바흐는 네 번째 음반 'Tell Me I'm Pretty'를 프로듀싱하며, 너무 고민하지 말고 첫 연주의 느낌을 살리라고 이끌었다.",
+          "source": {
+            "label": "Cage the Elephant — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cage_the_Elephant",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -142324,6 +142712,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "the-cars",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "카스의 릭 오케이섹이 배드 릴리전의 1996년 음반 'The Gray Race'를 프로듀싱했다.",
+          "source": {
+            "label": "Bad Religion — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Religion",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -153834,6 +154237,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lamb-of-god",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "램 오브 갓의 랜디 블라이스는 미국에서 고지라를 적극적으로 알렸고, 'Adoration for None'을 함께 쓰고 불렀다.",
+          "source": {
+            "label": "Gojira — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gojira_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -154354,6 +154772,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "trivium",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "디스터브드의 데이비드 드레이먼이 트리비움의 여섯 번째 음반 'Vengeance Falls'를 프로듀싱했다.",
+          "source": {
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -155278,6 +155711,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "bad-religion",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "카스의 릭 오케이섹이 배드 릴리전의 1996년 음반 'The Gray Race'를 프로듀싱했다.",
+          "source": {
+            "label": "Bad Religion — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Religion",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -163809,6 +164257,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "foo-fighters",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "푸 파이터스의 데이브 그롤이 고스트의 커버곡 음반을 프로듀싱했고, 분장을 하고 몰래 함께 공연한 적도 있다.",
+          "source": {
+            "label": "Ghost — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghost_(Swedish_band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -165242,6 +165705,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "disturbed",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "디스터브드의 데이비드 드레이먼이 트리비움의 여섯 번째 음반 'Vengeance Falls'를 프로듀싱했다.",
+          "source": {
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -172092,18 +172570,18 @@
         },
         {
           "targetBandId": "yungblud",
-          "kind": "shared-scene",
+          "kind": "influenced",
           "strength": 2,
-          "note": "영블러드는 2025년 7월 오지 오스본의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
+          "note": "오지 오스본은 영블러드의 스승이자 가까운 친구였다. 영블러드는 2025년 7월 오지의 마지막 공연에서 블랙 사바스의 'Changes'를 불렀다.",
           "source": {
             "label": "Yungblud — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Yungblud",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -181983,6 +182461,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "soundgarden",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "사운드가든의 크리스 코넬이 스크리밍 트리스의 1991년 음반 'Uncle Anesthesia'를 함께 프로듀싱했다.",
+          "source": {
+            "label": "Screaming Trees — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Screaming_Trees",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -185860,21 +186353,6 @@
       ],
       "relations": [
         {
-          "targetBandId": "slipknot",
-          "kind": "shared-scene",
-          "strength": 2,
-          "note": "Mudvayne은 2001년 Slipknot이 이끈 Pledge of Allegiance 투어에 참여했다.",
-          "reviewStatus": "reviewed",
-          "reviewedBy": "Codex source review (2026-10-25)",
-          "reviewedAt": "2026-10-25T00:05:09.281Z",
-          "source": {
-            "label": "Mudvayne — 관계 검토",
-            "url": "https://en.wikipedia.org/wiki/Mudvayne",
-            "publisher": "Wikipedia",
-            "note": "본문의 이력·멤버·투어 기록 기준"
-          }
-        },
-        {
           "targetBandId": "tool",
           "kind": "influenced-by",
           "strength": 2,
@@ -186101,6 +186579,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "slipknot",
+          "kind": "influenced-by",
+          "strength": 2,
+          "note": "슬립낫의 숀 크라한은 머드베인의 데뷔 음반 'L.D. 50'의 총괄 프로듀서를 맡았다. 두 밴드는 투어도 함께 돌았다.",
+          "source": {
+            "label": "Mudvayne — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mudvayne",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
