@@ -31,6 +31,7 @@ export const checkTitles: Record<string, string> = {
   'member-link-missing': '같은 사람이 거친 두 밴드인데 멤버 연결이 없음',
   'template-text': '여러 밴드에 돌려 쓴 틀 문장',
   'influence-loop': '두 밴드가 서로 영향을 줬다고 적힘',
+  'cover-only': '남의 곡을 연주했다는 것만으로 영향을 준 밴드에 넣음',
   'influence-too-early': '영향을 준 밴드가 받은 밴드보다 10년 넘게 늦게 결성됨',
   'track-year': '대표곡 연도가 결성 전',
   'track-album': '대표곡 연도가 실린 음반 연도와 2년 이상 다름',
@@ -47,6 +48,9 @@ const ambiguousNames = new Set(['키스', '유럽', '데스', '보스턴', '트�
 const koreanNames: Record<string, string> = Object.assign({}, ...['wikidata', 'manual'].map((name) => JSON.parse(readFileSync(`scripts/data/korean-names-${name}.json`, 'utf8'))))
 /** 다른 밴드가 길을 열어 준 이야기 — 투어·친분과 달리 "영향을 준 밴드"에 있어야 한다. */
 const mentorWords = /발굴|발탁|눈여겨|스승|멘토|음반사|계약한 첫|데뷔의 계기|이끌어 준/
+/** 선배의 곡은 누구나 연주한다. 본인의 말이나, 그 곡들로 밴드를 시작했다는 이야기가 있어야 영향이다. */
+const coverWords = /커버|다시 (?:부|불)|(?:곡|노래)[을를들].*연주|'을 연주|'를 연주|헌정/
+const influenceWords = /영향|영감|영웅|팬이|본보기|좋아|출발|시작|배웠|익혔|경의|날마다|헌정 밴드|끌[렸어]|들으며 자/
 
 export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; person: string }>): Finding[] {
   const findings: Finding[] = []
@@ -87,6 +91,7 @@ export function auditQuality(bands: Band[], decisions: Array<{ pairKey: string; 
     for (const relation of band.relations.filter((item) => item.kind === 'influenced-by')) {
       const giver = byId.get(relation.targetBandId)
       if (!giver) continue
+      if (coverWords.test(relation.note) && !influenceWords.test(relation.note)) add('cover-only', 'block', [band.id, giver.id], `${band.id}<${giver.id}`, `${band.name} ← ${giver.name}: ${relation.note}`)
       if (band.id < giver.id && giver.relations.some((item) => item.kind === 'influenced-by' && item.targetBandId === band.id)) add('influence-loop', 'block', [band.id, giver.id], pairKey(band.id, giver.id), `${band.name} ↔ ${giver.name}`)
       if (giver.formed - band.formed > 10) add('influence-too-early', 'block', [band.id, giver.id], `${band.id}<${giver.id}`, `${giver.name}(${giver.formed}) → ${band.name}(${band.formed}): ${relation.note || '이름만'}`)
     }

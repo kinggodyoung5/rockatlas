@@ -4036,16 +4036,16 @@
           "targetBandId": "the-strokes",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "더 쿡스가 밴드로 처음 함께 연주한 곡은 스트록스의 'Reptilia'였다.",
+          "note": "루크 프리처드는 자신의 삶을 바꾼 음악가로 스트록스를 꼽으며, 'Room on Fire'를 아주 많이 들었다고 말했다.",
           "source": {
-            "label": "The Kooks — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Kooks",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "label": "Tone Deaf 인터뷰·기사",
+            "url": "https://tonedeaf.com.au/6-musicians-changed-kooks-lives/",
+            "publisher": "Tone Deaf",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -24820,7 +24820,7 @@
           "targetBandId": "the-rolling-stones",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "스콜피언스는 초기 공연에서 롤링 스톤스의 노래를 연주했다. 루돌프 솅커는 비틀스보다 어둡고 위험하게 들리는 소리가 자기 느낌에 더 가까웠다고 말했다.",
+          "note": "루돌프 솅커는 비틀스보다 어둡고 위험하게 들리는 롤링 스톤스의 소리에 더 끌렸다고 말했다.",
           "source": {
             "label": "Vice",
             "url": "https://www.vice.com/en/article/scorpions-rudolf-schenker-interview",
@@ -25357,16 +25357,16 @@
           "targetBandId": "echo-and-the-bunnymen",
           "kind": "influenced",
           "strength": 2,
-          "note": "1987년 영화 The Lost Boys 사운드트랙에서 'People Are Strange'를 커버했고, 레이 만자렉이 직접 키보드와 프로듀싱을 맡았다.",
+          "note": "기타리스트 윌 서전트는 도어스의 팬이었다. 1987년에는 도어스의 레이 만자렉이 'People Are Strange' 녹음에 건반 연주로 참여했다.",
           "source": {
-            "label": "Wikipedia — People Are Strange",
-            "url": "https://en.wikipedia.org/wiki/People_Are_Strange",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-11-23"
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/echo-and-the-bunnymen-boonymusic-makes-its-mark-74072/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "joy-division",
@@ -26033,21 +26033,6 @@
           "source": {
             "label": "The Who — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Who",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
-        },
-        {
-          "targetBandId": "van-halen",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "밴 헤일런은 킹크스의 'You Really Got Me'를 다시 불러 데뷔 음반에 실었다.",
-          "source": {
-            "label": "The Kinks — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Kinks",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-30"
           },
@@ -26802,21 +26787,6 @@
           "source": {
             "label": "Doug Clifford — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Doug_Clifford",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "nirvana",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "너바나의 두 멤버가 처음 함께 연주한 밴드는 크리던스 클리어워터 리바이벌의 노래를 연주하던 팀이었다.",
-          "source": {
-            "label": "John Fogerty — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/John_Fogerty",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -36935,16 +36905,16 @@
           "targetBandId": "bauhaus",
           "kind": "influenced",
           "strength": 2,
-          "note": "1982년 'Ziggy Stardust' 커버로 Top of the Pops에 출연한 고딕 록 밴드다.",
+          "note": "바우하우스는 영향을 받은 음악가로 데이비드 보위를 꼽았다. 1982년에는 보위를 따라 한다는 비판에 맞서 일부러 'Ziggy Stardust'를 골라 불렀다.",
           "source": {
-            "label": "Far Out — Bauhaus does Bowie: their 1982 tribute to 'Ziggy Stardust'",
-            "url": "https://faroutmagazine.co.uk/bauhaus-david-bowie-ziggy-stardust/",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "Bauhaus — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bauhaus_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "alabama-shakes",
@@ -39203,21 +39173,6 @@
           "reviewedAt": "2026-12-25"
         },
         {
-          "targetBandId": "the-kinks",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "밴 헤일런은 킹크스의 'You Really Got Me'를 다시 불러 데뷔 음반에 실었다.",
-          "source": {
-            "label": "The Kinks — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Kinks",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-30"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-30"
-        },
-        {
           "targetBandId": "pantera",
           "kind": "influenced",
           "strength": 2,
@@ -39360,21 +39315,6 @@
           "source": {
             "label": "Korn — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Korn",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "aerosmith",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "밴 헤일런은 로스앤젤레스 변두리 클럽에서 에어로스미스의 노래를 연주하며 출발했다.",
-          "source": {
-            "label": "Aerosmith — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Aerosmith",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -41478,21 +41418,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "generation-axe",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "제너레이션 액스는 2016년과 2017년 공연에서 보스턴의 'Foreplay'를 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -42180,51 +42105,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-11-22T03:35:41.839Z"
-        },
-        {
-          "targetBandId": "deep-purple",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 딥 퍼플의 'Highway Star'와 'Burn'을 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
-        },
-        {
-          "targetBandId": "queen",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 퀸의 'Bohemian Rhapsody'를 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
-        },
-        {
-          "targetBandId": "boston",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "제너레이션 액스는 2016년과 2017년 공연에서 보스턴의 'Foreplay'를 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -51304,21 +51184,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "ensiferum",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 판테라와 메가데스의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Rolling Stone India 인터뷰·기사",
-            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
-            "publisher": "Rolling Stone India",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -58130,21 +57995,6 @@
           "reviewedAt": "2026-12-31"
         },
         {
-          "targetBandId": "lynyrd-skynyrd",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "샤인다운은 레너드 스키너드의 'Simple Man'을 다시 불렀고, 이 노래의 반응이 나중에 커버곡을 더 녹음하는 계기가 되었다.",
-          "source": {
-            "label": "Louder",
-            "url": "https://www.loudersound.com/features/shinedowns-brent-smith-my-life-in-10-songs",
-            "publisher": "Louder",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
           "targetBandId": "pantera",
           "kind": "influenced-by",
           "strength": 2,
@@ -58203,6 +58053,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lynyrd-skynyrd",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "브렌트 스미스는 레너드 스키너드의 로니 밴 잰트 가족이 내준 집에 머물며 샤인다운의 데뷔 음반을 썼다. 샤인다운은 이들의 'Simple Man'도 다시 불렀다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/shinedowns-brent-smith-my-life-in-10-songs",
+            "publisher": "Louder",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -61313,31 +61178,16 @@
           "targetBandId": "nirvana",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "서브웨이스는 머스터드시드라는 이름으로 활동하던 초기에 너바나의 노래를 연주하며 출발했다.",
+          "note": "빌리 런은 가장 큰 영향 세 가지 가운데 하나로 너바나를 꼽았다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Subways",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "label": "Starry Magazine 인터뷰·기사",
+            "url": "https://starrymag.com/?p=53288",
+            "publisher": "Starry Magazine",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "green-day",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "서브웨이스는 머스터드시드라는 이름으로 활동하던 초기에 그린 데이의 노래를 연주하며 출발했다.",
-          "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Subways",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "the-smashing-pumpkins",
@@ -63231,16 +63081,16 @@
           "targetBandId": "the-kooks",
           "kind": "influenced",
           "strength": 2,
-          "note": "더 쿡스가 밴드로 처음 함께 연주한 곡은 스트록스의 'Reptilia'였다.",
+          "note": "루크 프리처드는 자신의 삶을 바꾼 음악가로 스트록스를 꼽으며, 'Room on Fire'를 아주 많이 들었다고 말했다.",
           "source": {
-            "label": "The Kooks — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Kooks",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "label": "Tone Deaf 인터뷰·기사",
+            "url": "https://tonedeaf.com.au/6-musicians-changed-kooks-lives/",
+            "publisher": "Tone Deaf",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "pixies",
@@ -70102,21 +69952,6 @@
           "reviewedAt": "2026-12-31"
         },
         {
-          "targetBandId": "van-halen",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "밴 헤일런은 로스앤젤레스 변두리 클럽에서 에어로스미스의 노래를 연주하며 출발했다.",
-          "source": {
-            "label": "Aerosmith — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Aerosmith",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
           "targetBandId": "extreme",
           "kind": "influenced",
           "strength": 1,
@@ -75287,21 +75122,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "the-fratellis",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "존 프라텔리는 프라텔리스에 들어가기 전 블러와 오아시스의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Jon Fratelli — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
         }
       ],
       "sources": [
@@ -78932,36 +78752,6 @@
             "label": "The Mic 인터뷰·기사",
             "url": "https://www.themicmagazine.uk/post/interview-with-jon-fratelli-17-10-2013",
             "publisher": "The Mic",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "oasis",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "존 프라텔리는 프라텔리스에 들어가기 전 오아시스와 블러의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Jon Fratelli — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "blur",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "존 프라텔리는 프라텔리스에 들어가기 전 블러와 오아시스의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Jon Fratelli — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
-            "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
           "reviewStatus": "reviewed",
@@ -86984,36 +86774,6 @@
           "reviewedAt": "2026-12-31"
         },
         {
-          "targetBandId": "megadeth",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 메가데스와 판테라의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Rolling Stone India 인터뷰·기사",
-            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
-            "publisher": "Rolling Stone India",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "pantera",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 판테라와 메가데스의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Rolling Stone India 인터뷰·기사",
-            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
-            "publisher": "Rolling Stone India",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
           "strength": 1,
@@ -91801,6 +91561,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lynyrd-skynyrd",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -92398,15 +92173,14 @@
         {
           "targetBandId": "acdc",
           "kind": "influenced",
-          "note": "AC/DC는 초기 공연에서 The Rolling Stones의 곡을 연주했고, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
+          "note": "AC/DC는 롤링 스톤스에게 영향을 받아, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
             "label": "AC/DC — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/AC/DC",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "초기 공연에서 Rolling Stones 곡을 연주했다는 이력으로 블루스 록 계보 영향을 확인"
+            "accessedAt": "2027-01-02"
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
@@ -92447,17 +92221,16 @@
           "targetBandId": "lynyrd-skynyrd",
           "kind": "influenced",
           "strength": 2,
-          "note": "레너드 스키너드의 창단 멤버들은 롤링 스톤스의 'Time Is on My Side'를 함께 연주하며 밴드를 시작했다.",
+          "note": "창단 멤버들은 텔레비전에서 롤링 스톤스를 보고 야구를 그만두고 음악을 시작했다. 게리 로싱턴은 영향을 받은 밴드로도 롤링 스톤스를 꼽았다.",
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Gary Rossington obituary — AP",
-            "url": "https://apnews.com/article/4c8974380d034e916a39fbf50c606387",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "창단 멤버들이 Rolling Stones의 Time Is on My Side를 함께 연주하며 밴드의 출발점을 만든 기록을 확인"
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "the-last-dinner-party",
@@ -92778,7 +92551,7 @@
           "targetBandId": "scorpions",
           "kind": "influenced",
           "strength": 2,
-          "note": "스콜피언스는 초기 공연에서 롤링 스톤스의 노래를 연주했다. 루돌프 솅커는 비틀스보다 어둡고 위험하게 들리는 소리가 자기 느낌에 더 가까웠다고 말했다.",
+          "note": "루돌프 솅커는 비틀스보다 어둡고 위험하게 들리는 롤링 스톤스의 소리에 더 끌렸다고 말했다.",
           "source": {
             "label": "Vice",
             "url": "https://www.vice.com/en/article/scorpions-rudolf-schenker-interview",
@@ -95822,15 +95595,14 @@
         {
           "targetBandId": "the-rolling-stones",
           "kind": "influenced-by",
-          "note": "AC/DC는 초기 공연에서 The Rolling Stones의 곡을 연주했고, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
+          "note": "AC/DC는 롤링 스톤스에게 영향을 받아, 블루스에 뿌리를 둔 단순하고 껄렁한 록을 이어 갔다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
             "label": "AC/DC — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/AC/DC",
             "publisher": "Wikipedia",
-            "accessedAt": "2026-07-17",
-            "note": "초기 공연에서 Rolling Stones 곡을 연주했다는 이력으로 블루스 록 계보 영향을 확인"
+            "accessedAt": "2027-01-02"
           },
           "reviewedBy": "ROCK ATLAS editorial",
           "reviewedAt": "2026-07-17"
@@ -107033,16 +106805,16 @@
           "targetBandId": "the-subways",
           "kind": "influenced",
           "strength": 2,
-          "note": "서브웨이스는 머스터드시드라는 이름으로 활동하던 초기에 너바나의 노래를 연주하며 출발했다.",
+          "note": "빌리 런은 가장 큰 영향 세 가지 가운데 하나로 너바나를 꼽았다.",
           "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Subways",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
+            "label": "Starry Magazine 인터뷰·기사",
+            "url": "https://starrymag.com/?p=53288",
+            "publisher": "Starry Magazine",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "mew",
@@ -107125,21 +106897,6 @@
           "source": {
             "label": "Queen — Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Queen_(band)",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "creedence-clearwater-revival",
-          "kind": "influenced-by",
-          "strength": 2,
-          "note": "너바나의 두 멤버가 처음 함께 연주한 밴드는 크리던스 클리어워터 리바이벌의 노래를 연주하던 팀이었다.",
-          "source": {
-            "label": "John Fogerty — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/John_Fogerty",
             "publisher": "Wikipedia",
             "accessedAt": "2026-12-31"
           },
@@ -111511,16 +111268,16 @@
           "targetBandId": "trivium",
           "kind": "influenced",
           "strength": 2,
-          "note": "곡 'Iron Maiden'을 커버해 Shogun(2008) 스페셜 에디션에 실은 후배 밴드다.",
+          "note": "트리비움은 영향을 받은 밴드로 아이언 메이든을 꼽는다. 이들의 노래 'Iron Maiden'도 다시 불러 발표했다.",
           "source": {
-            "label": "Blabbermouth — Trivium guitarist talks about covering Iron Maiden",
-            "url": "https://blabbermouth.net/news/trivium-guitarist-talks-about-covering-iron-maiden",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T11:58:34.745Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "bullet-for-my-valentine",
@@ -113103,7 +112860,7 @@
           "targetBandId": "bullet-for-my-valentine",
           "kind": "influenced",
           "strength": 3,
-          "note": "매트 턱이 처음 산 음반이 이 밴드의 블랙 앨범이었다고 밝힌 웨일스 메탈코어 밴드다. 'Creeping Death' 등을 커버했다.",
+          "note": "밴드는 자신들의 음악에 영향을 준 밴드로 메탈리카를 꼽았다. 매트 턱이 처음 산 음반도 메탈리카의 음반이었다.",
           "source": {
             "label": "Blabbermouth — Bullet For My Valentine frontman: Metallica's Black Album was first record I ever bought",
             "url": "https://blabbermouth.net/news/bullet-for-my-valentine-frontman-metallicas-black-album-was-first-record-i-ever-bought",
@@ -113118,16 +112875,16 @@
           "targetBandId": "thin-lizzy",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "이 밴드의 'Whiskey in the Jar' 편곡을 커버해 그래미를 받았고, 공연에서 필 리넛에게 곡을 바치기도 했다.",
+          "note": "제임스 헷필드와 커크 해밋은 신 리지의 팬이며, 기타 두 대가 화음을 맞추는 연주를 좋아해 자기 곡에도 즐겨 쓴다고 말했다.",
           "source": {
-            "label": "Louder — Watch Metallica pay tribute to Phil Lynott with Whiskey in the Jar",
-            "url": "https://www.loudersound.com/news/watch-metallica-pay-tribute-to-phil-lynott-in-ireland-with-whiskey-in-the-jar-cover",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "MusicRadar 인터뷰·기사",
+            "url": "https://www.musicradar.com/news/metallica-interview-james-hetfield-kirk-hammett",
+            "publisher": "MusicRadar",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T11:58:34.745Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "nickelback",
@@ -121236,18 +120993,17 @@
         {
           "targetBandId": "the-rolling-stones",
           "kind": "influenced-by",
-          "note": "레너드 스키너드의 창단 멤버들은 롤링 스톤스의 'Time Is on My Side'를 함께 연주하며 밴드를 시작했다.",
+          "note": "창단 멤버들은 텔레비전에서 롤링 스톤스를 보고 야구를 그만두고 음악을 시작했다. 게리 로싱턴은 영향을 받은 밴드로도 롤링 스톤스를 꼽았다.",
           "strength": 2,
           "reviewStatus": "reviewed",
           "source": {
-            "label": "Gary Rossington obituary — AP",
-            "url": "https://apnews.com/article/4c8974380d034e916a39fbf50c606387",
-            "publisher": "Editorial",
-            "accessedAt": "2026-07-17",
-            "note": "창단 멤버들이 Rolling Stones의 Time Is on My Side를 함께 연주하며 밴드의 출발점을 만든 기록을 확인"
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
           },
           "reviewedBy": "ROCK ATLAS editorial",
-          "reviewedAt": "2026-07-17"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "guns-n-roses",
@@ -121306,21 +121062,6 @@
           "reviewedAt": "2026-12-31"
         },
         {
-          "targetBandId": "shinedown",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "샤인다운은 레너드 스키너드의 'Simple Man'을 다시 불렀고, 이 노래의 반응이 나중에 커버곡을 더 녹음하는 계기가 되었다.",
-          "source": {
-            "label": "Louder",
-            "url": "https://www.loudersound.com/features/shinedowns-brent-smith-my-life-in-10-songs",
-            "publisher": "Louder",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
           "targetBandId": "bon-jovi",
           "kind": "influenced",
           "strength": 1,
@@ -121362,6 +121103,51 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "cream",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "the-beatles",
+          "kind": "influenced-by",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
+        },
+        {
+          "targetBandId": "shinedown",
+          "kind": "shared-scene",
+          "strength": 2,
+          "note": "브렌트 스미스는 레너드 스키너드의 로니 밴 잰트 가족이 내준 집에 머물며 샤인다운의 데뷔 음반을 썼다. 샤인다운은 이들의 'Simple Man'도 다시 불렀다.",
+          "source": {
+            "label": "Louder 인터뷰·기사",
+            "url": "https://www.loudersound.com/features/shinedowns-brent-smith-my-life-in-10-songs",
+            "publisher": "Louder",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -123720,21 +123506,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "ensiferum",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "마르쿠스 토이보넨은 엔시페룸을 만들기 전 메가데스와 판테라의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Rolling Stone India 인터뷰·기사",
-            "url": "https://rollingstoneindia.com/of-swords-and-sorcerers",
-            "publisher": "Rolling Stone India",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -125751,21 +125522,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "the-fratellis",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "존 프라텔리는 프라텔리스에 들어가기 전 오아시스와 블러의 노래를 연주하는 밴드에서 활동했다.",
-          "source": {
-            "label": "Jon Fratelli — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Jon_Fratelli",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
         }
       ],
       "reviewStatus": "published",
@@ -126949,21 +126705,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "generation-axe",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 퀸의 'Bohemian Rhapsody'를 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
         }
       ],
       "reviewStatus": "published",
@@ -131043,21 +130784,6 @@
           "reviewedAt": "2026-12-31"
         },
         {
-          "targetBandId": "the-subways",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "서브웨이스는 머스터드시드라는 이름으로 활동하던 초기에 그린 데이의 노래를 연주하며 출발했다.",
-          "source": {
-            "label": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Subways",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-12-31"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-12-31"
-        },
-        {
           "targetBandId": "simple-plan",
           "kind": "influenced",
           "strength": 1,
@@ -134465,21 +134191,6 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
-        },
-        {
-          "targetBandId": "generation-axe",
-          "kind": "influenced",
-          "strength": 2,
-          "note": "제너레이션 액스는 공연을 마무리하며 다섯 명이 함께 딥 퍼플의 'Highway Star'와 'Burn'을 연주했다.",
-          "source": {
-            "label": "Generation Axe — Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Generation_Axe",
-            "publisher": "Wikipedia",
-            "accessedAt": "2027-01-02"
-          },
-          "reviewStatus": "reviewed",
-          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -139439,6 +139150,21 @@
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "targetBandId": "lynyrd-skynyrd",
+          "kind": "influenced",
+          "strength": 1,
+          "note": "",
+          "source": {
+            "label": "Guitar World 인터뷰·기사",
+            "url": "https://www.guitarworld.com/features/gary-rossington-lynyrd-skynyrd-tribute",
+            "publisher": "Guitar World",
+            "accessedAt": "2027-01-02"
+          },
+          "reviewStatus": "reviewed",
+          "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
+          "reviewedAt": "2027-01-02"
         }
       ],
       "sources": [
@@ -140725,16 +140451,16 @@
           "targetBandId": "metallica",
           "kind": "influenced",
           "strength": 2,
-          "note": "씬 리지판 'Whiskey in the Jar'를 커버해 Garage Inc.(1998)에 실었고, 이 곡으로 그래미 베스트 하드록 퍼포먼스를 받았다. 공연에서 필 리넛에게 곡을 바치기도 했다.",
+          "note": "제임스 헷필드와 커크 해밋은 신 리지의 팬이며, 기타 두 대가 화음을 맞추는 연주를 좋아해 자기 곡에도 즐겨 쓴다고 말했다.",
           "source": {
-            "label": "Louder — Watch Metallica pay tribute to Phil Lynott with Whiskey in the Jar",
-            "url": "https://www.loudersound.com/news/watch-metallica-pay-tribute-to-phil-lynott-in-ireland-with-whiskey-in-the-jar-cover",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "MusicRadar 인터뷰·기사",
+            "url": "https://www.musicradar.com/news/metallica-interview-james-hetfield-kirk-hammett",
+            "publisher": "MusicRadar",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T11:58:34.745Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "europe",
@@ -146955,16 +146681,16 @@
           "targetBandId": "david-bowie",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "1982년 'Ziggy Stardust'를 커버해 Top of the Pops 무대까지 오를 만큼 영향을 준 선배다.",
+          "note": "바우하우스는 영향을 받은 음악가로 데이비드 보위를 꼽았다. 1982년에는 보위를 따라 한다는 비판에 맞서 일부러 'Ziggy Stardust'를 골라 불렀다.",
           "source": {
-            "label": "Far Out — Bauhaus does Bowie: their 1982 tribute to 'Ziggy Stardust'",
-            "url": "https://faroutmagazine.co.uk/bauhaus-david-bowie-ziggy-stardust/",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "Bauhaus — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bauhaus_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "soundgarden",
@@ -147630,16 +147356,16 @@
           "targetBandId": "the-doors",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "1987년 'People Are Strange'를 커버했을 때 레이 만자렉이 직접 키보드와 프로듀싱을 맡아 준 밴드다.",
+          "note": "기타리스트 윌 서전트는 도어스의 팬이었다. 1987년에는 도어스의 레이 만자렉이 'People Are Strange' 녹음에 건반 연주로 참여했다.",
           "source": {
-            "label": "Wikipedia — People Are Strange",
-            "url": "https://en.wikipedia.org/wiki/People_Are_Strange",
-            "publisher": "Wikipedia",
-            "accessedAt": "2026-11-23"
+            "label": "Rolling Stone 인터뷰·기사",
+            "url": "https://www.rollingstone.com/music/music-news/echo-and-the-bunnymen-boonymusic-makes-its-mark-74072/",
+            "publisher": "Rolling Stone",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T12:00:55.774Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "coldplay",
@@ -165215,16 +164941,16 @@
           "targetBandId": "iron-maiden",
           "kind": "influenced-by",
           "strength": 2,
-          "note": "곡 'Iron Maiden'을 커버해 Shogun(2008) 스페셜 에디션에 실었고, 이후 Kerrang! 헌정 앨범에도 참여했다.",
+          "note": "트리비움은 영향을 받은 밴드로 아이언 메이든을 꼽는다. 이들의 노래 'Iron Maiden'도 다시 불러 발표했다.",
           "source": {
-            "label": "Blabbermouth — Trivium guitarist talks about covering Iron Maiden",
-            "url": "https://blabbermouth.net/news/trivium-guitarist-talks-about-covering-iron-maiden",
-            "publisher": "Editorial",
-            "accessedAt": "2026-11-23"
+            "label": "Trivium — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Trivium_(band)",
+            "publisher": "Wikipedia",
+            "accessedAt": "2027-01-02"
           },
           "reviewStatus": "reviewed",
           "reviewedBy": "ROCK ATLAS editorial (AI 보조)",
-          "reviewedAt": "2026-11-23T11:58:34.745Z"
+          "reviewedAt": "2027-01-02"
         },
         {
           "targetBandId": "killswitch-engage",
@@ -166147,7 +165873,7 @@
           "targetBandId": "metallica",
           "kind": "influenced-by",
           "strength": 3,
-          "note": "매트 턱이 처음 산 음반이 Metallica(블랙 앨범)였다고 말했고, 'Creeping Death'·'Welcome Home (Sanitarium)'을 커버했다.",
+          "note": "밴드는 자신들의 음악에 영향을 준 밴드로 메탈리카를 꼽았다. 매트 턱이 처음 산 음반도 메탈리카의 음반이었다.",
           "source": {
             "label": "Blabbermouth — Bullet For My Valentine frontman: Metallica's Black Album was first record I ever bought",
             "url": "https://blabbermouth.net/news/bullet-for-my-valentine-frontman-metallicas-black-album-was-first-record-i-ever-bought",

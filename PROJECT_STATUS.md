@@ -1789,3 +1789,17 @@ Travis에서 `떼창하고 싶은 공연장형 3점`만으로 `더 웅장하게`
 **검증**: normalize, audit 4종, validate 3종, tsc, 테스트 154/154, 빌드 통과. PC·모바일 화면 확인.
 
 **Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 78번과 함께 `main` 배포 승인 대기.
+
+## 80. 2027-01-02 "남의 곡을 연주했다"는 영향이 아니다
+
+운영자 지적: 선배의 곡은 누구나 한 번쯤 연주하므로, 그것만으로 영향 관계에 넣으면 안 된다.
+
+- **기준**: 영향은 본인의 말, 음악적으로 이어받은 내용, 발굴·계약·스승, 또는 그 밴드의 곡을 연주하는 것으로 밴드를 시작한 경우만. 공연 커버, 커버 녹음, 한 멤버가 예전에 커버 밴드에 있었던 것은 영향이 아니다.
+- **전체 점검**: 연주·커버·공연 등이 나오는 영향 설명 123개를 모두 읽었다.
+  - 뺀 것 12쌍: Generation Axe ← Deep Purple·Queen·Boston, Van Halen ← Aerosmith·The Kinks, The Subways ← Green Day, The Fratellis ← Oasis·Blur, Nirvana ← Creedence Clearwater Revival, Ensiferum ← Pantera·Megadeth, Shinedown ← Lynyrd Skynyrd("함께 활동"으로 옮김).
+  - 본인의 말 등 더 나은 근거로 설명을 바꾼 것 10쌍: Metallica ← Thin Lizzy, Lynyrd Skynyrd ← The Rolling Stones, The Kooks ← The Strokes 등. Lynyrd Skynyrd ← Cream·The Beatles는 새로 확인해 이름만 추가.
+- **새 점검 `cover-only`**: 연주 사실만 적힌 영향 관계는 배포 전에 막는다.
+- 79번에 적은 "영향 0팀 3"은 다시 4팀(Generation Axe 포함)이다.
+- **한계**: 설명 없이 이름만 있는 관계는 문장이 없어 이 점검이 읽지 못한다. 출처 주소에 cover·tribute가 들어간 것만 살폈다.
+
+**Git·배포**: `codex/taxonomy-v2`에 커밋·푸시. 78·79·80번 `main` 배포 승인 대기.

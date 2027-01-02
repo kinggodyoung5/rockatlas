@@ -20,6 +20,13 @@ describe('전체 밴드 품질 점검', () => {
     expect(checks).toContain('template-text')
   })
 
+  it('남의 곡을 연주했다는 것만으로는 영향이 되지 않는다', () => {
+    const broken = structuredClone(bands)
+    const band = broken.find((item) => item.id === 'generation-axe')!
+    band.relations.push({ targetBandId: 'deep-purple', kind: 'influenced-by', strength: 2, note: "공연에서 딥 퍼플의 'Highway Star'를 연주했다.", reviewStatus: 'reviewed' })
+    expect(auditQuality(broken, decisions).map((item) => item.key)).toContain('cover-only:generation-axe<deep-purple')
+  })
+
   it('발굴한 밴드가 영향에서 빠지거나, 글에 나온 밴드가 화면에 없으면 잡아낸다', () => {
     const keysWithout = (change: (relations: (typeof bands)[number]['relations']) => (typeof bands)[number]['relations']) => {
       const broken = structuredClone(bands)
